@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -47,7 +47,7 @@
       "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,561",
+      "stars": "3,562",
       "forks": "153",
       "addStars": "1,372",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,300",
-      "forks": "10,996",
+      "stars": "120,306",
+      "forks": "11,001",
       "addStars": "2,727",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,601",
-      "forks": "541",
+      "stars": "4,603",
+      "forks": "542",
       "addStars": "1,813",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "52,241",
-      "forks": "1,858",
+      "stars": "52,240",
+      "forks": "1,857",
       "addStars": "1,302",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,154",
+      "stars": "15,156",
       "forks": "1,421",
       "addStars": "1,396",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,619",
+      "stars": "2,622",
       "forks": "218",
       "addStars": "1,326",
       "contributors": [
@@ -424,7 +424,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "43,860",
+      "stars": "43,862",
       "forks": "1,675",
       "addStars": "793",
       "contributors": [
@@ -530,7 +530,7 @@
       "description": "Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its own. Files go to the Trash by default, so you can put them back.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,098",
+      "stars": "2,099",
       "forks": "117",
       "addStars": "577",
       "contributors": [
@@ -567,7 +567,7 @@
       "description": "Manga reading app for iOS, iPadOS, and macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,861",
+      "stars": "4,862",
       "forks": "352",
       "addStars": "176",
       "contributors": [

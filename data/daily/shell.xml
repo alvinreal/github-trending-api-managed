@@ -3,7 +3,7 @@
     <title>GitHub Shell Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Shell Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 07:18:45 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 08:50:32 GMT</pubDate>
     <item>
       <title>mattpocock/skills</title>
       <link>https://github.com/mattpocock/skills</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/mattpocock/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>340,721</stars>
-      <forks>28,912</forks>
+      <stars>340,784</stars>
+      <forks>28,914</forks>
       <addStars>1,125</addStars>
       <contributors>
         <contributor>
@@ -72,8 +72,8 @@
       <guid>https://github.com/wondelai/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>3,042</stars>
-      <forks>297</forks>
+      <stars>3,045</stars>
+      <forks>298</forks>
       <addStars>77</addStars>
       <contributors>
         <contributor>
@@ -90,6 +90,34 @@
           <avatar>https://avatars.githubusercontent.com/u/228233004?s=40&amp;v=4</avatar>
           <name>manish31-oss</name>
           <url>https://github.com/manish31-oss</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>Ryze-AI-Adgent/open-seo-mcp-claude-skills</title>
+      <link>https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills</link>
+      <description>Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.</description>
+      <guid>https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills</guid>
+      <language>Shell</language>
+      <languageColor>#89e051</languageColor>
+      <stars>11,565</stars>
+      <forks>415</forks>
+      <addStars>229</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/231318361?s=40&amp;v=4</avatar>
+          <name>irinabuht12-oss</name>
+          <url>https://github.com/irinabuht12-oss</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/224085378?s=40&amp;v=4</avatar>
+          <name>andreworia</name>
+          <url>https://github.com/andreworia</url>
         </contributor>
       </contributors>
     </item>
@@ -171,7 +199,7 @@
       <guid>https://github.com/dockur/macos</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>21,801</stars>
+      <stars>21,811</stars>
       <forks>1,153</forks>
       <addStars>4</addStars>
       <contributors>
@@ -199,7 +227,7 @@
       <guid>https://github.com/hotyue/IP-Sentinel</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>2,588</stars>
+      <stars>2,590</stars>
       <forks>253</forks>
       <addStars>26</addStars>
       <contributors>
@@ -232,8 +260,8 @@
       <guid>https://github.com/Donchitos/Claude-Code-Game-Studios</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>42,237</stars>
-      <forks>5,547</forks>
+      <stars>42,244</stars>
+      <forks>5,546</forks>
       <addStars>202</addStars>
       <contributors>
         <contributor>
@@ -256,7 +284,7 @@
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
       <stars>5,042</stars>
-      <forks>689</forks>
+      <forks>690</forks>
       <addStars>11</addStars>
       <contributors>
         <contributor>
@@ -293,7 +321,7 @@
       <guid>https://github.com/VoltAgent/awesome-claude-code-subagents</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>26,963</stars>
+      <stars>26,966</stars>
       <forks>3,070</forks>
       <addStars>31</addStars>
       <contributors>
@@ -407,8 +435,8 @@
       <guid>https://github.com/obra/superpowers</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>333,462</stars>
-      <forks>29,901</forks>
+      <stars>333,485</stars>
+      <forks>29,905</forks>
       <addStars>531</addStars>
       <contributors>
         <contributor>
@@ -478,8 +506,8 @@
       <guid>https://github.com/omacom/omarchy</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>48,162</stars>
-      <forks>6,499</forks>
+      <stars>48,166</stars>
+      <forks>6,500</forks>
       <addStars>63</addStars>
       <contributors>
         <contributor>
@@ -592,7 +620,7 @@
       <guid>https://github.com/termux/termux-packages</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>17,528</stars>
+      <stars>17,529</stars>
       <forks>4,609</forks>
       <addStars>11</addStars>
       <contributors>
@@ -630,7 +658,7 @@
       <guid>https://github.com/kodekloudhub/certified-kubernetes-administrator-course</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>11,076</stars>
+      <stars>11,077</stars>
       <forks>9,706</forks>
       <addStars>1</addStars>
       <contributors>

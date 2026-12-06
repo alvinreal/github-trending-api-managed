@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Daily Trending",
   "description": "Daily Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "MorpheApp/morphe-patches",
@@ -10,7 +10,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,434",
+      "stars": "5,435",
       "forks": "474",
       "addStars": "41",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "102,263",
+      "stars": "102,264",
       "forks": "11,670",
       "addStars": "91",
       "contributors": [
@@ -254,8 +254,8 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,169",
-      "forks": "4,075",
+      "stars": "41,171",
+      "forks": "4,076",
       "addStars": "32",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "66,413",
-      "forks": "8,610",
+      "stars": "66,419",
+      "forks": "8,612",
       "addStars": "64",
       "contributors": [
         {
@@ -397,8 +397,8 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,452",
-      "forks": "21,560",
+      "stars": "67,453",
+      "forks": "21,558",
       "addStars": "13",
       "contributors": [
         {
@@ -461,8 +461,8 @@
       "description": "Learn Low Level Design (LLD) and prepare for interviews using free resources.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "28,406",
-      "forks": "6,764",
+      "stars": "28,405",
+      "forks": "6,765",
       "addStars": "26",
       "contributors": [
         {
@@ -525,7 +525,7 @@
       "description": "Browse media content with your own rules on Android TV",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "36,968",
+      "stars": "36,969",
       "forks": "2,414",
       "addStars": "37",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Daily Trending",
   "description": "Daily Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "Infisical/infisical",
@@ -10,8 +10,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "32,163",
-      "forks": "2,734",
+      "stars": "32,191",
+      "forks": "2,736",
       "addStars": "499",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "21,977",
-      "forks": "2,765",
+      "stars": "21,993",
+      "forks": "2,769",
       "addStars": "274",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "18,515",
-      "forks": "1,351",
+      "stars": "18,582",
+      "forks": "1,354",
       "addStars": "964",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "61,100",
-      "forks": "5,053",
+      "stars": "61,122",
+      "forks": "5,055",
       "addStars": "345",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,349",
-      "forks": "7,374",
+      "stars": "3,366",
+      "forks": "7,377",
       "addStars": "167",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "125,500",
-      "forks": "24,011",
+      "stars": "125,514",
+      "forks": "24,015",
       "addStars": "641",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "950",
-      "forks": "134",
+      "stars": "955",
+      "forks": "135",
       "addStars": "51",
       "contributors": [
         {
@@ -286,7 +286,7 @@
       "description": "Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "1,036",
+      "stars": "1,038",
       "forks": "342",
       "addStars": "35",
       "contributors": [
@@ -308,7 +308,7 @@
       "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,654",
+      "stars": "11,655",
       "forks": "1,046",
       "addStars": "18",
       "contributors": [
@@ -340,7 +340,7 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,810",
+      "stars": "16,832",
       "forks": "1,931",
       "addStars": "261",
       "contributors": [
@@ -377,8 +377,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "158,826",
-      "forks": "10,249",
+      "stars": "158,984",
+      "forks": "10,263",
       "addStars": "1,858",
       "contributors": [
         {
@@ -414,8 +414,8 @@
       "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "25,197",
-      "forks": "2,270",
+      "stars": "25,214",
+      "forks": "2,272",
       "addStars": "225",
       "contributors": [
         {
@@ -446,8 +446,8 @@
       "description": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "1,093",
-      "forks": "142",
+      "stars": "1,109",
+      "forks": "146",
       "addStars": "219",
       "contributors": [
         {
@@ -468,7 +468,7 @@
       "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "38,260",
+      "stars": "38,262",
       "forks": "4,397",
       "addStars": "24",
       "contributors": [
@@ -505,8 +505,8 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "35,109",
-      "forks": "2,749",
+      "stars": "35,127",
+      "forks": "2,750",
       "addStars": "126",
       "contributors": [
         {

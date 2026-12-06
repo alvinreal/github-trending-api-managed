@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "anthropics/formal-math",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,053",
-      "forks": "263",
+      "stars": "2,065",
+      "forks": "265",
       "addStars": "864",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "45,764",
-      "forks": "8,787",
+      "stars": "45,778",
+      "forks": "8,798",
       "addStars": "2,158",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
       "languageColor": "",
-      "stars": "135,148",
-      "forks": "14,847",
+      "stars": "135,226",
+      "forks": "14,856",
       "addStars": "4,625",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "81,159",
-      "forks": "7,541",
+      "stars": "81,183",
+      "forks": "7,542",
       "addStars": "4,425",
       "contributors": [
         {
@@ -143,13 +143,45 @@
       ]
     },
     {
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "35,633",
+      "forks": "3,528",
+      "addStars": "8,163",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/49252733?s=40&v=4",
+          "name": "elementalsouls",
+          "url": "https://github.com/elementalsouls"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66463177?s=40&v=4",
+          "name": "injectifytest",
+          "url": "https://github.com/injectifytest"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+          "name": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        }
+      ]
+    },
+    {
       "title": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "22,431",
-      "forks": "3,112",
+      "stars": "22,438",
+      "forks": "3,113",
       "addStars": "4,478",
       "contributors": [
         {
@@ -185,8 +217,8 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "79,664",
-      "forks": "5,591",
+      "stars": "79,684",
+      "forks": "5,596",
       "addStars": "4,816",
       "contributors": [
         {
@@ -217,8 +249,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "158,790",
-      "forks": "10,244",
+      "stars": "158,958",
+      "forks": "10,258",
       "addStars": "14,537",
       "contributors": [
         {
@@ -254,8 +286,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "333,450",
-      "forks": "29,902",
+      "stars": "333,477",
+      "forks": "29,905",
       "addStars": "5,922",
       "contributors": [
         {
@@ -291,7 +323,7 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,804",
+      "stars": "16,826",
       "forks": "1,931",
       "addStars": "2,930",
       "contributors": [
@@ -328,7 +360,7 @@
       "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,379",
+      "stars": "16,381",
       "forks": "2,029",
       "addStars": "530",
       "contributors": [
@@ -365,8 +397,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "21,973",
-      "forks": "2,764",
+      "stars": "21,990",
+      "forks": "2,768",
       "addStars": "1,728",
       "contributors": [
         {
@@ -402,8 +434,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "18,497",
-      "forks": "1,350",
+      "stars": "18,566",
+      "forks": "1,353",
       "addStars": "2,111",
       "contributors": [
         {
@@ -439,8 +471,8 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "11,288",
-      "forks": "956",
+      "stars": "11,295",
+      "forks": "957",
       "addStars": "3,008",
       "contributors": [
         {

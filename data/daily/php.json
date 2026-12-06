@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Daily Trending",
   "description": "Daily Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "metadist/synaplan",
@@ -10,7 +10,7 @@
       "description": "Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side, with the cost on every answer.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "1,627",
+      "stars": "1,630",
       "forks": "168",
       "addStars": "51",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "The Symfony PHP framework",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "31,534",
+      "stars": "31,533",
       "forks": "9,981",
       "addStars": "1",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Mautic: Open Source Marketing Automation Software.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "11,173",
+      "stars": "11,175",
       "forks": "3,592",
       "addStars": "7",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "A free open source IT asset/license management system",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "15,335",
+      "stars": "15,336",
       "forks": "4,103",
       "addStars": "11",
       "contributors": [
@@ -624,8 +624,8 @@
       "description": "Damn Vulnerable Web Application (DVWA)",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "14,134",
-      "forks": "5,303",
+      "stars": "14,135",
+      "forks": "5,302",
       "addStars": "4",
       "contributors": [
         {

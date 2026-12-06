@@ -3,7 +3,7 @@
     <title>GitHub Emacs-lisp Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Emacs-lisp Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 07:18:45 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 08:50:32 GMT</pubDate>
     <item>
       <title>google/styleguide</title>
       <link>https://github.com/google/styleguide</link>
@@ -12,7 +12,7 @@
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
       <stars>39,907</stars>
-      <forks>12,920</forks>
+      <forks>12,919</forks>
       <addStars>153</addStars>
       <contributors>
         <contributor>
@@ -120,7 +120,7 @@
       <guid>https://github.com/dakra/ghostel</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>1,186</stars>
+      <stars>1,187</stars>
       <forks>81</forks>
       <addStars>92</addStars>
       <contributors>

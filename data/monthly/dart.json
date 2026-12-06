@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,7 +10,7 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "102,420",
+      "stars": "102,429",
       "forks": "5,955",
       "addStars": "5,214",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "Flutter 多端独立影视应用",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,490",
-      "forks": "591",
+      "stars": "4,492",
+      "forks": "592",
       "addStars": "3,647",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "80,026",
+      "stars": "80,029",
       "forks": "6,438",
       "addStars": "1,943",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "21,813",
+      "stars": "21,816",
       "forks": "1,797",
       "addStars": "1,576",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,656",
+      "stars": "2,657",
       "forks": "233",
       "addStars": "1,358",
       "contributors": [
@@ -244,7 +244,7 @@
       "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "16,515",
+      "stars": "16,517",
       "forks": "1,386",
       "addStars": "696",
       "contributors": [
@@ -281,7 +281,7 @@
       "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "33,906",
+      "stars": "33,907",
       "forks": "4,692",
       "addStars": "468",
       "contributors": [
@@ -308,8 +308,8 @@
       "description": "「什锦铺」免费开源的内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定 | Flutter UI + Rust 核心 | Android / Windows / Linux | 无广告",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,961",
-      "forks": "295",
+      "stars": "1,964",
+      "forks": "296",
       "addStars": "804",
       "contributors": [
         {
@@ -345,7 +345,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "30,867",
+      "stars": "30,869",
       "forks": "1,970",
       "addStars": "1,014",
       "contributors": [
@@ -382,8 +382,8 @@
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,905",
-      "forks": "568",
+      "stars": "4,906",
+      "forks": "567",
       "addStars": "516",
       "contributors": [
         {
@@ -419,7 +419,7 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,260",
+      "stars": "1,261",
       "forks": "233",
       "addStars": "306",
       "contributors": [
@@ -456,7 +456,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,308",
+      "stars": "22,312",
       "forks": "732",
       "addStars": "1,146",
       "contributors": [
@@ -494,7 +494,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "3,128",
-      "forks": "447",
+      "forks": "448",
       "addStars": "324",
       "contributors": [
         {
@@ -525,7 +525,7 @@
       "description": "Open-source Xray-core client for iOS, macOS, Android, Windows, and Linux. Smart routing, subscription management, and custom JSON configs. Available on the App Store, Google Play, and Microsoft Store.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "897",
+      "stars": "898",
       "forks": "119",
       "addStars": "144",
       "contributors": [
@@ -562,7 +562,7 @@
       "description": "Clash Mihomo for iOS/MacOS/Android/Windows/Linux",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,001",
+      "stars": "11,003",
       "forks": "679",
       "addStars": "757",
       "contributors": [
@@ -636,7 +636,7 @@
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "181,622",
+      "stars": "181,625",
       "forks": "32,002",
       "addStars": "1,637",
       "contributors": [

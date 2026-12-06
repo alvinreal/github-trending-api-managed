@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "madler/zlib",
@@ -47,7 +47,7 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,487",
+      "stars": "28,489",
       "forks": "2,736",
       "addStars": "117",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Inference Llama 2 in one file of pure C",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "20,517",
+      "stars": "20,518",
       "forks": "2,698",
       "addStars": "186",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "🦊 Anti-detect browser",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,218",
+      "stars": "14,220",
       "forks": "1,262",
       "addStars": "354",
       "contributors": [
@@ -195,8 +195,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "156,680",
-      "forks": "14,354",
+      "stars": "156,683",
+      "forks": "14,357",
       "addStars": "710",
       "contributors": [
         {
@@ -232,7 +232,7 @@
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "49,674",
+      "stars": "49,678",
       "forks": "4,176",
       "addStars": "401",
       "contributors": [
@@ -297,7 +297,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "28,032",
-      "forks": "1,534",
+      "forks": "1,535",
       "addStars": "112",
       "contributors": [
         {
@@ -334,7 +334,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "43,841",
-      "forks": "7,575",
+      "forks": "7,576",
       "addStars": "163",
       "contributors": [
         {
@@ -370,7 +370,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "141,827",
+      "stars": "141,831",
       "forks": "8,776",
       "addStars": "393",
       "contributors": [
@@ -407,7 +407,7 @@
       "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "50,832",
+      "stars": "50,833",
       "forks": "3,072",
       "addStars": "237",
       "contributors": [
@@ -476,8 +476,8 @@
       "description": "Proxy Client to force proxy to any Windows, MacOS, Linux, Android & iOS Application TCP and UDP traffic",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,592",
-      "forks": "480",
+      "stars": "7,595",
+      "forks": "481",
       "addStars": "176",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "p-e-w/heretic",
@@ -10,8 +10,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "45,766",
-      "forks": "8,788",
+      "stars": "45,781",
+      "forks": "8,801",
       "addStars": "2,158",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "81,164",
-      "forks": "7,541",
+      "stars": "81,188",
+      "forks": "7,543",
       "addStars": "4,425",
       "contributors": [
         {
@@ -69,13 +69,45 @@
       ]
     },
     {
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "35,637",
+      "forks": "3,528",
+      "addStars": "8,163",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/49252733?s=40&v=4",
+          "name": "elementalsouls",
+          "url": "https://github.com/elementalsouls"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66463177?s=40&v=4",
+          "name": "injectifytest",
+          "url": "https://github.com/injectifytest"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+          "name": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        }
+      ]
+    },
+    {
       "title": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "22,432",
-      "forks": "3,112",
+      "stars": "22,442",
+      "forks": "3,113",
       "addStars": "4,478",
       "contributors": [
         {
@@ -111,8 +143,8 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "71,333",
-      "forks": "6,732",
+      "stars": "71,344",
+      "forks": "6,731",
       "addStars": "3,951",
       "contributors": [
         {
@@ -148,8 +180,8 @@
       "description": "The only downloader you need. 下载器的集大成者。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,873",
-      "forks": "1,800",
+      "stars": "24,881",
+      "forks": "1,801",
       "addStars": "4,566",
       "contributors": [
         {
@@ -180,7 +212,7 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "5,104",
+      "stars": "5,106",
       "forks": "560",
       "addStars": "294",
       "contributors": [
@@ -212,8 +244,8 @@
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "64,733",
-      "forks": "3,807",
+      "stars": "64,752",
+      "forks": "3,809",
       "addStars": "1,788",
       "contributors": [
         {
@@ -249,8 +281,8 @@
       "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "35,495",
-      "forks": "3,038",
+      "stars": "35,499",
+      "forks": "3,039",
       "addStars": "2,409",
       "contributors": [
         {
@@ -281,7 +313,7 @@
       "description": "A next generation HTTP client for Python. 🦋",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,997",
+      "stars": "16,001",
       "forks": "2,021",
       "addStars": "139",
       "contributors": [
@@ -308,7 +340,7 @@
       "description": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,440",
+      "stars": "3,443",
       "forks": "352",
       "addStars": "259",
       "contributors": [
@@ -330,8 +362,8 @@
       "description": "A community-maintained Python framework for creating mathematical animations.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,569",
-      "forks": "3,519",
+      "stars": "43,572",
+      "forks": "3,523",
       "addStars": "498",
       "contributors": [
         {
@@ -362,8 +394,8 @@
       "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "49,252",
-      "forks": "5,216",
+      "stars": "49,254",
+      "forks": "5,217",
       "addStars": "704",
       "contributors": [
         {
@@ -394,7 +426,7 @@
       "description": "Download and listen to your music, playlists, and podcasts, along with album art and metadata",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,279",
+      "stars": "1,280",
       "forks": "143",
       "addStars": "318",
       "contributors": [
@@ -426,7 +458,7 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "75,715",
+      "stars": "75,724",
       "forks": "10,063",
       "addStars": "3,262",
       "contributors": [
@@ -500,8 +532,8 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "77,516",
-      "forks": "12,111",
+      "stars": "77,562",
+      "forks": "12,117",
       "addStars": "3,397",
       "contributors": [
         {

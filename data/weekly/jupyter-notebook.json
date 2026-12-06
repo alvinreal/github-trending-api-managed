@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "anthropics/courses",
@@ -10,8 +10,8 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,630",
-      "forks": "2,734",
+      "stars": "23,632",
+      "forks": "2,735",
       "addStars": "412",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "71,601",
+      "stars": "71,605",
       "forks": "13,997",
       "addStars": "277",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,481",
+      "stars": "2,483",
       "forks": "518",
       "addStars": "75",
       "contributors": [
@@ -154,7 +154,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "38,274",
-      "forks": "7,710",
+      "forks": "7,711",
       "addStars": "110",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,260",
-      "forks": "4,512",
+      "stars": "40,261",
+      "forks": "4,513",
       "addStars": "303",
       "contributors": [
         {
@@ -208,7 +208,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "18,152",
-      "forks": "2,860",
+      "forks": "2,859",
       "addStars": "117",
       "contributors": [
         {
@@ -244,7 +244,7 @@
       "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Models\"",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,588",
+      "stars": "30,589",
       "forks": "6,923",
       "addStars": "160",
       "contributors": [
@@ -281,8 +281,8 @@
       "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "50,349",
-      "forks": "7,846",
+      "stars": "50,350",
+      "forks": "7,847",
       "addStars": "124",
       "contributors": [
         {
@@ -340,7 +340,7 @@
       "description": "Data Engineering Zoomcamp is a free 9-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,288",
+      "stars": "47,287",
       "forks": "9,121",
       "addStars": "171",
       "contributors": [
@@ -377,8 +377,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "109,608",
-      "forks": "16,936",
+      "stars": "109,611",
+      "forks": "16,938",
       "addStars": "456",
       "contributors": [
         {
@@ -451,8 +451,8 @@
       "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "55,224",
-      "forks": "6,426",
+      "stars": "55,225",
+      "forks": "6,425",
       "addStars": "45",
       "contributors": [
         {
@@ -488,8 +488,8 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,160",
-      "forks": "7,841",
+      "stars": "8,162",
+      "forks": "7,843",
       "addStars": "66",
       "contributors": [
         {
@@ -520,7 +520,7 @@
       "description": "Materials and IPython notebooks for \"Python for Data Analysis\" by Wes McKinney, published by O'Reilly Media",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "25,144",
+      "stars": "25,145",
       "forks": "15,694",
       "addStars": "28",
       "contributors": [
@@ -557,7 +557,7 @@
       "description": "Learn ML engineering for free in 4 months! Register here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "15,069",
+      "stars": "15,070",
       "forks": "3,329",
       "addStars": "44",
       "contributors": [
@@ -595,7 +595,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "2,643",
-      "forks": "247",
+      "forks": "248",
       "addStars": "6",
       "contributors": [
         {

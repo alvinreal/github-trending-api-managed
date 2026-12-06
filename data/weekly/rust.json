@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,8 +10,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,876",
-      "forks": "736",
+      "stars": "9,899",
+      "forks": "737",
       "addStars": "639",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "34,989",
+      "stars": "34,994",
       "forks": "3,659",
       "addStars": "580",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "133,447",
-      "forks": "21,766",
+      "stars": "133,457",
+      "forks": "21,772",
       "addStars": "1,519",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "A smarter cd command. Supports all major shells.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "41,048",
+      "stars": "41,051",
       "forks": "1,046",
       "addStars": "268",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,259",
+      "stars": "9,260",
       "forks": "534",
       "addStars": "112",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "An HTTP library for Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "16,570",
+      "stars": "16,573",
       "forks": "1,859",
       "addStars": "72",
       "contributors": [

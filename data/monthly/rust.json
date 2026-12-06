@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "vercel-labs/agent-browser",
@@ -10,7 +10,7 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "55,681",
+      "stars": "55,691",
       "forks": "3,881",
       "addStars": "10,182",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "70,662",
-      "forks": "3,416",
+      "stars": "70,666",
+      "forks": "3,417",
       "addStars": "4,018",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Local voice dictation for mac, windows and linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,724",
-      "forks": "704",
+      "stars": "9,729",
+      "forks": "705",
       "addStars": "4,517",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Computer use CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "28,245",
-      "forks": "2,112",
+      "stars": "28,249",
+      "forks": "2,111",
       "addStars": "11,914",
       "contributors": [
         {
@@ -133,8 +133,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "133,447",
-      "forks": "21,766",
+      "stars": "133,457",
+      "forks": "21,772",
       "addStars": "5,398",
       "contributors": [
         {
@@ -170,7 +170,7 @@
       "description": "An extremely fast Python linter and code formatter, written in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "51,852",
+      "stars": "51,853",
       "forks": "2,860",
       "addStars": "2,456",
       "contributors": [
@@ -202,8 +202,8 @@
       "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,119",
-      "forks": "246",
+      "stars": "2,124",
+      "forks": "248",
       "addStars": "1,132",
       "contributors": [
         {
@@ -239,8 +239,8 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "122,655",
-      "forks": "7,483",
+      "stars": "122,688",
+      "forks": "7,486",
       "addStars": "19,302",
       "contributors": [
         {
@@ -271,7 +271,7 @@
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "113,594",
+      "stars": "113,596",
       "forks": "4,268",
       "addStars": "1,936",
       "contributors": [
@@ -303,7 +303,7 @@
       "description": "Antigravity в России без VPN и смены региона аккаунта Google",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,090",
+      "stars": "2,091",
       "forks": "111",
       "addStars": "912",
       "contributors": [
@@ -325,7 +325,7 @@
       "description": "Object-storage native graph database with branching and typed ontology",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,427",
+      "stars": "3,430",
       "forks": "354",
       "addStars": "1,543",
       "contributors": [
@@ -357,7 +357,7 @@
       "description": "Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,554",
+      "stars": "10,556",
       "forks": "473",
       "addStars": "822",
       "contributors": [
@@ -394,7 +394,7 @@
       "description": "A batteries-included framework for building web apps",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,424",
+      "stars": "7,425",
       "forks": "319",
       "addStars": "1,128",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Monthly Trending",
   "description": "Monthly Trending of Nix Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "NixOS/nixpkgs",
@@ -11,7 +11,7 @@
       "language": "Nix",
       "languageColor": "#7e7eff",
       "stars": "27,068",
-      "forks": "20,974",
+      "forks": "20,973",
       "addStars": "386",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Atomic secret provisioning for NixOS based on sops",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "3,323",
+      "stars": "3,324",
       "forks": "247",
       "addStars": "75",
       "contributors": [
@@ -106,7 +106,7 @@
       "description": "A collection of NixOS modules covering hardware quirks.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "3,379",
+      "stars": "3,380",
       "forks": "1,016",
       "addStars": "30",
       "contributors": [
@@ -266,7 +266,7 @@
       "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "2,368",
+      "stars": "2,369",
       "forks": "351",
       "addStars": "138",
       "contributors": [

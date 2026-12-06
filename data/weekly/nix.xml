@@ -3,7 +3,7 @@
     <title>GitHub Nix Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Nix Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 07:18:45 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 08:50:32 GMT</pubDate>
     <item>
       <title>nix-community/home-manager</title>
       <link>https://github.com/nix-community/home-manager</link>
@@ -49,7 +49,7 @@
       <guid>https://github.com/Mic92/sops-nix</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>3,323</stars>
+      <stars>3,324</stars>
       <forks>247</forks>
       <addStars>22</addStars>
       <contributors>
@@ -106,7 +106,7 @@
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
       <stars>27,068</stars>
-      <forks>20,974</forks>
+      <forks>20,973</forks>
       <addStars>88</addStars>
       <contributors>
         <contributor>
@@ -176,7 +176,7 @@
       <guid>https://github.com/NixOS/nixos-hardware</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>3,379</stars>
+      <stars>3,380</stars>
       <forks>1,016</forks>
       <addStars>8</addStars>
       <contributors>
@@ -209,7 +209,7 @@
       <guid>https://github.com/numtide/llm-agents.nix</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>2,368</stars>
+      <stars>2,369</stars>
       <forks>351</forks>
       <addStars>31</addStars>
       <contributors>

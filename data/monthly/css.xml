@@ -3,7 +3,7 @@
     <title>GitHub Css Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Css Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 07:18:45 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 08:50:32 GMT</pubDate>
     <item>
       <title>Nutlope/hallmark</title>
       <link>https://github.com/Nutlope/hallmark</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Nutlope/hallmark</guid>
       <language>CSS</language>
       <languageColor>#663399</languageColor>
-      <stars>67,458</stars>
-      <forks>3,772</forks>
+      <stars>67,483</stars>
+      <forks>3,773</forks>
       <addStars>18,982</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/XiaomingX/ai-money-maker-handbook</guid>
       <language>CSS</language>
       <languageColor>#663399</languageColor>
-      <stars>8,860</stars>
+      <stars>8,861</stars>
       <forks>825</forks>
       <addStars>1,921</addStars>
       <contributors>
@@ -139,7 +139,7 @@
       <language>CSS</language>
       <languageColor>#663399</languageColor>
       <stars>10,606</stars>
-      <forks>1,765</forks>
+      <forks>1,766</forks>
       <addStars>423</addStars>
       <contributors>
         <contributor>
@@ -317,13 +317,31 @@
       </contributors>
     </item>
     <item>
+      <title>jakubkozera/vsc-csharp-dev-tools</title>
+      <link>https://github.com/jakubkozera/vsc-csharp-dev-tools</link>
+      <description>C# Dev Tools: A comprehensive VS Code extension that provides Solution Explorer functionality for .NET projects with file template support and code analysis features.</description>
+      <guid>https://github.com/jakubkozera/vsc-csharp-dev-tools</guid>
+      <language>CSS</language>
+      <languageColor>#663399</languageColor>
+      <stars>644</stars>
+      <forks>22</forks>
+      <addStars>137</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12598788?s=40&amp;v=4</avatar>
+          <name>jakubkozera</name>
+          <url>https://github.com/jakubkozera</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>knadh/oat</title>
       <link>https://github.com/knadh/oat</link>
       <description>Ultra-lightweight, zero dependency, semantic HTML, CSS, JS UI library. ~10KB min+gz.</description>
       <guid>https://github.com/knadh/oat</guid>
       <language>CSS</language>
       <languageColor>#663399</languageColor>
-      <stars>5,697</stars>
+      <stars>5,698</stars>
       <forks>270</forks>
       <addStars>120</addStars>
       <contributors>
@@ -432,7 +450,7 @@
       <guid>https://github.com/ryanoasis/nerd-fonts</guid>
       <language>CSS</language>
       <languageColor>#663399</languageColor>
-      <stars>65,400</stars>
+      <stars>65,402</stars>
       <forks>3,986</forks>
       <addStars>340</addStars>
       <contributors>

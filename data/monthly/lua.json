@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,7 +10,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "37,517",
+      "stars": "37,523",
       "forks": "2,807",
       "addStars": "1,924",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "针对GPT 6.0,workbuddyV4.1flash的破甲实验项目",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "1,237",
+      "stars": "1,238",
       "forks": "286",
       "addStars": "508",
       "contributors": [
@@ -175,7 +175,7 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "31,616",
+      "stars": "31,618",
       "forks": "2,086",
       "addStars": "757",
       "contributors": [
@@ -276,8 +276,8 @@
       "description": "Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/Vue/React等项目构建为轻量级(小于5M)多端桌面应用和手机应用仅需几分钟. https://ppofficial.netlify.app",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "11,519",
-      "forks": "7,824",
+      "stars": "11,521",
+      "forks": "7,826",
       "addStars": "698",
       "contributors": [
         {
@@ -340,7 +340,7 @@
       "description": "Neovim file explorer: edit your filesystem like a buffer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,110",
+      "stars": "7,112",
       "forks": "272",
       "addStars": "170",
       "contributors": [
@@ -400,7 +400,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "1,981",
-      "forks": "529",
+      "forks": "530",
       "addStars": "57",
       "contributors": [
         {
@@ -468,8 +468,8 @@
       "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "20,540",
-      "forks": "1,207",
+      "stars": "20,541",
+      "forks": "1,206",
       "addStars": "576",
       "contributors": [
         {
@@ -560,7 +560,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "17,405",
-      "forks": "3,029",
+      "forks": "3,028",
       "addStars": "130",
       "contributors": [
         {

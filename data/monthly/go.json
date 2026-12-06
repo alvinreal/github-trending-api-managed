@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Monthly Trending",
   "description": "Monthly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "jiwoochris/artex-global",
@@ -10,8 +10,8 @@
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,013",
-      "forks": "4,405",
+      "stars": "6,015",
+      "forks": "4,409",
       "addStars": "3,274",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,538",
+      "stars": "47,540",
       "forks": "9,520",
       "addStars": "788",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "18,185",
+      "stars": "18,187",
       "forks": "1,784",
       "addStars": "1,764",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "78,470",
-      "forks": "15,084",
+      "stars": "78,471",
+      "forks": "15,085",
       "addStars": "1,037",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "46,057",
-      "forks": "4,259",
+      "stars": "46,075",
+      "forks": "4,260",
       "addStars": "16,153",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "125,120",
+      "stars": "125,127",
       "forks": "7,339",
       "addStars": "7,934",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,361",
+      "stars": "40,369",
       "forks": "3,650",
       "addStars": "1,758",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Agent Substrate: the core system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "8,808",
+      "stars": "8,811",
       "forks": "990",
       "addStars": "2,751",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "4,933",
+      "stars": "4,935",
       "forks": "346",
       "addStars": "4,533",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "65,999",
+      "stars": "65,998",
       "forks": "6,345",
       "addStars": "639",
       "contributors": [
@@ -434,7 +434,7 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,162",
+      "stars": "12,169",
       "forks": "579",
       "addStars": "3,385",
       "contributors": [
@@ -471,8 +471,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "189,297",
-      "forks": "19,429",
+      "stars": "189,306",
+      "forks": "19,430",
       "addStars": "4,187",
       "contributors": [
         {
@@ -508,8 +508,8 @@
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "59,265",
-      "forks": "7,801",
+      "stars": "59,267",
+      "forks": "7,803",
       "addStars": "4,449",
       "contributors": [
         {
@@ -545,7 +545,7 @@
       "description": "Find secrets with Gitleaks 🔑",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "31,583",
+      "stars": "31,584",
       "forks": "2,452",
       "addStars": "928",
       "contributors": [
@@ -582,7 +582,7 @@
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "81,795",
+      "stars": "81,796",
       "forks": "6,756",
       "addStars": "611",
       "contributors": [
@@ -619,7 +619,7 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,051",
+      "stars": "40,052",
       "forks": "1,001",
       "addStars": "1,091",
       "contributors": [
@@ -688,7 +688,7 @@
       "description": "Find, verify, and analyze leaked credentials",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "29,879",
+      "stars": "29,880",
       "forks": "2,841",
       "addStars": "1,052",
       "contributors": [

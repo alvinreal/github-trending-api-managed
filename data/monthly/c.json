@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:18:45 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:50:32 GMT",
   "items": [
     {
       "title": "nginx/nginx",
@@ -84,7 +84,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,743",
+      "stars": "1,747",
       "forks": "157",
       "addStars": "1,020",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,487",
+      "stars": "28,489",
       "forks": "2,736",
       "addStars": "365",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "80,574",
-      "forks": "11,485",
+      "stars": "80,576",
+      "forks": "11,484",
       "addStars": "2,401",
       "contributors": [
         {
@@ -232,8 +232,8 @@
       "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "12,966",
-      "forks": "2,008",
+      "stars": "12,968",
+      "forks": "2,009",
       "addStars": "2,328",
       "contributors": [
         {
@@ -269,7 +269,7 @@
       "description": "🦊 Anti-detect browser",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,218",
+      "stars": "14,220",
       "forks": "1,262",
       "addStars": "1,187",
       "contributors": [
@@ -306,8 +306,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "156,680",
-      "forks": "14,354",
+      "stars": "156,683",
+      "forks": "14,357",
       "addStars": "2,799",
       "contributors": [
         {
@@ -343,8 +343,8 @@
       "description": "anti-dpi software",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "6,614",
-      "forks": "314",
+      "stars": "6,618",
+      "forks": "315",
       "addStars": "730",
       "contributors": [
         {
@@ -381,7 +381,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "43,841",
-      "forks": "7,575",
+      "forks": "7,576",
       "addStars": "669",
       "contributors": [
         {
@@ -477,7 +477,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "28,032",
-      "forks": "1,534",
+      "forks": "1,535",
       "addStars": "463",
       "contributors": [
         {
@@ -513,7 +513,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "141,827",
+      "stars": "141,831",
       "forks": "8,776",
       "addStars": "1,556",
       "contributors": [
@@ -551,7 +551,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "7,811",
-      "forks": "1,000",
+      "forks": "1,001",
       "addStars": "317",
       "contributors": [
         {
