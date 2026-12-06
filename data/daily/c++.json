@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "Niko1221/Strata",
@@ -10,8 +10,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "53,438",
-      "forks": "6,157",
+      "stars": "53,579",
+      "forks": "6,184",
       "addStars": "1,171",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "91,597",
-      "forks": "39,701",
+      "stars": "91,633",
+      "forks": "39,714",
       "addStars": "276",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "137,903",
-      "forks": "26,726",
+      "stars": "137,922",
+      "forks": "26,733",
       "addStars": "456",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,415",
-      "forks": "327",
+      "stars": "3,421",
+      "forks": "326",
       "addStars": "95",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "Audio Plugin for Audio to MIDI transcription using deep learning.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,642",
+      "stars": "3,643",
       "forks": "272",
       "addStars": "26",
       "contributors": [
@@ -232,7 +232,7 @@
       "description": "A fast usermode x86 and x86-64 emulator for Arm64 Linux",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,491",
+      "stars": "8,490",
       "forks": "514",
       "addStars": "5",
       "contributors": [
@@ -269,8 +269,8 @@
       "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,422",
-      "forks": "146",
+      "stars": "1,429",
+      "forks": "147",
       "addStars": "24",
       "contributors": [
         {
@@ -301,7 +301,7 @@
       "description": "Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,621",
+      "stars": "13,623",
       "forks": "4,766",
       "addStars": "10",
       "contributors": [

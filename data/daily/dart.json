@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Daily Trending",
   "description": "Daily Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "InlitX/GymMane",
@@ -10,7 +10,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,302",
+      "stars": "2,309",
       "forks": "257",
       "addStars": "141",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,794",
+      "stars": "1,795",
       "forks": "421",
       "addStars": "8",
       "contributors": [
@@ -191,7 +191,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "21,840",
-      "forks": "1,803",
+      "forks": "1,804",
       "addStars": "56",
       "contributors": [
         {
@@ -227,7 +227,7 @@
       "description": "Native iOS and Android client for Open WebUI, direct OpenAI-compatible, Ollama, and Hermes agents.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,573",
+      "stars": "2,572",
       "forks": "295",
       "addStars": "6",
       "contributors": [
@@ -439,7 +439,7 @@
       "description": "跨平台看番 、追番软件,对接Bangumi服务同步用户收藏数据,对接弹弹Play提供弹幕体验，为您提供流畅的观影体验",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "735",
+      "stars": "737",
       "forks": "40",
       "addStars": "21",
       "contributors": [
@@ -471,7 +471,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,332",
+      "stars": "22,335",
       "forks": "733",
       "addStars": "48",
       "contributors": [

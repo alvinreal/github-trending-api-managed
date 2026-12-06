@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "andrewyng/openworker",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,274",
-      "forks": "3,100",
+      "stars": "21,302",
+      "forks": "3,119",
       "addStars": "498",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,697",
-      "forks": "2,403",
+      "stars": "24,722",
+      "forks": "2,422",
       "addStars": "307",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "124,295",
-      "forks": "13,941",
+      "stars": "124,403",
+      "forks": "13,973",
       "addStars": "736",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,068",
-      "forks": "610",
+      "stars": "7,160",
+      "forks": "632",
       "addStars": "2,810",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "81,587",
-      "forks": "7,708",
+      "stars": "81,618",
+      "forks": "7,730",
       "addStars": "476",
       "contributors": [
         {
@@ -175,8 +175,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,672",
-      "forks": "1,537",
+      "stars": "7,723",
+      "forks": "1,558",
       "addStars": "73",
       "contributors": [
         {
@@ -207,7 +207,7 @@
       "description": "A guide on how to use the Figma MCP server",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,480",
+      "stars": "2,481",
       "forks": "309",
       "addStars": "203",
       "contributors": [
@@ -244,8 +244,8 @@
       "description": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "41,118",
-      "forks": "7,355",
+      "stars": "41,124",
+      "forks": "7,358",
       "addStars": "64",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "77,749",
-      "forks": "12,143",
+      "stars": "77,778",
+      "forks": "12,145",
       "addStars": "809",
       "contributors": [
         {
@@ -313,7 +313,7 @@
       "description": "AI agents running research on single-GPU nanochat training automatically",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "101,500",
+      "stars": "101,505",
       "forks": "13,891",
       "addStars": "148",
       "contributors": [
@@ -350,8 +350,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "159,848",
-      "forks": "16,823",
+      "stars": "159,878",
+      "forks": "16,825",
       "addStars": "610",
       "contributors": [
         {
@@ -387,8 +387,8 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,738",
-      "forks": "1,844",
+      "stars": "8,751",
+      "forks": "1,847",
       "addStars": "243",
       "contributors": [
         {

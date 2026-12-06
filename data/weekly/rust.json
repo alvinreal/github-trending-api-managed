@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,8 +10,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,434",
-      "forks": "776",
+      "stars": "10,517",
+      "forks": "782",
       "addStars": "639",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,023",
-      "forks": "3,663",
+      "stars": "35,024",
+      "forks": "3,665",
       "addStars": "580",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "NVForever Rebuilt New Vegas Game Engine in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "364",
-      "forks": "58",
+      "stars": "369",
+      "forks": "59",
       "addStars": "136",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "133,559",
-      "forks": "21,802",
+      "stars": "133,573",
+      "forks": "21,804",
       "addStars": "1,519",
       "contributors": [
         {

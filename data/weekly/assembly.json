@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Weekly Trending",
   "description": "Weekly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "chrislgarry/Apollo-11",
@@ -10,7 +10,7 @@
       "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "77,190",
+      "stars": "77,194",
       "forks": "8,332",
       "addStars": "294",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "An experiment.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "4,257",
+      "stars": "4,260",
       "forks": "820",
       "addStars": "63",
       "contributors": [
@@ -217,7 +217,7 @@
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,771",
+      "stars": "3,772",
       "forks": "135",
       "addStars": "61",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "Official Go implementation of Apache Arrow",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "428",
+      "stars": "429",
       "forks": "196",
       "addStars": "6",
       "contributors": [
@@ -503,7 +503,7 @@
       "description": "Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "1,747",
+      "stars": "1,748",
       "forks": "245",
       "addStars": "3",
       "contributors": [
@@ -540,7 +540,7 @@
       "description": "Disassembly of Pokémon Crystal",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "2,568",
+      "stars": "2,569",
       "forks": "1,014",
       "addStars": "11",
       "contributors": [

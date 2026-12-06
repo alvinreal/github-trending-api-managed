@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Daily Trending",
   "description": "Daily Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "vercel-labs/fx",
@@ -10,8 +10,8 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,211",
-      "forks": "492",
+      "stars": "4,215",
+      "forks": "493",
       "addStars": "30",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,773",
-      "forks": "327",
+      "stars": "2,775",
+      "forks": "330",
       "addStars": "20",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,634",
+      "stars": "2,638",
       "forks": "562",
       "addStars": "15",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "630",
+      "stars": "631",
       "forks": "59",
       "addStars": "16",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "42,927",
+      "stars": "42,928",
       "forks": "2,177",
       "addStars": "24",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "64,958",
-      "forks": "4,020",
+      "stars": "64,960",
+      "forks": "4,022",
       "addStars": "64",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,628",
+      "stars": "17,630",
       "forks": "950",
       "addStars": "14",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "6,336",
+      "stars": "6,337",
       "forks": "436",
       "addStars": "2",
       "contributors": [

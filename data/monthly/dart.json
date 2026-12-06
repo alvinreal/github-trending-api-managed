@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,8 +10,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "102,518",
-      "forks": "5,957",
+      "stars": "102,521",
+      "forks": "5,958",
       "addStars": "5,214",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Flutter 多端独立影视应用",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,517",
+      "stars": "4,518",
       "forks": "593",
       "addStars": "3,647",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "34,836",
-      "forks": "3,313",
+      "stars": "34,839",
+      "forks": "3,314",
       "addStars": "1,357",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "80,050",
+      "stars": "80,055",
       "forks": "6,440",
       "addStars": "1,943",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,794",
+      "stars": "1,795",
       "forks": "421",
       "addStars": "310",
       "contributors": [
@@ -282,7 +282,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "21,840",
-      "forks": "1,803",
+      "forks": "1,804",
       "addStars": "1,576",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,302",
+      "stars": "2,309",
       "forks": "257",
       "addStars": "771",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "33,913",
+      "stars": "33,915",
       "forks": "4,691",
       "addStars": "468",
       "contributors": [
@@ -456,7 +456,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,332",
+      "stars": "22,335",
       "forks": "733",
       "addStars": "1,146",
       "contributors": [
@@ -493,8 +493,8 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,277",
-      "forks": "235",
+      "stars": "1,281",
+      "forks": "236",
       "addStars": "306",
       "contributors": [
         {
@@ -562,8 +562,8 @@
       "description": "Open-source Xray-core client for iOS, macOS, Android, Windows, and Linux. Smart routing, subscription management, and custom JSON configs. Available on the App Store, Google Play, and Microsoft Store.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "897",
-      "forks": "120",
+      "stars": "898",
+      "forks": "121",
       "addStars": "144",
       "contributors": [
         {
@@ -673,8 +673,8 @@
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "181,645",
-      "forks": "32,001",
+      "stars": "181,644",
+      "forks": "32,000",
       "addStars": "1,637",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Daily Trending",
   "description": "Daily Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "omacom/omarchy",
@@ -10,8 +10,8 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "48,203",
-      "forks": "6,510",
+      "stars": "48,207",
+      "forks": "6,513",
       "addStars": "70",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "42,315",
-      "forks": "5,552",
+      "stars": "42,327",
+      "forks": "5,553",
       "addStars": "131",
       "contributors": [
         {
@@ -69,8 +69,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "341,123",
-      "forks": "28,958",
+      "stars": "341,173",
+      "forks": "28,952",
       "addStars": "928",
       "contributors": [
         {
@@ -128,7 +128,7 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,070",
+      "stars": "3,077",
       "forks": "302",
       "addStars": "88",
       "contributors": [
@@ -178,7 +178,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "171",
-      "forks": "604",
+      "forks": "606",
       "addStars": "0",
       "contributors": [
         {
@@ -347,7 +347,7 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "62,473",
+      "stars": "62,489",
       "forks": "3,417",
       "addStars": "37",
       "contributors": [
@@ -385,7 +385,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "1,888",
-      "forks": "4,298",
+      "forks": "4,299",
       "addStars": "0",
       "contributors": [
         {
@@ -458,7 +458,7 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "11,640",
+      "stars": "11,649",
       "forks": "415",
       "addStars": "229",
       "contributors": [
@@ -485,7 +485,7 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "96,412",
+      "stars": "96,419",
       "forks": "10,717",
       "addStars": "20",
       "contributors": [

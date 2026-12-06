@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "37,606",
-      "forks": "2,811",
+      "stars": "37,613",
+      "forks": "2,812",
       "addStars": "1,924",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Git integration for buffers",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,349",
+      "stars": "7,354",
       "forks": "313",
       "addStars": "207",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "31,630",
+      "stars": "31,634",
       "forks": "2,086",
       "addStars": "757",
       "contributors": [
@@ -271,8 +271,8 @@
       "description": "Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/Vue/React等项目构建为轻量级(小于5M)多端桌面应用和手机应用仅需几分钟. https://ppofficial.netlify.app",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "11,530",
-      "forks": "7,831",
+      "stars": "11,531",
+      "forks": "7,832",
       "addStars": "698",
       "contributors": [
         {
@@ -298,7 +298,7 @@
       "description": "Neovim file explorer: edit your filesystem like a buffer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,125",
+      "stars": "7,126",
       "forks": "273",
       "addStars": "170",
       "contributors": [
@@ -330,7 +330,7 @@
       "description": "Voiced quest dialogue, zone lore and in-world books for World of Warcraft Forever/Classic — addons, the site behind them, and the pipelines that generate the audio.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "148",
+      "stars": "149",
       "forks": "54",
       "addStars": "70",
       "contributors": [
@@ -395,7 +395,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "1,983",
-      "forks": "531",
+      "forks": "533",
       "addStars": "57",
       "contributors": [
         {
@@ -495,7 +495,7 @@
       "description": "New PortMaster repo",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "440",
+      "stars": "441",
       "forks": "302",
       "addStars": "55",
       "contributors": [

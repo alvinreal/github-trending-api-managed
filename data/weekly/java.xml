@@ -3,7 +3,7 @@
     <title>GitHub Java Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Java Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 19:18:15 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 21:15:53 GMT</pubDate>
     <item>
       <title>apache/kafka</title>
       <link>https://github.com/apache/kafka</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/apache/kafka</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>34,421</stars>
+      <stars>34,422</stars>
       <forks>16,798</forks>
       <addStars>122</addStars>
       <contributors>
@@ -49,8 +49,8 @@
       <guid>https://github.com/TelegramMessenger/Telegram-Android</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>30,559</stars>
-      <forks>10,934</forks>
+      <stars>30,560</stars>
+      <forks>10,937</forks>
       <addStars>114</addStars>
       <contributors>
         <contributor>
@@ -125,7 +125,7 @@
       <guid>https://github.com/MorpheApp/morphe-patches</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>5,445</stars>
+      <stars>5,449</stars>
       <forks>477</forks>
       <addStars>199</addStars>
       <contributors>
@@ -163,8 +163,8 @@
       <guid>https://github.com/AndroidIDEOfficial/AndroidIDE</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>3,508</stars>
-      <forks>801</forks>
+      <stars>3,510</stars>
+      <forks>802</forks>
       <addStars>45</addStars>
       <contributors>
         <contributor>
@@ -338,7 +338,7 @@
       <guid>https://github.com/termux/termux-app</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>66,452</stars>
+      <stars>66,457</stars>
       <forks>8,617</forks>
       <addStars>522</addStars>
       <contributors>
@@ -371,7 +371,7 @@
       <guid>https://github.com/keycloak/keycloak</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>38,253</stars>
+      <stars>38,254</stars>
       <forks>9,301</forks>
       <addStars>141</addStars>
       <contributors>
@@ -481,7 +481,7 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>25,599</stars>
-      <forks>6,530</forks>
+      <forks>6,529</forks>
       <addStars>36</addStars>
       <contributors>
         <contributor>
@@ -518,7 +518,7 @@
       <guid>https://github.com/hxreborn/morphe-patches</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>529</stars>
+      <stars>530</stars>
       <forks>30</forks>
       <addStars>51</addStars>
       <contributors>
@@ -623,7 +623,7 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>1,966</stars>
-      <forks>600</forks>
+      <forks>601</forks>
       <addStars>95</addStars>
       <contributors>
         <contributor>

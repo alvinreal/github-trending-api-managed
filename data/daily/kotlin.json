@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Daily Trending",
   "description": "Daily Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "ravindu644/Droidspaces-OSS",
@@ -10,7 +10,7 @@
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,468",
+      "stars": "3,474",
       "forks": "436",
       "addStars": "124",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "21,490",
-      "forks": "5,423",
+      "stars": "21,492",
+      "forks": "5,424",
       "addStars": "50",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,378",
-      "forks": "118",
+      "stars": "1,396",
+      "forks": "121",
       "addStars": "291",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,330",
+      "stars": "4,347",
       "forks": "193",
       "addStars": "269",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "Приложение локально запускает ByeDPI и перенаправляет весь трафик через него",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "7,473",
+      "stars": "7,476",
       "forks": "357",
       "addStars": "22",
       "contributors": [
@@ -185,12 +185,34 @@
       ]
     },
     {
+      "title": "LUC4N3X/Levyra-deepsound",
+      "url": "https://github.com/LUC4N3X/Levyra-deepsound",
+      "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "3,225",
+      "forks": "99",
+      "addStars": "165",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/241364318?s=40&v=4",
+          "name": "LUC4N3X",
+          "url": "https://github.com/LUC4N3X"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
+          "name": "mvanhorn",
+          "url": "https://github.com/mvanhorn"
+        }
+      ]
+    },
+    {
       "title": "thejaustin/ShizukuPlus",
       "url": "https://github.com/thejaustin/ShizukuPlus",
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,006",
+      "stars": "2,007",
       "forks": "111",
       "addStars": "14",
       "contributors": [
@@ -260,7 +282,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "2,380",
-      "forks": "688",
+      "forks": "689",
       "addStars": "17",
       "contributors": [
         {
@@ -333,7 +355,7 @@
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "67,240",
+      "stars": "67,242",
       "forks": "8,853",
       "addStars": "80",
       "contributors": [
@@ -471,8 +493,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "35,695",
-      "forks": "3,895",
+      "stars": "35,697",
+      "forks": "3,896",
       "addStars": "94",
       "contributors": [
         {
@@ -508,7 +530,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,268",
+      "stars": "11,269",
       "forks": "312",
       "addStars": "37",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "LadybirdBrowser/ladybird",
@@ -10,8 +10,8 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "70,736",
-      "forks": "3,417",
+      "stars": "70,756",
+      "forks": "3,421",
       "addStars": "4,018",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "55,739",
-      "forks": "3,887",
+      "stars": "55,741",
+      "forks": "3,880",
       "addStars": "10,182",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Local voice dictation for mac, windows and linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,767",
-      "forks": "711",
+      "stars": "9,781",
+      "forks": "714",
       "addStars": "4,517",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "133,559",
-      "forks": "21,802",
+      "stars": "133,573",
+      "forks": "21,804",
       "addStars": "5,398",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Computer use CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "28,294",
-      "forks": "2,118",
+      "stars": "28,300",
+      "forks": "2,119",
       "addStars": "11,914",
       "contributors": [
         {
@@ -170,7 +170,7 @@
       "description": "An extremely fast Python linter and code formatter, written in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "51,881",
+      "stars": "51,886",
       "forks": "2,859",
       "addStars": "2,456",
       "contributors": [
@@ -239,7 +239,7 @@
       "description": "The Rust package manager",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,877",
+      "stars": "15,880",
       "forks": "3,308",
       "addStars": "235",
       "contributors": [
@@ -276,8 +276,8 @@
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "113,635",
-      "forks": "4,270",
+      "stars": "113,639",
+      "forks": "4,269",
       "addStars": "1,936",
       "contributors": [
         {
@@ -308,8 +308,8 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "122,942",
-      "forks": "7,500",
+      "stars": "122,974",
+      "forks": "7,502",
       "addStars": "19,302",
       "contributors": [
         {
@@ -340,7 +340,7 @@
       "description": "Comfortably monitor your network traffic 🕵️‍♂️",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "43,624",
+      "stars": "43,630",
       "forks": "2,039",
       "addStars": "1,772",
       "contributors": [
@@ -367,7 +367,7 @@
       "description": "Antigravity в России без VPN и смены региона аккаунта Google",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,107",
+      "stars": "2,111",
       "forks": "113",
       "addStars": "912",
       "contributors": [
@@ -390,7 +390,7 @@
       "language": "Rust",
       "languageColor": "#dea584",
       "stars": "3,323",
-      "forks": "913",
+      "forks": "914",
       "addStars": "1,408",
       "contributors": [
         {
@@ -426,7 +426,7 @@
       "description": "A batteries-included framework for building web apps",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,428",
+      "stars": "7,429",
       "forks": "319",
       "addStars": "1,128",
       "contributors": [
@@ -458,7 +458,7 @@
       "description": "Object-storage native graph database with branching and typed ontology",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,439",
+      "stars": "3,440",
       "forks": "356",
       "addStars": "1,543",
       "contributors": [

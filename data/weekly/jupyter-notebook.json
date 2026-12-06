@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "anthropics/courses",
@@ -10,7 +10,7 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,635",
+      "stars": "23,636",
       "forks": "2,735",
       "addStars": "412",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,492",
+      "stars": "2,495",
       "forks": "520",
       "addStars": "75",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Models\"",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,593",
+      "stars": "30,592",
       "forks": "6,924",
       "addStars": "160",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "71,618",
+      "stars": "71,620",
       "forks": "14,001",
       "addStars": "277",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,156",
+      "stars": "18,157",
       "forks": "2,853",
       "addStars": "117",
       "contributors": [
@@ -227,8 +227,8 @@
       "description": "Data Engineering Zoomcamp is a free 9-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,294",
-      "forks": "9,122",
+      "stars": "47,298",
+      "forks": "9,124",
       "addStars": "171",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,271",
+      "stars": "40,272",
       "forks": "4,517",
       "addStars": "303",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "45,398",
+      "stars": "45,399",
       "forks": "9,470",
       "addStars": "108",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "50,355",
+      "stars": "50,354",
       "forks": "7,847",
       "addStars": "124",
       "contributors": [
@@ -345,7 +345,7 @@
       "description": "10 Weeks, 20 Lessons, Data Science for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "38,274",
+      "stars": "38,276",
       "forks": "7,711",
       "addStars": "110",
       "contributors": [
@@ -377,8 +377,8 @@
       "description": "",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "157",
-      "forks": "403",
+      "stars": "158",
+      "forks": "404",
       "addStars": "20",
       "contributors": [
         {
@@ -488,7 +488,7 @@
       "description": "Apache Hamilton helps data scientists and engineers define testable, modular, self-documenting dataflows, that encode lineage/tracing and metadata. Runs and scales everywhere python does.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,645",
+      "stars": "2,646",
       "forks": "248",
       "addStars": "6",
       "contributors": [
@@ -558,7 +558,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "6,206",
-      "forks": "1,209",
+      "forks": "1,208",
       "addStars": "21",
       "contributors": [
         {
@@ -594,7 +594,7 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,168",
+      "stars": "8,170",
       "forks": "7,848",
       "addStars": "66",
       "contributors": [

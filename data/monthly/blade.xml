@@ -3,7 +3,7 @@
     <title>GitHub Blade Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Blade Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 19:18:15 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 21:15:53 GMT</pubDate>
     <item>
       <title>laravel/laravel</title>
       <link>https://github.com/laravel/laravel</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/laravel/laravel</guid>
       <language>Blade</language>
       <languageColor>#f7523f</languageColor>
-      <stars>85,582</stars>
-      <forks>25,302</forks>
+      <stars>85,584</stars>
+      <forks>25,301</forks>
       <addStars>1,280</addStars>
       <contributors>
         <contributor>
@@ -45,7 +45,7 @@
     <item>
       <title>grocy/grocy</title>
       <link>https://github.com/grocy/grocy</link>
-      <description>ERP beyond your fridge - Grocy is a web-based self-hosted groceries &amp; household management solution for your home</description>
+      <description>ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries &amp; household management solution for your home</description>
       <guid>https://github.com/grocy/grocy</guid>
       <language>Blade</language>
       <languageColor>#f7523f</languageColor>

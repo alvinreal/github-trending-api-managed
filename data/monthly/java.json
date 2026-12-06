@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -10,7 +10,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,253",
+      "stars": "38,254",
       "forks": "9,301",
       "addStars": "577",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,445",
+      "stars": "5,449",
       "forks": "477",
       "addStars": "893",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "78,991",
-      "forks": "26,131",
+      "stars": "78,996",
+      "forks": "26,130",
       "addStars": "1,247",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "66,452",
+      "stars": "66,457",
       "forks": "8,617",
       "addStars": "2,406",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,421",
+      "stars": "34,422",
       "forks": "16,798",
       "addStars": "421",
       "contributors": [
@@ -296,8 +296,8 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,461",
-      "forks": "21,557",
+      "stars": "67,463",
+      "forks": "21,558",
       "addStars": "796",
       "contributors": [
         {
@@ -329,7 +329,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "717",
-      "forks": "159",
+      "forks": "160",
       "addStars": "163",
       "contributors": [
         {
@@ -365,8 +365,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,559",
-      "forks": "10,934",
+      "stars": "30,560",
+      "forks": "10,937",
       "addStars": "393",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "Spring Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "60,346",
+      "stars": "60,347",
       "forks": "39,023",
       "addStars": "124",
       "contributors": [
@@ -513,7 +513,7 @@
       "description": "Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,497",
+      "stars": "1,499",
       "forks": "103",
       "addStars": "327",
       "contributors": [
@@ -550,8 +550,8 @@
       "description": "Termux add-on app which exposes device functionality as API to command line programs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,784",
-      "forks": "1,048",
+      "stars": "4,785",
+      "forks": "1,049",
       "addStars": "202",
       "contributors": [
         {
@@ -698,7 +698,7 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,219",
+      "stars": "41,227",
       "forks": "4,081",
       "addStars": "837",
       "contributors": [

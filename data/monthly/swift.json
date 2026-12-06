@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "apple/container",
@@ -47,8 +47,8 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,676",
-      "forks": "11,205",
+      "stars": "70,677",
+      "forks": "11,206",
       "addStars": "221",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,339",
-      "forks": "11,027",
+      "stars": "120,347",
+      "forks": "11,029",
       "addStars": "2,727",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,576",
-      "forks": "153",
+      "stars": "3,581",
+      "forks": "152",
       "addStars": "1,372",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,614",
+      "stars": "4,618",
       "forks": "543",
       "addStars": "1,813",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,631",
+      "stars": "2,632",
       "forks": "218",
       "addStars": "1,326",
       "contributors": [
@@ -328,7 +328,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "43,863",
+      "stars": "43,865",
       "forks": "1,675",
       "addStars": "793",
       "contributors": [
@@ -434,7 +434,7 @@
       "description": "A cosy home for your LLMs.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "1,930",
+      "stars": "1,931",
       "forks": "164",
       "addStars": "206",
       "contributors": [
@@ -535,7 +535,7 @@
       "description": "iOS 27 MobileGestalt editor",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "1,363",
+      "stars": "1,362",
       "forks": "104",
       "addStars": "529",
       "contributors": [
@@ -557,7 +557,7 @@
       "description": "Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its own. Files go to the Trash by default, so you can put them back.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,103",
+      "stars": "2,104",
       "forks": "117",
       "addStars": "577",
       "contributors": [
@@ -595,7 +595,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "9,590",
-      "forks": "3,488",
+      "forks": "3,489",
       "addStars": "214",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Weekly Trending",
   "description": "Weekly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "mirage-project/mirage",
@@ -121,7 +121,7 @@
       "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "9,264",
+      "stars": "9,263",
       "forks": "1,575",
       "addStars": "27",
       "contributors": [
@@ -338,7 +338,7 @@
       "description": "Instant neural graphics primitives: lightning fast NeRF and more",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "17,617",
+      "stars": "17,618",
       "forks": "2,068",
       "addStars": "10",
       "contributors": [
@@ -375,7 +375,7 @@
       "description": "GPU accelerated decision optimization",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "1,143",
+      "stars": "1,144",
       "forks": "266",
       "addStars": "6",
       "contributors": [

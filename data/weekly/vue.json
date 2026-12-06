@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Weekly Trending",
   "description": "Weekly Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "FreeTubeApp/FreeTube",
@@ -10,8 +10,8 @@
       "description": "An Open Source YouTube app for privacy",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "22,642",
-      "forks": "1,625",
+      "stars": "22,644",
+      "forks": "1,626",
       "addStars": "62",
       "contributors": [
         {
@@ -43,7 +43,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "4,000",
-      "forks": "303",
+      "forks": "304",
       "addStars": "47",
       "contributors": [
         {
@@ -75,7 +75,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "485",
-      "forks": "79,222",
+      "forks": "79,234",
       "addStars": "2",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "27,162",
+      "stars": "27,163",
       "forks": "1,984",
       "addStars": "66",
       "contributors": [
@@ -414,7 +414,7 @@
       "description": "Utility for mass-downloading LRC synced lyrics for your offline music library.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "3,436",
+      "stars": "3,437",
       "forks": "131",
       "addStars": "38",
       "contributors": [
@@ -520,7 +520,7 @@
       "description": "Open Public Domain Exercise Dataset in JSON format, over 800 exercises with a browsable public searchable frontend",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "2,228",
+      "stars": "2,229",
       "forks": "546",
       "addStars": "26",
       "contributors": [

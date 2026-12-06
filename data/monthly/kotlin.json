@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Monthly Trending",
   "description": "Monthly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "realidkroo/Mochy-Music",
@@ -10,7 +10,7 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,330",
+      "stars": "4,347",
       "forks": "193",
       "addStars": "3,339",
       "contributors": [
@@ -42,12 +42,34 @@
       ]
     },
     {
+      "title": "LUC4N3X/Levyra-deepsound",
+      "url": "https://github.com/LUC4N3X/Levyra-deepsound",
+      "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "3,225",
+      "forks": "99",
+      "addStars": "3,712",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/241364318?s=40&v=4",
+          "name": "LUC4N3X",
+          "url": "https://github.com/LUC4N3X"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
+          "name": "mvanhorn",
+          "url": "https://github.com/mvanhorn"
+        }
+      ]
+    },
+    {
       "title": "samolego/Canta",
       "url": "https://github.com/samolego/Canta",
       "description": "Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,138",
+      "stars": "8,140",
       "forks": "215",
       "addStars": "1,647",
       "contributors": [
@@ -185,7 +207,7 @@
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,468",
+      "stars": "3,474",
       "forks": "436",
       "addStars": "1,007",
       "contributors": [
@@ -259,7 +281,7 @@
       "description": "翻墙-科学上网",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "58,593",
+      "stars": "58,595",
       "forks": "8,883",
       "addStars": "2,329",
       "contributors": [
@@ -281,8 +303,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "35,695",
-      "forks": "3,895",
+      "stars": "35,697",
+      "forks": "3,896",
       "addStars": "2,930",
       "contributors": [
         {
@@ -318,8 +340,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "21,490",
-      "forks": "5,423",
+      "stars": "21,492",
+      "forks": "5,424",
       "addStars": "1,391",
       "contributors": [
         {
@@ -425,7 +447,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "13,481",
-      "forks": "930",
+      "forks": "931",
       "addStars": "512",
       "contributors": [
         {
@@ -461,7 +483,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "14,351",
+      "stars": "14,357",
       "forks": "846",
       "addStars": "1,592",
       "contributors": [
@@ -498,8 +520,8 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,517",
-      "forks": "1,271",
+      "stars": "11,519",
+      "forks": "1,270",
       "addStars": "388",
       "contributors": [
         {
@@ -535,7 +557,7 @@
       "description": "System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,403",
+      "stars": "3,404",
       "forks": "410",
       "addStars": "788",
       "contributors": [
@@ -562,7 +584,7 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to YouTube Morphe, YT Music Morphe, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,642",
+      "stars": "4,646",
       "forks": "169",
       "addStars": "693",
       "contributors": [

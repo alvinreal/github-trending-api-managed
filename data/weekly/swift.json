@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -10,8 +10,8 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,676",
-      "forks": "11,205",
+      "stars": "70,677",
+      "forks": "11,206",
       "addStars": "75",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "9,590",
-      "forks": "3,488",
+      "forks": "3,489",
       "addStars": "82",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,339",
-      "forks": "11,027",
+      "stars": "120,347",
+      "forks": "11,029",
       "addStars": "582",
       "contributors": [
         {
@@ -186,7 +186,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "23,611",
-      "forks": "2,302",
+      "forks": "2,303",
       "addStars": "212",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,270",
+      "stars": "8,271",
       "forks": "503",
       "addStars": "59",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "54,224",
+      "stars": "54,225",
       "forks": "7,028",
       "addStars": "97",
       "contributors": [
@@ -439,7 +439,7 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,614",
+      "stars": "4,618",
       "forks": "543",
       "addStars": "264",
       "contributors": [

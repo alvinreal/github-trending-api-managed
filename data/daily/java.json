@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Daily Trending",
   "description": "Daily Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "jenkinsci/jenkins",
@@ -42,7 +42,7 @@
       "description": "Open source agentic operating system",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "19,956",
+      "stars": "19,957",
       "forks": "5,912",
       "addStars": "1",
       "contributors": [
@@ -75,7 +75,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "9,566",
-      "forks": "2,744",
+      "forks": "2,745",
       "addStars": "2",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,853",
+      "stars": "12,854",
       "forks": "3,581",
       "addStars": "3",
       "contributors": [
@@ -328,8 +328,8 @@
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "102,310",
-      "forks": "11,674",
+      "stars": "102,322",
+      "forks": "11,675",
       "addStars": "99",
       "contributors": [
         {
@@ -365,8 +365,8 @@
       "description": "Termux add-on app which exposes device functionality as API to command line programs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,784",
-      "forks": "1,048",
+      "stars": "4,785",
+      "forks": "1,049",
       "addStars": "5",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggested posts and much more. 216 patches for Instagram 457.0.0.55.73.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "564",
+      "stars": "568",
       "forks": "39",
       "addStars": "4",
       "contributors": [
@@ -429,8 +429,8 @@
       "description": "Browse media content with your own rules on Android TV",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "36,990",
-      "forks": "2,419",
+      "stars": "36,989",
+      "forks": "2,420",
       "addStars": "43",
       "contributors": [
         {
@@ -498,7 +498,7 @@
       "description": "An unofficial rules engine for the world's greatest card game.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,955",
+      "stars": "2,954",
       "forks": "1,311",
       "addStars": "3",
       "contributors": [

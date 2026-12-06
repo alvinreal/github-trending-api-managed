@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "anthropics/claude-cookbooks",
@@ -10,7 +10,7 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "55,762",
+      "stars": "55,765",
       "forks": "6,814",
       "addStars": "1,574",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,635",
+      "stars": "23,636",
       "forks": "2,735",
       "addStars": "692",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,271",
+      "stars": "40,272",
       "forks": "4,517",
       "addStars": "1,252",
       "contributors": [
@@ -106,7 +106,7 @@
       "description": "Google Research",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "39,669",
+      "stars": "39,670",
       "forks": "8,553",
       "addStars": "583",
       "contributors": [
@@ -165,7 +165,7 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,202",
+      "stars": "26,203",
       "forks": "3,802",
       "addStars": "901",
       "contributors": [
@@ -187,8 +187,8 @@
       "description": "A Comprehensive Guide for Generative AI, Agentic AI, Multimodal AI, Physical AI Interviews. Proven Formula for multiple FAANG offers and more",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "10,691",
-      "forks": "1,871",
+      "stars": "10,693",
+      "forks": "1,870",
       "addStars": "734",
       "contributors": [
         {
@@ -224,7 +224,7 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "77,696",
+      "stars": "77,695",
       "forks": "13,120",
       "addStars": "823",
       "contributors": [
@@ -293,7 +293,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,492",
+      "stars": "2,495",
       "forks": "520",
       "addStars": "188",
       "contributors": [
@@ -325,7 +325,7 @@
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "71,618",
+      "stars": "71,620",
       "forks": "14,001",
       "addStars": "1,134",
       "contributors": [
@@ -399,7 +399,7 @@
       "description": "🔊 Text-Prompted Generative Audio Model",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "39,416",
+      "stars": "39,417",
       "forks": "4,662",
       "addStars": "163",
       "contributors": [
@@ -436,7 +436,7 @@
       "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,717",
+      "stars": "7,718",
       "forks": "649",
       "addStars": "420",
       "contributors": [
@@ -473,8 +473,8 @@
       "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,525",
-      "forks": "5,506",
+      "stars": "30,530",
+      "forks": "5,507",
       "addStars": "500",
       "contributors": [
         {
@@ -500,7 +500,7 @@
       "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "45,398",
+      "stars": "45,399",
       "forks": "9,470",
       "addStars": "462",
       "contributors": [

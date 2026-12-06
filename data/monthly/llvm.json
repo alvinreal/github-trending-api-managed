@@ -2,7 +2,7 @@
   "title": "GitHub Llvm Languages Monthly Trending",
   "description": "Monthly Trending of Llvm Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "llvm/llvm-project",
@@ -11,7 +11,7 @@
       "language": "LLVM",
       "languageColor": "#185619",
       "stars": "41,729",
-      "forks": "20,004",
+      "forks": "20,005",
       "addStars": "460",
       "contributors": [
         {

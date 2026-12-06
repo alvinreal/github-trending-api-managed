@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "apache/kafka",
@@ -10,7 +10,7 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,421",
+      "stars": "34,422",
       "forks": "16,798",
       "addStars": "122",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,559",
-      "forks": "10,934",
+      "stars": "30,560",
+      "forks": "10,937",
       "addStars": "114",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,445",
+      "stars": "5,449",
       "forks": "477",
       "addStars": "199",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "AndroidIDE is an IDE for Android to develop full featured Android apps.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "3,508",
-      "forks": "801",
+      "stars": "3,510",
+      "forks": "802",
       "addStars": "45",
       "contributors": [
         {
@@ -328,7 +328,7 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "66,452",
+      "stars": "66,457",
       "forks": "8,617",
       "addStars": "522",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,253",
+      "stars": "38,254",
       "forks": "9,301",
       "addStars": "141",
       "contributors": [
@@ -467,7 +467,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "25,599",
-      "forks": "6,530",
+      "forks": "6,529",
       "addStars": "36",
       "contributors": [
         {
@@ -503,7 +503,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "529",
+      "stars": "530",
       "forks": "30",
       "addStars": "51",
       "contributors": [
@@ -605,7 +605,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "1,966",
-      "forks": "600",
+      "forks": "601",
       "addStars": "95",
       "contributors": [
         {

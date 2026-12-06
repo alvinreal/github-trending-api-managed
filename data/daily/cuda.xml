@@ -3,7 +3,7 @@
     <title>GitHub Cuda Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Cuda Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 19:18:15 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 21:15:53 GMT</pubDate>
     <item>
       <title>karpathy/llm.c</title>
       <link>https://github.com/karpathy/llm.c</link>
@@ -120,7 +120,7 @@
       <guid>https://github.com/deepseek-ai/DeepGEMM</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>9,264</stars>
+      <stars>9,263</stars>
       <forks>1,575</forks>
       <addStars>3</addStars>
       <contributors>
@@ -158,7 +158,7 @@
       <guid>https://github.com/NVIDIA/cuopt</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>1,143</stars>
+      <stars>1,144</stars>
       <forks>266</forks>
       <addStars>2</addStars>
       <contributors>

@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Weekly Trending",
   "description": "Weekly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:18:15 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
   "items": [
     {
       "title": "stablyai/orca",
@@ -10,8 +10,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "159,932",
-      "forks": "10,310",
+      "stars": "160,028",
+      "forks": "10,316",
       "addStars": "14,537",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "19,085",
-      "forks": "1,395",
+      "stars": "19,168",
+      "forks": "1,417",
       "addStars": "2,111",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,410",
+      "stars": "16,415",
       "forks": "2,035",
       "addStars": "530",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "22,083",
-      "forks": "2,776",
+      "stars": "22,091",
+      "forks": "2,777",
       "addStars": "1,728",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,941",
-      "forks": "1,939",
+      "stars": "16,951",
+      "forks": "1,940",
       "addStars": "2,930",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "82,513",
-      "forks": "6,235",
+      "stars": "82,519",
+      "forks": "6,234",
       "addStars": "2,797",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "5,612",
-      "forks": "642",
+      "stars": "5,621",
+      "forks": "643",
       "addStars": "1,590",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "Socket-based TS/JavaScript API for WhatsApp Web",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,876",
-      "forks": "3,589",
+      "stars": "11,877",
+      "forks": "3,590",
       "addStars": "112",
       "contributors": [
         {
@@ -323,8 +323,8 @@
       "description": "A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,364",
-      "forks": "912",
+      "stars": "11,372",
+      "forks": "913",
       "addStars": "265",
       "contributors": [
         {
@@ -350,7 +350,7 @@
       "description": "⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "20,802",
+      "stars": "20,803",
       "forks": "2,601",
       "addStars": "408",
       "contributors": [
@@ -387,8 +387,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "32,475",
-      "forks": "2,764",
+      "stars": "32,515",
+      "forks": "2,786",
       "addStars": "738",
       "contributors": [
         {
@@ -424,8 +424,8 @@
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,980",
-      "forks": "1,014",
+      "stars": "6,987",
+      "forks": "1,016",
       "addStars": "2,161",
       "contributors": [
         {
@@ -461,7 +461,7 @@
       "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "41,045",
+      "stars": "41,046",
       "forks": "1,771",
       "addStars": "176",
       "contributors": [
@@ -483,7 +483,7 @@
       "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,653",
+      "stars": "6,662",
       "forks": "569",
       "addStars": "476",
       "contributors": [
@@ -515,8 +515,8 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,527",
-      "forks": "7,423",
+      "stars": "3,551",
+      "forks": "7,453",
       "addStars": "557",
       "contributors": [
         {
@@ -547,8 +547,8 @@
       "description": "Email and Workspace, open-source for Professionals and Teams",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,776",
-      "forks": "1,600",
+      "stars": "8,786",
+      "forks": "1,604",
       "addStars": "894",
       "contributors": [
         {
@@ -584,8 +584,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "217,525",
-      "forks": "11,655",
+      "stars": "217,549",
+      "forks": "11,654",
       "addStars": "5,254",
       "contributors": [
         {
@@ -621,7 +621,7 @@
       "description": "Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "2,838",
+      "stars": "2,843",
       "forks": "256",
       "addStars": "638",
       "contributors": [
