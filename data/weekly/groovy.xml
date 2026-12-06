@@ -3,7 +3,7 @@
     <title>GitHub Groovy Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Groovy Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 08:50:32 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 13:18:16 GMT</pubDate>
     <item>
       <title>apache/groovy</title>
       <link>https://github.com/apache/groovy</link>
@@ -81,44 +81,6 @@
       </contributors>
     </item>
     <item>
-      <title>gravitee-io/issues</title>
-      <link>https://github.com/gravitee-io/issues</link>
-      <description>Gravitee.io - API Platform - Issues</description>
-      <guid>https://github.com/gravitee-io/issues</guid>
-      <language>Groovy</language>
-      <languageColor>#4298b8</languageColor>
-      <stars>69</stars>
-      <forks>28</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19239949?s=40&amp;v=4</avatar>
-          <name>graviteeio</name>
-          <url>https://github.com/graviteeio</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1580262?s=40&amp;v=4</avatar>
-          <name>aelamrani</name>
-          <url>https://github.com/aelamrani</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4112568?s=40&amp;v=4</avatar>
-          <name>gaetanmaisse</name>
-          <url>https://github.com/gaetanmaisse</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13161768?s=40&amp;v=4</avatar>
-          <name>phiz71</name>
-          <url>https://github.com/phiz71</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1028285?s=40&amp;v=4</avatar>
-          <name>NicolasGeraud</name>
-          <url>https://github.com/NicolasGeraud</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>gradle/gradle</title>
       <link>https://github.com/gradle/gradle</link>
       <description>Adaptable, fast automation for all</description>
@@ -153,6 +115,44 @@
           <avatar>https://avatars.githubusercontent.com/u/5387972?s=40&amp;v=4</avatar>
           <name>big-guy</name>
           <url>https://github.com/big-guy</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>gravitee-io/issues</title>
+      <link>https://github.com/gravitee-io/issues</link>
+      <description>Gravitee.io - API Platform - Issues</description>
+      <guid>https://github.com/gravitee-io/issues</guid>
+      <language>Groovy</language>
+      <languageColor>#4298b8</languageColor>
+      <stars>69</stars>
+      <forks>28</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19239949?s=40&amp;v=4</avatar>
+          <name>graviteeio</name>
+          <url>https://github.com/graviteeio</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1580262?s=40&amp;v=4</avatar>
+          <name>aelamrani</name>
+          <url>https://github.com/aelamrani</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4112568?s=40&amp;v=4</avatar>
+          <name>gaetanmaisse</name>
+          <url>https://github.com/gaetanmaisse</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13161768?s=40&amp;v=4</avatar>
+          <name>phiz71</name>
+          <url>https://github.com/phiz71</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1028285?s=40&amp;v=4</avatar>
+          <name>NicolasGeraud</name>
+          <url>https://github.com/NicolasGeraud</url>
         </contributor>
       </contributors>
     </item>
@@ -229,44 +229,6 @@
           <avatar>https://avatars.githubusercontent.com/u/66864?s=40&amp;v=4</avatar>
           <name>lhotari</name>
           <url>https://github.com/lhotari</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>hmcts/cnp-jenkins-library</title>
-      <link>https://github.com/hmcts/cnp-jenkins-library</link>
-      <description>Shared jenkins library</description>
-      <guid>https://github.com/hmcts/cnp-jenkins-library</guid>
-      <language>Groovy</language>
-      <languageColor>#4298b8</languageColor>
-      <stars>38</stars>
-      <forks>13</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/362037?s=40&amp;v=4</avatar>
-          <name>ChrisAnn</name>
-          <url>https://github.com/ChrisAnn</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1877148?s=40&amp;v=4</avatar>
-          <name>calinmarina</name>
-          <url>https://github.com/calinmarina</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/21194782?s=40&amp;v=4</avatar>
-          <name>timja</name>
-          <url>https://github.com/timja</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/47391951?s=40&amp;v=4</avatar>
-          <name>adusumillipraveen</name>
-          <url>https://github.com/adusumillipraveen</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/960806?s=40&amp;v=4</avatar>
-          <name>njrich28</name>
-          <url>https://github.com/njrich28</url>
         </contributor>
       </contributors>
     </item>
