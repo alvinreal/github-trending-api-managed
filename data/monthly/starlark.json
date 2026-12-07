@@ -2,7 +2,7 @@
   "title": "GitHub Starlark Languages Monthly Trending",
   "description": "Monthly Trending of Starlark Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:18:15 GMT",
   "items": [
     {
       "title": "GoogleContainerTools/distroless",
@@ -212,38 +212,6 @@
       ]
     },
     {
-      "title": "bazel-contrib/rules_python",
-      "url": "https://github.com/bazel-contrib/rules_python",
-      "description": "Bazel Python Rules",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": "694",
-      "forks": "744",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/34175098?s=40&v=4",
-          "name": "rickeylev",
-          "url": "https://github.com/rickeylev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/240938?s=40&v=4",
-          "name": "aignas",
-          "url": "https://github.com/aignas"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3149049?s=40&v=4",
-          "name": "f0rmiga",
-          "url": "https://github.com/f0rmiga"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26427366?s=40&v=4",
-          "name": "UebelAndre",
-          "url": "https://github.com/UebelAndre"
-        }
-      ]
-    },
-    {
       "title": "bazelbuild/bazel-central-registry",
       "url": "https://github.com/bazelbuild/bazel-central-registry",
       "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
@@ -277,6 +245,70 @@
           "avatar": "https://avatars.githubusercontent.com/u/26427366?s=40&v=4",
           "name": "UebelAndre",
           "url": "https://github.com/UebelAndre"
+        }
+      ]
+    },
+    {
+      "title": "bazel-contrib/rules_python",
+      "url": "https://github.com/bazel-contrib/rules_python",
+      "description": "Bazel Python Rules",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": "694",
+      "forks": "744",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/34175098?s=40&v=4",
+          "name": "rickeylev",
+          "url": "https://github.com/rickeylev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/240938?s=40&v=4",
+          "name": "aignas",
+          "url": "https://github.com/aignas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3149049?s=40&v=4",
+          "name": "f0rmiga",
+          "url": "https://github.com/f0rmiga"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26427366?s=40&v=4",
+          "name": "UebelAndre",
+          "url": "https://github.com/UebelAndre"
+        }
+      ]
+    },
+    {
+      "title": "google/fully-homomorphic-encryption",
+      "url": "https://github.com/google/fully-homomorphic-encryption",
+      "description": "Homomorphic Encryption demos",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": "3,790",
+      "forks": "281",
+      "addStars": "7",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2467754?s=40&v=4",
+          "name": "j2kun",
+          "url": "https://github.com/j2kun"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1027767?s=40&v=4",
+          "name": "ericastor",
+          "url": "https://github.com/ericastor"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6102220?s=40&v=4",
+          "name": "code-perspective",
+          "url": "https://github.com/code-perspective"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5194569?s=40&v=4",
+          "name": "asraa",
+          "url": "https://github.com/asraa"
         }
       ]
     },

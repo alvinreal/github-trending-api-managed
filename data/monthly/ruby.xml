@@ -3,7 +3,7 @@
     <title>GitHub Ruby Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Ruby Languages in GitHub</description>
-    <pubDate>Mon, 07 Dec 2026 09:48:38 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 13:18:15 GMT</pubDate>
     <item>
       <title>we-promise/sure</title>
       <link>https://github.com/we-promise/sure</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/we-promise/sure</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>19,274</stars>
-      <forks>1,688</forks>
+      <stars>19,284</stars>
+      <forks>1,692</forks>
       <addStars>8,513</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/chatwoot/chatwoot</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>41,117</stars>
-      <forks>10,034</forks>
+      <stars>41,126</stars>
+      <forks>10,036</forks>
       <addStars>2,189</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/opf/openproject</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>18,052</stars>
-      <forks>3,894</forks>
+      <stars>18,056</stars>
+      <forks>3,895</forks>
       <addStars>1,016</addStars>
       <contributors>
         <contributor>
@@ -120,7 +120,7 @@
       <guid>https://github.com/mastodon/mastodon</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>50,730</stars>
+      <stars>50,692</stars>
       <forks>7,555</forks>
       <addStars>931</addStars>
       <contributors>
@@ -148,8 +148,8 @@
       <guid>https://github.com/ruby/ruby</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>23,899</stars>
-      <forks>5,725</forks>
+      <stars>23,898</stars>
+      <forks>5,724</forks>
       <addStars>155</addStars>
       <contributors>
         <contributor>
@@ -187,7 +187,7 @@
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
       <stars>39,761</stars>
-      <forks>15,082</forks>
+      <forks>15,083</forks>
       <addStars>471</addStars>
       <contributors>
         <contributor>
@@ -224,8 +224,8 @@
       <guid>https://github.com/rails/rails</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>59,233</stars>
-      <forks>22,961</forks>
+      <stars>59,207</stars>
+      <forks>22,960</forks>
       <addStars>1,042</addStars>
       <contributors>
         <contributor>
@@ -262,8 +262,8 @@
       <guid>https://github.com/Homebrew/homebrew-core</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>15,718</stars>
-      <forks>14,001</forks>
+      <stars>15,719</stars>
+      <forks>14,002</forks>
       <addStars>83</addStars>
       <contributors>
         <contributor>
@@ -294,13 +294,46 @@
       </contributors>
     </item>
     <item>
+      <title>dependabot/dependabot-core</title>
+      <link>https://github.com/dependabot/dependabot-core</link>
+      <description>🤖 Dependabot's core logic for creating update PRs.</description>
+      <guid>https://github.com/dependabot/dependabot-core</guid>
+      <language>Ruby</language>
+      <languageColor>#701516</languageColor>
+      <stars>5,897</stars>
+      <forks>1,623</forks>
+      <addStars>70</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1144873?s=40&amp;v=4</avatar>
+          <name>greysteil</name>
+          <url>https://github.com/greysteil</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20165?s=40&amp;v=4</avatar>
+          <name>feelepxyz</name>
+          <url>https://github.com/feelepxyz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1358764?s=40&amp;v=4</avatar>
+          <name>JamieMagee</name>
+          <url>https://github.com/JamieMagee</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/749864?s=40&amp;v=4</avatar>
+          <name>jurre</name>
+          <url>https://github.com/jurre</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>huginn/huginn</title>
       <link>https://github.com/huginn/huginn</link>
       <description>Create agents that monitor and act on your behalf. Your agents are standing by!</description>
       <guid>https://github.com/huginn/huginn</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>50,727</stars>
+      <stars>50,730</stars>
       <forks>4,379</forks>
       <addStars>477</addStars>
       <contributors>
@@ -323,6 +356,44 @@
           <avatar>https://avatars.githubusercontent.com/u/382862?s=40&amp;v=4</avatar>
           <name>albertsun</name>
           <url>https://github.com/albertsun</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>danbooru/danbooru</title>
+      <link>https://github.com/danbooru/danbooru</link>
+      <description>A taggable image board written in Rails.</description>
+      <guid>https://github.com/danbooru/danbooru</guid>
+      <language>Ruby</language>
+      <languageColor>#701516</languageColor>
+      <stars>2,956</stars>
+      <forks>470</forks>
+      <addStars>94</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8430473?s=40&amp;v=4</avatar>
+          <name>evazion</name>
+          <url>https://github.com/evazion</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/197031?s=40&amp;v=4</avatar>
+          <name>r888888888</name>
+          <url>https://github.com/r888888888</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3627189?s=40&amp;v=4</avatar>
+          <name>ToksT</name>
+          <url>https://github.com/ToksT</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12946050?s=40&amp;v=4</avatar>
+          <name>nonamethanks</name>
+          <url>https://github.com/nonamethanks</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/21149935?s=40&amp;v=4</avatar>
+          <name>BrokenEagle</name>
+          <url>https://github.com/BrokenEagle</url>
         </contributor>
       </contributors>
     </item>
@@ -365,39 +436,6 @@
       </contributors>
     </item>
     <item>
-      <title>dependabot/dependabot-core</title>
-      <link>https://github.com/dependabot/dependabot-core</link>
-      <description>🤖 Dependabot's core logic for creating update PRs.</description>
-      <guid>https://github.com/dependabot/dependabot-core</guid>
-      <language>Ruby</language>
-      <languageColor>#701516</languageColor>
-      <stars>5,896</stars>
-      <forks>1,622</forks>
-      <addStars>70</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1144873?s=40&amp;v=4</avatar>
-          <name>greysteil</name>
-          <url>https://github.com/greysteil</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20165?s=40&amp;v=4</avatar>
-          <name>feelepxyz</name>
-          <url>https://github.com/feelepxyz</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1358764?s=40&amp;v=4</avatar>
-          <name>JamieMagee</name>
-          <url>https://github.com/JamieMagee</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/749864?s=40&amp;v=4</avatar>
-          <name>jurre</name>
-          <url>https://github.com/jurre</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>freeCodeCamp/devdocs</title>
       <link>https://github.com/freeCodeCamp/devdocs</link>
       <description>API Documentation Browser</description>
@@ -427,120 +465,6 @@
           <avatar>https://avatars.githubusercontent.com/u/52229226?s=40&amp;v=4</avatar>
           <name>MasterEnoc</name>
           <url>https://github.com/MasterEnoc</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>github-linguist/linguist</title>
-      <link>https://github.com/github-linguist/linguist</link>
-      <description>Language Savant. If your repository's language is being reported incorrectly, send us a pull request!</description>
-      <guid>https://github.com/github-linguist/linguist</guid>
-      <language>Ruby</language>
-      <languageColor>#701516</languageColor>
-      <stars>13,830</stars>
-      <forks>5,566</forks>
-      <addStars>84</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4483?s=40&amp;v=4</avatar>
-          <name>arfon</name>
-          <url>https://github.com/arfon</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/137?s=40&amp;v=4</avatar>
-          <name>josh</name>
-          <url>https://github.com/josh</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/627280?s=40&amp;v=4</avatar>
-          <name>lildude</name>
-          <url>https://github.com/lildude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/126905?s=40&amp;v=4</avatar>
-          <name>tnm</name>
-          <url>https://github.com/tnm</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1764210?s=40&amp;v=4</avatar>
-          <name>pchaigno</name>
-          <url>https://github.com/pchaigno</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>puma/puma</title>
-      <link>https://github.com/puma/puma</link>
-      <description>A Ruby/Rack web server built for parallelism</description>
-      <guid>https://github.com/puma/puma</guid>
-      <language>Ruby</language>
-      <languageColor>#701516</languageColor>
-      <stars>7,938</stars>
-      <forks>1,532</forks>
-      <addStars>21</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7?s=40&amp;v=4</avatar>
-          <name>evanphx</name>
-          <url>https://github.com/evanphx</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/845662?s=40&amp;v=4</avatar>
-          <name>nateberkopec</name>
-          <url>https://github.com/nateberkopec</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/15081176?s=40&amp;v=4</avatar>
-          <name>MSP-Greg</name>
-          <url>https://github.com/MSP-Greg</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59744?s=40&amp;v=4</avatar>
-          <name>schneems</name>
-          <url>https://github.com/schneems</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/42626?s=40&amp;v=4</avatar>
-          <name>dentarg</name>
-          <url>https://github.com/dentarg</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>danbooru/danbooru</title>
-      <link>https://github.com/danbooru/danbooru</link>
-      <description>A taggable image board written in Rails.</description>
-      <guid>https://github.com/danbooru/danbooru</guid>
-      <language>Ruby</language>
-      <languageColor>#701516</languageColor>
-      <stars>2,955</stars>
-      <forks>470</forks>
-      <addStars>94</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8430473?s=40&amp;v=4</avatar>
-          <name>evazion</name>
-          <url>https://github.com/evazion</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/197031?s=40&amp;v=4</avatar>
-          <name>r888888888</name>
-          <url>https://github.com/r888888888</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3627189?s=40&amp;v=4</avatar>
-          <name>ToksT</name>
-          <url>https://github.com/ToksT</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12946050?s=40&amp;v=4</avatar>
-          <name>nonamethanks</name>
-          <url>https://github.com/nonamethanks</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/21149935?s=40&amp;v=4</avatar>
-          <name>BrokenEagle</name>
-          <url>https://github.com/BrokenEagle</url>
         </contributor>
       </contributors>
     </item>
@@ -583,14 +507,123 @@
       </contributors>
     </item>
     <item>
+      <title>puma/puma</title>
+      <link>https://github.com/puma/puma</link>
+      <description>A Ruby/Rack web server built for parallelism</description>
+      <guid>https://github.com/puma/puma</guid>
+      <language>Ruby</language>
+      <languageColor>#701516</languageColor>
+      <stars>7,938</stars>
+      <forks>1,532</forks>
+      <addStars>21</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7?s=40&amp;v=4</avatar>
+          <name>evanphx</name>
+          <url>https://github.com/evanphx</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/845662?s=40&amp;v=4</avatar>
+          <name>nateberkopec</name>
+          <url>https://github.com/nateberkopec</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/15081176?s=40&amp;v=4</avatar>
+          <name>MSP-Greg</name>
+          <url>https://github.com/MSP-Greg</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/59744?s=40&amp;v=4</avatar>
+          <name>schneems</name>
+          <url>https://github.com/schneems</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/42626?s=40&amp;v=4</avatar>
+          <name>dentarg</name>
+          <url>https://github.com/dentarg</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>github-linguist/linguist</title>
+      <link>https://github.com/github-linguist/linguist</link>
+      <description>Language Savant. If your repository's language is being reported incorrectly, send us a pull request!</description>
+      <guid>https://github.com/github-linguist/linguist</guid>
+      <language>Ruby</language>
+      <languageColor>#701516</languageColor>
+      <stars>13,831</stars>
+      <forks>5,566</forks>
+      <addStars>84</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4483?s=40&amp;v=4</avatar>
+          <name>arfon</name>
+          <url>https://github.com/arfon</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/137?s=40&amp;v=4</avatar>
+          <name>josh</name>
+          <url>https://github.com/josh</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/627280?s=40&amp;v=4</avatar>
+          <name>lildude</name>
+          <url>https://github.com/lildude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/126905?s=40&amp;v=4</avatar>
+          <name>tnm</name>
+          <url>https://github.com/tnm</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1764210?s=40&amp;v=4</avatar>
+          <name>pchaigno</name>
+          <url>https://github.com/pchaigno</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>docusealco/docuseal</title>
+      <link>https://github.com/docusealco/docuseal</link>
+      <description>Open source DocuSign alternative. Create, fill, and sign digital documents ✍️</description>
+      <guid>https://github.com/docusealco/docuseal</guid>
+      <language>Ruby</language>
+      <languageColor>#701516</languageColor>
+      <stars>19,268</stars>
+      <forks>2,010</forks>
+      <addStars>279</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5418788?s=40&amp;v=4</avatar>
+          <name>omohokcoj</name>
+          <url>https://github.com/omohokcoj</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1176367?s=40&amp;v=4</avatar>
+          <name>AlexBTurchyn</name>
+          <url>https://github.com/AlexBTurchyn</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1835561?s=40&amp;v=4</avatar>
+          <name>jbenguira</name>
+          <url>https://github.com/jbenguira</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3957147?s=40&amp;v=4</avatar>
+          <name>imchairmanm</name>
+          <url>https://github.com/imchairmanm</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>Homebrew/homebrew-cask</title>
       <link>https://github.com/Homebrew/homebrew-cask</link>
       <description>🍻 Default casks (upstream binary packages) for the package manager for everywhere</description>
       <guid>https://github.com/Homebrew/homebrew-cask</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>22,334</stars>
-      <forks>12,198</forks>
+      <stars>22,335</stars>
+      <forks>12,207</forks>
       <addStars>63</addStars>
       <contributors>
         <contributor>
@@ -621,44 +654,6 @@
       </contributors>
     </item>
     <item>
-      <title>kilimchoi/engineering-blogs</title>
-      <link>https://github.com/kilimchoi/engineering-blogs</link>
-      <description>A curated list of engineering blogs</description>
-      <guid>https://github.com/kilimchoi/engineering-blogs</guid>
-      <language>Ruby</language>
-      <languageColor>#701516</languageColor>
-      <stars>39,093</stars>
-      <forks>2,081</forks>
-      <addStars>249</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1356007?s=40&amp;v=4</avatar>
-          <name>kilimchoi</name>
-          <url>https://github.com/kilimchoi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/218869?s=40&amp;v=4</avatar>
-          <name>kaizensoze</name>
-          <url>https://github.com/kaizensoze</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3685290?s=40&amp;v=4</avatar>
-          <name>meisyal</name>
-          <url>https://github.com/meisyal</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/346896?s=40&amp;v=4</avatar>
-          <name>griffio</name>
-          <url>https://github.com/griffio</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/792586?s=40&amp;v=4</avatar>
-          <name>nucreativa</name>
-          <url>https://github.com/nucreativa</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>jekyll/jekyll</title>
       <link>https://github.com/jekyll/jekyll</link>
       <description>🌐 Jekyll is a blog-aware static site generator in Ruby</description>
@@ -666,7 +661,7 @@
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
       <stars>51,816</stars>
-      <forks>10,305</forks>
+      <forks>10,306</forks>
       <addStars>111</addStars>
       <contributors>
         <contributor>
@@ -693,39 +688,6 @@
           <avatar>https://avatars.githubusercontent.com/u/1?s=40&amp;v=4</avatar>
           <name>mojombo</name>
           <url>https://github.com/mojombo</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>Freika/dawarich</title>
-      <link>https://github.com/Freika/dawarich</link>
-      <description>Your favorite self-hostable alternative to Google Timeline (Google Location History)</description>
-      <guid>https://github.com/Freika/dawarich</guid>
-      <language>Ruby</language>
-      <languageColor>#701516</languageColor>
-      <stars>11,090</stars>
-      <forks>432</forks>
-      <addStars>271</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3738638?s=40&amp;v=4</avatar>
-          <name>Freika</name>
-          <url>https://github.com/Freika</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/308046039?s=40&amp;v=4</avatar>
-          <name>zeitflowbot</name>
-          <url>https://github.com/zeitflowbot</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/47579899?s=40&amp;v=4</avatar>
-          <name>rtuszik</name>
-          <url>https://github.com/rtuszik</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/73174517?s=40&amp;v=4</avatar>
-          <name>sunstep</name>
-          <url>https://github.com/sunstep</url>
         </contributor>
       </contributors>
     </item>
@@ -758,35 +720,35 @@
       </contributors>
     </item>
     <item>
-      <title>docusealco/docuseal</title>
-      <link>https://github.com/docusealco/docuseal</link>
-      <description>Open source DocuSign alternative. Create, fill, and sign digital documents ✍️</description>
-      <guid>https://github.com/docusealco/docuseal</guid>
+      <title>Homebrew/brew</title>
+      <link>https://github.com/Homebrew/brew</link>
+      <description>🍺 The Package Manager for Everywhere</description>
+      <guid>https://github.com/Homebrew/brew</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>19,262</stars>
-      <forks>2,010</forks>
-      <addStars>279</addStars>
+      <stars>50,533</stars>
+      <forks>11,467</forks>
+      <addStars>378</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5418788?s=40&amp;v=4</avatar>
-          <name>omohokcoj</name>
-          <url>https://github.com/omohokcoj</url>
+          <avatar>https://avatars.githubusercontent.com/u/125011?s=40&amp;v=4</avatar>
+          <name>MikeMcQuaid</name>
+          <url>https://github.com/MikeMcQuaid</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1176367?s=40&amp;v=4</avatar>
-          <name>AlexBTurchyn</name>
-          <url>https://github.com/AlexBTurchyn</url>
+          <avatar>https://avatars.githubusercontent.com/u/1589480?s=40&amp;v=4</avatar>
+          <name>BrewTestBot</name>
+          <url>https://github.com/BrewTestBot</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1835561?s=40&amp;v=4</avatar>
-          <name>jbenguira</name>
-          <url>https://github.com/jbenguira</url>
+          <avatar>https://avatars.githubusercontent.com/u/1309829?s=40&amp;v=4</avatar>
+          <name>reitermarkus</name>
+          <url>https://github.com/reitermarkus</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3957147?s=40&amp;v=4</avatar>
-          <name>imchairmanm</name>
-          <url>https://github.com/imchairmanm</url>
+          <avatar>https://avatars.githubusercontent.com/u/568243?s=40&amp;v=4</avatar>
+          <name>jacknagel</name>
+          <url>https://github.com/jacknagel</url>
         </contributor>
       </contributors>
     </item>
