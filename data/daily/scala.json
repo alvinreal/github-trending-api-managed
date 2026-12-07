@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Daily Trending",
   "description": "Daily Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 21:15:53 GMT",
+  "pubDate": "Mon, 07 Dec 2026 01:18:12 GMT",
   "items": [
     {
       "title": "lichess-org/lila",
@@ -10,7 +10,7 @@
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "19,091",
+      "stars": "19,092",
       "forks": "2,836",
       "addStars": "10",
       "contributors": [
@@ -47,9 +47,9 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "44,741",
-      "forks": "29,555",
-      "addStars": "9",
+      "stars": "44,742",
+      "forks": "29,558",
+      "addStars": "12",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/9700541?s=40&v=4",
@@ -195,9 +195,9 @@
       "description": "Steam Play for macOS",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "2,943",
+      "stars": "2,948",
       "forks": "170",
-      "addStars": "7",
+      "addStars": "14",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/332734261?s=40&v=4",
@@ -215,14 +215,14 @@
           "url": "https://github.com/LaganYT"
         },
         {
+          "avatar": "https://avatars.githubusercontent.com/u/16925715?s=40&v=4",
+          "name": "AliciaBurrito",
+          "url": "https://github.com/AliciaBurrito"
+        },
+        {
           "avatar": "https://avatars.githubusercontent.com/u/86885009?s=40&v=4",
           "name": "rapheljr",
           "url": "https://github.com/rapheljr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61558762?s=40&v=4",
-          "name": "Ghostkwebb",
-          "url": "https://github.com/Ghostkwebb"
         }
       ]
     },
@@ -306,9 +306,9 @@
       "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "74,136",
+      "stars": "74,135",
       "forks": "13,219",
-      "addStars": "5",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25687?s=40&v=4",
@@ -335,7 +335,7 @@
       "languageColor": "#c22d40",
       "stars": "3,693",
       "forks": "480",
-      "addStars": "3",
+      "addStars": "1",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1417198?s=40&v=4",

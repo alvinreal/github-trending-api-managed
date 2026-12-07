@@ -3,7 +3,7 @@
     <title>GitHub Yaml Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Yaml Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 21:15:53 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 01:18:12 GMT</pubDate>
     <item>
       <title>aquaproj/aqua-registry</title>
       <link>https://github.com/aquaproj/aqua-registry</link>
@@ -29,6 +29,29 @@
           <avatar>https://avatars.githubusercontent.com/u/29038315?s=40&amp;v=4</avatar>
           <name>ponkio-o</name>
           <url>https://github.com/ponkio-o</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>onedr0p/home-ops</title>
+      <link>https://github.com/onedr0p/home-ops</link>
+      <description>Wife approved HomeOps driven by Kubernetes and GitOps using Flux</description>
+      <guid>https://github.com/onedr0p/home-ops</guid>
+      <language>YAML</language>
+      <languageColor>#cb171e</languageColor>
+      <stars>2,940</stars>
+      <forks>218</forks>
+      <addStars>3</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/213795?s=40&amp;v=4</avatar>
+          <name>onedr0p</name>
+          <url>https://github.com/onedr0p</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25180681?s=40&amp;v=4</avatar>
+          <name>renovate-bot</name>
+          <url>https://github.com/renovate-bot</url>
         </contributor>
       </contributors>
     </item>
@@ -77,9 +100,9 @@
       <guid>https://github.com/web-platform-dx/web-features</guid>
       <language>YAML</language>
       <languageColor>#cb171e</languageColor>
-      <stars>973</stars>
+      <stars>972</stars>
       <forks>345</forks>
-      <addStars>6</addStars>
+      <addStars>5</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/64103?s=40&amp;v=4</avatar>
@@ -175,15 +198,43 @@
       </contributors>
     </item>
     <item>
+      <title>joryirving/home-ops</title>
+      <link>https://github.com/joryirving/home-ops</link>
+      <description>Wife tolerated HomeOps driven by Kubernetes, and Gitops via Flux.</description>
+      <guid>https://github.com/joryirving/home-ops</guid>
+      <language>YAML</language>
+      <languageColor>#cb171e</languageColor>
+      <stars>234</stars>
+      <forks>11</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/46251616?s=40&amp;v=4</avatar>
+          <name>joryirving</name>
+          <url>https://github.com/joryirving</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/263493777?s=40&amp;v=4</avatar>
+          <name>itsmiso-ai</name>
+          <url>https://github.com/itsmiso-ai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/213795?s=40&amp;v=4</avatar>
+          <name>onedr0p</name>
+          <url>https://github.com/onedr0p</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>GTFOBins/GTFOBins.github.io</title>
       <link>https://github.com/GTFOBins/GTFOBins.github.io</link>
       <description>GTFOBins is a curated list of Unix-like executables that can be used to bypass local security restrictions in misconfigured systems.</description>
       <guid>https://github.com/GTFOBins/GTFOBins.github.io</guid>
       <language>YAML</language>
       <languageColor>#cb171e</languageColor>
-      <stars>13,936</stars>
+      <stars>13,937</stars>
       <forks>1,740</forks>
-      <addStars>14</addStars>
+      <addStars>17</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1660263?s=40&amp;v=4</avatar>
