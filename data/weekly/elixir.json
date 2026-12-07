@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Weekly Trending",
   "description": "Weekly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "plausible/analytics",
@@ -10,7 +10,7 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "30,040",
+      "stars": "30,041",
       "forks": "1,959",
       "addStars": "78",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,362",
+      "stars": "9,363",
       "forks": "1,058",
       "addStars": "36",
       "contributors": [
@@ -74,7 +74,7 @@
       "description": "Simple from zero to scale",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "26,856",
+      "stars": "26,855",
       "forks": "3,635",
       "addStars": "97",
       "contributors": [
@@ -144,7 +144,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "4,786",
-      "forks": "3,239",
+      "forks": "3,237",
       "addStars": "7",
       "contributors": [
         {
@@ -175,8 +175,8 @@
       "description": "Peace of mind from prototype to production",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "23,315",
-      "forks": "3,150",
+      "stars": "23,317",
+      "forks": "3,151",
       "addStars": "83",
       "contributors": [
         {
@@ -208,7 +208,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "631",
-      "forks": "86",
+      "forks": "87",
       "addStars": "4",
       "contributors": [
         {
@@ -244,7 +244,7 @@
       "description": "Distributed Firecracker VM Orchestrator written in Elixir",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "284",
+      "stars": "285",
       "forks": "22",
       "addStars": "55",
       "contributors": [
@@ -272,7 +272,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "6,840",
-      "forks": "1,086",
+      "forks": "1,085",
       "addStars": "2",
       "contributors": [
         {

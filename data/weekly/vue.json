@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Weekly Trending",
   "description": "Weekly Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "FreeTubeApp/FreeTube",
@@ -10,7 +10,7 @@
       "description": "An Open Source YouTube app for privacy",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "22,650",
+      "stars": "22,653",
       "forks": "1,627",
       "addStars": "66",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 backups. Deploy in one command.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "4,000",
+      "stars": "4,001",
       "forks": "303",
       "addStars": "46",
       "contributors": [
@@ -75,7 +75,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "485",
-      "forks": "79,289",
+      "forks": "79,305",
       "addStars": "2",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "27,165",
+      "stars": "27,166",
       "forks": "1,985",
       "addStars": "66",
       "contributors": [
@@ -212,7 +212,7 @@
       "description": "A browser extension for automating your browser by connecting blocks",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "21,731",
+      "stars": "21,732",
       "forks": "2,336",
       "addStars": "18",
       "contributors": [
@@ -281,7 +281,7 @@
       "description": "▶️ 跨平台桌面端视频资源播放器.简洁无广告.免费高颜值. 🎞",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "14,518",
+      "stars": "14,517",
       "forks": "2,222",
       "addStars": "11",
       "contributors": [
@@ -414,7 +414,7 @@
       "description": "Utility for mass-downloading LRC synced lyrics for your offline music library.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "3,437",
+      "stars": "3,438",
       "forks": "131",
       "addStars": "35",
       "contributors": [
@@ -451,7 +451,7 @@
       "description": "A Vue 3 admin dashboard template using Vite + TypeScript + Element Plus | vue3 admin | vue-admin — focused on user experience and visual design.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "6,047",
+      "stars": "6,048",
       "forks": "1,132",
       "addStars": "16",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Daily Trending",
   "description": "Daily Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "karpathy/llm.c",
@@ -10,7 +10,7 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "31,634",
+      "stars": "31,636",
       "forks": "3,849",
       "addStars": "11",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "7,067",
-      "forks": "1,905",
+      "stars": "7,069",
+      "forks": "1,906",
       "addStars": "2",
       "contributors": [
         {
@@ -117,7 +117,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "9,263",
-      "forks": "1,577",
+      "forks": "1,578",
       "addStars": "1",
       "contributors": [
         {

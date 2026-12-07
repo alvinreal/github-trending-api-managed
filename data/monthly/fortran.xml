@@ -3,7 +3,7 @@
     <title>GitHub Fortran Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Fortran Languages in GitHub</description>
-    <pubDate>Mon, 07 Dec 2026 07:18:15 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 09:48:38 GMT</pubDate>
     <item>
       <title>JuliaPackaging/Yggdrasil</title>
       <link>https://github.com/JuliaPackaging/Yggdrasil</link>
@@ -12,7 +12,7 @@
       <language>Fortran</language>
       <languageColor>#4d41b1</languageColor>
       <stars>410</stars>
-      <forks>813</forks>
+      <forks>814</forks>
       <addStars>3</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/ElmerCSC/elmerfem</guid>
       <language>Fortran</language>
       <languageColor>#4d41b1</languageColor>
-      <stars>1,811</stars>
-      <forks>421</forks>
+      <stars>1,812</stars>
+      <forks>422</forks>
       <addStars>56</addStars>
       <contributors>
         <contributor>
@@ -125,7 +125,7 @@
       <guid>https://github.com/wrf-model/WRF</guid>
       <language>Fortran</language>
       <languageColor>#4d41b1</languageColor>
-      <stars>1,823</stars>
+      <stars>1,824</stars>
       <forks>911</forks>
       <addStars>26</addStars>
       <contributors>

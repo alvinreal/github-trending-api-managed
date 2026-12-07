@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Daily Trending",
   "description": "Daily Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "Infisical/infisical",
@@ -10,8 +10,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "32,744",
-      "forks": "2,840",
+      "stars": "32,803",
+      "forks": "2,853",
       "addStars": "702",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "61,482",
-      "forks": "5,136",
+      "stars": "61,552",
+      "forks": "5,155",
       "addStars": "405",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "19,713",
-      "forks": "1,487",
+      "stars": "19,905",
+      "forks": "1,517",
       "addStars": "1,056",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,707",
-      "forks": "7,529",
+      "stars": "3,759",
+      "forks": "7,560",
       "addStars": "357",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "125,665",
-      "forks": "24,045",
+      "stars": "125,677",
+      "forks": "24,047",
       "addStars": "161",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "395,755",
-      "forks": "83,102",
+      "stars": "395,757",
+      "forks": "83,104",
       "addStars": "103",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "92,677",
-      "forks": "14,616",
+      "stars": "92,701",
+      "forks": "14,624",
       "addStars": "221",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "The free coding agent",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "14,521",
-      "forks": "1,580",
+      "stars": "14,523",
+      "forks": "1,579",
       "addStars": "42",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "5,162",
-      "forks": "833",
+      "stars": "5,172",
+      "forks": "834",
       "addStars": "81",
       "contributors": [
         {
@@ -323,7 +323,7 @@
       "description": "Admin Dashboard UI built with Shadcn and Vite.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,162",
+      "stars": "17,164",
       "forks": "2,562",
       "addStars": "21",
       "contributors": [
@@ -355,7 +355,7 @@
       "description": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "1,260",
+      "stars": "1,266",
       "forks": "167",
       "addStars": "269",
       "contributors": [
@@ -377,8 +377,8 @@
       "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "14,926",
-      "forks": "1,714",
+      "stars": "14,933",
+      "forks": "1,716",
       "addStars": "97",
       "contributors": [
         {
@@ -414,8 +414,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "22,185",
-      "forks": "2,772",
+      "stars": "22,204",
+      "forks": "2,761",
       "addStars": "238",
       "contributors": [
         {
@@ -452,7 +452,7 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": "395",
-      "forks": "700",
+      "forks": "702",
       "addStars": "12",
       "contributors": [
         {
@@ -488,8 +488,8 @@
       "description": "Open source alternative to Semrush and Ahrefs",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "29,928",
-      "forks": "4,308",
+      "stars": "29,940",
+      "forks": "4,310",
       "addStars": "161",
       "contributors": [
         {

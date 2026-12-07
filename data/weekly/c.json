@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "madler/zlib",
@@ -11,7 +11,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "7,341",
-      "forks": "2,936",
+      "forks": "2,937",
       "addStars": "64",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,512",
-      "forks": "2,738",
+      "stars": "28,517",
+      "forks": "2,740",
       "addStars": "124",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "🦊 Anti-detect browser",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,251",
-      "forks": "1,269",
+      "stars": "14,253",
+      "forks": "1,270",
       "addStars": "276",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Flipper Zero firmware source code",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,120",
-      "forks": "3,581",
+      "stars": "17,121",
+      "forks": "3,580",
       "addStars": "79",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "43,839",
-      "forks": "7,582",
+      "stars": "43,842",
+      "forks": "7,583",
       "addStars": "167",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "Inference Llama 2 in one file of pure C",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "20,525",
+      "stars": "20,526",
       "forks": "2,698",
       "addStars": "103",
       "contributors": [
@@ -232,8 +232,8 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "34,421",
-      "forks": "8,741",
+      "stars": "34,422",
+      "forks": "8,710",
       "addStars": "603",
       "contributors": [
         {
@@ -269,8 +269,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "156,766",
-      "forks": "14,362",
+      "stars": "156,773",
+      "forks": "14,363",
       "addStars": "699",
       "contributors": [
         {
@@ -306,7 +306,7 @@
       "description": "Emulator of x86-based machines.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "5,066",
+      "stars": "5,065",
       "forks": "664",
       "addStars": "31",
       "contributors": [
@@ -343,8 +343,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "141,863",
-      "forks": "8,780",
+      "stars": "141,868",
+      "forks": "8,781",
       "addStars": "399",
       "contributors": [
         {
@@ -380,8 +380,8 @@
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "49,714",
-      "forks": "4,176",
+      "stars": "49,723",
+      "forks": "4,173",
       "addStars": "421",
       "contributors": [
         {
@@ -449,7 +449,7 @@
       "description": "OpenZFS on Linux and FreeBSD",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "12,614",
+      "stars": "12,615",
       "forks": "2,118",
       "addStars": "18",
       "contributors": [

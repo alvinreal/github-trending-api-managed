@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Monthly Trending",
   "description": "Monthly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "ashhart/TensorFold",
@@ -10,8 +10,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,642",
-      "forks": "562",
+      "stars": "2,643",
+      "forks": "565",
       "addStars": "972",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,610",
+      "stars": "43,614",
       "forks": "3,110",
       "addStars": "508",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "636",
+      "stars": "637",
       "forks": "61",
       "addStars": "205",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,638",
+      "stars": "17,643",
       "forks": "951",
       "addStars": "348",
       "contributors": [
@@ -158,7 +158,7 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,224",
+      "stars": "4,223",
       "forks": "493",
       "addStars": "449",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "64,984",
+      "stars": "64,992",
       "forks": "4,026",
       "addStars": "1,408",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "A language server for Zig supporting developers with features like autocomplete and goto definition",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "5,466",
+      "stars": "5,469",
       "forks": "487",
       "addStars": "173",
       "contributors": [
@@ -334,7 +334,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "2,778",
-      "forks": "329",
+      "forks": "326",
       "addStars": "396",
       "contributors": [
         {
@@ -365,7 +365,7 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "42,937",
+      "stars": "42,938",
       "forks": "2,178",
       "addStars": "1,595",
       "contributors": [
@@ -402,7 +402,7 @@
       "description": "A fast, native terminal for Windows. Formerly winghostty. 🌙",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "612",
+      "stars": "613",
       "forks": "25",
       "addStars": "95",
       "contributors": [
@@ -440,7 +440,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "1,314",
-      "forks": "131",
+      "forks": "130",
       "addStars": "93",
       "contributors": [
         {

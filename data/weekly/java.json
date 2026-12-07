@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "apache/kafka",
@@ -47,8 +47,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,567",
-      "forks": "10,938",
+      "stars": "30,569",
+      "forks": "10,943",
       "addStars": "119",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,462",
+      "stars": "5,464",
       "forks": "480",
       "addStars": "202",
       "contributors": [
@@ -158,7 +158,7 @@
       "description": "AndroidIDE is an IDE for Android to develop full featured Android apps.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "3,513",
+      "stars": "3,514",
       "forks": "802",
       "addStars": "42",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "10,187",
+      "stars": "10,188",
       "forks": "4,058",
       "addStars": "17",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,165",
+      "stars": "1,166",
       "forks": "78",
       "addStars": "148",
       "contributors": [
@@ -259,8 +259,8 @@
       "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "26,893",
-      "forks": "7,792",
+      "stars": "26,894",
+      "forks": "7,793",
       "addStars": "18",
       "contributors": [
         {
@@ -291,7 +291,7 @@
       "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "48,747",
+      "stars": "48,749",
       "forks": "16,221",
       "addStars": "98",
       "contributors": [
@@ -328,8 +328,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "66,481",
-      "forks": "8,621",
+      "stars": "66,484",
+      "forks": "8,623",
       "addStars": "515",
       "contributors": [
         {
@@ -466,7 +466,7 @@
       "description": "Desktop/Android/HTML5/iOS Java game development framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "25,602",
+      "stars": "25,603",
       "forks": "6,528",
       "addStars": "39",
       "contributors": [
@@ -531,7 +531,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "8,277",
-      "forks": "3,536",
+      "forks": "3,537",
       "addStars": "71",
       "contributors": [
         {
@@ -568,7 +568,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "8,961",
-      "forks": "3,135",
+      "forks": "3,136",
       "addStars": "29",
       "contributors": [
         {
@@ -605,7 +605,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "1,968",
-      "forks": "600",
+      "forks": "597",
       "addStars": "89",
       "contributors": [
         {
@@ -641,7 +641,7 @@
       "description": "The java implementation of Apache Dubbo. An RPC and microservice framework.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,564",
+      "stars": "41,563",
       "forks": "26,292",
       "addStars": "8",
       "contributors": [

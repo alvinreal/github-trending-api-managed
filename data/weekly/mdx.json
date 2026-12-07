@@ -2,7 +2,7 @@
   "title": "GitHub Mdx Languages Weekly Trending",
   "description": "Weekly Trending of Mdx Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "magicuidesign/magicui",
@@ -10,7 +10,7 @@
       "description": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "24,050",
+      "stars": "24,055",
       "forks": "1,349",
       "addStars": "381",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "This repository contains the Hugging Face Agents Course.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "35,986",
-      "forks": "2,589",
+      "stars": "36,002",
+      "forks": "2,592",
       "addStars": "402",
       "contributors": [
         {
@@ -186,7 +186,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "540",
-      "forks": "453",
+      "forks": "452",
       "addStars": "4",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "Cloudflare’s documentation",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "5,563",
+      "stars": "5,564",
       "forks": "17,691",
       "addStars": "36",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "The Hugging Face course on Transformers",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "4,418",
+      "stars": "4,420",
       "forks": "1,501",
       "addStars": "21",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "12,565",
+      "stars": "12,573",
       "forks": "1,193",
       "addStars": "199",
       "contributors": [
@@ -356,7 +356,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "309",
-      "forks": "223",
+      "forks": "225",
       "addStars": "1",
       "contributors": [
         {
@@ -526,7 +526,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "705",
-      "forks": "561",
+      "forks": "562",
       "addStars": "1",
       "contributors": [
         {
@@ -594,8 +594,8 @@
       "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "74,944",
-      "forks": "6,773",
+      "stars": "74,946",
+      "forks": "6,772",
       "addStars": "99",
       "contributors": [
         {

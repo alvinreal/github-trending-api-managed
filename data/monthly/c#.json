@@ -2,7 +2,7 @@
   "title": "GitHub C# Languages Monthly Trending",
   "description": "Monthly Trending of C# Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "bol-van/zapret2",
@@ -10,8 +10,8 @@
       "description": "anti-dpi software",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "6,644",
-      "forks": "315",
+      "stars": "6,647",
+      "forks": "316",
       "addStars": "32",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "UNIX-like reverse engineering framework and command-line toolset",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,591",
+      "stars": "25,592",
       "forks": "3,485",
       "addStars": "13",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Emulator of x86-based machines.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "5,066",
+      "stars": "5,065",
       "forks": "664",
       "addStars": "6",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "252",
+      "stars": "253",
       "forks": "27",
       "addStars": "3",
       "contributors": [
@@ -158,7 +158,7 @@
       "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "55,143",
+      "stars": "55,153",
       "forks": "6,648",
       "addStars": "170",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "Portable OpenSSH",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,202",
+      "stars": "4,204",
       "forks": "2,250",
       "addStars": "47",
       "contributors": [
@@ -306,7 +306,7 @@
       "description": "Open Source Flight Controller Firmware",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,872",
+      "stars": "11,873",
       "forks": "4,209",
       "addStars": "8",
       "contributors": [
@@ -343,7 +343,7 @@
       "description": "Android application for running Windows applications with Wine and Box86/Box64",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "20,388",
+      "stars": "20,390",
       "forks": "2,110",
       "addStars": "16",
       "contributors": [
@@ -381,7 +381,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "38,479",
-      "forks": "3,722",
+      "forks": "3,723",
       "addStars": "18",
       "contributors": [
         {
@@ -417,7 +417,7 @@
       "description": "ehviewer，用爱发电，快乐前行",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "30,042",
+      "stars": "30,046",
       "forks": "808",
       "addStars": "53",
       "contributors": [

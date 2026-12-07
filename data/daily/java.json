@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Daily Trending",
   "description": "Daily Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "jenkinsci/jenkins",
@@ -11,7 +11,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "26,856",
-      "forks": "9,892",
+      "forks": "9,894",
       "addStars": "10",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "Open source agentic operating system",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "19,958",
+      "stars": "19,957",
       "forks": "5,912",
       "addStars": "1",
       "contributors": [
@@ -75,7 +75,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "9,567",
-      "forks": "2,745",
+      "forks": "2,744",
       "addStars": "2",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,288",
+      "stars": "16,289",
       "forks": "4,048",
       "addStars": "2",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,854",
+      "stars": "12,855",
       "forks": "3,581",
       "addStars": "4",
       "contributors": [
@@ -217,7 +217,7 @@
       "description": "LSPosed Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "25,841",
+      "stars": "25,845",
       "forks": "3,595",
       "addStars": "32",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,330",
+      "stars": "12,331",
       "forks": "2,707",
       "addStars": "8",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + interview preparation bootcamp of WeMakeDevs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "24,253",
+      "stars": "24,252",
       "forks": "13,631",
       "addStars": "7",
       "contributors": [
@@ -328,8 +328,8 @@
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "102,367",
-      "forks": "11,683",
+      "stars": "102,377",
+      "forks": "11,684",
       "addStars": "99",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggested posts and much more. 216 patches for Instagram 457.0.0.55.73.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "577",
+      "stars": "578",
       "forks": "40",
       "addStars": "4",
       "contributors": [
@@ -466,7 +466,7 @@
       "description": "OpenRefine is a free, open source power tool for working with messy data and improving it",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,164",
+      "stars": "12,165",
       "forks": "2,224",
       "addStars": "7",
       "contributors": [
@@ -498,7 +498,7 @@
       "description": "An unofficial rules engine for the world's greatest card game.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,956",
+      "stars": "2,957",
       "forks": "1,311",
       "addStars": "3",
       "contributors": [
@@ -535,8 +535,8 @@
       "description": "Fold Craft Launcher, an Android Minecraft : Java Edition launcher.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,338",
-      "forks": "407",
+      "stars": "5,339",
+      "forks": "404",
       "addStars": "11",
       "contributors": [
         {

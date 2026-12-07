@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Monthly Trending",
   "description": "Monthly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "coreyhaines31/marketingskills",
@@ -10,8 +10,8 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "64,845",
-      "forks": "9,613",
+      "stars": "64,871",
+      "forks": "9,621",
       "addStars": "6,053",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "120,547",
-      "forks": "37,182",
+      "stars": "120,565",
+      "forks": "37,183",
       "addStars": "2,914",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Vercel's official collection of agent skills",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "35,567",
+      "stars": "35,580",
       "forks": "3,116",
       "addStars": "2,001",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "95,427",
-      "forks": "2,726",
+      "stars": "95,490",
+      "forks": "2,728",
       "addStars": "34,149",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "8,589",
+      "stars": "8,590",
       "forks": "1,159",
       "addStars": "835",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,961",
+      "stars": "33,976",
       "forks": "2,573",
       "addStars": "2,041",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "A fancy self-hosted monitoring tool",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "95,285",
+      "stars": "95,293",
       "forks": "8,935",
       "addStars": "2,141",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (beat-mapped), real product screenshots, every format from one piece.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "2,822",
+      "stars": "2,828",
       "forks": "340",
       "addStars": "1,227",
       "contributors": [
@@ -286,8 +286,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "317,868",
-      "forks": "46,539",
+      "stars": "317,917",
+      "forks": "46,545",
       "addStars": "20,388",
       "contributors": [
         {
@@ -318,8 +318,8 @@
       "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "10,095",
-      "forks": "1,239",
+      "stars": "10,110",
+      "forks": "1,240",
       "addStars": "5,629",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "38,031",
-      "forks": "7,286",
+      "stars": "38,043",
+      "forks": "7,292",
       "addStars": "5,314",
       "contributors": [
         {
@@ -392,8 +392,8 @@
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "126,512",
-      "forks": "8,588",
+      "stars": "126,564",
+      "forks": "8,594",
       "addStars": "15,729",
       "contributors": [
         {
@@ -429,8 +429,8 @@
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,897",
-      "forks": "5,520",
+      "stars": "41,901",
+      "forks": "5,521",
       "addStars": "1,147",
       "contributors": [
         {
@@ -446,7 +446,7 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "26,575",
+      "stars": "26,612",
       "forks": "1,495",
       "addStars": "4,715",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "LadybirdBrowser/ladybird",
@@ -10,8 +10,8 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "70,823",
-      "forks": "3,425",
+      "stars": "70,850",
+      "forks": "3,427",
       "addStars": "4,100",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "55,763",
-      "forks": "3,882",
+      "stars": "55,771",
+      "forks": "3,881",
       "addStars": "9,653",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Local voice dictation for mac, windows and linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,820",
-      "forks": "717",
+      "stars": "9,834",
+      "forks": "720",
       "addStars": "4,360",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "133,676",
-      "forks": "21,826",
+      "stars": "133,719",
+      "forks": "21,830",
       "addStars": "5,440",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Computer use CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "28,351",
-      "forks": "2,123",
+      "stars": "28,359",
+      "forks": "2,124",
       "addStars": "10,591",
       "contributors": [
         {
@@ -170,8 +170,8 @@
       "description": "An extremely fast Python linter and code formatter, written in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "51,939",
-      "forks": "2,860",
+      "stars": "51,942",
+      "forks": "2,852",
       "addStars": "2,331",
       "contributors": [
         {
@@ -202,8 +202,8 @@
       "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,149",
-      "forks": "255",
+      "stars": "2,153",
+      "forks": "254",
       "addStars": "1,115",
       "contributors": [
         {
@@ -239,8 +239,8 @@
       "description": "The Rust package manager",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,883",
-      "forks": "3,312",
+      "stars": "15,884",
+      "forks": "3,309",
       "addStars": "237",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "113,656",
-      "forks": "4,270",
+      "stars": "113,662",
+      "forks": "4,269",
       "addStars": "1,941",
       "contributors": [
         {
@@ -308,8 +308,8 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "123,182",
-      "forks": "7,514",
+      "stars": "123,233",
+      "forks": "7,515",
       "addStars": "18,861",
       "contributors": [
         {
@@ -340,7 +340,7 @@
       "description": "Comfortably monitor your network traffic 🕵️‍♂️",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "43,650",
+      "stars": "43,653",
       "forks": "2,041",
       "addStars": "1,782",
       "contributors": [
@@ -367,7 +367,7 @@
       "description": "Antigravity в России без VPN и смены региона аккаунта Google",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,124",
+      "stars": "2,126",
       "forks": "114",
       "addStars": "918",
       "contributors": [
@@ -389,8 +389,8 @@
       "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,356",
-      "forks": "920",
+      "stars": "3,366",
+      "forks": "925",
       "addStars": "1,411",
       "contributors": [
         {
@@ -426,7 +426,7 @@
       "description": "A batteries-included framework for building web apps",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,441",
+      "stars": "7,450",
       "forks": "312",
       "addStars": "1,130",
       "contributors": [

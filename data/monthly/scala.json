@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Monthly Trending",
   "description": "Monthly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "apache/spark",
@@ -10,8 +10,8 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "44,741",
-      "forks": "29,558",
+      "stars": "44,740",
+      "forks": "29,559",
       "addStars": "393",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "19,091",
+      "stars": "19,095",
       "forks": "2,836",
       "addStars": "168",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "74,132",
+      "stars": "74,133",
       "forks": "13,218",
       "addStars": "212",
       "contributors": [
@@ -222,8 +222,8 @@
       "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "9,097",
-      "forks": "2,233",
+      "stars": "9,098",
+      "forks": "2,234",
       "addStars": "39",
       "contributors": [
         {
@@ -370,7 +370,7 @@
       "description": "Berkeley's Spatial Array Generator",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "1,614",
+      "stars": "1,615",
       "forks": "313",
       "addStars": "60",
       "contributors": [
@@ -513,8 +513,8 @@
       "description": "The Scala 3 compiler, also known as Dotty.",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "6,348",
-      "forks": "1,233",
+      "stars": "6,349",
+      "forks": "1,235",
       "addStars": "21",
       "contributors": [
         {

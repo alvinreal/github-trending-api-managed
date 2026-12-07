@@ -2,7 +2,7 @@
   "title": "GitHub Cmake Languages Weekly Trending",
   "description": "Weekly Trending of Cmake Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "microsoft/vcpkg",
@@ -10,8 +10,8 @@
       "description": "C++ Library Manager for Windows, Linux, and MacOS",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": "27,664",
-      "forks": "7,846",
+      "stars": "27,665",
+      "forks": "7,848",
       "addStars": "16",
       "contributors": [
         {
@@ -122,7 +122,7 @@
       "language": "CMake",
       "languageColor": "#DA3434",
       "stars": "1,941",
-      "forks": "288",
+      "forks": "289",
       "addStars": "24",
       "contributors": [
         {

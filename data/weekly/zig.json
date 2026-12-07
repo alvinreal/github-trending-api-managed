@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "beamivalice/sushi",
@@ -10,7 +10,7 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "636",
+      "stars": "637",
       "forks": "61",
       "addStars": "91",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,610",
+      "stars": "43,614",
       "forks": "3,110",
       "addStars": "159",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,224",
+      "stars": "4,223",
       "forks": "493",
       "addStars": "150",
       "contributors": [
@@ -122,7 +122,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "2,778",
-      "forks": "329",
+      "forks": "326",
       "addStars": "97",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,638",
+      "stars": "17,643",
       "forks": "951",
       "addStars": "121",
       "contributors": [
@@ -265,7 +265,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "1,314",
-      "forks": "131",
+      "forks": "130",
       "addStars": "13",
       "contributors": [
         {
@@ -301,7 +301,7 @@
       "description": "A language server for Zig supporting developers with features like autocomplete and goto definition",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "5,466",
+      "stars": "5,469",
       "forks": "487",
       "addStars": "69",
       "contributors": [
@@ -449,7 +449,7 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "64,984",
+      "stars": "64,992",
       "forks": "4,026",
       "addStars": "405",
       "contributors": [

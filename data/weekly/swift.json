@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -10,8 +10,8 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,677",
-      "forks": "11,204",
+      "stars": "70,678",
+      "forks": "11,166",
       "addStars": "62",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,595",
-      "forks": "3,492",
+      "stars": "9,597",
+      "forks": "3,495",
       "addStars": "96",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,379",
-      "forks": "11,038",
+      "stars": "120,389",
+      "forks": "11,042",
       "addStars": "556",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "23,619",
+      "stars": "23,621",
       "forks": "2,303",
       "addStars": "186",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "bluetooth mesh chat, IRC vibes",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "37,274",
+      "stars": "37,276",
       "forks": "5,897",
       "addStars": "75",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "54,230",
+      "stars": "54,231",
       "forks": "7,028",
       "addStars": "90",
       "contributors": [
@@ -366,7 +366,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "4,866",
-      "forks": "354",
+      "forks": "355",
       "addStars": "45",
       "contributors": [
         {
@@ -439,7 +439,7 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,623",
+      "stars": "4,624",
       "forks": "545",
       "addStars": "217",
       "contributors": [

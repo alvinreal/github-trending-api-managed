@@ -2,7 +2,7 @@
   "title": "GitHub Groovy Languages Weekly Trending",
   "description": "Weekly Trending of Groovy Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "apache/groovy",
@@ -10,7 +10,7 @@
       "description": "Apache Groovy: A powerful multi-faceted programming language for the JVM platform",
       "language": "Groovy",
       "languageColor": "#4298b8",
-      "stars": "5,500",
+      "stars": "5,501",
       "forks": "1,916",
       "addStars": "8",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Adaptable, fast automation for all",
       "language": "Groovy",
       "languageColor": "#4298b8",
-      "stars": "18,971",
+      "stars": "18,970",
       "forks": "5,258",
       "addStars": "27",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "Grails - the Web Application Framework",
       "language": "Groovy",
       "languageColor": "#4298b8",
-      "stars": "2,940",
+      "stars": "2,941",
       "forks": "976",
       "addStars": "2",
       "contributors": [

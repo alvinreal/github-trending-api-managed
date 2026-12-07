@@ -2,7 +2,7 @@
   "title": "GitHub Mdx Languages Monthly Trending",
   "description": "Monthly Trending of Mdx Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:18:15 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:48:38 GMT",
   "items": [
     {
       "title": "huggingface/agents-course",
@@ -10,8 +10,8 @@
       "description": "This repository contains the Hugging Face Agents Course.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "35,986",
-      "forks": "2,589",
+      "stars": "36,002",
+      "forks": "2,592",
       "addStars": "1,480",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "24,050",
+      "stars": "24,055",
       "forks": "1,349",
       "addStars": "967",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "179,389",
+      "stars": "179,396",
       "forks": "22,806",
       "addStars": "3,765",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Cloudflare’s documentation",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "5,563",
+      "stars": "5,564",
       "forks": "17,691",
       "addStars": "172",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "80,614",
-      "forks": "8,823",
+      "stars": "80,622",
+      "forks": "8,824",
       "addStars": "884",
       "contributors": [
         {
@@ -191,7 +191,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "540",
-      "forks": "453",
+      "forks": "452",
       "addStars": "26",
       "contributors": [
         {
@@ -254,7 +254,7 @@
       "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "16,552",
+      "stars": "16,551",
       "forks": "2,000",
       "addStars": "318",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "12,565",
+      "stars": "12,573",
       "forks": "1,193",
       "addStars": "893",
       "contributors": [
@@ -324,7 +324,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "452",
-      "forks": "947",
+      "forks": "946",
       "addStars": "78",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "New GitHub repository for the OVHcloud public documentation",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "33",
+      "stars": "34",
       "forks": "75",
       "addStars": "3",
       "contributors": [
@@ -467,7 +467,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "309",
-      "forks": "223",
+      "forks": "225",
       "addStars": "5",
       "contributors": [
         {
@@ -541,7 +541,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "47",
-      "forks": "173",
+      "forks": "174",
       "addStars": "0",
       "contributors": [
         {
@@ -684,7 +684,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "705",
-      "forks": "561",
+      "forks": "562",
       "addStars": "19",
       "contributors": [
         {
