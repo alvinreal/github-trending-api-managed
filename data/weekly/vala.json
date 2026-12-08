@@ -2,7 +2,7 @@
   "title": "GitHub Vala Languages Weekly Trending",
   "description": "Weekly Trending of Vala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 13:18:13 GMT",
+  "pubDate": "Tue, 08 Dec 2026 19:18:24 GMT",
   "items": [
     {
       "title": "kem-a/AppManager",
@@ -10,7 +10,7 @@
       "description": "MacOS style AppImage installer and management application for Linux",
       "language": "Vala",
       "languageColor": "#a56de2",
-      "stars": "1,644",
+      "stars": "1,645",
       "forks": "47",
       "addStars": "22",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Task manager with Todoist, Nextcloud & CalDAV support designed for GNOME",
       "language": "Vala",
       "languageColor": "#a56de2",
-      "stars": "5,840",
+      "stars": "5,841",
       "forks": "355",
       "addStars": "14",
       "contributors": [
