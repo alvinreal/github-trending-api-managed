@@ -2,7 +2,7 @@
   "title": "GitHub Smt Languages Weekly Trending",
   "description": "Weekly Trending of Smt Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 13:18:15 GMT",
+  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "cvc5/cvc5",
@@ -10,9 +10,9 @@
       "description": "cvc5 is an open-source automatic theorem prover for Satisfiability Modulo Theories (SMT) problems.",
       "language": "SMT",
       "languageColor": "#ccc",
-      "stars": "1,418",
+      "stars": "1,420",
       "forks": "320",
-      "addStars": "7",
+      "addStars": "9",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2973467?s=40&v=4",
@@ -47,7 +47,7 @@
       "description": "CAD files for various boards, components and parts",
       "language": "SMT",
       "languageColor": "#ccc",
-      "stars": "1,562",
+      "stars": "1,563",
       "forks": "231",
       "addStars": "4",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 13:18:15 GMT",
+  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "spree/spree",
@@ -10,7 +10,7 @@
       "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "15,881",
+      "stars": "15,880",
       "forks": "5,333",
       "addStars": "23",
       "contributors": [
@@ -47,9 +47,9 @@
       "description": "🤖 Dependabot's core logic for creating update PRs.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "5,897",
-      "forks": "1,623",
-      "addStars": "12",
+      "stars": "5,899",
+      "forks": "1,628",
+      "addStars": "18",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1144873?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "13,831",
+      "stars": "13,833",
       "forks": "5,566",
-      "addStars": "23",
+      "addStars": "20",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4483?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "The Ruby Programming Language",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "23,898",
-      "forks": "5,724",
-      "addStars": "33",
+      "stars": "23,903",
+      "forks": "5,730",
+      "addStars": "36",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/16700?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "19,268",
-      "forks": "2,010",
-      "addStars": "76",
+      "stars": "19,281",
+      "forks": "2,011",
+      "addStars": "84",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5418788?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "API Documentation Browser",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "39,700",
-      "forks": "2,662",
-      "addStars": "29",
+      "stars": "39,701",
+      "forks": "2,663",
+      "addStars": "24",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/17579?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "22,335",
-      "forks": "12,207",
-      "addStars": "14",
+      "stars": "22,337",
+      "forks": "12,230",
+      "addStars": "17",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1589480?s=40&v=4",
@@ -291,9 +291,9 @@
       "description": "The Rails application that powers OpenStreetMap",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "2,916",
+      "stars": "2,918",
       "forks": "1,123",
-      "addStars": "8",
+      "addStars": "12",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/147741?s=40&v=4",
@@ -323,9 +323,9 @@
       "description": "Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed Postgres, K8s, AI inference, and IAM services.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "12,452",
+      "stars": "12,453",
       "forks": "600",
-      "addStars": "22",
+      "addStars": "21",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3846?s=40&v=4",
@@ -362,7 +362,7 @@
       "languageColor": "#701516",
       "stars": "2,477",
       "forks": "915",
-      "addStars": "14",
+      "addStars": "11",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/907055?s=40&v=4",
@@ -397,9 +397,9 @@
       "description": "Official repository for Citation Style Language (CSL) citation styles.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "3,945",
-      "forks": "4,212",
-      "addStars": "4",
+      "stars": "3,946",
+      "forks": "4,211",
+      "addStars": "3",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/954979?s=40&v=4",
@@ -435,8 +435,8 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "2,538",
-      "forks": "422",
-      "addStars": "4",
+      "forks": "423",
+      "addStars": "2",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/387945?s=40&v=4",
@@ -461,8 +461,8 @@
       "description": "A platform for community discussion. Free, open, simple.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "48,167",
-      "forks": "9,062",
+      "stars": "48,168",
+      "forks": "9,061",
       "addStars": "48",
       "contributors": [
         {
@@ -494,7 +494,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "2,192",
-      "forks": "703",
+      "forks": "704",
       "addStars": "3",
       "contributors": [
         {
@@ -525,7 +525,7 @@
       "description": "See what sticks",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "10,271",
+      "stars": "10,274",
       "forks": "2,143",
       "addStars": "41",
       "contributors": [
@@ -562,8 +562,8 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,692",
-      "forks": "7,555",
+      "stars": "50,693",
+      "forks": "7,563",
       "addStars": "154",
       "contributors": [
         {
@@ -590,8 +590,8 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "3,474",
-      "forks": "1,376",
-      "addStars": "12",
+      "forks": "1,377",
+      "addStars": "9",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2988912?s=40&v=4",
@@ -728,7 +728,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "22,837",
-      "forks": "4,219",
+      "forks": "4,214",
       "addStars": "5",
       "contributors": [
         {

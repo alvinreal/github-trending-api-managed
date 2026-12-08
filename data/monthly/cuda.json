@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Monthly Trending",
   "description": "Monthly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 13:18:15 GMT",
+  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "karpathy/llm.c",
@@ -10,9 +10,9 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "31,638",
-      "forks": "3,849",
-      "addStars": "270",
+      "stars": "31,641",
+      "forks": "3,850",
+      "addStars": "271",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/241138?s=40&v=4",
@@ -47,8 +47,8 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "7,070",
-      "forks": "1,907",
+      "stars": "7,072",
+      "forks": "1,911",
       "addStars": "209",
       "contributors": [
         {
@@ -85,8 +85,8 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "7,829",
-      "forks": "972",
-      "addStars": "153",
+      "forks": "971",
+      "addStars": "150",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/26547576?s=40&v=4",
@@ -122,8 +122,8 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "10,500",
-      "forks": "1,584",
-      "addStars": "99",
+      "forks": "1,585",
+      "addStars": "96",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/35299455?s=40&v=4",
@@ -158,9 +158,9 @@
       "description": "Mirage Persistent Kernel: Compiling LLMs into a MegaKernel",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "2,653",
+      "stars": "2,654",
       "forks": "285",
-      "addStars": "56",
+      "addStars": "57",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1669058?s=40&v=4",
@@ -196,8 +196,8 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "913",
-      "forks": "274",
-      "addStars": "23",
+      "forks": "275",
+      "addStars": "24",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/38199262?s=40&v=4",
@@ -234,7 +234,7 @@
       "languageColor": "#3A4E3A",
       "stars": "1,718",
       "forks": "415",
-      "addStars": "24",
+      "addStars": "23",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2538330?s=40&v=4",
@@ -269,9 +269,9 @@
       "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "9,263",
-      "forks": "1,579",
-      "addStars": "119",
+      "stars": "9,265",
+      "forks": "1,583",
+      "addStars": "116",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/35299455?s=40&v=4",
@@ -307,8 +307,8 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "1,144",
-      "forks": "267",
-      "addStars": "48",
+      "forks": "268",
+      "addStars": "46",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42624703?s=40&v=4",
@@ -343,9 +343,9 @@
       "description": "[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models.",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "4,035",
+      "stars": "4,038",
       "forks": "574",
-      "addStars": "43",
+      "addStars": "46",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/59364182?s=40&v=4",

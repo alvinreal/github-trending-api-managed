@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 13:18:15 GMT",
+  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "tt-a1i/archify",
@@ -10,9 +10,9 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "104,925",
-      "forks": "7,197",
-      "addStars": "3,329",
+      "stars": "105,484",
+      "forks": "7,261",
+      "addStars": "3,666",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/53142663?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "64,914",
-      "forks": "9,629",
-      "addStars": "1,424",
+      "stars": "65,023",
+      "forks": "9,651",
+      "addStars": "1,449",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/34802794?s=40&v=4",
@@ -70,6 +70,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/97516177?s=40&v=4",
           "name": "FekyBaz",
           "url": "https://github.com/FekyBaz"
+        }
+      ]
+    },
+    {
+      "title": "elviscjn-cjn/antigravity-context-viewer",
+      "url": "https://github.com/elviscjn-cjn/antigravity-context-viewer",
+      "description": "Antigravity Context Viewer · Context Meter · Model Quota · Auto Switch · Speed · Heatmap · Cost · Next-Prompt · Native Settings · Auto-Recover · Patch-Free i18n · CLI",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "2,723",
+      "forks": "183",
+      "addStars": "628",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/222974762?s=40&v=4",
+          "name": "elviscjn-cjn",
+          "url": "https://github.com/elviscjn-cjn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19864447?s=40&v=4",
+          "name": "web-flow",
+          "url": "https://github.com/web-flow"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/137604312?s=40&v=4",
+          "name": "NUTTCHGROUP",
+          "url": "https://github.com/NUTTCHGROUP"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/83320725?s=40&v=4",
+          "name": "Tswatery",
+          "url": "https://github.com/Tswatery"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/186909410?s=40&v=4",
+          "name": "x1051445024",
+          "url": "https://github.com/x1051445024"
         }
       ]
     }

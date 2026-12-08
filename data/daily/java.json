@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Daily Trending",
   "description": "Daily Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 13:18:15 GMT",
+  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "TeamNewPipe/NewPipe",
@@ -10,9 +10,9 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,263",
-      "forks": "4,087",
-      "addStars": "85",
+      "stars": "41,275",
+      "forks": "4,088",
+      "addStars": "57",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/17365767?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "78,989",
-      "forks": "26,130",
-      "addStars": "64",
+      "stars": "78,997",
+      "forks": "26,131",
+      "addStars": "40",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/58790826?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Desktop app for managing BibTeX and BibLaTeX (.bib) libraries",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,947",
-      "forks": "3,730",
-      "addStars": "4",
+      "stars": "4,946",
+      "forks": "3,732",
+      "addStars": "3",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1366654?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Browse media content with your own rules on Android TV",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "37,006",
-      "forks": "2,422",
-      "addStars": "42",
+      "stars": "37,017",
+      "forks": "2,423",
+      "addStars": "30",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5897464?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "All Code of LLD Playlist",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,489",
-      "forks": "986",
-      "addStars": "2",
+      "stars": "1,491",
+      "forks": "987",
+      "addStars": "1",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/40351467?s=40&v=4",
@@ -176,8 +176,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "2,899",
-      "forks": "1,399",
-      "addStars": "8",
+      "forks": "1,400",
+      "addStars": "7",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/12999176?s=40&v=4",
@@ -212,9 +212,9 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "81,996",
-      "forks": "42,584",
-      "addStars": "34",
+      "stars": "82,005",
+      "forks": "42,583",
+      "addStars": "19",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/914682?s=40&v=4",
@@ -249,9 +249,9 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "66,496",
-      "forks": "8,626",
-      "addStars": "74",
+      "stars": "66,532",
+      "forks": "8,633",
+      "addStars": "71",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31106828?s=40&v=4",
@@ -281,9 +281,9 @@
       "description": "Jenkins automation server",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "26,856",
+      "stars": "26,857",
       "forks": "9,894",
-      "addStars": "10",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/50003?s=40&v=4",
@@ -313,9 +313,9 @@
       "description": "No-root network monitor, firewall and PCAP dumper for Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,378",
+      "stars": "5,383",
       "forks": "608",
-      "addStars": "13",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5488003?s=40&v=4",
@@ -345,9 +345,9 @@
       "description": "An unofficial rules engine for the world's greatest card game.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,958",
-      "forks": "1,312",
-      "addStars": "3",
+      "stars": "2,959",
+      "forks": "1,313",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/24357441?s=40&v=4",
@@ -382,9 +382,9 @@
       "description": "Termux add-on app which exposes device functionality as API to command line programs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,790",
-      "forks": "1,050",
-      "addStars": "4",
+      "stars": "4,793",
+      "forks": "1,052",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/277251?s=40&v=4",
@@ -453,7 +453,7 @@
       "languageColor": "#b07219",
       "stars": "5,540",
       "forks": "5,868",
-      "addStars": "1",
+      "addStars": "0",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/309739?s=40&v=4",
@@ -488,9 +488,9 @@
       "description": "Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a project of App Dev for All.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "718",
+      "stars": "720",
       "forks": "161",
-      "addStars": "3",
+      "addStars": "2",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/46931079?s=40&v=4",

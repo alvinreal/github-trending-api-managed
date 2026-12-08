@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 13:18:15 GMT",
+  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "anthropics/formal-math",
@@ -10,9 +10,9 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,195",
-      "forks": "280",
-      "addStars": "949",
+      "stars": "2,231",
+      "forks": "284",
+      "addStars": "1,039",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/254779305?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
       "languageColor": "",
-      "stars": "136,445",
-      "forks": "14,956",
-      "addStars": "5,939",
+      "stars": "136,839",
+      "forks": "14,979",
+      "addStars": "6,680",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "20,078",
-      "forks": "1,534",
-      "addStars": "3,232",
+      "stars": "20,613",
+      "forks": "1,602",
+      "addStars": "4,419",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "162,244",
-      "forks": "10,424",
-      "addStars": "15,240",
+      "stars": "163,337",
+      "forks": "10,499",
+      "addStars": "15,894",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
@@ -158,9 +158,9 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "46,198",
-      "forks": "9,077",
-      "addStars": "2,057",
+      "stars": "46,284",
+      "forks": "9,136",
+      "addStars": "2,245",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2702526?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "12,287",
-      "forks": "1,365",
-      "addStars": "2,822",
+      "stars": "12,415",
+      "forks": "1,377",
+      "addStars": "2,738",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/29698109?s=40&v=4",
@@ -227,9 +227,9 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "22,896",
-      "forks": "3,087",
-      "addStars": "4,162",
+      "stars": "23,028",
+      "forks": "3,067",
+      "addStars": "3,834",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/78066887?s=40&v=4",
@@ -264,9 +264,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "81,726",
-      "forks": "7,565",
-      "addStars": "4,233",
+      "stars": "81,948",
+      "forks": "7,542",
+      "addStars": "3,959",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
@@ -296,9 +296,9 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "80,175",
-      "forks": "5,579",
-      "addStars": "4,658",
+      "stars": "80,373",
+      "forks": "5,564",
+      "addStars": "4,403",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/50469282?s=40&v=4",
@@ -328,9 +328,9 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,804",
-      "forks": "716",
-      "addStars": "973",
+      "stars": "4,038",
+      "forks": "781",
+      "addStars": "1,296",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
@@ -365,9 +365,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "36,144",
-      "forks": "3,530",
-      "addStars": "7,983",
+      "stars": "36,355",
+      "forks": "3,495",
+      "addStars": "6,959",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -397,9 +397,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "22,220",
-      "forks": "2,752",
-      "addStars": "1,798",
+      "stars": "22,312",
+      "forks": "2,728",
+      "addStars": "1,750",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
@@ -434,9 +434,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,118",
-      "forks": "1,899",
-      "addStars": "2,853",
+      "stars": "17,198",
+      "forks": "1,870",
+      "addStars": "2,534",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
@@ -471,9 +471,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "334,228",
+      "stars": "334,470",
       "forks": "29,943",
-      "addStars": "5,642",
+      "addStars": "5,405",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/45416?s=40&v=4",

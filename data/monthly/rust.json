@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 13:18:15 GMT",
+  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "LadybirdBrowser/ladybird",
@@ -10,9 +10,9 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "70,861",
-      "forks": "3,427",
-      "addStars": "4,100",
+      "stars": "70,943",
+      "forks": "3,429",
+      "addStars": "4,251",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5954907?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "55,785",
-      "forks": "3,881",
-      "addStars": "9,653",
+      "stars": "55,819",
+      "forks": "3,884",
+      "addStars": "9,426",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/366502?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Local voice dictation for mac, windows and linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,853",
-      "forks": "723",
-      "addStars": "4,360",
+      "stars": "9,908",
+      "forks": "731",
+      "addStars": "4,293",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7587245?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "133,748",
-      "forks": "21,840",
-      "addStars": "5,440",
+      "stars": "133,849",
+      "forks": "21,877",
+      "addStars": "5,590",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/71636191?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "Computer use CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "28,376",
-      "forks": "2,126",
-      "addStars": "10,591",
+      "stars": "28,413",
+      "forks": "2,131",
+      "addStars": "9,962",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/70215676?s=40&v=4",
@@ -170,9 +170,9 @@
       "description": "An extremely fast Python linter and code formatter, written in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "51,909",
-      "forks": "2,850",
-      "addStars": "2,331",
+      "stars": "51,939",
+      "forks": "2,839",
+      "addStars": "2,045",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1309177?s=40&v=4",
@@ -202,9 +202,9 @@
       "description": "The Rust package manager",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,884",
-      "forks": "3,304",
-      "addStars": "237",
+      "stars": "15,893",
+      "forks": "3,302",
+      "addStars": "247",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3372342?s=40&v=4",
@@ -239,9 +239,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,116",
-      "forks": "848",
-      "addStars": "3,286",
+      "stars": "11,825",
+      "forks": "945",
+      "addStars": "3,690",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -271,9 +271,9 @@
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "113,616",
-      "forks": "4,269",
-      "addStars": "1,941",
+      "stars": "113,637",
+      "forks": "4,273",
+      "addStars": "1,978",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20051258?s=40&v=4",
@@ -303,9 +303,9 @@
       "description": "Object-storage native graph database with branching and typed ontology",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,450",
+      "stars": "3,453",
       "forks": "356",
-      "addStars": "1,546",
+      "addStars": "1,541",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/176176572?s=40&v=4",
@@ -335,9 +335,9 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "123,310",
-      "forks": "7,525",
-      "addStars": "18,861",
+      "stars": "123,595",
+      "forks": "7,545",
+      "addStars": "18,659",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/43004?s=40&v=4",
@@ -367,9 +367,9 @@
       "description": "Antigravity в России без VPN и смены региона аккаунта Google",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,131",
+      "stars": "2,149",
       "forks": "113",
-      "addStars": "918",
+      "addStars": "949",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -389,9 +389,9 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,045",
-      "forks": "2,508",
-      "addStars": "1,537",
+      "stars": "26,060",
+      "forks": "2,510",
+      "addStars": "1,526",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/33632126?s=40&v=4",
@@ -426,9 +426,9 @@
       "description": "Comfortably monitor your network traffic 🕵️‍♂️",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "43,669",
+      "stars": "43,695",
       "forks": "2,043",
-      "addStars": "1,782",
+      "addStars": "1,823",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/100347457?s=40&v=4",
@@ -453,9 +453,9 @@
       "description": "A batteries-included framework for building web apps",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,462",
+      "stars": "7,476",
       "forks": "312",
-      "addStars": "1,130",
+      "addStars": "1,160",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8947616?s=40&v=4",
@@ -485,9 +485,9 @@
       "description": "Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,595",
+      "stars": "10,606",
       "forks": "477",
-      "addStars": "833",
+      "addStars": "835",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/50231698?s=40&v=4",

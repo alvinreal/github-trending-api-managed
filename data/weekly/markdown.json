@@ -2,7 +2,7 @@
   "title": "GitHub Markdown Languages Weekly Trending",
   "description": "Weekly Trending of Markdown Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 13:18:15 GMT",
+  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "emilkowalski/skills",
@@ -10,9 +10,9 @@
       "description": "Skills for Designers and Engineers.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "63,426",
-      "forks": "3,814",
-      "addStars": "2,114",
+      "stars": "63,568",
+      "forks": "3,821",
+      "addStars": "2,083",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/36730035?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Collaborative cheatsheets for console commands 📚.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "64,369",
-      "forks": "5,632",
-      "addStars": "59",
+      "stars": "64,379",
+      "forks": "5,637",
+      "addStars": "72",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42655600?s=40&v=4",
@@ -85,8 +85,8 @@
       "language": "Markdown",
       "languageColor": "#083fa1",
       "stars": "4,710",
-      "forks": "8,611",
-      "addStars": "9",
+      "forks": "8,612",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/35727626?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "A collection of agent skills that help you build great interfaces.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "13,730",
-      "forks": "552",
-      "addStars": "651",
+      "stars": "13,776",
+      "forks": "554",
+      "addStars": "653",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87530089?s=40&v=4",
@@ -143,51 +143,14 @@
       ]
     },
     {
-      "title": "ellisonleao/magictools",
-      "url": "https://github.com/ellisonleao/magictools",
-      "description": "🎮 📝 A list of Game Development resources to make magic happen.",
-      "language": "Markdown",
-      "languageColor": "#083fa1",
-      "stars": "17,973",
-      "forks": "1,409",
-      "addStars": "73",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/178641?s=40&v=4",
-          "name": "ellisonleao",
-          "url": "https://github.com/ellisonleao"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/535794?s=40&v=4",
-          "name": "gnuwilliam",
-          "url": "https://github.com/gnuwilliam"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/234983?s=40&v=4",
-          "name": "Zolomon",
-          "url": "https://github.com/Zolomon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10428035?s=40&v=4",
-          "name": "williamd1k0",
-          "url": "https://github.com/williamd1k0"
-        }
-      ]
-    },
-    {
       "title": "mdn/content",
       "url": "https://github.com/mdn/content",
       "description": "The official source for MDN Web Docs content. Home to over 14,000 pages of documentation about HTML, CSS, JS, HTTP, Web APIs, and more.",
       "language": "Markdown",
       "languageColor": "#083fa1",
       "stars": "11,187",
-      "forks": "23,306",
-      "addStars": "19",
+      "forks": "23,307",
+      "addStars": "16",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/55398995?s=40&v=4",
@@ -222,9 +185,9 @@
       "description": "Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "3,628",
-      "forks": "469",
-      "addStars": "80",
+      "stars": "3,635",
+      "forks": "470",
+      "addStars": "79",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/200631076?s=40&v=4",
@@ -259,9 +222,9 @@
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "567,860",
-      "forks": "53,043",
-      "addStars": "1,626",
+      "stars": "567,963",
+      "forks": "53,056",
+      "addStars": "1,629",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1736595?s=40&v=4",
@@ -403,8 +366,8 @@
       "language": "Markdown",
       "languageColor": "#083fa1",
       "stars": "31,349",
-      "forks": "9,141",
-      "addStars": "15",
+      "forks": "9,140",
+      "addStars": "17",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/951576?s=40&v=4",
@@ -439,8 +402,8 @@
       "description": "Public documentation for Visual Studio Code",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "6,716",
-      "forks": "5,835",
+      "stars": "6,717",
+      "forks": "5,836",
       "addStars": "13",
       "contributors": [
         {
@@ -476,7 +439,7 @@
       "description": "Protect your data against global mass surveillance programs.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "4,405",
+      "stars": "4,406",
       "forks": "304",
       "addStars": "19",
       "contributors": [
@@ -508,9 +471,9 @@
       "description": "Free domain registration and practical DNS learning resources for everyone.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "210,372",
-      "forks": "4,727",
-      "addStars": "888",
+      "stars": "210,412",
+      "forks": "4,726",
+      "addStars": "880",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/39870096?s=40&v=4",
@@ -532,7 +495,7 @@
       "languageColor": "#083fa1",
       "stars": "37,403",
       "forks": "6,577",
-      "addStars": "57",
+      "addStars": "56",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1680273?s=40&v=4",

@@ -3,7 +3,7 @@
     <title>GitHub Javascript Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Javascript Languages in GitHub</description>
-    <pubDate>Mon, 07 Dec 2026 13:18:15 GMT</pubDate>
+    <pubDate>Tue, 08 Dec 2026 01:18:20 GMT</pubDate>
     <item>
       <title>tt-a1i/archify</title>
       <link>https://github.com/tt-a1i/archify</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/tt-a1i/archify</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>104,925</stars>
-      <forks>7,197</forks>
-      <addStars>3,329</addStars>
+      <stars>105,484</stars>
+      <forks>7,261</forks>
+      <addStars>3,666</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/53142663?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/coreyhaines31/marketingskills</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>64,914</stars>
-      <forks>9,629</forks>
-      <addStars>1,424</addStars>
+      <stars>65,023</stars>
+      <forks>9,651</forks>
+      <addStars>1,449</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/34802794?s=40&amp;v=4</avatar>
@@ -72,6 +72,44 @@
           <avatar>https://avatars.githubusercontent.com/u/97516177?s=40&amp;v=4</avatar>
           <name>FekyBaz</name>
           <url>https://github.com/FekyBaz</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>elviscjn-cjn/antigravity-context-viewer</title>
+      <link>https://github.com/elviscjn-cjn/antigravity-context-viewer</link>
+      <description>Antigravity Context Viewer · Context Meter · Model Quota · Auto Switch · Speed · Heatmap · Cost · Next-Prompt · Native Settings · Auto-Recover · Patch-Free i18n · CLI</description>
+      <guid>https://github.com/elviscjn-cjn/antigravity-context-viewer</guid>
+      <language>JavaScript</language>
+      <languageColor>#f1e05a</languageColor>
+      <stars>2,723</stars>
+      <forks>183</forks>
+      <addStars>628</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/222974762?s=40&amp;v=4</avatar>
+          <name>elviscjn-cjn</name>
+          <url>https://github.com/elviscjn-cjn</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19864447?s=40&amp;v=4</avatar>
+          <name>web-flow</name>
+          <url>https://github.com/web-flow</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/137604312?s=40&amp;v=4</avatar>
+          <name>NUTTCHGROUP</name>
+          <url>https://github.com/NUTTCHGROUP</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/83320725?s=40&amp;v=4</avatar>
+          <name>Tswatery</name>
+          <url>https://github.com/Tswatery</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/186909410?s=40&amp;v=4</avatar>
+          <name>x1051445024</name>
+          <url>https://github.com/x1051445024</url>
         </contributor>
       </contributors>
     </item>

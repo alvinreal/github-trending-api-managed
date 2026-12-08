@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 13:18:15 GMT",
+  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "p-e-w/heretic",
@@ -10,9 +10,9 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "46,199",
-      "forks": "9,080",
-      "addStars": "2,057",
+      "stars": "46,285",
+      "forks": "9,137",
+      "addStars": "2,245",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2702526?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "22,902",
-      "forks": "3,087",
-      "addStars": "4,162",
+      "stars": "23,033",
+      "forks": "3,068",
+      "addStars": "3,834",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/78066887?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "81,734",
-      "forks": "7,564",
-      "addStars": "4,233",
+      "stars": "81,957",
+      "forks": "7,543",
+      "addStars": "3,959",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "36,149",
-      "forks": "3,529",
-      "addStars": "7,983",
+      "stars": "36,362",
+      "forks": "3,495",
+      "addStars": "6,959",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -143,9 +143,9 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,804",
-      "forks": "3,223",
-      "addStars": "1,533",
+      "stars": "21,928",
+      "forks": "3,245",
+      "addStars": "2,146",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
@@ -180,9 +180,9 @@
       "description": "A guide on how to use the Figma MCP server",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,485",
+      "stars": "2,489",
       "forks": "309",
-      "addStars": "244",
+      "addStars": "253",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/111350777?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,928",
-      "forks": "2,485",
-      "addStars": "600",
+      "stars": "25,020",
+      "forks": "2,547",
+      "addStars": "867",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/64250138?s=40&v=4",
@@ -249,9 +249,9 @@
       "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "35,602",
-      "forks": "3,050",
-      "addStars": "2,025",
+      "stars": "35,624",
+      "forks": "3,049",
+      "addStars": "967",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/263726196?s=40&v=4",
@@ -281,9 +281,9 @@
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "65,136",
-      "forks": "3,837",
-      "addStars": "1,927",
+      "stars": "65,296",
+      "forks": "3,845",
+      "addStars": "2,113",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32200675?s=40&v=4",
@@ -318,9 +318,9 @@
       "description": "The only downloader you need. 下载器的集大成者。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,050",
-      "forks": "1,760",
-      "addStars": "4,098",
+      "stars": "25,105",
+      "forks": "1,734",
+      "addStars": "3,448",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87308195?s=40&v=4",
@@ -350,9 +350,9 @@
       "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "34,877",
-      "forks": "4,296",
-      "addStars": "604",
+      "stars": "34,893",
+      "forks": "4,304",
+      "addStars": "454",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6216945?s=40&v=4",
@@ -372,9 +372,9 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,019",
-      "forks": "733",
-      "addStars": "4,453",
+      "stars": "8,868",
+      "forks": "825",
+      "addStars": "5,720",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/173111614?s=40&v=4",
@@ -399,9 +399,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,242",
-      "forks": "1,653",
-      "addStars": "611",
+      "stars": "8,553",
+      "forks": "1,722",
+      "addStars": "1,309",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
@@ -431,9 +431,9 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "77,926",
-      "forks": "12,158",
-      "addStars": "3,869",
+      "stars": "78,020",
+      "forks": "12,175",
+      "addStars": "3,528",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20476625?s=40&v=4",
@@ -463,9 +463,9 @@
       "description": "An extremely fast Python type checker and language server, written in Rust.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,568",
-      "forks": "363",
-      "addStars": "408",
+      "stars": "20,584",
+      "forks": "364",
+      "addStars": "411",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2586601?s=40&v=4",
@@ -495,9 +495,9 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "75,889",
-      "forks": "10,046",
-      "addStars": "3,013",
+      "stars": "75,961",
+      "forks": "10,018",
+      "addStars": "2,497",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/62287848?s=40&v=4",

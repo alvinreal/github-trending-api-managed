@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 13:18:15 GMT",
+  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "vorssaint/vorssaint-utils",
@@ -10,9 +10,9 @@
       "description": "Free and open-source macOS menu bar toolkit.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "37,924",
-      "forks": "2,056",
-      "addStars": "228",
+      "stars": "38,020",
+      "forks": "2,062",
+      "addStars": "200",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/259901989?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "bluetooth mesh chat, IRC vibes",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "37,277",
-      "forks": "5,898",
-      "addStars": "10",
+      "stars": "37,281",
+      "forks": "5,900",
+      "addStars": "12",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/212554440?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,204",
-      "forks": "1,426",
-      "addStars": "45",
+      "stars": "15,223",
+      "forks": "1,427",
+      "addStars": "35",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/60165378?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "iPhone & iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "989",
+      "stars": "990",
       "forks": "118",
-      "addStars": "5",
+      "addStars": "6",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/33377263?s=40&v=4",
@@ -146,9 +146,9 @@
           "url": "https://github.com/emlynmu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8835504?s=40&v=4",
-          "name": "mercy719",
-          "url": "https://github.com/mercy719"
+          "avatar": "https://avatars.githubusercontent.com/u/8692093?s=40&v=4",
+          "name": "kpham123",
+          "url": "https://github.com/kpham123"
         }
       ]
     },
@@ -158,9 +158,9 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "30,455",
+      "stars": "30,469",
       "forks": "1,060",
-      "addStars": "39",
+      "addStars": "53",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/13651296?s=40&v=4",
@@ -195,9 +195,9 @@
       "description": "Active community fork of the archived whisky-app/whisky — a modern Wine wrapper for macOS built with SwiftUI",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "1,215",
+      "stars": "1,217",
       "forks": "83",
-      "addStars": "5",
+      "addStars": "3",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42140194?s=40&v=4",
@@ -232,9 +232,9 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,280",
+      "stars": "8,314",
       "forks": "481",
-      "addStars": "171",
+      "addStars": "167",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8724766?s=40&v=4",
@@ -264,9 +264,9 @@
       "description": "Free open-source iPhone location teleport (MIT)",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "740",
-      "forks": "123",
-      "addStars": "11",
+      "stars": "741",
+      "forks": "126",
+      "addStars": "9",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87084058?s=40&v=4",
@@ -287,8 +287,8 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "24,072",
-      "forks": "848",
-      "addStars": "18",
+      "forks": "850",
+      "addStars": "15",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20517828?s=40&v=4",
@@ -323,9 +323,9 @@
       "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "23,622",
-      "forks": "2,303",
-      "addStars": "17",
+      "stars": "23,629",
+      "forks": "2,308",
+      "addStars": "21",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/58493?s=40&v=4",
@@ -379,7 +379,7 @@
       "languageColor": "#F05138",
       "stars": "2,082",
       "forks": "187",
-      "addStars": "7",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/37860569?s=40&v=4",

@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Weekly Trending",
   "description": "Weekly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 13:18:15 GMT",
+  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,9 +10,9 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "37,658",
-      "forks": "2,815",
-      "addStars": "709",
+      "stars": "37,708",
+      "forks": "2,817",
+      "addStars": "758",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/50780822?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "8,406",
-      "forks": "556",
-      "addStars": "83",
+      "stars": "8,409",
+      "forks": "558",
+      "addStars": "89",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/292349?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Lightweight yet powerful formatter plugin for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,562",
-      "forks": "329",
-      "addStars": "85",
+      "stars": "5,566",
+      "forks": "330",
+      "addStars": "95",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/506791?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "Neovim file explorer: edit your filesystem like a buffer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,129",
-      "forks": "273",
-      "addStars": "82",
+      "stars": "7,135",
+      "forks": "277",
+      "addStars": "85",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/506791?s=40&v=4",
@@ -143,9 +143,9 @@
       "description": "Agent-Native multi-platform reverse engineering and CWE-602 client-side authorization audit workbench.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,650",
-      "forks": "967",
-      "addStars": "258",
+      "stars": "2,652",
+      "forks": "968",
+      "addStars": "201",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/89133686?s=40&v=4",
@@ -170,9 +170,9 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "1,984",
+      "stars": "1,985",
       "forks": "535",
-      "addStars": "22",
+      "addStars": "23",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1209372?s=40&v=4",
@@ -202,9 +202,9 @@
       "description": "Git integration for buffers",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,363",
+      "stars": "7,368",
       "forks": "313",
-      "addStars": "98",
+      "addStars": "100",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7904185?s=40&v=4",
@@ -234,7 +234,7 @@
       "description": "Quickstart configs for Nvim LSP",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,030",
+      "stars": "14,028",
       "forks": "2,514",
       "addStars": "11",
       "contributors": [
@@ -261,9 +261,9 @@
       "description": "Nvim Treesitter configurations and abstraction layer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,698",
-      "forks": "1,449",
-      "addStars": "76",
+      "stars": "14,708",
+      "forks": "1,450",
+      "addStars": "88",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/19864447?s=40&v=4",
@@ -293,9 +293,9 @@
       "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,317",
+      "stars": "5,320",
       "forks": "183",
-      "addStars": "72",
+      "addStars": "71",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/129564993?s=40&v=4",
@@ -327,7 +327,7 @@
       "languageColor": "#000080",
       "stars": "354",
       "forks": "29",
-      "addStars": "16",
+      "addStars": "15",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/83970636?s=40&v=4",
@@ -362,9 +362,9 @@
       "description": "💤 A modern plugin manager for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "21,916",
-      "forks": "671",
-      "addStars": "111",
+      "stars": "21,922",
+      "forks": "673",
+      "addStars": "117",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/292349?s=40&v=4",
@@ -390,8 +390,8 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "31,739",
-      "forks": "46,105",
-      "addStars": "27",
+      "forks": "46,101",
+      "addStars": "28",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/330070?s=40&v=4",
@@ -426,7 +426,7 @@
       "description": "Improve viewing Markdown in Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,311",
+      "stars": "5,313",
       "forks": "161",
       "addStars": "21",
       "contributors": [
@@ -463,9 +463,9 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "31,659",
-      "forks": "2,087",
-      "addStars": "205",
+      "stars": "31,670",
+      "forks": "2,090",
+      "addStars": "214",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/670302?s=40&v=4",
@@ -500,7 +500,7 @@
       "description": "Obsidian 🤝 Neovim (actively maintained version)",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,267",
+      "stars": "2,268",
       "forks": "154",
       "addStars": "10",
       "contributors": [
@@ -532,9 +532,9 @@
       "description": "A task runner and job management plugin for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "1,960",
-      "forks": "110",
-      "addStars": "9",
+      "stars": "1,959",
+      "forks": "111",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/506791?s=40&v=4",
@@ -564,9 +564,9 @@
       "description": "One Dark & Light themes for Neovim, VS Code, Sublime Text and terminals. One Dark Classic: 6 styles, each with a light version (Ghostty, kitty, Alacritty, WezTerm, iTerm2, Windows Terminal).",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,022",
+      "stars": "2,020",
       "forks": "178",
-      "addStars": "5",
+      "addStars": "6",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20145075?s=40&v=4",
@@ -601,8 +601,8 @@
       "description": "Indent guides for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,017",
-      "forks": "126",
+      "stars": "5,016",
+      "forks": "127",
       "addStars": "8",
       "contributors": [
         {
@@ -638,9 +638,9 @@
       "description": "Neovim plugin for a code outline window",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,369",
-      "forks": "119",
-      "addStars": "4",
+      "stars": "2,368",
+      "forks": "120",
+      "addStars": "3",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/506791?s=40&v=4",
@@ -670,7 +670,7 @@
       "description": "a lua powered greeter like vim-startify / dashboard-nvim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,424",
+      "stars": "2,423",
       "forks": "132",
       "addStars": "3",
       "contributors": [
@@ -707,7 +707,7 @@
       "description": "The Refactoring library based off the Refactoring book by Martin Fowler",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "3,670",
+      "stars": "3,669",
       "forks": "110",
       "addStars": "3",
       "contributors": [
@@ -744,7 +744,7 @@
       "description": "🛍 JSON schemas for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "1,052",
+      "stars": "1,051",
       "forks": "23",
       "addStars": "1",
       "contributors": [
