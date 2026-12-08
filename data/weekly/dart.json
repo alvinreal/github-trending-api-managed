@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Weekly Trending",
   "description": "Weekly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:57:53 GMT",
   "items": [
     {
       "title": "Xanerix/guoapp",
@@ -10,8 +10,8 @@
       "description": "Flutter 多端独立影视应用",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,552",
-      "forks": "593",
+      "stars": "4,554",
+      "forks": "594",
       "addStars": "1,290",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "33,936",
-      "forks": "4,688",
+      "stars": "33,937",
+      "forks": "4,687",
       "addStars": "144",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,704",
-      "forks": "240",
+      "stars": "2,708",
+      "forks": "241",
       "addStars": "403",
       "contributors": [
         {
@@ -165,7 +165,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,370",
+      "stars": "2,373",
       "forks": "272",
       "addStars": "340",
       "contributors": [
@@ -202,7 +202,7 @@
       "description": "ServerBox - high performance server toolbox app & server written in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,157",
+      "stars": "9,160",
       "forks": "601",
       "addStars": "54",
       "contributors": [
@@ -234,8 +234,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "102,727",
-      "forks": "5,977",
+      "stars": "102,739",
+      "forks": "5,979",
       "addStars": "1,152",
       "contributors": [
         {
@@ -431,7 +431,7 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "21,873",
+      "stars": "21,879",
       "forks": "1,807",
       "addStars": "312",
       "contributors": [
@@ -468,7 +468,7 @@
       "description": "哔咔漫画(PicACG/Bika/Pica)第三方跨平台客户端，清爽无广告",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,832",
+      "stars": "1,833",
       "forks": "49",
       "addStars": "43",
       "contributors": [

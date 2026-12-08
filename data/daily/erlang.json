@@ -2,7 +2,7 @@
   "title": "GitHub Erlang Languages Daily Trending",
   "description": "Daily Trending of Erlang Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:57:53 GMT",
   "items": [
     {
       "title": "erlang/otp",
@@ -10,8 +10,8 @@
       "description": "Erlang/OTP",
       "language": "Erlang",
       "languageColor": "#B83998",
-      "stars": "12,376",
-      "forks": "3,230",
+      "stars": "12,377",
+      "forks": "3,231",
       "addStars": "1",
       "contributors": [
         {

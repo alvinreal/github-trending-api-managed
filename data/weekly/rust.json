@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:57:53 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,8 +10,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,825",
-      "forks": "945",
+      "stars": "11,952",
+      "forks": "960",
       "addStars": "2,079",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,104",
+      "stars": "35,114",
       "forks": "3,671",
       "addStars": "544",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "34,936",
+      "stars": "34,962",
       "forks": "2,627",
       "addStars": "1,532",
       "contributors": [
@@ -148,8 +148,8 @@
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,872",
-      "forks": "674",
+      "stars": "6,874",
+      "forks": "675",
       "addStars": "229",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,398",
-      "forks": "935",
+      "stars": "3,410",
+      "forks": "937",
       "addStars": "451",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "133,849",
-      "forks": "21,877",
+      "stars": "133,875",
+      "forks": "21,881",
       "addStars": "1,673",
       "contributors": [
         {

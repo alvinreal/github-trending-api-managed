@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:57:53 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,7 +10,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "37,708",
+      "stars": "37,710",
       "forks": "2,817",
       "addStars": "2,067",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Offline build planner for Path of Exile.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,573",
+      "stars": "5,572",
       "forks": "2,494",
       "addStars": "107",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Git integration for buffers",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,368",
+      "stars": "7,369",
       "forks": "313",
       "addStars": "235",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "31,670",
-      "forks": "2,090",
+      "stars": "31,673",
+      "forks": "2,089",
       "addStars": "778",
       "contributors": [
         {
@@ -227,7 +227,7 @@
       "description": "Nvim Treesitter configurations and abstraction layer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,708",
+      "stars": "14,709",
       "forks": "1,450",
       "addStars": "229",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Quickstart configs for Nvim LSP",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,028",
+      "stars": "14,029",
       "forks": "2,514",
       "addStars": "52",
       "contributors": [
@@ -318,7 +318,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "1,985",
+      "stars": "1,986",
       "forks": "535",
       "addStars": "60",
       "contributors": [
@@ -350,7 +350,7 @@
       "description": "针对GPT 6.0,workbuddyV4.1flash的破甲实验项目",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "1,263",
+      "stars": "1,264",
       "forks": "294",
       "addStars": "496",
       "contributors": [
@@ -372,7 +372,7 @@
       "description": "💤 A modern plugin manager for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "21,922",
+      "stars": "21,923",
       "forks": "673",
       "addStars": "290",
       "contributors": [
@@ -537,7 +537,7 @@
       "description": "🍿 A collection of QoL plugins for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "8,266",
+      "stars": "8,267",
       "forks": "534",
       "addStars": "75",
       "contributors": [
@@ -665,8 +665,8 @@
       "description": "Questie: The WoW Classic quest helper",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "1,183",
-      "forks": "437",
+      "stars": "1,184",
+      "forks": "438",
       "addStars": "55",
       "contributors": [
         {

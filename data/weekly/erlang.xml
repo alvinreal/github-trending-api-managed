@@ -3,7 +3,7 @@
     <title>GitHub Erlang Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Erlang Languages in GitHub</description>
-    <pubDate>Tue, 08 Dec 2026 01:18:20 GMT</pubDate>
+    <pubDate>Tue, 08 Dec 2026 02:57:53 GMT</pubDate>
     <item>
       <title>apache/couchdb</title>
       <link>https://github.com/apache/couchdb</link>
@@ -49,8 +49,8 @@
       <guid>https://github.com/emqx/emqx</guid>
       <language>Erlang</language>
       <languageColor>#B83998</languageColor>
-      <stars>16,985</stars>
-      <forks>2,593</forks>
+      <stars>16,987</stars>
+      <forks>2,594</forks>
       <addStars>23</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/erlang/otp</guid>
       <language>Erlang</language>
       <languageColor>#B83998</languageColor>
-      <stars>12,376</stars>
-      <forks>3,230</forks>
+      <stars>12,377</stars>
+      <forks>3,231</forks>
       <addStars>12</addStars>
       <contributors>
         <contributor>

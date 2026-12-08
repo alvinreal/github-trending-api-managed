@@ -2,7 +2,7 @@
   "title": "GitHub Astro Languages Monthly Trending",
   "description": "Monthly Trending of Astro Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:57:53 GMT",
   "items": [
     {
       "title": "lissy93/awesome-privacy",
@@ -48,7 +48,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "22",
-      "forks": "143",
+      "forks": "144",
       "addStars": "3",
       "contributors": [
         {
@@ -85,7 +85,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "1,980",
-      "forks": "1,368",
+      "forks": "1,370",
       "addStars": "13",
       "contributors": [
         {
@@ -230,38 +230,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "gavischneider/awesome-llm-wiki",
-      "url": "https://github.com/gavischneider/awesome-llm-wiki",
-      "description": "A curated list of foundational blueprints, functional frameworks, and technical guides for building compounding, AI-compiled knowledge bases.",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": "328",
-      "forks": "43",
-      "addStars": "62",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/23695850?s=40&v=4",
-          "name": "gavischneider",
-          "url": "https://github.com/gavischneider"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/281622?s=40&v=4",
-          "name": "felipefontoura",
-          "url": "https://github.com/felipefontoura"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/90124450?s=40&v=4",
-          "name": "Light5566",
-          "url": "https://github.com/Light5566"
         }
       ]
     },
@@ -511,7 +479,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "5,205",
-      "forks": "1,271",
+      "forks": "1,270",
       "addStars": "81",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Monthly Trending",
   "description": "Monthly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:57:53 GMT",
   "items": [
     {
       "title": "barry-ran/QuickDesk",
@@ -101,7 +101,7 @@
       "description": "MacOS Tahoe-like shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "552",
+      "stars": "554",
       "forks": "55",
       "addStars": "200",
       "contributors": [
@@ -175,7 +175,7 @@
       "description": "Usability-first dotfiles",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "16,838",
+      "stars": "16,840",
       "forks": "1,441",
       "addStars": "366",
       "contributors": [

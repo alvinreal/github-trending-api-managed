@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:57:53 GMT",
   "items": [
     {
       "title": "apple/container",
@@ -48,7 +48,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "70,688",
-      "forks": "11,125",
+      "forks": "11,122",
       "addStars": "218",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,439",
-      "forks": "11,071",
+      "stars": "120,448",
+      "forks": "11,073",
       "addStars": "2,749",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,636",
+      "stars": "4,638",
       "forks": "550",
       "addStars": "1,843",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,660",
+      "stars": "2,662",
       "forks": "220",
       "addStars": "1,351",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,223",
-      "forks": "1,427",
+      "stars": "15,225",
+      "forks": "1,428",
       "addStars": "1,409",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,609",
+      "stars": "3,610",
       "forks": "154",
       "addStars": "1,342",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "25,001",
+      "stars": "25,002",
       "forks": "2,174",
       "addStars": "564",
       "contributors": [
@@ -328,8 +328,8 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "43,897",
-      "forks": "1,682",
+      "stars": "43,900",
+      "forks": "1,683",
       "addStars": "778",
       "contributors": [
         {
@@ -365,7 +365,7 @@
       "description": "iOS 27+ 本机虚拟定位与步行路线测试工具",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "1,457",
+      "stars": "1,460",
       "forks": "181",
       "addStars": "696",
       "contributors": [
@@ -434,7 +434,7 @@
       "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "54,239",
+      "stars": "54,241",
       "forks": "7,031",
       "addStars": "406",
       "contributors": [

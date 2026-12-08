@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Weekly Trending",
   "description": "Weekly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:57:53 GMT",
   "items": [
     {
       "title": "thesysdev/openui",
@@ -10,8 +10,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "20,640",
-      "forks": "1,604",
+      "stars": "20,756",
+      "forks": "1,612",
       "addStars": "4,419",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "163,413",
-      "forks": "10,502",
+      "stars": "163,803",
+      "forks": "10,515",
       "addStars": "15,894",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "22,319",
-      "forks": "2,728",
+      "stars": "22,337",
+      "forks": "2,723",
       "addStars": "1,750",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,204",
-      "forks": "1,870",
+      "stars": "17,219",
+      "forks": "1,862",
       "addStars": "2,534",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "5,780",
-      "forks": "667",
+      "stars": "5,795",
+      "forks": "669",
       "addStars": "1,790",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,095",
-      "forks": "2,919",
+      "stars": "33,129",
+      "forks": "2,924",
       "addStars": "1,977",
       "contributors": [
         {
@@ -232,7 +232,7 @@
       "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,500",
+      "stars": "16,505",
       "forks": "2,040",
       "addStars": "398",
       "contributors": [
@@ -269,8 +269,8 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "82,584",
-      "forks": "6,164",
+      "stars": "82,587",
+      "forks": "6,161",
       "addStars": "1,965",
       "contributors": [
         {
@@ -301,7 +301,7 @@
       "description": "A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,423",
+      "stars": "11,426",
       "forks": "914",
       "addStars": "231",
       "contributors": [
@@ -328,8 +328,8 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,848",
-      "forks": "7,618",
+      "stars": "3,852",
+      "forks": "7,621",
       "addStars": "963",
       "contributors": [
         {
@@ -429,8 +429,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "218,004",
-      "forks": "11,591",
+      "stars": "218,023",
+      "forks": "11,588",
       "addStars": "4,634",
       "contributors": [
         {
@@ -466,8 +466,8 @@
       "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,812",
-      "forks": "379",
+      "stars": "3,816",
+      "forks": "380",
       "addStars": "206",
       "contributors": [
         {
@@ -503,8 +503,8 @@
       "description": "The world's most flexible commerce platform for agents and developers",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "37,690",
-      "forks": "5,611",
+      "stars": "37,694",
+      "forks": "5,612",
       "addStars": "205",
       "contributors": [
         {
@@ -535,7 +535,7 @@
       "description": "Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "1,088",
+      "stars": "1,090",
       "forks": "359",
       "addStars": "196",
       "contributors": [
@@ -557,7 +557,7 @@
       "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "29,713",
+      "stars": "29,721",
       "forks": "2,408",
       "addStars": "488",
       "contributors": [

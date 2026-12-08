@@ -2,7 +2,7 @@
   "title": "GitHub C# Languages Weekly Trending",
   "description": "Weekly Trending of C# Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:57:53 GMT",
   "items": [
     {
       "title": "LiberNT/LiberNT",
@@ -10,8 +10,8 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,732",
-      "forks": "168",
+      "stars": "2,734",
+      "forks": "169",
       "addStars": "54",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "80,677",
-      "forks": "11,512",
+      "stars": "80,678",
+      "forks": "11,513",
       "addStars": "76",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Portable OpenSSH",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,212",
-      "forks": "2,253",
+      "stars": "4,213",
+      "forks": "2,254",
       "addStars": "24",
       "contributors": [
         {
@@ -159,7 +159,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "38,491",
-      "forks": "3,721",
+      "forks": "3,722",
       "addStars": "27",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "6,970",
+      "stars": "6,971",
       "forks": "672",
       "addStars": "4",
       "contributors": [
@@ -232,8 +232,8 @@
       "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "16,679",
-      "forks": "2,856",
+      "stars": "16,685",
+      "forks": "2,857",
       "addStars": "103",
       "contributors": [
         {
@@ -269,8 +269,8 @@
       "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "55,275",
-      "forks": "6,654",
+      "stars": "55,286",
+      "forks": "6,655",
       "addStars": "169",
       "contributors": [
         {
@@ -306,7 +306,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,811",
+      "stars": "1,815",
       "forks": "163",
       "addStars": "34",
       "contributors": [
@@ -434,8 +434,8 @@
       "description": "Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,802",
-      "forks": "2,404",
+      "stars": "14,804",
+      "forks": "2,405",
       "addStars": "5",
       "contributors": [
         {
@@ -466,7 +466,7 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,396",
+      "stars": "2,397",
       "forks": "383",
       "addStars": "15",
       "contributors": [
@@ -498,8 +498,8 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "585",
-      "forks": "94",
+      "stars": "586",
+      "forks": "95",
       "addStars": "14",
       "contributors": [
         {

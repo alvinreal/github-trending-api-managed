@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Weekly Trending",
   "description": "Weekly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:57:53 GMT",
   "items": [
     {
       "title": "chrislgarry/Apollo-11",
@@ -10,8 +10,8 @@
       "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "77,240",
-      "forks": "8,334",
+      "stars": "77,242",
+      "forks": "8,332",
       "addStars": "330",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,779",
+      "stars": "3,778",
       "forks": "136",
       "addStars": "65",
       "contributors": [
@@ -319,7 +319,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "278",
-      "forks": "83",
+      "forks": "84",
       "addStars": "13",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Daily Trending",
   "description": "Daily Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:57:53 GMT",
   "items": [
     {
       "title": "InlitX/GymMane",
@@ -10,7 +10,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,370",
+      "stars": "2,373",
       "forks": "272",
       "addStars": "73",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,306",
-      "forks": "242",
+      "stars": "1,309",
+      "forks": "243",
       "addStars": "23",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "21,873",
+      "stars": "21,879",
       "forks": "1,807",
       "addStars": "40",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "「什锦铺」免费开源的内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定 | Flutter UI + Rust 核心 | Android / Windows / Linux | 无广告",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,989",
-      "forks": "297",
+      "stars": "1,990",
+      "forks": "298",
       "addStars": "15",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "34,871",
+      "stars": "34,872",
       "forks": "3,321",
       "addStars": "38",
       "contributors": [
@@ -301,7 +301,7 @@
       "description": "哔咔漫画(PicACG/Bika/Pica)第三方跨平台客户端，清爽无广告",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,832",
+      "stars": "1,833",
       "forks": "49",
       "addStars": "7",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "基于 Venera 增强的跨平台漫画阅读器，支持 AI 翻译、鸿蒙系统及更多功能。 | An enhanced, cross-platform comic reader based on Venera, featuring AI translation, HarmonyOS support, and more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,217",
+      "stars": "1,218",
       "forks": "44",
       "addStars": "15",
       "contributors": [
@@ -466,8 +466,8 @@
       "description": "Open-source Xray-core client for iOS, macOS, Android, Windows, and Linux. Smart routing, subscription management, and custom JSON configs. Available on the App Store, Google Play, and Microsoft Store.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "903",
-      "forks": "121",
+      "stars": "904",
+      "forks": "122",
       "addStars": "6",
       "contributors": [
         {

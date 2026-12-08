@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:57:53 GMT",
   "items": [
     {
       "title": "NVIDIA-NeMo/Nemotron",
@@ -10,7 +10,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,521",
+      "stars": "2,523",
       "forks": "527",
       "addStars": "24",
       "contributors": [
@@ -74,8 +74,8 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "77,720",
-      "forks": "13,119",
+      "stars": "77,721",
+      "forks": "13,118",
       "addStars": "26",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,550",
-      "forks": "5,505",
+      "stars": "30,553",
+      "forks": "5,506",
       "addStars": "20",
       "contributors": [
         {
@@ -212,7 +212,7 @@
       "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "55,234",
+      "stars": "55,233",
       "forks": "6,426",
       "addStars": "12",
       "contributors": [
@@ -397,8 +397,8 @@
       "description": "Python - 100天从新手到大师",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "188,162",
-      "forks": "55,632",
+      "stars": "188,159",
+      "forks": "55,631",
       "addStars": "24",
       "contributors": [
         {
@@ -434,7 +434,7 @@
       "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "25,232",
+      "stars": "25,233",
       "forks": "4,225",
       "addStars": "9",
       "contributors": [
@@ -545,7 +545,7 @@
       "description": "Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "19,527",
+      "stars": "19,528",
       "forks": "5,244",
       "addStars": "4",
       "contributors": [
@@ -582,8 +582,8 @@
       "description": "FinGPT: Open-Source Financial Large Language Models! Revolutionize 🔥 We release the trained model on HuggingFace.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "21,776",
-      "forks": "3,081",
+      "stars": "21,775",
+      "forks": "3,080",
       "addStars": "6",
       "contributors": [
         {

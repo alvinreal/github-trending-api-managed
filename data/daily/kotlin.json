@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Daily Trending",
   "description": "Daily Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:57:53 GMT",
   "items": [
     {
       "title": "ahXN00/OwnTV",
@@ -42,8 +42,8 @@
       "description": "Приложение локально запускает ByeDPI и перенаправляет весь трафик через него",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "7,487",
-      "forks": "359",
+      "stars": "7,488",
+      "forks": "361",
       "addStars": "11",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,687",
+      "stars": "1,700",
       "forks": "140",
       "addStars": "219",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,081",
+      "stars": "1,082",
       "forks": "204",
       "addStars": "51",
       "contributors": [
@@ -222,8 +222,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,642",
-      "forks": "194",
+      "stars": "4,662",
+      "forks": "192",
       "addStars": "225",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "A Minecraft: Java Edition Launcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,390",
+      "stars": "2,391",
       "forks": "693",
       "addStars": "9",
       "contributors": [
@@ -297,7 +297,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "11,712",
-      "forks": "2,098",
+      "forks": "2,099",
       "addStars": "4",
       "contributors": [
         {
@@ -333,8 +333,8 @@
       "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,166",
-      "forks": "985",
+      "stars": "8,174",
+      "forks": "984",
       "addStars": "90",
       "contributors": [
         {
@@ -424,7 +424,7 @@
       "description": "An OSS Android TV client for Jellyfin",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,475",
+      "stars": "3,477",
       "forks": "279",
       "addStars": "13",
       "contributors": [
@@ -456,7 +456,7 @@
       "description": "An alternative frontend for YouTube, for Android.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "13,137",
+      "stars": "13,138",
       "forks": "735",
       "addStars": "9",
       "contributors": [

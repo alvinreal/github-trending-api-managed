@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 01:18:20 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:57:53 GMT",
   "items": [
     {
       "title": "anthropics/courses",
@@ -10,7 +10,7 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,642",
+      "stars": "23,643",
       "forks": "2,735",
       "addStars": "408",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,521",
+      "stars": "2,523",
       "forks": "527",
       "addStars": "105",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "[WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,556",
+      "stars": "18,558",
       "forks": "2,728",
       "addStars": "92",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "71,655",
-      "forks": "14,016",
+      "stars": "71,654",
+      "forks": "14,017",
       "addStars": "252",
       "contributors": [
         {
@@ -227,7 +227,7 @@
       "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "45,412",
+      "stars": "45,416",
       "forks": "9,471",
       "addStars": "93",
       "contributors": [
@@ -264,8 +264,8 @@
       "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Models\"",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,607",
-      "forks": "6,926",
+      "stars": "30,610",
+      "forks": "6,928",
       "addStars": "100",
       "contributors": [
         {
@@ -424,7 +424,7 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,313",
+      "stars": "40,315",
       "forks": "4,523",
       "addStars": "258",
       "contributors": [
@@ -483,8 +483,8 @@
       "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,550",
-      "forks": "5,505",
+      "stars": "30,553",
+      "forks": "5,506",
       "addStars": "106",
       "contributors": [
         {
@@ -511,7 +511,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "6,747",
-      "forks": "5,847",
+      "forks": "5,848",
       "addStars": "44",
       "contributors": [
         {
@@ -547,7 +547,7 @@
       "description": "Reference PyTorch implementation and models for DINOv3",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "11,885",
+      "stars": "11,886",
       "forks": "1,019",
       "addStars": "50",
       "contributors": [
@@ -585,7 +585,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "55,823",
-      "forks": "6,821",
+      "forks": "6,822",
       "addStars": "391",
       "contributors": [
         {
