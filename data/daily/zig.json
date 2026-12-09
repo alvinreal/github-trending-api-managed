@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Daily Trending",
   "description": "Daily Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "ashhart/TensorFold",
@@ -10,7 +10,7 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,672",
+      "stars": "2,673",
       "forks": "567",
       "addStars": "12",
       "contributors": [
@@ -48,7 +48,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "65,090",
-      "forks": "4,043",
+      "forks": "4,044",
       "addStars": "52",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "42,993",
-      "forks": "2,180",
+      "stars": "42,998",
+      "forks": "2,181",
       "addStars": "37",
       "contributors": [
         {
@@ -260,7 +260,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "13,145",
-      "forks": "389",
+      "forks": "390",
       "addStars": "1",
       "contributors": [
         {

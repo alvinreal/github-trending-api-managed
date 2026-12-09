@@ -2,7 +2,7 @@
   "title": "GitHub C# Languages Monthly Trending",
   "description": "Monthly Trending of C# Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -84,8 +84,8 @@
       "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "55,565",
-      "forks": "6,690",
+      "stars": "55,566",
+      "forks": "6,692",
       "addStars": "216",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,056",
+      "stars": "1,059",
       "forks": "173",
       "addStars": "26",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,561",
+      "stars": "29,562",
       "forks": "13,638",
       "addStars": "24",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "13,617",
+      "stars": "13,618",
       "forks": "1,235",
       "addStars": "4",
       "contributors": [
@@ -296,49 +296,12 @@
       ]
     },
     {
-      "title": "mstewart248/Q2RTX-MOD",
-      "url": "https://github.com/mstewart248/Q2RTX-MOD",
-      "description": "Quake2 RTX",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "104",
-      "forks": "9",
-      "addStars": "12",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26464543?s=40&v=4",
-          "name": "mstewart248",
-          "url": "https://github.com/mstewart248"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4117506?s=40&v=4",
-          "name": "res2k",
-          "url": "https://github.com/res2k"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1224734?s=40&v=4",
-          "name": "Paril",
-          "url": "https://github.com/Paril"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1896811?s=40&v=4",
-          "name": "sthalik",
-          "url": "https://github.com/sthalik"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3920942?s=40&v=4",
-          "name": "liam-middlebrook",
-          "url": "https://github.com/liam-middlebrook"
-        }
-      ]
-    },
-    {
       "title": "effekseer/Effekseer",
       "url": "https://github.com/effekseer/Effekseer",
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,460",
+      "stars": "2,461",
       "forks": "389",
       "addStars": "29",
       "contributors": [
@@ -444,7 +407,7 @@
       "description": "High Performance Open Source Radio Control Link",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "5,550",
+      "stars": "5,551",
       "forks": "1,623",
       "addStars": "4",
       "contributors": [
@@ -587,8 +550,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,090",
-      "forks": "741",
+      "stars": "3,092",
+      "forks": "742",
       "addStars": "24",
       "contributors": [
         {

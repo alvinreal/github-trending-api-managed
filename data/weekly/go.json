@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Weekly Trending",
   "description": "Weekly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "Asymptote-Labs/agent-beacon",
@@ -10,7 +10,7 @@
       "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "4,293",
+      "stars": "4,296",
       "forks": "390",
       "addStars": "604",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "29,457",
+      "stars": "29,461",
       "forks": "1,938",
       "addStars": "934",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "198,594",
+      "stars": "198,599",
       "forks": "13,920",
       "addStars": "1,536",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "35,306",
-      "forks": "12,766",
+      "stars": "35,334",
+      "forks": "12,768",
       "addStars": "6,593",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "66,074",
+      "stars": "66,076",
       "forks": "6,349",
       "addStars": "232",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,365",
+      "stars": "12,368",
       "forks": "596",
       "addStars": "1,174",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,474",
+      "stars": "3,475",
       "forks": "667",
       "addStars": "106",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "112,049",
+      "stars": "112,048",
       "forks": "14,540",
       "addStars": "117",
       "contributors": [
@@ -444,7 +444,7 @@
       "description": "🐶 Kubernetes CLI To Manage Your Clusters In Style!",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "35,273",
+      "stars": "35,274",
       "forks": "2,403",
       "addStars": "139",
       "contributors": [
@@ -550,7 +550,7 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "189,705",
+      "stars": "189,711",
       "forks": "19,491",
       "addStars": "1,050",
       "contributors": [
@@ -587,7 +587,7 @@
       "description": "The Kubernetes Package Manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "30,820",
+      "stars": "30,822",
       "forks": "7,997",
       "addStars": "287",
       "contributors": [
@@ -619,7 +619,7 @@
       "description": "Complete container management platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "26,303",
+      "stars": "26,309",
       "forks": "3,280",
       "addStars": "202",
       "contributors": [
@@ -656,7 +656,7 @@
       "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "30,148",
+      "stars": "30,150",
       "forks": "5,511",
       "addStars": "328",
       "contributors": [
@@ -767,8 +767,8 @@
       "description": "Like Prometheus, but for logs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "29,622",
-      "forks": "4,270",
+      "stars": "29,624",
+      "forks": "4,271",
       "addStars": "321",
       "contributors": [
         {
@@ -794,7 +794,7 @@
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,480",
+      "stars": "3,481",
       "forks": "2,030",
       "addStars": "589",
       "contributors": [

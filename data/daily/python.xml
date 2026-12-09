@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Python Languages in GitHub</description>
-    <pubDate>Wed, 09 Dec 2026 12:44:33 GMT</pubDate>
+    <pubDate>Wed, 09 Dec 2026 13:18:17 GMT</pubDate>
     <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>9,529</stars>
+      <stars>9,545</stars>
       <forks>1,861</forks>
       <addStars>602</addStars>
       <contributors>
@@ -44,8 +44,8 @@
       <guid>https://github.com/unslothai/unsloth</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>82,699</stars>
-      <forks>7,959</forks>
+      <stars>82,709</stars>
+      <forks>7,961</forks>
       <addStars>344</addStars>
       <contributors>
         <contributor>
@@ -77,7 +77,7 @@
       <guid>https://github.com/hindsightai/hindsight</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>66,964</stars>
+      <stars>66,983</stars>
       <forks>7,888</forks>
       <addStars>1,563</addStars>
       <contributors>
@@ -115,7 +115,7 @@
       <guid>https://github.com/langbot-app/LangBot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>20,311</stars>
+      <stars>20,329</stars>
       <forks>1,924</forks>
       <addStars>282</addStars>
       <contributors>
@@ -153,8 +153,8 @@
       <guid>https://github.com/ethanplusai/sellbird</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>9,392</stars>
-      <forks>1,972</forks>
+      <stars>9,414</stars>
+      <forks>1,974</forks>
       <addStars>241</addStars>
       <contributors>
         <contributor>
@@ -192,7 +192,7 @@
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
       <stars>43,419</stars>
-      <forks>3,662</forks>
+      <forks>3,661</forks>
       <addStars>50</addStars>
       <contributors>
         <contributor>
@@ -229,7 +229,7 @@
       <guid>https://github.com/cactus-compute/cactus</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>15,309</stars>
+      <stars>15,310</stars>
       <forks>1,114</forks>
       <addStars>66</addStars>
       <contributors>
@@ -267,8 +267,8 @@
       <guid>https://github.com/RinDig/icm-architect</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,395</stars>
-      <forks>986</forks>
+      <stars>10,401</stars>
+      <forks>988</forks>
       <addStars>842</addStars>
       <contributors>
         <contributor>
@@ -296,7 +296,7 @@
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
       <stars>11,539</stars>
-      <forks>1,977</forks>
+      <forks>1,975</forks>
       <addStars>14</addStars>
       <contributors>
         <contributor>
@@ -318,8 +318,8 @@
       <guid>https://github.com/microsoft/markitdown</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>200,553</stars>
-      <forks>15,333</forks>
+      <stars>200,559</stars>
+      <forks>15,334</forks>
       <addStars>203</addStars>
       <contributors>
         <contributor>
@@ -351,7 +351,7 @@
       <guid>https://github.com/Imbad0202/academic-research-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>60,201</stars>
+      <stars>60,204</stars>
       <forks>4,570</forks>
       <addStars>152</addStars>
       <contributors>
@@ -389,8 +389,8 @@
       <guid>https://github.com/CursorTouch/Windows-MCP</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>12,651</stars>
-      <forks>1,353</forks>
+      <stars>12,652</stars>
+      <forks>1,354</forks>
       <addStars>44</addStars>
       <contributors>
         <contributor>
@@ -422,8 +422,8 @@
       <guid>https://github.com/jamiepine/voicebox</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>62,279</stars>
-      <forks>7,914</forks>
+      <stars>62,286</stars>
+      <forks>7,915</forks>
       <addStars>95</addStars>
       <contributors>
         <contributor>
@@ -445,6 +445,39 @@
           <avatar>https://avatars.githubusercontent.com/u/52257177?s=40&amp;v=4</avatar>
           <name>tomasmach</name>
           <url>https://github.com/tomasmach</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>sickn33/agentic-awesome-skills</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <description>3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
+      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>51,213</stars>
+      <forks>7,438</forks>
+      <addStars>136</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/184072420?s=40&amp;v=4</avatar>
+          <name>sickn33</name>
+          <url>https://github.com/sickn33</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/188885273?s=40&amp;v=4</avatar>
+          <name>sck000</name>
+          <url>https://github.com/sck000</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/84014263?s=40&amp;v=4</avatar>
+          <name>WHOISABHISHEKADHIKARI</name>
+          <url>https://github.com/WHOISABHISHEKADHIKARI</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
       </contributors>
     </item>
@@ -488,7 +521,7 @@
       <guid>https://github.com/vllm-project/vllm</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>98,550</stars>
+      <stars>98,554</stars>
       <forks>25,946</forks>
       <addStars>100</addStars>
       <contributors>
@@ -526,7 +559,7 @@
       <guid>https://github.com/datawhalechina/hello-agents</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>89,535</stars>
+      <stars>89,537</stars>
       <forks>11,179</forks>
       <addStars>166</addStars>
       <contributors>
@@ -564,7 +597,7 @@
       <guid>https://github.com/github/spec-kit</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>154,706</stars>
+      <stars>154,712</stars>
       <forks>13,892</forks>
       <addStars>240</addStars>
       <contributors>

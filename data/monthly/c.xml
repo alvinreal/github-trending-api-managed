@@ -3,7 +3,7 @@
     <title>GitHub C Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of C Languages in GitHub</description>
-    <pubDate>Wed, 09 Dec 2026 12:44:33 GMT</pubDate>
+    <pubDate>Wed, 09 Dec 2026 13:18:17 GMT</pubDate>
     <item>
       <title>nginx/nginx</title>
       <link>https://github.com/nginx/nginx</link>
@@ -126,7 +126,7 @@
       <language>C</language>
       <languageColor>#555555</languageColor>
       <stars>80,765</stars>
-      <forks>11,542</forks>
+      <forks>11,543</forks>
       <addStars>2,411</addStars>
       <contributors>
         <contributor>
@@ -163,7 +163,7 @@
       <guid>https://github.com/nothings/stb</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>35,194</stars>
+      <stars>35,195</stars>
       <forks>8,132</forks>
       <addStars>340</addStars>
       <contributors>
@@ -277,7 +277,7 @@
       <guid>https://github.com/openssl/openssl</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>31,677</stars>
+      <stars>31,676</stars>
       <forks>11,702</forks>
       <addStars>355</addStars>
       <contributors>
@@ -315,7 +315,7 @@
       <guid>https://github.com/Genymobile/scrcpy</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>156,949</stars>
+      <stars>156,952</stars>
       <forks>14,380</forks>
       <addStars>2,802</addStars>
       <contributors>
@@ -429,8 +429,8 @@
       <guid>https://github.com/microsoft/PowerToys</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>141,993</stars>
-      <forks>8,798</forks>
+      <stars>141,994</stars>
+      <forks>8,797</forks>
       <addStars>1,538</addStars>
       <contributors>
         <contributor>
@@ -566,7 +566,7 @@
       <guid>https://github.com/openwrt/openwrt</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>29,561</stars>
+      <stars>29,562</stars>
       <forks>13,638</forks>
       <addStars>455</addStars>
       <contributors>

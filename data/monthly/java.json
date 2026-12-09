@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -79,7 +79,7 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "79,203",
+      "stars": "79,206",
       "forks": "26,182",
       "addStars": "1,353",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,470",
+      "stars": "34,471",
       "forks": "16,805",
       "addStars": "419",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,482",
+      "stars": "67,481",
       "forks": "21,560",
       "addStars": "816",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Code on the Go is an IDE that lets you build Android apps on Android phones, without a laptop computer and without Internet access. Code on the Go is a project of App Dev for All.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "727",
+      "stars": "728",
       "forks": "161",
       "addStars": "151",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "Termux add-on app which exposes device functionality as API to command line programs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,805",
+      "stars": "4,806",
       "forks": "1,053",
       "addStars": "202",
       "contributors": [
@@ -481,7 +481,7 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "66,626",
+      "stars": "66,628",
       "forks": "8,651",
       "addStars": "2,349",
       "contributors": [
@@ -551,7 +551,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "426",
-      "forks": "81",
+      "forks": "82",
       "addStars": "225",
       "contributors": [
         {
@@ -578,7 +578,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "60,352",
-      "forks": "39,051",
+      "forks": "39,053",
       "addStars": "134",
       "contributors": [
         {
@@ -688,7 +688,7 @@
       "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,882",
+      "stars": "40,883",
       "forks": "8,755",
       "addStars": "625",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Weekly Trending",
   "description": "Weekly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "thesysdev/openui",
@@ -10,8 +10,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "21,923",
-      "forks": "1,716",
+      "stars": "21,930",
+      "forks": "1,717",
       "addStars": "5,688",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "168,479",
-      "forks": "10,818",
+      "stars": "168,545",
+      "forks": "10,822",
       "addStars": "17,137",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,459",
+      "stars": "33,463",
       "forks": "2,917",
       "addStars": "2,408",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "22,677",
-      "forks": "2,656",
+      "stars": "22,685",
+      "forks": "2,657",
       "addStars": "1,782",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,979",
-      "forks": "7,694",
+      "stars": "3,982",
+      "forks": "7,696",
       "addStars": "1,051",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "5,969",
+      "stars": "5,972",
       "forks": "687",
       "addStars": "1,874",
       "contributors": [
@@ -227,8 +227,8 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "62,637",
-      "forks": "5,276",
+      "stars": "62,664",
+      "forks": "5,278",
       "addStars": "2,125",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "29,824",
+      "stars": "29,825",
       "forks": "2,412",
       "addStars": "559",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,900",
+      "stars": "3,902",
       "forks": "393",
       "addStars": "228",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,285",
+      "stars": "3,286",
       "forks": "426",
       "addStars": "460",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "Collection of publicly available IPTV channels from all over the world",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "146,267",
+      "stars": "146,269",
       "forks": "8,767",
       "addStars": "1,200",
       "contributors": [
@@ -398,7 +398,7 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": "4,190",
-      "forks": "2,185",
+      "forks": "2,187",
       "addStars": "326",
       "contributors": [
         {
@@ -456,8 +456,8 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "5,807",
-      "forks": "913",
+      "stars": "5,846",
+      "forks": "915",
       "addStars": "844",
       "contributors": [
         {
@@ -488,8 +488,8 @@
       "description": "A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,494",
-      "forks": "919",
+      "stars": "11,496",
+      "forks": "920",
       "addStars": "254",
       "contributors": [
         {
@@ -515,7 +515,7 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,505",
+      "stars": "17,508",
       "forks": "1,810",
       "addStars": "2,222",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Weekly Trending",
   "description": "Weekly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "ente/ente",
@@ -10,7 +10,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "30,957",
+      "stars": "30,958",
       "forks": "1,976",
       "addStars": "244",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,744",
+      "stars": "2,746",
       "forks": "243",
       "addStars": "346",
       "contributors": [
@@ -143,8 +143,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "103,001",
-      "forks": "6,011",
+      "stars": "103,006",
+      "forks": "6,012",
       "addStars": "1,166",
       "contributors": [
         {
@@ -180,7 +180,7 @@
       "description": "Unlock the full potential of music: Stream effortlessly with one app!",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,538",
+      "stars": "4,539",
       "forks": "448",
       "addStars": "42",
       "contributors": [
@@ -218,7 +218,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "62,160",
-      "forks": "6,960",
+      "forks": "6,961",
       "addStars": "94",
       "contributors": [
         {
@@ -424,7 +424,7 @@
       "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "33,965",
+      "stars": "33,964",
       "forks": "4,687",
       "addStars": "142",
       "contributors": [
@@ -451,7 +451,7 @@
       "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "3,184",
+      "stars": "3,185",
       "forks": "460",
       "addStars": "79",
       "contributors": [

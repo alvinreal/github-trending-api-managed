@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Monthly Trending",
   "description": "Monthly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "elementalsouls/Claude-BugHunter",
@@ -10,7 +10,7 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "36,892",
+      "stars": "36,901",
       "forks": "3,455",
       "addStars": "31,462",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "82,631",
-      "forks": "7,502",
+      "stars": "82,642",
+      "forks": "7,505",
       "addStars": "15,596",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "72,135",
-      "forks": "6,652",
+      "stars": "72,144",
+      "forks": "6,653",
       "addStars": "13,760",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "46,514",
-      "forks": "9,307",
+      "stars": "46,518",
+      "forks": "9,306",
       "addStars": "6,583",
       "contributors": [
         {
@@ -143,7 +143,7 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,349",
+      "stars": "15,356",
       "forks": "1,167",
       "addStars": "10,400",
       "contributors": [
@@ -170,7 +170,7 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "206,175",
+      "stars": "206,188",
       "forks": "24,146",
       "addStars": "17,301",
       "contributors": [
@@ -207,7 +207,7 @@
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,356",
+      "stars": "10,357",
       "forks": "1,541",
       "addStars": "6,588",
       "contributors": [
@@ -239,8 +239,8 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "76,220",
-      "forks": "9,959",
+      "stars": "76,223",
+      "forks": "9,960",
       "addStars": "11,339",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "77,013",
-      "forks": "59,822",
+      "stars": "77,016",
+      "forks": "59,823",
       "addStars": "9,209",
       "contributors": [
         {
@@ -313,7 +313,7 @@
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "78,641",
+      "stars": "78,655",
       "forks": "6,219",
       "addStars": "12,331",
       "contributors": [
@@ -350,8 +350,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "161,484",
-      "forks": "16,965",
+      "stars": "161,498",
+      "forks": "16,966",
       "addStars": "14,855",
       "contributors": [
         {
@@ -387,8 +387,8 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,393",
-      "forks": "1,972",
+      "stars": "9,414",
+      "forks": "1,974",
       "addStars": "4,338",
       "contributors": [
         {
@@ -424,7 +424,7 @@
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "38,024",
+      "stars": "38,031",
       "forks": "3,514",
       "addStars": "4,374",
       "contributors": [
@@ -461,7 +461,7 @@
       "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "19,717",
+      "stars": "19,721",
       "forks": "1,815",
       "addStars": "9,654",
       "contributors": [
@@ -498,8 +498,8 @@
       "description": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,302",
-      "forks": "816",
+      "stars": "6,303",
+      "forks": "818",
       "addStars": "3,526",
       "contributors": [
         {
@@ -520,8 +520,8 @@
       "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,161",
-      "forks": "2,538",
+      "stars": "23,165",
+      "forks": "2,539",
       "addStars": "2,973",
       "contributors": [
         {
@@ -542,8 +542,8 @@
       "description": "🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "41,458",
-      "forks": "3,791",
+      "stars": "41,459",
+      "forks": "3,792",
       "addStars": "838",
       "contributors": [
         {
@@ -569,7 +569,7 @@
       "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "35,234",
+      "stars": "35,238",
       "forks": "4,517",
       "addStars": "7,917",
       "contributors": [
@@ -601,7 +601,7 @@
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,766",
+      "stars": "12,770",
       "forks": "1,994",
       "addStars": "7,274",
       "contributors": [
@@ -623,7 +623,7 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,232",
+      "stars": "25,234",
       "forks": "2,605",
       "addStars": "1,829",
       "contributors": [
@@ -655,7 +655,7 @@
       "description": "A feature-rich command-line audio/video downloader",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "214,142",
+      "stars": "214,147",
       "forks": "19,059",
       "addStars": "8,358",
       "contributors": [

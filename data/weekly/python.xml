@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Python Languages in GitHub</description>
-    <pubDate>Wed, 09 Dec 2026 12:44:33 GMT</pubDate>
+    <pubDate>Wed, 09 Dec 2026 13:18:17 GMT</pubDate>
     <item>
       <title>andrewyng/openworker</title>
       <link>https://github.com/andrewyng/openworker</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/andrewyng/openworker</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>22,422</stars>
-      <forks>3,306</forks>
+      <stars>22,430</stars>
+      <forks>3,308</forks>
       <addStars>2,300</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/jundot/omlx</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>25,232</stars>
+      <stars>25,234</stars>
       <forks>2,605</forks>
       <addStars>1,007</addStars>
       <contributors>
@@ -82,8 +82,8 @@
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>82,631</stars>
-      <forks>7,502</forks>
+      <stars>82,642</stars>
+      <forks>7,505</forks>
       <addStars>3,692</addStars>
       <contributors>
         <contributor>
@@ -153,7 +153,7 @@
       <guid>https://github.com/zhouxiaoka/autoclip</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>23,551</stars>
+      <stars>23,555</stars>
       <forks>3,025</forks>
       <addStars>3,360</addStars>
       <contributors>
@@ -191,8 +191,8 @@
       <guid>https://github.com/p-e-w/heretic</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>46,514</stars>
-      <forks>9,307</forks>
+      <stars>46,518</stars>
+      <forks>9,306</forks>
       <addStars>1,942</addStars>
       <contributors>
         <contributor>
@@ -224,8 +224,8 @@
       <guid>https://github.com/unslothai/unsloth</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>82,699</stars>
-      <forks>7,959</forks>
+      <stars>82,709</stars>
+      <forks>7,961</forks>
       <addStars>1,907</addStars>
       <contributors>
         <contributor>
@@ -257,7 +257,7 @@
       <guid>https://github.com/ayghri/i-have-adhd</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>65,684</stars>
+      <stars>65,691</stars>
       <forks>3,870</forks>
       <addStars>2,245</addStars>
       <contributors>
@@ -295,7 +295,7 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>9,529</stars>
+      <stars>9,545</stars>
       <forks>1,861</forks>
       <addStars>2,043</addStars>
       <contributors>
@@ -322,46 +322,13 @@
       </contributors>
     </item>
     <item>
-      <title>udaysharmadev/Gravitas</title>
-      <link>https://github.com/udaysharmadev/Gravitas</link>
-      <description>Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence.</description>
-      <guid>https://github.com/udaysharmadev/Gravitas</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>1,206</stars>
-      <forks>99</forks>
-      <addStars>226</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/164750393?s=40&amp;v=4</avatar>
-          <name>udaysharmadev</name>
-          <url>https://github.com/udaysharmadev</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/118653780?s=40&amp;v=4</avatar>
-          <name>ankitkumartiwari-web</name>
-          <url>https://github.com/ankitkumartiwari-web</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/168350056?s=40&amp;v=4</avatar>
-          <name>RudraMakwana257</name>
-          <url>https://github.com/RudraMakwana257</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/91620529?s=40&amp;v=4</avatar>
-          <name>mananbharti</name>
-          <url>https://github.com/mananbharti</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>ManimCommunity/manim</title>
       <link>https://github.com/ManimCommunity/manim</link>
       <description>A community-maintained Python framework for creating mathematical animations.</description>
       <guid>https://github.com/ManimCommunity/manim</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>43,771</stars>
+      <stars>43,772</stars>
       <forks>3,561</forks>
       <addStars>554</addStars>
       <contributors>
@@ -427,8 +394,8 @@
       <guid>https://github.com/RinDig/icm-architect</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,395</stars>
-      <forks>986</forks>
+      <stars>10,401</stars>
+      <forks>988</forks>
       <addStars>7,394</addStars>
       <contributors>
         <contributor>
@@ -455,8 +422,8 @@
       <guid>https://github.com/ethanplusai/sellbird</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>9,393</stars>
-      <forks>1,972</forks>
+      <stars>9,414</stars>
+      <forks>1,974</forks>
       <addStars>1,522</addStars>
       <contributors>
         <contributor>
@@ -493,7 +460,7 @@
       <guid>https://github.com/langbot-app/LangBot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>20,311</stars>
+      <stars>20,329</stars>
       <forks>1,924</forks>
       <addStars>733</addStars>
       <contributors>

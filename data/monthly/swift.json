@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "apple/container",
@@ -10,7 +10,7 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "52,276",
+      "stars": "52,275",
       "forks": "1,861",
       "addStars": "1,285",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,695",
+      "stars": "2,696",
       "forks": "221",
       "addStars": "1,357",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,557",
-      "forks": "11,126",
+      "stars": "120,558",
+      "forks": "11,127",
       "addStars": "2,728",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,666",
+      "stars": "4,669",
       "forks": "566",
       "addStars": "1,853",
       "contributors": [
@@ -282,7 +282,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "43,930",
-      "forks": "1,688",
+      "forks": "1,689",
       "addStars": "782",
       "contributors": [
         {
@@ -318,8 +318,8 @@
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "25,015",
-      "forks": "2,172",
+      "stars": "25,016",
+      "forks": "2,173",
       "addStars": "560",
       "contributors": [
         {
@@ -387,7 +387,7 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,615",
+      "stars": "9,616",
       "forks": "3,510",
       "addStars": "224",
       "contributors": [
@@ -457,7 +457,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "5,327",
-      "forks": "514",
+      "forks": "515",
       "addStars": "303",
       "contributors": [
         {

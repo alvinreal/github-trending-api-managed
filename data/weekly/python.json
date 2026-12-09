@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "andrewyng/openworker",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "22,422",
-      "forks": "3,306",
+      "stars": "22,430",
+      "forks": "3,308",
       "addStars": "2,300",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,232",
+      "stars": "25,234",
       "forks": "2,605",
       "addStars": "1,007",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "82,631",
-      "forks": "7,502",
+      "stars": "82,642",
+      "forks": "7,505",
       "addStars": "3,692",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,551",
+      "stars": "23,555",
       "forks": "3,025",
       "addStars": "3,360",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "46,514",
-      "forks": "9,307",
+      "stars": "46,518",
+      "forks": "9,306",
       "addStars": "1,942",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "82,699",
-      "forks": "7,959",
+      "stars": "82,709",
+      "forks": "7,961",
       "addStars": "1,907",
       "contributors": [
         {
@@ -249,7 +249,7 @@
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "65,684",
+      "stars": "65,691",
       "forks": "3,870",
       "addStars": "2,245",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,529",
+      "stars": "9,545",
       "forks": "1,861",
       "addStars": "2,043",
       "contributors": [
@@ -313,44 +313,12 @@
       ]
     },
     {
-      "title": "udaysharmadev/Gravitas",
-      "url": "https://github.com/udaysharmadev/Gravitas",
-      "description": "Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "1,206",
-      "forks": "99",
-      "addStars": "226",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/164750393?s=40&v=4",
-          "name": "udaysharmadev",
-          "url": "https://github.com/udaysharmadev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/118653780?s=40&v=4",
-          "name": "ankitkumartiwari-web",
-          "url": "https://github.com/ankitkumartiwari-web"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/168350056?s=40&v=4",
-          "name": "RudraMakwana257",
-          "url": "https://github.com/RudraMakwana257"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/91620529?s=40&v=4",
-          "name": "mananbharti",
-          "url": "https://github.com/mananbharti"
-        }
-      ]
-    },
-    {
       "title": "ManimCommunity/manim",
       "url": "https://github.com/ManimCommunity/manim",
       "description": "A community-maintained Python framework for creating mathematical animations.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,771",
+      "stars": "43,772",
       "forks": "3,561",
       "addStars": "554",
       "contributors": [
@@ -414,8 +382,8 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,395",
-      "forks": "986",
+      "stars": "10,401",
+      "forks": "988",
       "addStars": "7,394",
       "contributors": [
         {
@@ -441,8 +409,8 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,393",
-      "forks": "1,972",
+      "stars": "9,414",
+      "forks": "1,974",
       "addStars": "1,522",
       "contributors": [
         {
@@ -478,7 +446,7 @@
       "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,311",
+      "stars": "20,329",
       "forks": "1,924",
       "addStars": "733",
       "contributors": [

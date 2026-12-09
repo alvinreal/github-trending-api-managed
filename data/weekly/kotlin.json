@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "sudiptacmd/homedroid",
@@ -10,8 +10,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,022",
-      "forks": "169",
+      "stars": "2,028",
+      "forks": "171",
       "addStars": "1,400",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,340",
-      "forks": "207",
+      "stars": "5,347",
+      "forks": "208",
       "addStars": "1,596",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,451",
-      "forks": "122",
+      "stars": "3,455",
+      "forks": "123",
       "addStars": "676",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,196",
+      "stars": "1,201",
       "forks": "214",
       "addStars": "273",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,735",
+      "stars": "1,737",
       "forks": "83",
       "addStars": "449",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,773",
+      "stars": "2,774",
       "forks": "620",
       "addStars": "218",
       "contributors": [

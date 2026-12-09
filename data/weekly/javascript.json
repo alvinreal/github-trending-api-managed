@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "tt-a1i/archify",
@@ -10,8 +10,8 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "106,601",
-      "forks": "7,387",
+      "stars": "106,618",
+      "forks": "7,389",
       "addStars": "4,283",
       "contributors": [
         {
@@ -43,7 +43,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": "65,338",
-      "forks": "9,711",
+      "forks": "9,712",
       "addStars": "1,484",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "32,990",
-      "forks": "3,308",
+      "stars": "32,994",
+      "forks": "3,309",
       "addStars": "1,143",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "319,887",
-      "forks": "46,849",
+      "stars": "319,900",
+      "forks": "46,851",
       "addStars": "5,277",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "35,229",
-      "forks": "2,430",
+      "stars": "35,237",
+      "forks": "2,434",
       "addStars": "550",
       "contributors": [
         {
@@ -180,7 +180,7 @@
       "description": "Prettier is an opinionated code formatter.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "52,804",
+      "stars": "52,805",
       "forks": "5,122",
       "addStars": "345",
       "contributors": [
@@ -281,7 +281,7 @@
       "description": "Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,396",
+      "stars": "41,397",
       "forks": "3,988",
       "addStars": "163",
       "contributors": [

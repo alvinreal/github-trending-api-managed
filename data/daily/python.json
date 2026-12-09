@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "BitterSecurity/Decepticon",
@@ -10,7 +10,7 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,529",
+      "stars": "9,545",
       "forks": "1,861",
       "addStars": "602",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "82,699",
-      "forks": "7,959",
+      "stars": "82,709",
+      "forks": "7,961",
       "addStars": "344",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "66,964",
+      "stars": "66,983",
       "forks": "7,888",
       "addStars": "1,563",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,311",
+      "stars": "20,329",
       "forks": "1,924",
       "addStars": "282",
       "contributors": [
@@ -148,8 +148,8 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,392",
-      "forks": "1,972",
+      "stars": "9,414",
+      "forks": "1,974",
       "addStars": "241",
       "contributors": [
         {
@@ -186,7 +186,7 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": "43,419",
-      "forks": "3,662",
+      "forks": "3,661",
       "addStars": "50",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,309",
+      "stars": "15,310",
       "forks": "1,114",
       "addStars": "66",
       "contributors": [
@@ -259,8 +259,8 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,395",
-      "forks": "986",
+      "stars": "10,401",
+      "forks": "988",
       "addStars": "842",
       "contributors": [
         {
@@ -287,7 +287,7 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": "11,539",
-      "forks": "1,977",
+      "forks": "1,975",
       "addStars": "14",
       "contributors": [
         {
@@ -308,8 +308,8 @@
       "description": "Python tool for converting files and office documents to Markdown.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "200,553",
-      "forks": "15,333",
+      "stars": "200,559",
+      "forks": "15,334",
       "addStars": "203",
       "contributors": [
         {
@@ -340,7 +340,7 @@
       "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "60,201",
+      "stars": "60,204",
       "forks": "4,570",
       "addStars": "152",
       "contributors": [
@@ -377,8 +377,8 @@
       "description": "MCP Server for Computer Use in Windows",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,651",
-      "forks": "1,353",
+      "stars": "12,652",
+      "forks": "1,354",
       "addStars": "44",
       "contributors": [
         {
@@ -409,8 +409,8 @@
       "description": "The open-source AI voice studio. Clone, dictate, create.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "62,279",
-      "forks": "7,914",
+      "stars": "62,286",
+      "forks": "7,915",
       "addStars": "95",
       "contributors": [
         {
@@ -432,6 +432,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/52257177?s=40&v=4",
           "name": "tomasmach",
           "url": "https://github.com/tomasmach"
+        }
+      ]
+    },
+    {
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "51,213",
+      "forks": "7,438",
+      "addStars": "136",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
+          "name": "sickn33",
+          "url": "https://github.com/sickn33"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/188885273?s=40&v=4",
+          "name": "sck000",
+          "url": "https://github.com/sck000"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84014263?s=40&v=4",
+          "name": "WHOISABHISHEKADHIKARI",
+          "url": "https://github.com/WHOISABHISHEKADHIKARI"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     },
@@ -473,7 +505,7 @@
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "98,550",
+      "stars": "98,554",
       "forks": "25,946",
       "addStars": "100",
       "contributors": [
@@ -510,7 +542,7 @@
       "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "89,535",
+      "stars": "89,537",
       "forks": "11,179",
       "addStars": "166",
       "contributors": [
@@ -547,7 +579,7 @@
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "154,706",
+      "stars": "154,712",
       "forks": "13,892",
       "addStars": "240",
       "contributors": [

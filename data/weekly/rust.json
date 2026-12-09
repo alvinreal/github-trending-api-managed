@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,8 +10,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,075",
-      "forks": "1,184",
+      "stars": "14,116",
+      "forks": "1,188",
       "addStars": "3,172",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,968",
+      "stars": "3,974",
       "forks": "340",
       "addStars": "1,531",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "753",
+      "stars": "757",
       "forks": "123",
       "addStars": "254",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,220",
+      "stars": "35,222",
       "forks": "2,644",
       "addStars": "1,522",
       "contributors": [
@@ -143,7 +143,7 @@
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,914",
+      "stars": "6,916",
       "forks": "680",
       "addStars": "222",
       "contributors": [
@@ -180,8 +180,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "134,216",
-      "forks": "21,997",
+      "stars": "134,223",
+      "forks": "21,998",
       "addStars": "1,672",
       "contributors": [
         {
@@ -254,7 +254,7 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,282",
+      "stars": "35,285",
       "forks": "3,681",
       "addStars": "569",
       "contributors": [

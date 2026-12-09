@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "LadybirdBrowser/ladybird",
@@ -10,7 +10,7 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "71,154",
+      "stars": "71,158",
       "forks": "3,447",
       "addStars": "4,369",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "55,946",
+      "stars": "55,947",
       "forks": "3,898",
       "addStars": "8,736",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "134,216",
-      "forks": "21,997",
+      "stars": "134,223",
+      "forks": "21,998",
       "addStars": "5,719",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,075",
-      "forks": "1,184",
+      "stars": "14,116",
+      "forks": "1,188",
       "addStars": "4,951",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "An extremely fast Python linter and code formatter, written in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "51,978",
+      "stars": "51,979",
       "forks": "2,832",
       "addStars": "1,873",
       "contributors": [
@@ -271,7 +271,7 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,282",
+      "stars": "35,285",
       "forks": "3,681",
       "addStars": "2,541",
       "contributors": [

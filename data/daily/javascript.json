@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Daily Trending",
   "description": "Daily Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "mksglu/context-mode",
@@ -10,8 +10,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "35,229",
-      "forks": "2,430",
+      "stars": "35,237",
+      "forks": "2,434",
       "addStars": "117",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "Prettier is an opinionated code formatter.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "52,804",
+      "stars": "52,805",
       "forks": "5,122",
       "addStars": "289",
       "contributors": [
@@ -106,8 +106,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "319,887",
-      "forks": "46,849",
+      "stars": "319,900",
+      "forks": "46,851",
       "addStars": "1,192",
       "contributors": [
         {
@@ -138,7 +138,7 @@
       "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "97,284",
+      "stars": "97,285",
       "forks": "16,241",
       "addStars": "22",
       "contributors": [
@@ -170,8 +170,8 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "32,990",
-      "forks": "3,308",
+      "stars": "32,994",
+      "forks": "3,309",
       "addStars": "474",
       "contributors": [
         {
@@ -207,8 +207,8 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "106,601",
-      "forks": "7,387",
+      "stars": "106,618",
+      "forks": "7,389",
       "addStars": "1,148",
       "contributors": [
         {
@@ -271,7 +271,7 @@
       "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "68,731",
+      "stars": "68,738",
       "forks": "13,701",
       "addStars": "214",
       "contributors": [
@@ -308,7 +308,7 @@
       "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "10,251",
+      "stars": "10,252",
       "forks": "1,229",
       "addStars": "67",
       "contributors": [

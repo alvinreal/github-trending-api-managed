@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "anthropics/claude-cookbooks",
@@ -10,7 +10,7 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "55,885",
+      "stars": "55,888",
       "forks": "6,835",
       "addStars": "1,518",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,660",
+      "stars": "23,662",
       "forks": "2,739",
       "addStars": "688",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,354",
+      "stars": "40,355",
       "forks": "4,527",
       "addStars": "1,264",
       "contributors": [
@@ -138,7 +138,7 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,264",
+      "stars": "26,265",
       "forks": "3,809",
       "addStars": "890",
       "contributors": [
@@ -219,8 +219,8 @@
       "description": "21 Lessons, Get Started Building with Generative AI",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "125,124",
-      "forks": "67,656",
+      "stars": "125,122",
+      "forks": "67,657",
       "addStars": "2,133",
       "contributors": [
         {
@@ -251,7 +251,7 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "77,750",
+      "stars": "77,751",
       "forks": "13,122",
       "addStars": "848",
       "contributors": [
@@ -288,7 +288,7 @@
       "description": "A Comprehensive Guide for Generative AI, Agentic AI, Multimodal AI, Physical AI Interviews. Proven Formula for multiple FAANG offers and more",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "10,714",
+      "stars": "10,713",
       "forks": "1,873",
       "addStars": "747",
       "contributors": [
@@ -357,7 +357,7 @@
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "71,699",
+      "stars": "71,697",
       "forks": "14,024",
       "addStars": "1,169",
       "contributors": [
@@ -464,7 +464,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "18,055",
-      "forks": "4,543",
+      "forks": "4,545",
       "addStars": "226",
       "contributors": [
         {
@@ -496,7 +496,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "7,763",
-      "forks": "657",
+      "forks": "658",
       "addStars": "427",
       "contributors": [
         {
@@ -532,8 +532,8 @@
       "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,568",
-      "forks": "5,506",
+      "stars": "30,570",
+      "forks": "5,507",
       "addStars": "498",
       "contributors": [
         {
@@ -559,7 +559,7 @@
       "description": "FinGPT: Open-Source Financial Large Language Models! Revolutionize 🔥 We release the trained model on HuggingFace.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "21,785",
+      "stars": "21,786",
       "forks": "3,083",
       "addStars": "276",
       "contributors": [
@@ -596,7 +596,7 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "109,754",
+      "stars": "109,753",
       "forks": "16,964",
       "addStars": "1,884",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Weekly Trending",
   "description": "Weekly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "plausible/analytics",
@@ -111,7 +111,7 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,373",
+      "stars": "9,374",
       "forks": "1,058",
       "addStars": "32",
       "contributors": [
@@ -383,7 +383,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "4,794",
-      "forks": "3,235",
+      "forks": "3,234",
       "addStars": "10",
       "contributors": [
         {

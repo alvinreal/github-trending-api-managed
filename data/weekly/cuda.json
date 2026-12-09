@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Weekly Trending",
   "description": "Weekly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:44:33 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "karpathy/llm.c",
@@ -154,7 +154,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "7,086",
-      "forks": "1,921",
+      "forks": "1,923",
       "addStars": "36",
       "contributors": [
         {
@@ -302,7 +302,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "10,506",
-      "forks": "1,586",
+      "forks": "1,587",
       "addStars": "17",
       "contributors": [
         {

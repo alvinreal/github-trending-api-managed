@@ -3,7 +3,7 @@
     <title>GitHub Nix Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Nix Languages in GitHub</description>
-    <pubDate>Wed, 09 Dec 2026 12:44:33 GMT</pubDate>
+    <pubDate>Wed, 09 Dec 2026 13:18:17 GMT</pubDate>
     <item>
       <title>nix-community/home-manager</title>
       <link>https://github.com/nix-community/home-manager</link>
@@ -82,7 +82,7 @@
       <guid>https://github.com/NixOS/nixpkgs</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>27,112</stars>
+      <stars>27,111</stars>
       <forks>21,015</forks>
       <addStars>90</addStars>
       <contributors>
