@@ -2,7 +2,7 @@
   "title": "GitHub Fortran Languages Weekly Trending",
   "description": "Weekly Trending of Fortran Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 13:18:17 GMT",
+  "pubDate": "Wed, 09 Dec 2026 19:18:20 GMT",
   "items": [
     {
       "title": "JuliaPackaging/Yggdrasil",
@@ -11,7 +11,7 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": "411",
-      "forks": "816",
+      "forks": "817",
       "addStars": "1",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "Quantum chemistry and solid state physics software package",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": "1,254",
-      "forks": "533",
+      "stars": "1,255",
+      "forks": "534",
       "addStars": "4",
       "contributors": [
         {
@@ -381,7 +381,7 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": "454",
-      "forks": "492",
+      "forks": "493",
       "addStars": "1",
       "contributors": [
         {
