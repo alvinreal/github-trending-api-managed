@@ -3,7 +3,7 @@
     <title>GitHub Javascript Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Javascript Languages in GitHub</description>
-    <pubDate>Thu, 10 Dec 2026 01:18:15 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 04:07:08 GMT</pubDate>
     <item>
       <title>tt-a1i/archify</title>
       <link>https://github.com/tt-a1i/archify</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/tt-a1i/archify</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>106,917</stars>
-      <forks>7,402</forks>
+      <stars>106,996</stars>
+      <forks>7,407</forks>
       <addStars>4,378</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/coreyhaines31/marketingskills</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>65,439</stars>
-      <forks>9,735</forks>
+      <stars>65,476</stars>
+      <forks>9,739</forks>
       <addStars>1,448</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/jackwener/OpenCLI</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>33,036</stars>
-      <forks>3,312</forks>
+      <stars>33,050</stars>
+      <forks>3,314</forks>
       <addStars>1,488</addStars>
       <contributors>
         <contributor>
@@ -120,8 +120,8 @@
       <guid>https://github.com/affaan-m/ECC</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>320,268</stars>
-      <forks>46,915</forks>
+      <stars>320,349</stars>
+      <forks>46,931</forks>
       <addStars>5,239</addStars>
       <contributors>
         <contributor>
@@ -147,14 +147,52 @@
       </contributors>
     </item>
     <item>
+      <title>phaserjs/phaser</title>
+      <link>https://github.com/phaserjs/phaser</link>
+      <description>Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering.</description>
+      <guid>https://github.com/phaserjs/phaser</guid>
+      <language>JavaScript</language>
+      <languageColor>#f1e05a</languageColor>
+      <stars>41,003</stars>
+      <forks>7,219</forks>
+      <addStars>145</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/164476?s=40&amp;v=4</avatar>
+          <name>photonstorm</name>
+          <url>https://github.com/photonstorm</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7340300?s=40&amp;v=4</avatar>
+          <name>pavle-goloskokovic</name>
+          <url>https://github.com/pavle-goloskokovic</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/843198?s=40&amp;v=4</avatar>
+          <name>bitnenfer</name>
+          <url>https://github.com/bitnenfer</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4408552?s=40&amp;v=4</avatar>
+          <name>BenjaminDRichards</name>
+          <url>https://github.com/BenjaminDRichards</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>mksglu/context-mode</title>
       <link>https://github.com/mksglu/context-mode</link>
       <description>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
       <guid>https://github.com/mksglu/context-mode</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>35,408</stars>
-      <forks>2,440</forks>
+      <stars>35,474</stars>
+      <forks>2,445</forks>
       <addStars>652</addStars>
       <contributors>
         <contributor>
@@ -186,8 +224,8 @@
       <guid>https://github.com/prettier/prettier</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>52,800</stars>
-      <forks>5,117</forks>
+      <stars>52,801</stars>
+      <forks>5,118</forks>
       <addStars>344</addStars>
       <contributors>
         <contributor>
@@ -214,8 +252,8 @@
       <guid>https://github.com/chartjs/Chart.js</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>67,869</stars>
-      <forks>11,981</forks>
+      <stars>67,867</stars>
+      <forks>11,980</forks>
       <addStars>38</addStars>
       <contributors>
         <contributor>

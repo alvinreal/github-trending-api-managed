@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Monthly Trending",
   "description": "Monthly Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 01:18:15 GMT",
+  "pubDate": "Thu, 10 Dec 2026 04:07:08 GMT",
   "items": [
     {
       "title": "neovim/neovim",
@@ -10,7 +10,7 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "104,361",
+      "stars": "104,362",
       "forks": "7,347",
       "addStars": "2,388",
       "contributors": [
@@ -48,7 +48,7 @@
       "language": "Vim Script",
       "languageColor": "#199f4b",
       "stars": "41,357",
-      "forks": "6,248",
+      "forks": "6,249",
       "addStars": "933",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Neovim plugin for GitHub Copilot",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "11,726",
+      "stars": "11,725",
       "forks": "853",
       "addStars": "36",
       "contributors": [
@@ -318,7 +318,7 @@
       "description": "surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "14,109",
+      "stars": "14,108",
       "forks": "450",
       "addStars": "16",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "🎓 All things Vim!",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "18,082",
+      "stars": "18,080",
       "forks": "624",
       "addStars": "57",
       "contributors": [

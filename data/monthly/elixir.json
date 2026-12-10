@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Monthly Trending",
   "description": "Monthly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 01:18:15 GMT",
+  "pubDate": "Thu, 10 Dec 2026 04:07:08 GMT",
   "items": [
     {
       "title": "plausible/analytics",
@@ -10,8 +10,8 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "30,061",
-      "forks": "1,966",
+      "stars": "30,064",
+      "forks": "1,967",
       "addStars": "320",
       "contributors": [
         {
@@ -43,7 +43,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "9,378",
-      "forks": "1,058",
+      "forks": "1,059",
       "addStars": "152",
       "contributors": [
         {
@@ -106,7 +106,7 @@
       "description": "Simple from zero to scale",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "26,856",
+      "stars": "26,858",
       "forks": "3,640",
       "addStars": "224",
       "contributors": [

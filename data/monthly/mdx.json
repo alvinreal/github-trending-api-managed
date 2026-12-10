@@ -2,7 +2,7 @@
   "title": "GitHub Mdx Languages Monthly Trending",
   "description": "Monthly Trending of Mdx Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 01:18:15 GMT",
+  "pubDate": "Thu, 10 Dec 2026 04:07:08 GMT",
   "items": [
     {
       "title": "huggingface/agents-course",
@@ -10,8 +10,8 @@
       "description": "This repository contains the Hugging Face Agents Course.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "36,144",
-      "forks": "2,603",
+      "stars": "36,149",
+      "forks": "2,602",
       "addStars": "1,542",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "24,138",
-      "forks": "1,355",
+      "stars": "24,144",
+      "forks": "1,356",
       "addStars": "1,002",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "80,662",
+      "stars": "80,667",
       "forks": "8,822",
       "addStars": "874",
       "contributors": [
@@ -154,7 +154,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "16,567",
-      "forks": "2,003",
+      "forks": "2,004",
       "addStars": "314",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "179,706",
-      "forks": "22,831",
+      "stars": "179,715",
+      "forks": "22,834",
       "addStars": "3,412",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "12,656",
-      "forks": "1,203",
+      "stars": "12,661",
+      "forks": "1,202",
       "addStars": "899",
       "contributors": [
         {
@@ -324,7 +324,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "309",
-      "forks": "241",
+      "forks": "242",
       "addStars": "3",
       "contributors": [
         {
@@ -397,7 +397,7 @@
       "description": "Astro documentation",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "1,712",
+      "stars": "1,711",
       "forks": "1,945",
       "addStars": "13",
       "contributors": [
@@ -541,7 +541,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "467",
-      "forks": "2,870",
+      "forks": "2,871",
       "addStars": "21",
       "contributors": [
         {
@@ -578,7 +578,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "707",
-      "forks": "569",
+      "forks": "570",
       "addStars": "19",
       "contributors": [
         {
@@ -646,7 +646,7 @@
       "description": "The Hugging Face course on Transformers",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "4,426",
+      "stars": "4,427",
       "forks": "1,504",
       "addStars": "78",
       "contributors": [

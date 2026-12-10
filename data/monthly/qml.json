@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Monthly Trending",
   "description": "Monthly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 01:18:15 GMT",
+  "pubDate": "Thu, 10 Dec 2026 04:07:08 GMT",
   "items": [
     {
       "title": "0-ss/MacShell",
@@ -79,7 +79,7 @@
       "description": "A dynamic desktop shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "450",
+      "stars": "451",
       "forks": "28",
       "addStars": "125",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "A cozy collection of sddm-themes & quickshell lockscreen setups.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "3,284",
+      "stars": "3,286",
       "forks": "132",
       "addStars": "243",
       "contributors": [
@@ -154,7 +154,7 @@
       "language": "QML",
       "languageColor": "#44a51c",
       "stars": "198",
-      "forks": "25",
+      "forks": "26",
       "addStars": "95",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Arch Linux + Hyprland desktop: a Quickshell shell with a dynamic island, desktop widgets, notes and tasks, and a one-script installer",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "536",
+      "stars": "537",
       "forks": "53",
       "addStars": "96",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "Usability-first dotfiles",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "16,855",
+      "stars": "16,856",
       "forks": "1,448",
       "addStars": "365",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "✿ A plugin-based desktop setup system for Arch-based distros",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "705",
+      "stars": "706",
       "forks": "58",
       "addStars": "92",
       "contributors": [
