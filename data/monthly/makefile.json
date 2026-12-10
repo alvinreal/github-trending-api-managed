@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Monthly Trending",
   "description": "Monthly Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 04:07:08 GMT",
+  "pubDate": "Thu, 10 Dec 2026 07:18:10 GMT",
   "items": [
     {
       "title": "openwrt/packages",
@@ -11,7 +11,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "4,689",
-      "forks": "4,080",
+      "forks": "4,081",
       "addStars": "32",
       "contributors": [
         {
@@ -424,8 +424,8 @@
       "description": "",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "1,699",
-      "forks": "428",
+      "stars": "1,700",
+      "forks": "429",
       "addStars": "55",
       "contributors": [
         {
@@ -498,7 +498,7 @@
       "description": "The unified workspace where open-source models get things done for you.",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "39,914",
+      "stars": "39,913",
       "forks": "6,229",
       "addStars": "108",
       "contributors": [

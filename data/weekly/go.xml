@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Go Languages in GitHub</description>
-    <pubDate>Thu, 10 Dec 2026 04:07:08 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 07:18:10 GMT</pubDate>
     <item>
       <title>Asymptote-Labs/agent-beacon</title>
       <link>https://github.com/Asymptote-Labs/agent-beacon</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Asymptote-Labs/agent-beacon</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>4,368</stars>
-      <forks>396</forks>
+      <stars>4,383</stars>
+      <forks>398</forks>
       <addStars>654</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/FiloSottile/age</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>24,893</stars>
+      <stars>24,894</stars>
       <forks>710</forks>
       <addStars>283</addStars>
       <contributors>
@@ -87,8 +87,8 @@
       <guid>https://github.com/GopeedLab/gopeed</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>29,514</stars>
-      <forks>1,942</forks>
+      <stars>29,529</stars>
+      <forks>1,944</forks>
       <addStars>1,004</addStars>
       <contributors>
         <contributor>
@@ -121,7 +121,7 @@
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
       <stars>8,777</stars>
-      <forks>868</forks>
+      <forks>869</forks>
       <addStars>228</addStars>
       <contributors>
         <contributor>
@@ -153,7 +153,7 @@
       <guid>https://github.com/avelino/awesome-go</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>198,713</stars>
+      <stars>198,735</stars>
       <forks>13,917</forks>
       <addStars>1,584</addStars>
       <contributors>
@@ -191,8 +191,8 @@
       <guid>https://github.com/BaaRai/ARTEX</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>35,810</stars>
-      <forks>12,942</forks>
+      <stars>35,896</stars>
+      <forks>12,989</forks>
       <addStars>6,044</addStars>
       <contributors>
         <contributor>
@@ -229,7 +229,7 @@
       <guid>https://github.com/traefik/traefik</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>66,077</stars>
+      <stars>66,079</stars>
       <forks>6,349</forks>
       <addStars>230</addStars>
       <contributors>
@@ -267,7 +267,7 @@
       <guid>https://github.com/istio/istio</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>38,572</stars>
+      <stars>38,574</stars>
       <forks>8,478</forks>
       <addStars>33</addStars>
       <contributors>
@@ -305,8 +305,8 @@
       <guid>https://github.com/tailscale/tailcat</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>12,390</stars>
-      <forks>597</forks>
+      <stars>12,395</stars>
+      <forks>598</forks>
       <addStars>727</addStars>
       <contributors>
         <contributor>
@@ -343,8 +343,8 @@
       <guid>https://github.com/Armur-Ai/Pentest-Swarm-AI</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,484</stars>
-      <forks>668</forks>
+      <stars>3,487</stars>
+      <forks>669</forks>
       <addStars>114</addStars>
       <contributors>
         <contributor>
@@ -381,7 +381,7 @@
       <guid>https://github.com/microsoft/TypeScript</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>112,048</stars>
+      <stars>112,050</stars>
       <forks>14,528</forks>
       <addStars>122</addStars>
       <contributors>
@@ -419,8 +419,8 @@
       <guid>https://github.com/k3s-io/k3s</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>34,742</stars>
-      <forks>2,806</forks>
+      <stars>34,744</stars>
+      <forks>2,807</forks>
       <addStars>141</addStars>
       <contributors>
         <contributor>
@@ -457,7 +457,7 @@
       <guid>https://github.com/derailed/k9s</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>35,281</stars>
+      <stars>35,283</stars>
       <forks>2,406</forks>
       <addStars>137</addStars>
       <contributors>
@@ -491,7 +491,7 @@
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
       <stars>32,666</stars>
-      <forks>4,187</forks>
+      <forks>4,188</forks>
       <addStars>30</addStars>
       <contributors>
         <contributor>
@@ -528,8 +528,8 @@
       <guid>https://github.com/netdata/netdata</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>81,847</stars>
-      <forks>6,767</forks>
+      <stars>81,848</stars>
+      <forks>6,768</forks>
       <addStars>128</addStars>
       <contributors>
         <contributor>
@@ -566,8 +566,8 @@
       <guid>https://github.com/ollama/ollama</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>189,778</stars>
-      <forks>19,497</forks>
+      <stars>189,792</stars>
+      <forks>19,498</forks>
       <addStars>1,040</addStars>
       <contributors>
         <contributor>
@@ -637,8 +637,8 @@
       <guid>https://github.com/rancher/rancher</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>26,397</stars>
-      <forks>3,279</forks>
+      <stars>26,418</stars>
+      <forks>3,280</forks>
       <addStars>246</addStars>
       <contributors>
         <contributor>
@@ -676,7 +676,7 @@
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
       <stars>30,150</stars>
-      <forks>5,509</forks>
+      <forks>5,510</forks>
       <addStars>331</addStars>
       <contributors>
         <contributor>
@@ -713,8 +713,8 @@
       <guid>https://github.com/ltaoo/wx_channels_download</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>11,130</stars>
-      <forks>1,840</forks>
+      <stars>11,134</stars>
+      <forks>1,841</forks>
       <addStars>153</addStars>
       <contributors>
         <contributor>
@@ -789,7 +789,7 @@
       <guid>https://github.com/grafana/loki</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>29,632</stars>
+      <stars>29,633</stars>
       <forks>4,270</forks>
       <addStars>334</addStars>
       <contributors>
@@ -817,8 +817,8 @@
       <guid>https://github.com/RuoJi6/ARTEX</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,510</stars>
-      <forks>2,041</forks>
+      <stars>3,535</stars>
+      <forks>2,055</forks>
       <addStars>583</addStars>
       <contributors>
         <contributor>

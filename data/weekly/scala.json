@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Weekly Trending",
   "description": "Weekly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 04:07:08 GMT",
+  "pubDate": "Thu, 10 Dec 2026 07:18:10 GMT",
   "items": [
     {
       "title": "apache/spark",
@@ -10,7 +10,7 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "44,760",
+      "stars": "44,761",
       "forks": "29,556",
       "addStars": "83",
       "contributors": [
@@ -264,8 +264,8 @@
       "description": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "289",
-      "forks": "163",
+      "stars": "290",
+      "forks": "165",
       "addStars": "7",
       "contributors": [
         {

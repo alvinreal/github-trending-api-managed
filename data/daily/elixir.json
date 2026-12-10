@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Daily Trending",
   "description": "Daily Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 04:07:08 GMT",
+  "pubDate": "Thu, 10 Dec 2026 07:18:10 GMT",
   "items": [
     {
       "title": "plausible/analytics",
@@ -11,7 +11,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "30,064",
-      "forks": "1,967",
+      "forks": "1,968",
       "addStars": "9",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,378",
+      "stars": "9,379",
       "forks": "1,059",
       "addStars": "6",
       "contributors": [
@@ -106,7 +106,7 @@
       "description": "Automate code & data workflows with interactive Elixir notebooks",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "6,006",
+      "stars": "6,007",
       "forks": "542",
       "addStars": "4",
       "contributors": [
@@ -313,7 +313,7 @@
       "description": "Peace of mind from prototype to production",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "23,318",
+      "stars": "23,319",
       "forks": "3,154",
       "addStars": "2",
       "contributors": [

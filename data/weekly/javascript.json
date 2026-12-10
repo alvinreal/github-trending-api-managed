@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 04:07:08 GMT",
+  "pubDate": "Thu, 10 Dec 2026 07:18:10 GMT",
   "items": [
     {
       "title": "tt-a1i/archify",
@@ -10,8 +10,8 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "106,996",
-      "forks": "7,407",
+      "stars": "107,091",
+      "forks": "7,411",
       "addStars": "4,378",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "65,476",
-      "forks": "9,739",
+      "stars": "65,502",
+      "forks": "9,743",
       "addStars": "1,448",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,050",
-      "forks": "3,314",
+      "stars": "33,054",
+      "forks": "3,317",
       "addStars": "1,488",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "320,349",
-      "forks": "46,931",
+      "stars": "320,433",
+      "forks": "46,937",
       "addStars": "5,239",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,003",
+      "stars": "41,005",
       "forks": "7,219",
       "addStars": "145",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "35,474",
-      "forks": "2,445",
+      "stars": "35,545",
+      "forks": "2,447",
       "addStars": "652",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "Prettier is an opinionated code formatter.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "52,801",
-      "forks": "5,118",
+      "stars": "52,803",
+      "forks": "5,119",
       "addStars": "344",
       "contributors": [
         {
@@ -244,7 +244,7 @@
       "description": "Simple HTML5 Charts using the <canvas> tag",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "67,867",
+      "stars": "67,866",
       "forks": "11,980",
       "addStars": "38",
       "contributors": [
@@ -318,7 +318,7 @@
       "description": "Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,395",
+      "stars": "41,396",
       "forks": "3,988",
       "addStars": "155",
       "contributors": [

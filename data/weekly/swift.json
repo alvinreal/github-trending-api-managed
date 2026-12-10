@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 04:07:08 GMT",
+  "pubDate": "Thu, 10 Dec 2026 07:18:10 GMT",
   "items": [
     {
       "title": "TelegramMessenger/telegram-macos",
@@ -84,7 +84,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,412",
+      "stars": "8,416",
       "forks": "486",
       "addStars": "358",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "813",
+      "stars": "816",
       "forks": "122",
       "addStars": "64",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "Run a virtual iPhone on an Apple Silicon Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "17,356",
+      "stars": "17,357",
       "forks": "2,034",
       "addStars": "191",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 / MacOS 26.6 版 Apple Music 的 UI 并提供特色功能。 / A native third-party NetEase Cloud Music client for iOS and macOS, built with SwiftUI and Liquid Glass, inspired by Apple Music on iOS 26.6 and macOS 26.6, with unique features of its own.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "704",
+      "stars": "707",
       "forks": "68",
       "addStars": "129",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,284",
+      "stars": "8,285",
       "forks": "506",
       "addStars": "48",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,232",
+      "stars": "8,235",
       "forks": "466",
       "addStars": "100",
       "contributors": [
@@ -370,8 +370,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,577",
-      "forks": "11,149",
+      "stars": "120,587",
+      "forks": "11,154",
       "addStars": "560",
       "contributors": [
         {
@@ -402,8 +402,8 @@
       "description": "Free open-source iPhone location teleport (MIT)",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "751",
-      "forks": "130",
+      "stars": "752",
+      "forks": "131",
       "addStars": "47",
       "contributors": [
         {
@@ -461,7 +461,7 @@
       "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "54,257",
+      "stars": "54,258",
       "forks": "7,033",
       "addStars": "99",
       "contributors": [
@@ -499,7 +499,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "23,666",
-      "forks": "2,318",
+      "forks": "2,319",
       "addStars": "157",
       "contributors": [
         {
@@ -535,7 +535,7 @@
       "description": "Datadog SDK for iOS - Swift and Objective-C.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "292",
+      "stars": "293",
       "forks": "178",
       "addStars": "2",
       "contributors": [

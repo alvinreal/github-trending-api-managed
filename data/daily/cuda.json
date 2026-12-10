@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Daily Trending",
   "description": "Daily Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 04:07:08 GMT",
+  "pubDate": "Thu, 10 Dec 2026 07:18:10 GMT",
   "items": [
     {
       "title": "flashinfer-ai/flashinfer",
@@ -48,7 +48,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "7,836",
-      "forks": "974",
+      "forks": "975",
       "addStars": "3",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "31,664",
+      "stars": "31,665",
       "forks": "3,852",
       "addStars": "10",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Mdx Languages Monthly Trending",
   "description": "Monthly Trending of Mdx Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 04:07:08 GMT",
+  "pubDate": "Thu, 10 Dec 2026 07:18:10 GMT",
   "items": [
     {
       "title": "huggingface/agents-course",
@@ -10,8 +10,8 @@
       "description": "This repository contains the Hugging Face Agents Course.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "36,149",
-      "forks": "2,602",
+      "stars": "36,158",
+      "forks": "2,603",
       "addStars": "1,542",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Cloudflare’s documentation",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "5,575",
-      "forks": "17,722",
+      "stars": "5,577",
+      "forks": "17,724",
       "addStars": "172",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "80,667",
+      "stars": "80,671",
       "forks": "8,822",
       "addStars": "874",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "16,567",
+      "stars": "16,568",
       "forks": "2,004",
       "addStars": "314",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "179,715",
-      "forks": "22,834",
+      "stars": "179,734",
+      "forks": "22,838",
       "addStars": "3,412",
       "contributors": [
         {
@@ -291,7 +291,7 @@
       "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "12,661",
+      "stars": "12,668",
       "forks": "1,202",
       "addStars": "899",
       "contributors": [
@@ -361,7 +361,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "127",
-      "forks": "20",
+      "forks": "21",
       "addStars": "83",
       "contributors": [
         {
@@ -467,7 +467,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "263",
-      "forks": "376",
+      "forks": "377",
       "addStars": "12",
       "contributors": [
         {
@@ -541,7 +541,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "467",
-      "forks": "2,871",
+      "forks": "2,872",
       "addStars": "21",
       "contributors": [
         {
@@ -577,7 +577,7 @@
       "description": "Official documentation, blog, and changelog for LibreChat. Built with Next.js and Fumadocs. Live at librechat.ai",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "707",
+      "stars": "706",
       "forks": "570",
       "addStars": "19",
       "contributors": [
@@ -646,7 +646,7 @@
       "description": "The Hugging Face course on Transformers",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "4,427",
+      "stars": "4,429",
       "forks": "1,504",
       "addStars": "78",
       "contributors": [

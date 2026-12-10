@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 04:07:08 GMT",
+  "pubDate": "Thu, 10 Dec 2026 07:18:10 GMT",
   "items": [
     {
       "title": "NVIDIA-NeMo/Nemotron",
@@ -10,7 +10,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,570",
+      "stars": "2,573",
       "forks": "536",
       "addStars": "136",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "[WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,588",
+      "stars": "18,592",
       "forks": "2,731",
       "addStars": "98",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,184",
-      "forks": "2,860",
+      "stars": "18,185",
+      "forks": "2,861",
       "addStars": "82",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Data Engineering Zoomcamp is a free 9-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,364",
+      "stars": "47,366",
       "forks": "9,128",
       "addStars": "181",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "166",
-      "forks": "432",
+      "stars": "167",
+      "forks": "433",
       "addStars": "17",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,680",
-      "forks": "2,749",
+      "stars": "23,684",
+      "forks": "2,750",
       "addStars": "88",
       "contributors": [
         {
@@ -323,8 +323,8 @@
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "71,707",
-      "forks": "14,023",
+      "stars": "71,708",
+      "forks": "14,024",
       "addStars": "217",
       "contributors": [
         {
@@ -397,8 +397,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "55,955",
-      "forks": "6,846",
+      "stars": "55,964",
+      "forks": "6,850",
       "addStars": "387",
       "contributors": [
         {
@@ -434,8 +434,8 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,205",
-      "forks": "7,868",
+      "stars": "8,207",
+      "forks": "7,870",
       "addStars": "73",
       "contributors": [
         {
@@ -466,8 +466,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "109,771",
-      "forks": "16,964",
+      "stars": "109,778",
+      "forks": "16,965",
       "addStars": "343",
       "contributors": [
         {
@@ -504,7 +504,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "30,637",
-      "forks": "6,935",
+      "forks": "6,936",
       "addStars": "100",
       "contributors": [
         {
@@ -540,7 +540,7 @@
       "description": "Python - 100天从新手到大师",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "188,182",
+      "stars": "188,186",
       "forks": "55,626",
       "addStars": "155",
       "contributors": [

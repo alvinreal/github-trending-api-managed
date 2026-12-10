@@ -2,7 +2,7 @@
   "title": "GitHub Ocaml Languages Monthly Trending",
   "description": "Monthly Trending of Ocaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 04:07:08 GMT",
+  "pubDate": "Thu, 10 Dec 2026 07:18:10 GMT",
   "items": [
     {
       "title": "janestreet/magic-trace",
@@ -48,7 +48,7 @@
       "language": "OCaml",
       "languageColor": "#ef7a08",
       "stars": "1,402",
-      "forks": "183",
+      "forks": "184",
       "addStars": "228",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "🔎 Static code analysis engine to find security issues in code.",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "3,471",
+      "stars": "3,473",
       "forks": "305",
       "addStars": "175",
       "contributors": [
