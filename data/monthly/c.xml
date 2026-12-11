@@ -3,7 +3,7 @@
     <title>GitHub C Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of C Languages in GitHub</description>
-    <pubDate>Fri, 11 Dec 2026 01:18:15 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 07:18:12 GMT</pubDate>
     <item>
       <title>nginx/nginx</title>
       <link>https://github.com/nginx/nginx</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/nginx/nginx</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>34,462</stars>
-      <forks>8,583</forks>
+      <stars>34,463</stars>
+      <forks>8,582</forks>
       <addStars>2,498</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/madler/zlib</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>7,368</stars>
+      <stars>7,370</stars>
       <forks>2,946</forks>
       <addStars>163</addStars>
       <contributors>
@@ -87,8 +87,8 @@
       <guid>https://github.com/Gamer92000/echo-dot-assist</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>1,965</stars>
-      <forks>178</forks>
+      <stars>1,973</stars>
+      <forks>179</forks>
       <addStars>1,001</addStars>
       <contributors>
         <contributor>
@@ -163,8 +163,8 @@
       <guid>https://github.com/obsproject/obs-studio</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>80,759</stars>
-      <forks>11,556</forks>
+      <stars>80,768</stars>
+      <forks>11,555</forks>
       <addStars>2,430</addStars>
       <contributors>
         <contributor>
@@ -201,8 +201,8 @@
       <guid>https://github.com/Genymobile/scrcpy</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>157,070</stars>
-      <forks>14,387</forks>
+      <stars>157,084</stars>
+      <forks>14,388</forks>
       <addStars>2,796</addStars>
       <contributors>
         <contributor>
@@ -239,8 +239,8 @@
       <guid>https://github.com/curl/curl</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>43,879</stars>
-      <forks>7,588</forks>
+      <stars>43,877</stars>
+      <forks>7,591</forks>
       <addStars>638</addStars>
       <contributors>
         <contributor>
@@ -277,8 +277,8 @@
       <guid>https://github.com/nothings/stb</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>35,211</stars>
-      <forks>8,133</forks>
+      <stars>35,210</stars>
+      <forks>8,132</forks>
       <addStars>345</addStars>
       <contributors>
         <contributor>
@@ -315,7 +315,7 @@
       <guid>https://github.com/openssl/openssl</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>31,687</stars>
+      <stars>31,690</stars>
       <forks>11,706</forks>
       <addStars>336</addStars>
       <contributors>
@@ -353,7 +353,7 @@
       <guid>https://github.com/meta/zstd</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>28,565</stars>
+      <stars>28,564</stars>
       <forks>2,752</forks>
       <addStars>397</addStars>
       <contributors>
@@ -430,7 +430,7 @@
       <language>C</language>
       <languageColor>#555555</languageColor>
       <stars>77,998</stars>
-      <forks>24,996</forks>
+      <forks>24,994</forks>
       <addStars>1,712</addStars>
       <contributors>
         <contributor>
@@ -467,8 +467,8 @@
       <guid>https://github.com/valkey-io/valkey</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>28,095</stars>
-      <forks>1,551</forks>
+      <stars>28,101</stars>
+      <forks>1,550</forks>
       <addStars>501</addStars>
       <contributors>
         <contributor>
@@ -505,8 +505,8 @@
       <guid>https://github.com/openwrt/openwrt</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>29,588</stars>
-      <forks>13,653</forks>
+      <stars>29,593</stars>
+      <forks>13,656</forks>
       <addStars>457</addStars>
       <contributors>
         <contributor>
@@ -581,7 +581,7 @@
       <guid>https://github.com/V4bel/dirtyfrag</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>5,397</stars>
+      <stars>5,398</stars>
       <forks>843</forks>
       <addStars>159</addStars>
       <contributors>
@@ -604,8 +604,8 @@
       <guid>https://github.com/microsoft/PowerToys</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>142,067</stars>
-      <forks>8,798</forks>
+      <stars>142,079</stars>
+      <forks>8,797</forks>
       <addStars>1,564</addStars>
       <contributors>
         <contributor>
@@ -642,8 +642,8 @@
       <guid>https://github.com/meshcore-dev/MeshCore</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>4,260</stars>
-      <forks>1,737</forks>
+      <stars>4,261</stars>
+      <forks>1,739</forks>
       <addStars>232</addStars>
       <contributors>
         <contributor>

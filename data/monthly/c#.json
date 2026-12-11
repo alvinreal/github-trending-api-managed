@@ -2,7 +2,7 @@
   "title": "GitHub C# Languages Monthly Trending",
   "description": "Monthly Trending of C# Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
+  "pubDate": "Fri, 11 Dec 2026 07:18:12 GMT",
   "items": [
     {
       "title": "luka-dev/mib2q-carplay-rgi",
@@ -10,7 +10,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "636",
+      "stars": "638",
       "forks": "101",
       "addStars": "17",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,368",
+      "stars": "7,370",
       "forks": "2,946",
       "addStars": "10",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,093",
+      "stars": "1,096",
       "forks": "175",
       "addStars": "23",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "283",
+      "stars": "284",
       "forks": "28",
       "addStars": "11",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,312",
-      "forks": "10,690",
+      "stars": "17,316",
+      "forks": "10,691",
       "addStars": "11",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,504",
+      "stars": "2,513",
       "forks": "401",
       "addStars": "23",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "This project aims to enhance the working environment on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "34,528",
+      "stars": "34,532",
       "forks": "1,405",
       "addStars": "12",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "Streamline Integration Framework",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,584",
+      "stars": "1,587",
       "forks": "194",
       "addStars": "24",
       "contributors": [
@@ -301,7 +301,7 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,575",
+      "stars": "24,576",
       "forks": "2,410",
       "addStars": "16",
       "contributors": [
@@ -338,7 +338,7 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,128",
+      "stars": "3,138",
       "forks": "755",
       "addStars": "23",
       "contributors": [
@@ -376,7 +376,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "22,341",
-      "forks": "9,110",
+      "forks": "9,112",
       "addStars": "29",
       "contributors": [
         {
@@ -412,8 +412,8 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,867",
-      "forks": "186",
+      "stars": "2,876",
+      "forks": "187",
       "addStars": "31",
       "contributors": [
         {
@@ -449,7 +449,7 @@
       "description": "Klipper is a 3d-printer firmware",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "12,180",
+      "stars": "12,181",
       "forks": "5,989",
       "addStars": "23",
       "contributors": [
@@ -486,8 +486,8 @@
       "description": "Apache NuttX is a mature, real-time embedded operating system (RTOS)",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,160",
-      "forks": "1,813",
+      "stars": "4,161",
+      "forks": "1,814",
       "addStars": "5",
       "contributors": [
         {
@@ -523,8 +523,8 @@
       "description": "Open-source vector similarity search for Postgres",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "23,999",
-      "forks": "1,431",
+      "stars": "24,002",
+      "forks": "1,432",
       "addStars": "15",
       "contributors": [
         {
@@ -560,8 +560,8 @@
       "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "9,817",
-      "forks": "427",
+      "stars": "9,819",
+      "forks": "428",
       "addStars": "14",
       "contributors": [
         {
