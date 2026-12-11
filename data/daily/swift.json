@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 13:18:21 GMT",
+  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
   "items": [
     {
       "title": "xtool-org/xtool",
@@ -10,8 +10,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "17,223",
-      "forks": "1,142",
+      "stars": "17,303",
+      "forks": "1,154",
       "addStars": "531",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,758",
+      "stars": "2,760",
       "forks": "227",
       "addStars": "32",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "AeroSpace is an i3-like tiling window manager for macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "24,104",
+      "stars": "24,105",
       "forks": "865",
       "addStars": "18",
       "contributors": [
@@ -116,9 +116,9 @@
       "description": "📺 Homebrew's official macOS GUI",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,966",
+      "stars": "2,967",
       "forks": "96",
-      "addStars": "24",
+      "addStars": "13",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2030310?s=40&v=4",
@@ -148,7 +148,7 @@
       "description": "Apple Wallet Card Skinner for iOS 18+ (No Jailbreak Required)",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "7,320",
+      "stars": "7,321",
       "forks": "533",
       "addStars": "5",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "Native iPhone app for your Hermes agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,171",
-      "forks": "294",
+      "stars": "2,176",
+      "forks": "295",
       "addStars": "18",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Lightweight Plain Text Editor for macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,775",
+      "stars": "8,776",
       "forks": "555",
       "addStars": "18",
       "contributors": [
@@ -261,7 +261,7 @@
       "languageColor": "#F05138",
       "stars": "3,397",
       "forks": "557",
-      "addStars": "11",
+      "addStars": "7",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/36247722?s=40&v=4",
@@ -296,7 +296,7 @@
       "description": "Dynamic Island for macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "5,464",
+      "stars": "5,465",
       "forks": "422",
       "addStars": "10",
       "contributors": [

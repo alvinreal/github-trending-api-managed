@@ -2,7 +2,7 @@
   "title": "GitHub Erlang Languages Weekly Trending",
   "description": "Weekly Trending of Erlang Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 13:18:21 GMT",
+  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
   "items": [
     {
       "title": "apache/couchdb",
@@ -84,7 +84,7 @@
       "description": "Erlang/OTP",
       "language": "Erlang",
       "languageColor": "#B83998",
-      "stars": "12,381",
+      "stars": "12,382",
       "forks": "3,241",
       "addStars": "16",
       "contributors": [

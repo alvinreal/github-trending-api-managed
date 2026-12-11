@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Daily Trending",
   "description": "Daily Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 13:18:21 GMT",
+  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
   "items": [
     {
       "title": "VoltAgent/awesome-claude-code-subagents",
@@ -10,8 +10,8 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "27,145",
-      "forks": "3,094",
+      "stars": "27,153",
+      "forks": "3,096",
       "addStars": "48",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "344,812",
-      "forks": "29,306",
+      "stars": "344,897",
+      "forks": "29,311",
       "addStars": "797",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "28,496",
+      "stars": "28,498",
       "forks": "2,356",
       "addStars": "23",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "Xray、Tuic、hysteria2、sing-box 八合一一键脚本",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "22,613",
-      "forks": "5,554",
+      "stars": "22,614",
+      "forks": "5,553",
       "addStars": "33",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "macOS inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "22,078",
+      "stars": "22,083",
       "forks": "1,168",
       "addStars": "53",
       "contributors": [
@@ -176,7 +176,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "96,313",
-      "forks": "10,700",
+      "forks": "10,699",
       "addStars": "8",
       "contributors": [
         {
@@ -212,7 +212,7 @@
       "description": "A webOS homebrew app to reduce surveillance on rooted LG TVs",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "164",
+      "stars": "166",
       "forks": "20",
       "addStars": "7",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "A pure Unix shell script ACME client for SSL / TLS certificate automation",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "48,044",
+      "stars": "48,041",
       "forks": "5,721",
       "addStars": "2",
       "contributors": [
@@ -318,7 +318,7 @@
       "description": "Talk to one agent. Ship with a crew.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "9,507",
+      "stars": "9,510",
       "forks": "2,884",
       "addStars": "40",
       "contributors": [
@@ -355,8 +355,8 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "48,456",
-      "forks": "6,616",
+      "stars": "48,462",
+      "forks": "6,618",
       "addStars": "62",
       "contributors": [
         {
@@ -392,8 +392,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "174,170",
-      "forks": "28,529",
+      "stars": "174,194",
+      "forks": "28,535",
       "addStars": "202",
       "contributors": [
         {
@@ -429,8 +429,8 @@
       "description": "Secure open-source Android browser with support for extensions",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,411",
-      "forks": "211",
+      "stars": "3,417",
+      "forks": "212",
       "addStars": "11",
       "contributors": [
         {
@@ -461,8 +461,8 @@
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "26,924",
-      "forks": "2,749",
+      "stars": "26,926",
+      "forks": "2,748",
       "addStars": "14",
       "contributors": [
         {
@@ -488,8 +488,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "336,253",
-      "forks": "30,032",
+      "stars": "336,331",
+      "forks": "30,039",
       "addStars": "498",
       "contributors": [
         {
@@ -525,8 +525,8 @@
       "description": "Signed builds of magpie",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "431",
-      "forks": "30",
+      "stars": "432",
+      "forks": "31",
       "addStars": "7",
       "contributors": [
         {
@@ -547,8 +547,8 @@
       "description": "Release tooling for OpenShift",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "335",
-      "forks": "2,468",
+      "stars": "337",
+      "forks": "2,469",
       "addStars": "0",
       "contributors": [
         {

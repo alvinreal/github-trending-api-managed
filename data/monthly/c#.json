@@ -2,7 +2,7 @@
   "title": "GitHub C# Languages Monthly Trending",
   "description": "Monthly Trending of C# Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 13:18:21 GMT",
+  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,8 +10,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,986",
-      "forks": "180",
+      "stars": "1,992",
+      "forks": "181",
       "addStars": "63",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,721",
-      "forks": "421",
+      "stars": "2,722",
+      "forks": "423",
       "addStars": "33",
       "contributors": [
         {
@@ -79,9 +79,9 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,372",
-      "forks": "2,946",
-      "addStars": "10",
+      "stars": "7,373",
+      "forks": "2,947",
+      "addStars": "9",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/240717?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,317",
-      "forks": "10,692",
-      "addStars": "11",
+      "stars": "17,319",
+      "forks": "10,694",
+      "addStars": "9",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/180017?s=40&v=4",
@@ -155,7 +155,7 @@
       "languageColor": "#555555",
       "stars": "287",
       "forks": "28",
-      "addStars": "11",
+      "addStars": "12",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1010987?s=40&v=4",
@@ -227,9 +227,9 @@
       "description": "MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "22,343",
+      "stars": "22,342",
       "forks": "9,113",
-      "addStars": "29",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6187689?s=40&v=4",
@@ -265,8 +265,8 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "3,142",
-      "forks": "756",
-      "addStars": "23",
+      "forks": "757",
+      "addStars": "24",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/37190?s=40&v=4",
@@ -338,9 +338,9 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,579",
-      "forks": "2,410",
-      "addStars": "16",
+      "stars": "24,581",
+      "forks": "2,411",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
@@ -375,9 +375,9 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,518",
-      "forks": "401",
-      "addStars": "23",
+      "stars": "2,521",
+      "forks": "402",
+      "addStars": "33",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5775729?s=40&v=4",
@@ -407,8 +407,8 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,333",
-      "forks": "1,784",
+      "stars": "25,334",
+      "forks": "1,785",
       "addStars": "13",
       "contributors": [
         {

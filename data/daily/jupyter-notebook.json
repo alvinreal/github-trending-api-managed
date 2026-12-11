@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 13:18:21 GMT",
+  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
   "items": [
     {
       "title": "NirDiamant/agents-towards-production",
@@ -47,8 +47,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,099",
-      "forks": "6,873",
+      "stars": "56,114",
+      "forks": "6,874",
       "addStars": "104",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,593",
-      "forks": "546",
+      "stars": "2,598",
+      "forks": "547",
       "addStars": "23",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,793",
+      "stars": "7,794",
       "forks": "658",
       "addStars": "16",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,696",
+      "stars": "23,700",
       "forks": "2,760",
       "addStars": "13",
       "contributors": [
@@ -333,8 +333,8 @@
       "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "55,239",
-      "forks": "6,417",
+      "stars": "55,242",
+      "forks": "6,418",
       "addStars": "6",
       "contributors": [
         {
@@ -370,8 +370,8 @@
       "description": "Fault-tolerant, highly scalable GPU orchestration, and a machine learning framework designed for training models with billions to trillions of parameters",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "6,440",
-      "forks": "1,265",
+      "stars": "6,441",
+      "forks": "1,266",
       "addStars": "2",
       "contributors": [
         {
@@ -402,8 +402,8 @@
       "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "92,743",
-      "forks": "23,062",
+      "stars": "92,746",
+      "forks": "23,064",
       "addStars": "31",
       "contributors": [
         {
@@ -434,8 +434,8 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,321",
-      "forks": "3,813",
+      "stars": "26,324",
+      "forks": "3,814",
       "addStars": "23",
       "contributors": [
         {
@@ -493,7 +493,7 @@
       "description": "Python - 100天从新手到大师",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "188,190",
+      "stars": "188,191",
       "forks": "55,616",
       "addStars": "24",
       "contributors": [
@@ -530,7 +530,7 @@
       "description": "The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "20,333",
+      "stars": "20,336",
       "forks": "2,625",
       "addStars": "6",
       "contributors": [
@@ -567,7 +567,7 @@
       "description": "A latent text-to-image diffusion model",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "73,626",
+      "stars": "73,627",
       "forks": "10,593",
       "addStars": "6",
       "contributors": [
@@ -605,7 +605,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "6,764",
-      "forks": "5,869",
+      "forks": "5,868",
       "addStars": "4",
       "contributors": [
         {
@@ -678,8 +678,8 @@
       "description": "Course Files for Complete Python 3 Bootcamp Course on Udemy",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "29,854",
-      "forks": "86,923",
+      "stars": "29,855",
+      "forks": "86,921",
       "addStars": "5",
       "contributors": [
         {
@@ -732,7 +732,7 @@
       "description": "Python Data Science Handbook: full text in Jupyter Notebooks",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "50,573",
+      "stars": "50,574",
       "forks": "19,151",
       "addStars": "6",
       "contributors": [

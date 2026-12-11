@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Weekly Trending",
   "description": "Weekly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 13:18:21 GMT",
+  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
   "items": [
     {
       "title": "chrislgarry/Apollo-11",
@@ -10,7 +10,7 @@
       "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "77,384",
+      "stars": "77,388",
       "forks": "8,341",
       "addStars": "324",
       "contributors": [
@@ -85,7 +85,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "3,244",
-      "forks": "1,081",
+      "forks": "1,082",
       "addStars": "10",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Hello world in every computer language. Thanks to everyone who contributes to this, make sure to see contributing.md for contribution instructions!",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "12,066",
+      "stars": "12,067",
       "forks": "2,122",
       "addStars": "9",
       "contributors": [
@@ -158,7 +158,7 @@
       "description": "An experiment.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "4,294",
+      "stars": "4,296",
       "forks": "825",
       "addStars": "79",
       "contributors": [
@@ -233,7 +233,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "495",
-      "forks": "503",
+      "forks": "504",
       "addStars": "8",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "A library for calling C functions from Go without Cgo",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "4,171",
+      "stars": "4,172",
       "forks": "145",
       "addStars": "18",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 13:18:21 GMT",
+  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
   "items": [
     {
       "title": "luka-dev/mib2q-carplay-rgi",
@@ -10,7 +10,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "641",
+      "stars": "642",
       "forks": "101",
       "addStars": "86",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "anti-dpi software",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "6,749",
+      "stars": "6,751",
       "forks": "325",
       "addStars": "209",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "22,343",
+      "stars": "22,342",
       "forks": "9,113",
       "addStars": "99",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,596",
+      "stars": "29,597",
       "forks": "13,656",
       "addStars": "130",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "142,093",
+      "stars": "142,100",
       "forks": "8,801",
       "addStars": "405",
       "contributors": [
@@ -232,7 +232,7 @@
       "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "16,765",
+      "stars": "16,767",
       "forks": "2,873",
       "addStars": "226",
       "contributors": [
@@ -269,8 +269,8 @@
       "description": "Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,721",
-      "forks": "421",
+      "stars": "2,722",
+      "forks": "423",
       "addStars": "348",
       "contributors": [
         {
@@ -302,7 +302,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "3,142",
-      "forks": "756",
+      "forks": "757",
       "addStars": "140",
       "contributors": [
         {
@@ -370,8 +370,8 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,518",
-      "forks": "401",
+      "stars": "2,521",
+      "forks": "402",
       "addStars": "176",
       "contributors": [
         {
@@ -402,8 +402,8 @@
       "description": "Streamline Integration Framework",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,591",
-      "forks": "194",
+      "stars": "1,593",
+      "forks": "196",
       "addStars": "98",
       "contributors": [
         {

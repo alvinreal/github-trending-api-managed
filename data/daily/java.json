@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Daily Trending",
   "description": "Daily Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 13:18:21 GMT",
+  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
   "items": [
     {
       "title": "elastic/elasticsearch",
@@ -79,9 +79,9 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,333",
-      "forks": "9,330",
-      "addStars": "27",
+      "stars": "38,335",
+      "forks": "9,331",
+      "addStars": "18",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2271511?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "A browser automation framework and ecosystem.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,653",
-      "forks": "8,746",
-      "addStars": "14",
+      "stars": "34,656",
+      "forks": "8,747",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28229?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,015",
+      "stars": "16,016",
       "forks": "2,566",
-      "addStars": "13",
+      "addStars": "12",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -187,7 +187,7 @@
       "languageColor": "#b07219",
       "stars": "786",
       "forks": "240",
-      "addStars": "3",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/198057285?s=40&v=4",
@@ -224,7 +224,7 @@
       "languageColor": "#b07219",
       "stars": "9,489",
       "forks": "3,779",
-      "addStars": "6",
+      "addStars": "7",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87915?s=40&v=4",
@@ -255,8 +255,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "40,940",
-      "forks": "8,763",
-      "addStars": "42",
+      "forks": "8,765",
+      "addStars": "23",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2015545?s=40&v=4",
@@ -291,8 +291,8 @@
       "description": "Modern super user interface implementation on Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,470",
-      "forks": "513",
+      "stars": "4,472",
+      "forks": "514",
       "addStars": "4",
       "contributors": [
         {
@@ -328,8 +328,8 @@
       "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,608",
-      "forks": "894",
+      "stars": "4,610",
+      "forks": "895",
       "addStars": "3",
       "contributors": [
         {
@@ -434,9 +434,9 @@
       "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "32,469",
-      "forks": "3,649",
-      "addStars": "31",
+      "stars": "32,475",
+      "forks": "3,651",
+      "addStars": "19",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6233424?s=40&v=4",
@@ -509,7 +509,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "16,034",
-      "forks": "3,413",
+      "forks": "3,414",
       "addStars": "2",
       "contributors": [
         {

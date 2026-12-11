@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 13:18:21 GMT",
+  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
   "items": [
     {
       "title": "TelegramMessenger/telegram-macos",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "220",
-      "forks": "143",
+      "stars": "223",
+      "forks": "144",
       "addStars": "73",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "17,223",
-      "forks": "1,142",
+      "stars": "17,303",
+      "forks": "1,154",
       "addStars": "829",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,453",
+      "stars": "8,461",
       "forks": "488",
       "addStars": "367",
       "contributors": [
@@ -148,8 +148,8 @@
       "description": "bluetooth mesh chat, IRC vibes",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "37,320",
-      "forks": "5,909",
+      "stars": "37,321",
+      "forks": "5,910",
       "addStars": "77",
       "contributors": [
         {
@@ -223,7 +223,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "9,624",
-      "forks": "3,528",
+      "forks": "3,533",
       "addStars": "91",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,689",
+      "stars": "70,690",
       "forks": "11,043",
       "addStars": "46",
       "contributors": [
@@ -341,7 +341,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "354",
-      "forks": "32",
+      "forks": "33",
       "addStars": "78",
       "contributors": [
         {
@@ -414,8 +414,8 @@
       "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,246",
-      "forks": "465",
+      "stars": "8,247",
+      "forks": "464",
       "addStars": "94",
       "contributors": [
         {
@@ -483,7 +483,7 @@
       "description": "Protect your SSH keys with your Mac's Secure Enclave",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,699",
+      "stars": "9,701",
       "forks": "261",
       "addStars": "84",
       "contributors": [

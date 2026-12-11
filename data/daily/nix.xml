@@ -3,7 +3,7 @@
     <title>GitHub Nix Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Nix Languages in GitHub</description>
-    <pubDate>Fri, 11 Dec 2026 13:18:21 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 16:22:08 GMT</pubDate>
     <item>
       <title>NixOS/nixpkgs</title>
       <link>https://github.com/NixOS/nixpkgs</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/NixOS/nixpkgs</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>27,136</stars>
-      <forks>21,038</forks>
+      <stars>27,138</stars>
+      <forks>21,041</forks>
       <addStars>19</addStars>
       <contributors>
         <contributor>
@@ -87,7 +87,7 @@
       <guid>https://github.com/nix-darwin/nix-darwin</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>6,135</stars>
+      <stars>6,136</stars>
       <forks>683</forks>
       <addStars>4</addStars>
       <contributors>
@@ -176,7 +176,7 @@
       <guid>https://github.com/xddxdd/nix-cachyos-kernel</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>839</stars>
+      <stars>840</stars>
       <forks>31</forks>
       <addStars>5</addStars>
       <contributors>

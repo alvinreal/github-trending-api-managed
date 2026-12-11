@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 13:18:21 GMT",
+  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
   "items": [
     {
       "title": "zed-industries/gpui",
@@ -10,8 +10,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,111",
-      "forks": "209",
+      "stars": "5,225",
+      "forks": "226",
       "addStars": "1,078",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "17,217",
-      "forks": "1,470",
+      "stars": "17,351",
+      "forks": "1,480",
       "addStars": "1,473",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "106,983",
-      "forks": "13,934",
+      "stars": "107,004",
+      "forks": "13,933",
       "addStars": "251",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,451",
-      "forks": "3,287",
+      "stars": "26,471",
+      "forks": "3,288",
       "addStars": "419",
       "contributors": [
         {
@@ -148,9 +148,9 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "958",
-      "forks": "159",
-      "addStars": "127",
+      "stars": "969",
+      "forks": "161",
+      "addStars": "72",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65408965?s=40&v=4",
@@ -181,7 +181,7 @@
       "language": "Rust",
       "languageColor": "#dea584",
       "stars": "8,663",
-      "forks": "1,987",
+      "forks": "1,988",
       "addStars": "9",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,296",
-      "forks": "1,420",
+      "stars": "22,306",
+      "forks": "1,421",
       "addStars": "74",
       "contributors": [
         {
@@ -254,9 +254,9 @@
       "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "46,523",
-      "forks": "7,126",
-      "addStars": "164",
+      "stars": "46,548",
+      "forks": "7,148",
+      "addStars": "99",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/22217505?s=40&v=4",
@@ -281,8 +281,8 @@
       "description": "Fast and lightweight DB Client made in Rust and GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,435",
-      "forks": "134",
+      "stars": "2,441",
+      "forks": "135",
       "addStars": "45",
       "contributors": [
         {

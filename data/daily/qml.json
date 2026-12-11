@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Daily Trending",
   "description": "Daily Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 13:18:21 GMT",
+  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
   "items": [
     {
       "title": "Darkkal44/qylock",
@@ -10,7 +10,7 @@
       "description": "A cozy collection of sddm-themes & quickshell lockscreen setups.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "3,322",
+      "stars": "3,324",
       "forks": "133",
       "addStars": "32",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "a material 3 expressive shell for hyprland based on illogical-impulse",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "294",
+      "stars": "295",
       "forks": "48",
       "addStars": "21",
       "contributors": [
@@ -122,7 +122,7 @@
       "language": "QML",
       "languageColor": "#44a51c",
       "stars": "710",
-      "forks": "59",
+      "forks": "60",
       "addStars": "3",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "7,984",
+      "stars": "7,987",
       "forks": "399",
       "addStars": "7",
       "contributors": [
@@ -232,7 +232,7 @@
       "description": "Usability-first dotfiles",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "16,868",
+      "stars": "16,871",
       "forks": "1,449",
       "addStars": "9",
       "contributors": [
@@ -269,7 +269,7 @@
       "description": "// A Shell // now with less bloat and more stuff!",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "2,059",
+      "stars": "2,060",
       "forks": "121",
       "addStars": "7",
       "contributors": [

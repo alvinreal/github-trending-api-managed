@@ -2,7 +2,7 @@
   "title": "GitHub Markdown Languages Weekly Trending",
   "description": "Weekly Trending of Markdown Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 13:18:21 GMT",
+  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
   "items": [
     {
       "title": "tldr-pages/tldr",
@@ -10,8 +10,8 @@
       "description": "Collaborative cheatsheets for console commands 📚.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "64,406",
-      "forks": "5,640",
+      "stars": "64,408",
+      "forks": "5,638",
       "addStars": "78",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Skills for Designers and Engineers.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "64,648",
-      "forks": "3,894",
+      "stars": "64,681",
+      "forks": "3,895",
       "addStars": "2,049",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Source repo for Docker's Documentation",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "4,709",
+      "stars": "4,710",
       "forks": "8,622",
       "addStars": "3",
       "contributors": [
@@ -159,7 +159,7 @@
       "language": "Markdown",
       "languageColor": "#083fa1",
       "stars": "11,199",
-      "forks": "23,314",
+      "forks": "23,317",
       "addStars": "18",
       "contributors": [
         {
@@ -233,7 +233,7 @@
       "language": "Markdown",
       "languageColor": "#083fa1",
       "stars": "18,012",
-      "forks": "1,423",
+      "forks": "1,425",
       "addStars": "70",
       "contributors": [
         {
@@ -306,8 +306,8 @@
       "description": "A collection of agent skills that help you build great interfaces.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "13,990",
-      "forks": "566",
+      "stars": "13,996",
+      "forks": "567",
       "addStars": "546",
       "contributors": [
         {
@@ -334,7 +334,7 @@
       "language": "Markdown",
       "languageColor": "#083fa1",
       "stars": "6,723",
-      "forks": "5,839",
+      "forks": "5,840",
       "addStars": "13",
       "contributors": [
         {
@@ -365,13 +365,35 @@
       ]
     },
     {
+      "title": "HDVinnie/TrackerHub",
+      "url": "https://github.com/HDVinnie/TrackerHub",
+      "description": "Monitor tracker uptime",
+      "language": "Markdown",
+      "languageColor": "#083fa1",
+      "stars": "195",
+      "forks": "5",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/73812536?s=40&v=4",
+          "name": "upptime-bot",
+          "url": "https://github.com/upptime-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12850699?s=40&v=4",
+          "name": "HDVinnie",
+          "url": "https://github.com/HDVinnie"
+        }
+      ]
+    },
+    {
       "title": "codecrafters-io/build-your-own-x",
       "url": "https://github.com/codecrafters-io/build-your-own-x",
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "568,656",
-      "forks": "53,089",
+      "stars": "568,685",
+      "forks": "53,091",
       "addStars": "1,547",
       "contributors": [
         {

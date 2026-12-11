@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Monthly Trending",
   "description": "Monthly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 13:18:21 GMT",
+  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
   "items": [
     {
       "title": "apache/spark",
@@ -10,8 +10,8 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "44,763",
-      "forks": "29,556",
+      "stars": "44,764",
+      "forks": "29,555",
       "addStars": "389",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "19,111",
+      "stars": "19,112",
       "forks": "2,839",
       "addStars": "177",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "290",
-      "forks": "170",
+      "stars": "291",
+      "forks": "171",
       "addStars": "11",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "Open-source high-performance RISC-V processor",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "7,464",
+      "stars": "7,465",
       "forks": "998",
       "addStars": "84",
       "contributors": [
@@ -232,7 +232,7 @@
       "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "74,137",
+      "stars": "74,136",
       "forks": "13,212",
       "addStars": "170",
       "contributors": [
@@ -444,7 +444,7 @@
       "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "3,705",
+      "stars": "3,707",
       "forks": "480",
       "addStars": "72",
       "contributors": [
