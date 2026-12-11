@@ -3,7 +3,7 @@
     <title>GitHub Ruby Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Ruby Languages in GitHub</description>
-    <pubDate>Fri, 11 Dec 2026 16:22:08 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 19:18:24 GMT</pubDate>
     <item>
       <title>docusealco/docuseal</title>
       <link>https://github.com/docusealco/docuseal</link>
@@ -12,7 +12,7 @@
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
       <stars>19,324</stars>
-      <forks>2,019</forks>
+      <forks>2,018</forks>
       <addStars>112</addStars>
       <contributors>
         <contributor>
@@ -82,7 +82,7 @@
       <guid>https://github.com/ruby/ruby</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>23,896</stars>
+      <stars>23,895</stars>
       <forks>5,725</forks>
       <addStars>27</addStars>
       <contributors>
@@ -280,8 +280,8 @@
       <guid>https://github.com/github-linguist/linguist</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>13,845</stars>
-      <forks>5,567</forks>
+      <stars>13,846</stars>
+      <forks>5,568</forks>
       <addStars>24</addStars>
       <contributors>
         <contributor>
@@ -357,7 +357,7 @@
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
       <stars>12,463</stars>
-      <forks>601</forks>
+      <forks>600</forks>
       <addStars>21</addStars>
       <contributors>
         <contributor>
@@ -422,8 +422,8 @@
       <guid>https://github.com/opf/openproject</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>18,185</stars>
-      <forks>3,927</forks>
+      <stars>18,186</stars>
+      <forks>3,928</forks>
       <addStars>210</addStars>
       <contributors>
         <contributor>
@@ -460,7 +460,7 @@
       <guid>https://github.com/jekyll/jekyll</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>51,822</stars>
+      <stars>51,821</stars>
       <forks>10,308</forks>
       <addStars>21</addStars>
       <contributors>
@@ -608,7 +608,7 @@
     <item>
       <title>onetimesecret/onetimesecret</title>
       <link>https://github.com/onetimesecret/onetimesecret</link>
-      <description>Read-only mirror of https://gitlab.com/onetimesecret/onetimesecret (development, issues and merge requests are there). Keep passwords and other sensitive information out of your chat logs and inboxes.</description>
+      <description>Read-only mirror of https://gitlab.com/onetimesecret/onetimesecret. Keep passwords and other sensitive information out of your chat logs and inboxes.</description>
       <guid>https://github.com/onetimesecret/onetimesecret</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>

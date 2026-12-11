@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
+  "pubDate": "Fri, 11 Dec 2026 19:18:24 GMT",
   "items": [
     {
       "title": "TelegramMessenger/telegram-macos",
@@ -47,8 +47,8 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,293",
-      "forks": "507",
+      "stars": "8,292",
+      "forks": "506",
       "addStars": "52",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "17,303",
-      "forks": "1,154",
+      "stars": "17,375",
+      "forks": "1,159",
       "addStars": "829",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "bluetooth mesh chat, IRC vibes",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "37,321",
+      "stars": "37,322",
       "forks": "5,910",
       "addStars": "77",
       "contributors": [
@@ -186,7 +186,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "830",
-      "forks": "123",
+      "forks": "124",
       "addStars": "62",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,624",
-      "forks": "3,533",
+      "stars": "9,623",
+      "forks": "3,535",
       "addStars": "91",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,690",
-      "forks": "11,043",
+      "stars": "70,688",
+      "forks": "11,042",
       "addStars": "46",
       "contributors": [
         {
@@ -318,7 +318,7 @@
       "description": "Let your agent use your real iPhone: errands across your apps, automations, even games. Works from any MCP client through macOS iPhone Mirroring, with nothing installed on the phone.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "527",
+      "stars": "528",
       "forks": "61",
       "addStars": "66",
       "contributors": [
@@ -414,7 +414,7 @@
       "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,247",
+      "stars": "8,250",
       "forks": "464",
       "addStars": "94",
       "contributors": [
@@ -451,7 +451,7 @@
       "description": "Firefox for iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "13,085",
+      "stars": "13,084",
       "forks": "3,323",
       "addStars": "7",
       "contributors": [
@@ -483,7 +483,7 @@
       "description": "Protect your SSH keys with your Mac's Secure Enclave",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,701",
+      "stars": "9,702",
       "forks": "261",
       "addStars": "84",
       "contributors": [

@@ -3,7 +3,7 @@
     <title>GitHub Lean Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Lean Languages in GitHub</description>
-    <pubDate>Fri, 11 Dec 2026 16:22:08 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 19:18:24 GMT</pubDate>
     <item>
       <title>anthropics/formal-math</title>
       <link>https://github.com/anthropics/formal-math</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/anthropics/formal-math</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>2,419</stars>
-      <forks>296</forks>
+      <stars>2,420</stars>
+      <forks>295</forks>
       <addStars>622</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/leanprover/lean4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>10,877</stars>
-      <forks>1,193</forks>
+      <stars>10,880</stars>
+      <forks>1,194</forks>
       <addStars>221</addStars>
       <contributors>
         <contributor>
@@ -125,7 +125,7 @@
       <guid>https://github.com/leanprover/cslib</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>898</stars>
+      <stars>899</stars>
       <forks>251</forks>
       <addStars>31</addStars>
       <contributors>
@@ -201,8 +201,8 @@
       <guid>https://github.com/leanprover-community/mathlib4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>4,822</stars>
-      <forks>2,049</forks>
+      <stars>4,825</stars>
+      <forks>2,050</forks>
       <addStars>74</addStars>
       <contributors>
         <contributor>
@@ -240,7 +240,7 @@
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
       <stars>1,521</stars>
-      <forks>866</forks>
+      <forks>868</forks>
       <addStars>62</addStars>
       <contributors>
         <contributor>
@@ -278,7 +278,7 @@
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
       <stars>223</stars>
-      <forks>116</forks>
+      <forks>117</forks>
       <addStars>18</addStars>
       <contributors>
         <contributor>
@@ -343,44 +343,6 @@
           <avatar>https://avatars.githubusercontent.com/u/8145037?s=40&amp;v=4</avatar>
           <name>XC0R</name>
           <url>https://github.com/XC0R</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>josevalim/lynx</title>
-      <link>https://github.com/josevalim/lynx</link>
-      <description>Formally verify Erlang/Elixir programs through embedded LEAN proofs</description>
-      <guid>https://github.com/josevalim/lynx</guid>
-      <language>Lean</language>
-      <languageColor>#3d6ac9</languageColor>
-      <stars>399</stars>
-      <forks>26</forks>
-      <addStars>83</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9582?s=40&amp;v=4</avatar>
-          <name>josevalim</name>
-          <url>https://github.com/josevalim</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/923630?s=40&amp;v=4</avatar>
-          <name>rparcus</name>
-          <url>https://github.com/rparcus</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/316890?s=40&amp;v=4</avatar>
-          <name>ericmj</name>
-          <url>https://github.com/ericmj</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/868917?s=40&amp;v=4</avatar>
-          <name>franzejr</name>
-          <url>https://github.com/franzejr</url>
         </contributor>
       </contributors>
     </item>

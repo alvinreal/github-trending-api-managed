@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Monthly Trending",
   "description": "Monthly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
+  "pubDate": "Fri, 11 Dec 2026 19:18:24 GMT",
   "items": [
     {
       "title": "0-ss/MacShell",
@@ -10,7 +10,7 @@
       "description": "MacOS Tahoe-like shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "576",
+      "stars": "578",
       "forks": "57",
       "addStars": "212",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "A cozy collection of sddm-themes & quickshell lockscreen setups.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "3,324",
+      "stars": "3,323",
       "forks": "133",
       "addStars": "273",
       "contributors": [
@@ -158,7 +158,7 @@
       "description": "QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "640",
+      "stars": "641",
       "forks": "105",
       "addStars": "82",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "7,987",
+      "stars": "7,988",
       "forks": "399",
       "addStars": "366",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "Series of modern looking themes for SDDM.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "3,441",
+      "stars": "3,442",
       "forks": "215",
       "addStars": "74",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,709",
+      "stars": "13,713",
       "forks": "1,052",
       "addStars": "420",
       "contributors": [

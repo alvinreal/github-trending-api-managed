@@ -2,7 +2,7 @@
   "title": "GitHub Ocaml Languages Weekly Trending",
   "description": "Weekly Trending of Ocaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
+  "pubDate": "Fri, 11 Dec 2026 19:18:24 GMT",
   "items": [
     {
       "title": "AeneasVerif/aeneas",
@@ -47,7 +47,7 @@
       "description": "The core OCaml system: compilers, runtime system, base libraries",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "6,671",
+      "stars": "6,669",
       "forks": "1,403",
       "addStars": "19",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "magic-trace collects and displays high-resolution traces of what a process is doing",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "6,515",
+      "stars": "6,516",
       "forks": "249",
       "addStars": "44",
       "contributors": [
@@ -265,7 +265,7 @@
       "language": "OCaml",
       "languageColor": "#ef7a08",
       "stars": "1,418",
-      "forks": "147",
+      "forks": "146",
       "addStars": "18",
       "contributors": [
         {
@@ -338,8 +338,8 @@
       "description": "ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript.",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "7,495",
-      "forks": "488",
+      "stars": "7,494",
+      "forks": "487",
       "addStars": "4",
       "contributors": [
         {

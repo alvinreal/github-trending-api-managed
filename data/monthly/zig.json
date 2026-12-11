@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Monthly Trending",
   "description": "Monthly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
+  "pubDate": "Fri, 11 Dec 2026 19:18:24 GMT",
   "items": [
     {
       "title": "ashhart/TensorFold",
@@ -10,8 +10,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,709",
-      "forks": "575",
+      "stars": "2,711",
+      "forks": "576",
       "addStars": "985",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,307",
-      "forks": "502",
+      "stars": "4,309",
+      "forks": "503",
       "addStars": "493",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,695",
+      "stars": "17,697",
       "forks": "955",
       "addStars": "384",
       "contributors": [
@@ -159,7 +159,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "65,156",
-      "forks": "4,051",
+      "forks": "4,052",
       "addStars": "1,351",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,637",
+      "stars": "43,635",
       "forks": "3,106",
       "addStars": "572",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,534",
+      "stars": "4,533",
       "forks": "226",
       "addStars": "301",
       "contributors": [
@@ -334,7 +334,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "2,826",
-      "forks": "322",
+      "forks": "321",
       "addStars": "409",
       "contributors": [
         {

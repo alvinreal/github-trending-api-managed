@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
+  "pubDate": "Fri, 11 Dec 2026 19:18:24 GMT",
   "items": [
     {
       "title": "weave-os/router",
@@ -10,8 +10,8 @@
       "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,918",
-      "forks": "301",
+      "stars": "5,964",
+      "forks": "303",
       "addStars": "93",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Information gathering framework for phone numbers",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "18,835",
-      "forks": "6,494",
+      "stars": "18,838",
+      "forks": "6,497",
       "addStars": "15",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,879",
-      "forks": "4,479",
+      "stars": "47,897",
+      "forks": "4,482",
       "addStars": "370",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,478",
+      "stars": "2,486",
       "forks": "339",
       "addStars": "93",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,708",
-      "forks": "2,159",
+      "stars": "3,716",
+      "forks": "2,165",
       "addStars": "117",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "37,744",
-      "forks": "13,629",
+      "stars": "37,880",
+      "forks": "13,677",
       "addStars": "1,370",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "Find leaked secrets everywhere.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,302",
+      "stars": "3,304",
       "forks": "231",
       "addStars": "17",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "Temporal service",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "25,020",
+      "stars": "25,021",
       "forks": "2,211",
       "addStars": "21",
       "contributors": [
@@ -328,7 +328,7 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "60,150",
+      "stars": "60,158",
       "forks": "7,901",
       "addStars": "154",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "795",
+      "stars": "796",
       "forks": "116",
       "addStars": "5",
       "contributors": [
@@ -414,7 +414,7 @@
       "description": "Easily sideload the IPA to AppleTV",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,894",
+      "stars": "1,898",
       "forks": "116",
       "addStars": "19",
       "contributors": [
@@ -446,7 +446,7 @@
       "description": "Beads - A memory upgrade for your coding agent",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "29,574",
+      "stars": "29,577",
       "forks": "1,996",
       "addStars": "29",
       "contributors": [
@@ -483,7 +483,7 @@
       "description": "A community driven registry service for Model Context Protocol (MCP) servers.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "7,557",
+      "stars": "7,558",
       "forks": "1,076",
       "addStars": "6",
       "contributors": [
@@ -515,7 +515,7 @@
       "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "15,244",
+      "stars": "15,245",
       "forks": "853",
       "addStars": "39",
       "contributors": [
@@ -553,7 +553,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "11,674",
-      "forks": "976",
+      "forks": "977",
       "addStars": "9",
       "contributors": [
         {
@@ -589,7 +589,7 @@
       "description": "JuiceFS is a distributed POSIX file system built on top of Redis and S3.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "14,826",
+      "stars": "14,828",
       "forks": "1,396",
       "addStars": "8",
       "contributors": [
@@ -626,7 +626,7 @@
       "description": "🏔 Love Freedom - ❌ Block Mass Surveillance",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "14,288",
+      "stars": "14,286",
       "forks": "635",
       "addStars": "26",
       "contributors": [
@@ -700,7 +700,7 @@
       "description": "开箱即用的本地 JAV/视频 刮削、管理、播放软件，支持命令行一键安装和 Docker 部署。只需简单添加目录，即可打造你的私人 JAV/视频 媒体库，带给你顶级的浏览体验，懒人必备。| Your local JAV/video manager.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,133",
+      "stars": "1,134",
       "forks": "105",
       "addStars": "17",
       "contributors": [

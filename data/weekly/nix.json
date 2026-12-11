@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Weekly Trending",
   "description": "Weekly Trending of Nix Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
+  "pubDate": "Fri, 11 Dec 2026 19:18:24 GMT",
   "items": [
     {
       "title": "NixOS/nixpkgs",
@@ -11,7 +11,7 @@
       "language": "Nix",
       "languageColor": "#7e7eff",
       "stars": "27,138",
-      "forks": "21,041",
+      "forks": "21,040",
       "addStars": "93",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Manage a user environment using Nix [maintainer=@khaneliman, @rycee]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "10,618",
-      "forks": "2,539",
+      "stars": "10,619",
+      "forks": "2,540",
       "addStars": "33",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "2,396",
-      "forks": "357",
+      "stars": "2,397",
+      "forks": "358",
       "addStars": "31",
       "contributors": [
         {

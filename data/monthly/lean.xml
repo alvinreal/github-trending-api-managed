@@ -3,7 +3,7 @@
     <title>GitHub Lean Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Lean Languages in GitHub</description>
-    <pubDate>Fri, 11 Dec 2026 16:22:08 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 19:18:24 GMT</pubDate>
     <item>
       <title>anthropics/formal-math</title>
       <link>https://github.com/anthropics/formal-math</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/anthropics/formal-math</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>2,419</stars>
-      <forks>296</forks>
+      <stars>2,420</stars>
+      <forks>295</forks>
       <addStars>1,963</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/leanprover/lean4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>10,877</stars>
-      <forks>1,193</forks>
+      <stars>10,880</stars>
+      <forks>1,194</forks>
       <addStars>934</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/leanprover-community/mathlib4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>4,822</stars>
-      <forks>2,049</forks>
+      <stars>4,825</stars>
+      <forks>2,050</forks>
       <addStars>363</addStars>
       <contributors>
         <contributor>
@@ -126,7 +126,7 @@
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
       <stars>1,521</stars>
-      <forks>866</forks>
+      <forks>868</forks>
       <addStars>162</addStars>
       <contributors>
         <contributor>
@@ -163,7 +163,7 @@
       <guid>https://github.com/leanprover/cslib</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>898</stars>
+      <stars>899</stars>
       <forks>251</forks>
       <addStars>97</addStars>
       <contributors>
@@ -353,7 +353,7 @@
       <guid>https://github.com/leanprover-community/batteries</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>447</stars>
+      <stars>448</stars>
       <forks>181</forks>
       <addStars>16</addStars>
       <contributors>
@@ -533,44 +533,6 @@
           <avatar>https://avatars.githubusercontent.com/u/38562595?s=40&amp;v=4</avatar>
           <name>pitmonticone</name>
           <url>https://github.com/pitmonticone</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>josevalim/lynx</title>
-      <link>https://github.com/josevalim/lynx</link>
-      <description>Formally verify Erlang/Elixir programs through embedded LEAN proofs</description>
-      <guid>https://github.com/josevalim/lynx</guid>
-      <language>Lean</language>
-      <languageColor>#3d6ac9</languageColor>
-      <stars>399</stars>
-      <forks>26</forks>
-      <addStars>189</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9582?s=40&amp;v=4</avatar>
-          <name>josevalim</name>
-          <url>https://github.com/josevalim</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/923630?s=40&amp;v=4</avatar>
-          <name>rparcus</name>
-          <url>https://github.com/rparcus</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/316890?s=40&amp;v=4</avatar>
-          <name>ericmj</name>
-          <url>https://github.com/ericmj</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/868917?s=40&amp;v=4</avatar>
-          <name>franzejr</name>
-          <url>https://github.com/franzejr</url>
         </contributor>
       </contributors>
     </item>

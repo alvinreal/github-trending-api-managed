@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Daily Trending",
   "description": "Daily Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
+  "pubDate": "Fri, 11 Dec 2026 19:18:24 GMT",
   "items": [
     {
       "title": "Darkkal44/qylock",
@@ -10,7 +10,7 @@
       "description": "A cozy collection of sddm-themes & quickshell lockscreen setups.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "3,324",
+      "stars": "3,323",
       "forks": "133",
       "addStars": "32",
       "contributors": [
@@ -48,7 +48,7 @@
       "language": "QML",
       "languageColor": "#44a51c",
       "stars": "295",
-      "forks": "48",
+      "forks": "47",
       "addStars": "21",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "7,987",
+      "stars": "7,988",
       "forks": "399",
       "addStars": "7",
       "contributors": [
@@ -269,7 +269,7 @@
       "description": "// A Shell // now with less bloat and more stuff!",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "2,060",
+      "stars": "2,061",
       "forks": "121",
       "addStars": "7",
       "contributors": [
@@ -306,7 +306,7 @@
       "description": "QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "640",
+      "stars": "641",
       "forks": "105",
       "addStars": "3",
       "contributors": [
@@ -375,7 +375,7 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,709",
+      "stars": "13,713",
       "forks": "1,052",
       "addStars": "7",
       "contributors": [

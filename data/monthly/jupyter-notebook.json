@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
+  "pubDate": "Fri, 11 Dec 2026 19:18:24 GMT",
   "items": [
     {
       "title": "anthropics/claude-cookbooks",
@@ -10,7 +10,7 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,114",
+      "stars": "56,118",
       "forks": "6,874",
       "addStars": "1,640",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,700",
-      "forks": "2,760",
+      "stars": "23,703",
+      "forks": "2,762",
       "addStars": "724",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,419",
-      "forks": "4,536",
+      "stars": "40,428",
+      "forks": "4,537",
       "addStars": "1,264",
       "contributors": [
         {
@@ -106,7 +106,7 @@
       "description": "Google Research",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "39,708",
+      "stars": "39,706",
       "forks": "8,553",
       "addStars": "591",
       "contributors": [
@@ -138,7 +138,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,598",
+      "stars": "2,601",
       "forks": "547",
       "addStars": "269",
       "contributors": [
@@ -170,7 +170,7 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "77,787",
+      "stars": "77,788",
       "forks": "13,121",
       "addStars": "853",
       "contributors": [
@@ -202,45 +202,13 @@
       ]
     },
     {
-      "title": "microsoft/generative-ai-for-beginners",
-      "url": "https://github.com/microsoft/generative-ai-for-beginners",
-      "description": "21 Lessons, Get Started Building with Generative AI",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "125,212",
-      "forks": "67,718",
-      "addStars": "2,068",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/99078115?s=40&v=4",
-          "name": "skytin1004",
-          "url": "https://github.com/skytin1004"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2511341?s=40&v=4",
-          "name": "leestott",
-          "url": "https://github.com/leestott"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7462909?s=40&v=4",
-          "name": "koreyspace",
-          "url": "https://github.com/koreyspace"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/64026625?s=40&v=4",
-          "name": "john0isaac",
-          "url": "https://github.com/john0isaac"
-        }
-      ]
-    },
-    {
       "title": "alirezadir/AIMLInterviews",
       "url": "https://github.com/alirezadir/AIMLInterviews",
       "description": "A Comprehensive Guide for Generative AI, Agentic AI, Multimodal AI, Physical AI Interviews. Proven Formula for multiple FAANG offers and more",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "10,727",
-      "forks": "1,874",
+      "stars": "10,728",
+      "forks": "1,873",
       "addStars": "753",
       "contributors": [
         {
@@ -276,8 +244,8 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,324",
-      "forks": "3,814",
+      "stars": "26,330",
+      "forks": "3,815",
       "addStars": "879",
       "contributors": [
         {
@@ -298,7 +266,7 @@
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "71,734",
+      "stars": "71,737",
       "forks": "14,035",
       "addStars": "1,156",
       "contributors": [
@@ -372,8 +340,8 @@
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,062",
-      "forks": "4,545",
+      "stars": "18,061",
+      "forks": "4,546",
       "addStars": "221",
       "contributors": [
         {
@@ -463,7 +431,7 @@
       "description": "",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "10,302",
+      "stars": "10,301",
       "forks": "2,357",
       "addStars": "618",
       "contributors": [
@@ -495,8 +463,8 @@
       "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,794",
-      "forks": "658",
+      "stars": "7,797",
+      "forks": "659",
       "addStars": "424",
       "contributors": [
         {
@@ -569,8 +537,8 @@
       "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,597",
-      "forks": "5,509",
+      "stars": "30,595",
+      "forks": "5,507",
       "addStars": "488",
       "contributors": [
         {
@@ -596,7 +564,7 @@
       "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "50,406",
+      "stars": "50,403",
       "forks": "7,850",
       "addStars": "463",
       "contributors": [

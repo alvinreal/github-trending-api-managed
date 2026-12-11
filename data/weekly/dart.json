@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Weekly Trending",
   "description": "Weekly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
+  "pubDate": "Fri, 11 Dec 2026 19:18:24 GMT",
   "items": [
     {
       "title": "InlitX/GymMane",
@@ -10,7 +10,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,471",
+      "stars": "2,474",
       "forks": "282",
       "addStars": "400",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,011",
-      "forks": "1,980",
+      "stars": "31,013",
+      "forks": "1,981",
       "addStars": "235",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,346",
+      "stars": "1,348",
       "forks": "250",
       "addStars": "99",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,046",
-      "forks": "1,849",
+      "stars": "22,047",
+      "forks": "1,850",
       "addStars": "337",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "Immersion language-learning suite: EPUB reader, video subtitle lookup, audiobook sync, and one-tap Anki mining. Android / Windows / macOS / iOS.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,137",
+      "stars": "1,141",
       "forks": "63",
       "addStars": "98",
       "contributors": [
@@ -297,7 +297,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "4,558",
-      "forks": "451",
+      "forks": "452",
       "addStars": "48",
       "contributors": [
         {
@@ -333,7 +333,7 @@
       "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "34,007",
+      "stars": "34,006",
       "forks": "4,688",
       "addStars": "154",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "3,196",
+      "stars": "3,197",
       "forks": "467",
       "addStars": "82",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "哔咔漫画(PicACG/Bika/Pica)第三方跨平台客户端，清爽无广告",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,851",
+      "stars": "1,854",
       "forks": "49",
       "addStars": "49",
       "contributors": [
@@ -419,7 +419,7 @@
       "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,875",
+      "stars": "1,877",
       "forks": "432",
       "addStars": "93",
       "contributors": [

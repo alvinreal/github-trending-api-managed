@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Daily Trending",
   "description": "Daily Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
+  "pubDate": "Fri, 11 Dec 2026 19:18:24 GMT",
   "items": [
     {
       "title": "sudiptacmd/homedroid",
@@ -10,9 +10,9 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,723",
+      "stars": "2,755",
       "forks": "229",
-      "addStars": "332",
+      "addStars": "294",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/56980003?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "6,308",
-      "forks": "235",
-      "addStars": "429",
+      "stars": "6,374",
+      "forks": "236",
+      "addStars": "447",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/123474119?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "翻墙-科学上网",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "58,958",
+      "stars": "58,959",
       "forks": "8,900",
-      "addStars": "106",
+      "addStars": "46",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4361923?s=40&v=4",
@@ -106,9 +106,9 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,593",
+      "stars": "11,598",
       "forks": "1,287",
-      "addStars": "21",
+      "addStars": "19",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/11805592?s=40&v=4",
@@ -143,7 +143,7 @@
       "description": "CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,935",
+      "stars": "2,937",
       "forks": "162",
       "addStars": "87",
       "contributors": [
@@ -180,8 +180,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "36,181",
-      "forks": "3,952",
+      "stars": "36,195",
+      "forks": "3,955",
       "addStars": "131",
       "contributors": [
         {
@@ -208,6 +208,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/50289872?s=40&v=4",
           "name": "tclement0922",
           "url": "https://github.com/tclement0922"
+        }
+      ]
+    },
+    {
+      "title": "LUC4N3X/Levyra-deepsound",
+      "url": "https://github.com/LUC4N3X/Levyra-deepsound",
+      "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "3,993",
+      "forks": "153",
+      "addStars": "576",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/241364318?s=40&v=4",
+          "name": "LUC4N3X",
+          "url": "https://github.com/LUC4N3X"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
+          "name": "mvanhorn",
+          "url": "https://github.com/mvanhorn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/193658509?s=40&v=4",
+          "name": "Boy-Offi9",
+          "url": "https://github.com/Boy-Offi9"
         }
       ]
     },
@@ -249,7 +276,7 @@
       "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,753",
+      "stars": "1,758",
       "forks": "124",
       "addStars": "287",
       "contributors": [
@@ -271,7 +298,7 @@
       "description": "Unlock the hidden Samsung DeX and desktop capabilities of Android, and run a desktop environment directly on your device.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,319",
+      "stars": "1,320",
       "forks": "86",
       "addStars": "12",
       "contributors": [

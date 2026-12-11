@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
+  "pubDate": "Fri, 11 Dec 2026 19:18:24 GMT",
   "items": [
     {
       "title": "ddalcu/mlx-serve",
@@ -11,7 +11,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "2,826",
-      "forks": "322",
+      "forks": "321",
       "addStars": "96",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,307",
-      "forks": "502",
+      "stars": "4,309",
+      "forks": "503",
       "addStars": "172",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,637",
+      "stars": "43,635",
       "forks": "3,106",
       "addStars": "152",
       "contributors": [
@@ -154,7 +154,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "65,156",
-      "forks": "4,051",
+      "forks": "4,052",
       "addStars": "382",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,709",
-      "forks": "575",
+      "stars": "2,711",
+      "forks": "576",
       "addStars": "106",
       "contributors": [
         {
@@ -218,7 +218,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "437",
-      "forks": "37",
+      "forks": "38",
       "addStars": "52",
       "contributors": [
         {
@@ -291,7 +291,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,695",
+      "stars": "17,697",
       "forks": "955",
       "addStars": "100",
       "contributors": [
@@ -328,7 +328,7 @@
       "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,534",
+      "stars": "4,533",
       "forks": "226",
       "addStars": "21",
       "contributors": [
@@ -508,7 +508,7 @@
       "description": "Toolkit for building native desktop apps",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "7,880",
+      "stars": "7,881",
       "forks": "336",
       "addStars": "13",
       "contributors": [
@@ -582,8 +582,8 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,121",
-      "forks": "2,193",
+      "stars": "43,123",
+      "forks": "2,192",
       "addStars": "273",
       "contributors": [
         {

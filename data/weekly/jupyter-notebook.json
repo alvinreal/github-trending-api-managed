@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 16:22:08 GMT",
+  "pubDate": "Fri, 11 Dec 2026 19:18:24 GMT",
   "items": [
     {
       "title": "NVIDIA-NeMo/Nemotron",
@@ -10,7 +10,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,598",
+      "stars": "2,601",
       "forks": "547",
       "addStars": "153",
       "contributors": [
@@ -43,7 +43,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "22,062",
-      "forks": "2,913",
+      "forks": "2,914",
       "addStars": "84",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,114",
+      "stars": "56,118",
       "forks": "6,874",
       "addStars": "433",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,191",
-      "forks": "2,862",
+      "stars": "18,192",
+      "forks": "2,861",
       "addStars": "77",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular data to Gen AI. 100+ metrics.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,130",
+      "stars": "8,133",
       "forks": "998",
       "addStars": "33",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Public repo for HF blog posts",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "3,601",
+      "stars": "3,600",
       "forks": "1,080",
       "addStars": "13",
       "contributors": [
@@ -334,7 +334,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "168",
-      "forks": "444",
+      "forks": "445",
       "addStars": "14",
       "contributors": [
         {
@@ -408,7 +408,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "8,731",
-      "forks": "59,661",
+      "forks": "59,660",
       "addStars": "14",
       "contributors": [
         {
@@ -477,7 +477,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "938",
-      "forks": "1,739",
+      "forks": "1,740",
       "addStars": "6",
       "contributors": [
         {
