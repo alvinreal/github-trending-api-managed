@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Daily Trending",
   "description": "Daily Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "AFK-surf/Comma",
@@ -10,7 +10,7 @@
       "description": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "835",
+      "stars": "836",
       "forks": "70",
       "addStars": "3",
       "contributors": [
@@ -144,7 +144,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "30,067",
-      "forks": "1,968",
+      "forks": "1,969",
       "addStars": "12",
       "contributors": [
         {

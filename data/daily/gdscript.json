@@ -2,7 +2,7 @@
   "title": "GitHub Gdscript Languages Daily Trending",
   "description": "Daily Trending of Gdscript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "hi-godot/godot-ai",
@@ -10,7 +10,7 @@
       "description": "Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "4,026",
+      "stars": "4,029",
       "forks": "219",
       "addStars": "15",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "A procedural textures authoring and 3D model painting tool based on the Godot game engine",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "6,459",
+      "stars": "6,460",
       "forks": "436",
       "addStars": "9",
       "contributors": [

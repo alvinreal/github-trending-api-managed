@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "anthropics/claude-cookbooks",
@@ -10,8 +10,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,040",
-      "forks": "6,859",
+      "stars": "56,045",
+      "forks": "6,861",
       "addStars": "104",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "92,730",
-      "forks": "23,057",
+      "stars": "92,731",
+      "forks": "23,058",
       "addStars": "31",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,689",
-      "forks": "2,755",
+      "stars": "23,690",
+      "forks": "2,757",
       "addStars": "13",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "📚 从零开始构建大模型",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "35,291",
+      "stars": "35,290",
       "forks": "3,361",
       "addStars": "17",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,586",
+      "stars": "2,587",
       "forks": "542",
       "addStars": "23",
       "contributors": [
@@ -255,7 +255,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "19,546",
-      "forks": "5,247",
+      "forks": "5,246",
       "addStars": "4",
       "contributors": [
         {
@@ -466,7 +466,7 @@
       "description": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "24,998",
+      "stars": "24,999",
       "forks": "3,002",
       "addStars": "5",
       "contributors": [
@@ -609,8 +609,8 @@
       "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,376",
-      "forks": "9,128",
+      "stars": "47,377",
+      "forks": "9,130",
       "addStars": "18",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,8 +10,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "103,233",
-      "forks": "6,021",
+      "stars": "103,237",
+      "forks": "6,020",
       "addStars": "5,240",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "80,244",
+      "stars": "80,243",
       "forks": "6,462",
       "addStars": "1,767",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,770",
+      "stars": "2,771",
       "forks": "245",
       "addStars": "1,360",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "30,987",
+      "stars": "30,988",
       "forks": "1,981",
       "addStars": "1,034",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,006",
+      "stars": "22,007",
       "forks": "1,834",
       "addStars": "1,496",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "34,001",
+      "stars": "34,000",
       "forks": "4,689",
       "addStars": "511",
       "contributors": [
@@ -387,8 +387,8 @@
       "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,863",
-      "forks": "431",
+      "stars": "1,864",
+      "forks": "432",
       "addStars": "341",
       "contributors": [
         {

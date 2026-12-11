@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Monthly Trending",
   "description": "Monthly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "apache/spark",
@@ -121,7 +121,7 @@
       "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "74,139",
+      "stars": "74,140",
       "forks": "13,212",
       "addStars": "170",
       "contributors": [

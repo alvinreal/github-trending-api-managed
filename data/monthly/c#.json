@@ -2,7 +2,7 @@
   "title": "GitHub C# Languages Monthly Trending",
   "description": "Monthly Trending of C# Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "luka-dev/mib2q-carplay-rgi",
@@ -47,7 +47,7 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,367",
+      "stars": "7,368",
       "forks": "2,946",
       "addStars": "10",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "281",
+      "stars": "283",
       "forks": "28",
       "addStars": "11",
       "contributors": [
@@ -159,7 +159,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "17,312",
-      "forks": "10,689",
+      "forks": "10,690",
       "addStars": "11",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,503",
+      "stars": "2,504",
       "forks": "401",
       "addStars": "23",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "This project aims to enhance the working environment on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "34,527",
+      "stars": "34,528",
       "forks": "1,405",
       "addStars": "12",
       "contributors": [
@@ -338,7 +338,7 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,126",
+      "stars": "3,128",
       "forks": "755",
       "addStars": "23",
       "contributors": [
@@ -412,8 +412,8 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,864",
-      "forks": "185",
+      "stars": "2,867",
+      "forks": "186",
       "addStars": "31",
       "contributors": [
         {
@@ -523,7 +523,7 @@
       "description": "Open-source vector similarity search for Postgres",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "23,997",
+      "stars": "23,999",
       "forks": "1,431",
       "addStars": "15",
       "contributors": [

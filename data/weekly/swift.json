@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "TelegramMessenger/telegram-macos",
@@ -47,8 +47,8 @@
       "description": "bluetooth mesh chat, IRC vibes",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "37,309",
-      "forks": "5,904",
+      "stars": "37,311",
+      "forks": "5,903",
       "addStars": "77",
       "contributors": [
         {
@@ -158,7 +158,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,429",
+      "stars": "8,430",
       "forks": "487",
       "addStars": "367",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,619",
+      "stars": "9,621",
       "forks": "3,523",
       "addStars": "91",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,613",
+      "stars": "120,616",
       "forks": "11,179",
       "addStars": "525",
       "contributors": [

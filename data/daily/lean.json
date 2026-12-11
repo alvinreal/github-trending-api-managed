@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Daily Trending",
   "description": "Daily Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "leanprover/lean4",
@@ -10,7 +10,7 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "10,850",
+      "stars": "10,854",
       "forks": "1,193",
       "addStars": "40",
       "contributors": [
@@ -122,7 +122,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "4,817",
-      "forks": "2,046",
+      "forks": "2,047",
       "addStars": "8",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "951",
-      "forks": "280",
+      "stars": "952",
+      "forks": "282",
       "addStars": "3",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,512",
+      "stars": "1,513",
       "forks": "862",
       "addStars": "8",
       "contributors": [

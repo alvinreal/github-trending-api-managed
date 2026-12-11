@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "thesysdev/openui",
@@ -10,8 +10,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "22,430",
-      "forks": "1,745",
+      "stars": "22,446",
+      "forks": "1,746",
       "addStars": "5,893",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "16,430",
-      "forks": "1,381",
+      "stars": "16,505",
+      "forks": "1,390",
       "addStars": "6,347",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,660",
-      "forks": "1,046",
+      "stars": "5,668",
+      "forks": "1,049",
       "addStars": "2,859",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "22,907",
-      "forks": "3,370",
+      "stars": "22,921",
+      "forks": "3,375",
       "addStars": "2,909",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
       "languageColor": "",
-      "stars": "138,692",
+      "stars": "138,706",
       "forks": "15,118",
       "addStars": "6,790",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "59,779",
-      "forks": "6,906",
+      "stars": "59,812",
+      "forks": "6,909",
       "addStars": "9,398",
       "contributors": [
         {
@@ -227,7 +227,7 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "92,320",
+      "stars": "92,323",
       "forks": "39,880",
       "addStars": "1,566",
       "contributors": [
@@ -264,8 +264,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "172,651",
-      "forks": "11,086",
+      "stars": "172,815",
+      "forks": "11,094",
       "addStars": "18,651",
       "contributors": [
         {
@@ -301,8 +301,8 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,376",
-      "forks": "2,630",
+      "stars": "25,381",
+      "forks": "2,631",
       "addStars": "1,179",
       "contributors": [
         {
@@ -333,7 +333,7 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,648",
+      "stars": "33,654",
       "forks": "2,929",
       "addStars": "2,610",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,121",
+      "stars": "3,125",
       "forks": "167",
       "addStars": "945",
       "contributors": [
@@ -407,7 +407,7 @@
       "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,228",
+      "stars": "1,233",
       "forks": "273",
       "addStars": "349",
       "contributors": [
@@ -444,8 +444,8 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "4,318",
-      "forks": "7,841",
+      "stars": "4,321",
+      "forks": "7,842",
       "addStars": "1,372",
       "contributors": [
         {
@@ -476,8 +476,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,633",
-      "forks": "1,954",
+      "stars": "10,649",
+      "forks": "1,957",
       "addStars": "3,337",
       "contributors": [
         {
@@ -508,8 +508,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "23,075",
-      "forks": "2,720",
+      "stars": "23,091",
+      "forks": "2,723",
       "addStars": "1,756",
       "contributors": [
         {
@@ -545,8 +545,8 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "83,187",
-      "forks": "7,999",
+      "stars": "83,197",
+      "forks": "8,002",
       "addStars": "2,496",
       "contributors": [
         {
@@ -577,8 +577,8 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "107,447",
-      "forks": "7,435",
+      "stars": "107,468",
+      "forks": "7,436",
       "addStars": "4,584",
       "contributors": [
         {
@@ -609,7 +609,7 @@
       "description": "A guide on how to use the Figma MCP server",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,570",
+      "stars": "2,572",
       "forks": "299",
       "addStars": "304",
       "contributors": [
@@ -646,8 +646,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,725",
-      "forks": "2,035",
+      "stars": "21,788",
+      "forks": "2,040",
       "addStars": "1,916",
       "contributors": [
         {

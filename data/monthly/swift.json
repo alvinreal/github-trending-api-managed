@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "apple/container",
@@ -47,7 +47,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,739",
+      "stars": "2,742",
       "forks": "226",
       "addStars": "1,392",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,613",
+      "stars": "120,616",
       "forks": "11,179",
       "addStars": "2,648",
       "contributors": [
@@ -281,7 +281,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,322",
+      "stars": "15,323",
       "forks": "1,438",
       "addStars": "1,346",
       "contributors": [
@@ -318,7 +318,7 @@
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "25,028",
+      "stars": "25,029",
       "forks": "2,173",
       "addStars": "555",
       "contributors": [
@@ -355,7 +355,7 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,619",
+      "stars": "9,621",
       "forks": "3,523",
       "addStars": "231",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,429",
+      "stars": "8,430",
       "forks": "487",
       "addStars": "741",
       "contributors": [
@@ -493,7 +493,7 @@
       "description": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "5,346",
+      "stars": "5,349",
       "forks": "517",
       "addStars": "300",
       "contributors": [

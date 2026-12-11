@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Monthly Trending",
   "description": "Monthly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "google-labs-code/stitch-skills",
@@ -10,8 +10,8 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,730",
-      "forks": "1,824",
+      "stars": "17,735",
+      "forks": "1,825",
       "addStars": "9,074",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,155",
+      "stars": "17,159",
       "forks": "1,399",
       "addStars": "7,241",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "95,869",
-      "forks": "16,329",
+      "stars": "95,913",
+      "forks": "16,339",
       "addStars": "41,066",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,671",
-      "forks": "603",
+      "stars": "6,680",
+      "forks": "605",
       "addStars": "4,221",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "23,077",
-      "forks": "2,720",
+      "stars": "23,095",
+      "forks": "2,723",
       "addStars": "7,199",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,068",
-      "forks": "1,566",
+      "stars": "16,075",
+      "forks": "1,569",
       "addStars": "9,251",
       "contributors": [
         {
@@ -212,7 +212,7 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "219,047",
+      "stars": "219,060",
       "forks": "11,546",
       "addStars": "19,371",
       "contributors": [
@@ -244,8 +244,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "172,689",
-      "forks": "11,087",
+      "stars": "172,882",
+      "forks": "11,103",
       "addStars": "51,812",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "31,771",
-      "forks": "4,541",
+      "stars": "31,774",
+      "forks": "4,542",
       "addStars": "11,559",
       "contributors": [
         {
@@ -318,7 +318,7 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "35,916",
+      "stars": "35,921",
       "forks": "2,809",
       "addStars": "14,231",
       "contributors": [
@@ -387,8 +387,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "22,437",
-      "forks": "1,745",
+      "stars": "22,452",
+      "forks": "1,746",
       "addStars": "7,404",
       "contributors": [
         {
@@ -493,7 +493,7 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "43,133",
+      "stars": "43,135",
       "forks": "3,844",
       "addStars": "4,394",
       "contributors": [
@@ -525,8 +525,8 @@
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "64,297",
-      "forks": "9,559",
+      "stars": "64,310",
+      "forks": "9,561",
       "addStars": "14,547",
       "contributors": [
         {
@@ -562,7 +562,7 @@
       "description": "An open-source AI coding agent that lives in your terminal.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "31,278",
+      "stars": "31,279",
       "forks": "3,625",
       "addStars": "2,243",
       "contributors": [
@@ -600,7 +600,7 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": "86,583",
-      "forks": "16,422",
+      "forks": "16,421",
       "addStars": "2,000",
       "contributors": [
         {
@@ -631,7 +631,7 @@
       "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "26,327",
+      "stars": "26,333",
       "forks": "2,363",
       "addStars": "7,991",
       "contributors": [
@@ -663,7 +663,7 @@
       "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,604",
+      "stars": "11,609",
       "forks": "2,082",
       "addStars": "3,862",
       "contributors": [
@@ -700,7 +700,7 @@
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,059",
+      "stars": "15,061",
       "forks": "1,911",
       "addStars": "4,521",
       "contributors": [

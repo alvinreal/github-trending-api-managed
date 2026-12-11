@@ -2,7 +2,7 @@
   "title": "GitHub Batchfile Languages Monthly Trending",
   "description": "Monthly Trending of Batchfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "pal1000/mesa-dist-win",
@@ -84,7 +84,7 @@
       "description": "A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11.",
       "language": "Batchfile",
       "languageColor": "#C1F12E",
-      "stars": "8,844",
+      "stars": "8,845",
       "forks": "553",
       "addStars": "206",
       "contributors": [
@@ -143,7 +143,7 @@
       "description": "Python best practices guidebook, written for humans.",
       "language": "Batchfile",
       "languageColor": "#C1F12E",
-      "stars": "29,960",
+      "stars": "29,959",
       "forks": "5,869",
       "addStars": "87",
       "contributors": [

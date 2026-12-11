@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Daily Trending",
   "description": "Daily Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "elastic/elasticsearch",
@@ -10,8 +10,8 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "79,425",
-      "forks": "26,220",
+      "stars": "79,431",
+      "forks": "26,221",
       "addStars": "238",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "32,460",
+      "stars": "32,461",
       "forks": "3,647",
       "addStars": "31",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,324",
+      "stars": "38,325",
       "forks": "9,324",
       "addStars": "27",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,009",
+      "stars": "16,010",
       "forks": "2,564",
       "addStars": "13",
       "contributors": [
@@ -154,7 +154,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "14,140",
-      "forks": "3,046",
+      "forks": "3,045",
       "addStars": "6",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,623",
+      "stars": "40,624",
       "forks": "10,315",
       "addStars": "27",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "All-in-one IoT Platform - Device management, data collection, processing and visualization.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "22,772",
+      "stars": "22,774",
       "forks": "6,590",
       "addStars": "5",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "A browser automation framework and ecosystem.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,651",
+      "stars": "34,652",
       "forks": "8,746",
       "addStars": "14",
       "contributors": [
@@ -434,8 +434,8 @@
       "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,923",
-      "forks": "8,762",
+      "stars": "40,927",
+      "forks": "8,763",
       "addStars": "42",
       "contributors": [
         {

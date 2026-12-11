@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Monthly Trending",
   "description": "Monthly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "we-promise/sure",
@@ -10,8 +10,8 @@
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "19,433",
-      "forks": "1,720",
+      "stars": "19,434",
+      "forks": "1,721",
       "addStars": "7,612",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "41,260",
+      "stars": "41,261",
       "forks": "10,079",
       "addStars": "1,783",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,168",
-      "forks": "3,920",
+      "stars": "18,169",
+      "forks": "3,921",
       "addStars": "964",
       "contributors": [
         {
@@ -350,7 +350,7 @@
       "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,622",
+      "stars": "42,623",
       "forks": "6,071",
       "addStars": "281",
       "contributors": [
@@ -425,7 +425,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "22,344",
-      "forks": "12,263",
+      "forks": "12,264",
       "addStars": "71",
       "contributors": [
         {
@@ -535,7 +535,7 @@
       "description": "🍺 The Package Manager for Everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,555",
+      "stars": "50,556",
       "forks": "11,474",
       "addStars": "348",
       "contributors": [

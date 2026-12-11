@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -10,7 +10,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,324",
+      "stars": "38,325",
       "forks": "9,324",
       "addStars": "592",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "79,425",
-      "forks": "26,220",
+      "stars": "79,431",
+      "forks": "26,221",
       "addStars": "1,741",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "66,724",
+      "stars": "66,729",
       "forks": "8,653",
       "addStars": "2,331",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "LSPosed Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "25,897",
+      "stars": "25,900",
       "forks": "3,596",
       "addStars": "573",
       "contributors": [
@@ -407,8 +407,8 @@
       "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,923",
-      "forks": "8,762",
+      "stars": "40,927",
+      "forks": "8,763",
       "addStars": "657",
       "contributors": [
         {
@@ -444,7 +444,7 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "436",
+      "stars": "437",
       "forks": "85",
       "addStars": "230",
       "contributors": [
@@ -509,7 +509,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "60,350",
-      "forks": "39,194",
+      "forks": "39,196",
       "addStars": "138",
       "contributors": [
         {
@@ -545,7 +545,7 @@
       "description": "Sketchware Pro's sources in Java. Now anyone can contribute to Sketchware Pro.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,920",
+      "stars": "1,921",
       "forks": "781",
       "addStars": "84",
       "contributors": [
@@ -619,7 +619,7 @@
       "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,187",
+      "stars": "1,188",
       "forks": "81",
       "addStars": "477",
       "contributors": [

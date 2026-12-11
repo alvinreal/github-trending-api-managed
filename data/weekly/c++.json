@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "jesdga95/basalt",
@@ -10,8 +10,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,660",
-      "forks": "1,046",
+      "stars": "5,668",
+      "forks": "1,049",
       "addStars": "2,859",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "59,779",
-      "forks": "6,906",
+      "stars": "59,813",
+      "forks": "6,911",
       "addStars": "9,398",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "92,320",
+      "stars": "92,323",
       "forks": "39,880",
       "addStars": "1,566",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,302",
-      "forks": "1,453",
+      "stars": "13,311",
+      "forks": "1,454",
       "addStars": "1,968",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,868",
-      "forks": "381",
+      "stars": "3,869",
+      "forks": "382",
       "addStars": "686",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "138,634",
-      "forks": "26,979",
+      "stars": "138,645",
+      "forks": "26,980",
       "addStars": "1,714",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,441",
+      "stars": "9,443",
       "forks": "832",
       "addStars": "378",
       "contributors": [
@@ -370,8 +370,8 @@
       "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,819",
-      "forks": "609",
+      "stars": "8,820",
+      "forks": "610",
       "addStars": "336",
       "contributors": [
         {
@@ -407,7 +407,7 @@
       "description": "The JavaScript / Wasm runtime that powers Cloudflare Workers",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,750",
+      "stars": "9,751",
       "forks": "869",
       "addStars": "369",
       "contributors": [
@@ -444,8 +444,8 @@
       "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "36,434",
-      "forks": "6,559",
+      "stars": "36,435",
+      "forks": "6,560",
       "addStars": "433",
       "contributors": [
         {
@@ -518,7 +518,7 @@
       "description": "DuckDB is a high-performance analytical database system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "43,970",
+      "stars": "43,971",
       "forks": "4,293",
       "addStars": "326",
       "contributors": [
@@ -556,7 +556,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "5,176",
-      "forks": "513",
+      "forks": "514",
       "addStars": "46",
       "contributors": [
         {

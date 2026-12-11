@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 00:06:18 GMT",
+  "pubDate": "Fri, 11 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,8 +10,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "16,447",
-      "forks": "1,383",
+      "stars": "16,528",
+      "forks": "1,393",
       "addStars": "1,741",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,521",
-      "forks": "145",
+      "stars": "4,570",
+      "forks": "148",
       "addStars": "948",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "910",
-      "forks": "153",
+      "stars": "914",
+      "forks": "154",
       "addStars": "127",
       "contributors": [
         {
@@ -138,8 +138,8 @@
       "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,250",
-      "forks": "1,417",
+      "stars": "22,255",
+      "forks": "1,418",
       "addStars": "74",
       "contributors": [
         {
@@ -175,7 +175,7 @@
       "description": "Algorithm powering the For You feed on X",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "34,726",
+      "stars": "34,730",
       "forks": "5,572",
       "addStars": "23",
       "contributors": [
@@ -202,7 +202,7 @@
       "description": "A WiFi security auditing software",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,622",
+      "stars": "7,623",
       "forks": "1,150",
       "addStars": "90",
       "contributors": [
@@ -234,8 +234,8 @@
       "description": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,938",
-      "forks": "1,099",
+      "stars": "24,941",
+      "forks": "1,100",
       "addStars": "35",
       "contributors": [
         {
