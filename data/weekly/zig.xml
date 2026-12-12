@@ -3,7 +3,45 @@
     <title>GitHub Zig Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Zig Languages in GitHub</description>
-    <pubDate>Sat, 12 Dec 2026 10:06:10 GMT</pubDate>
+    <pubDate>Sat, 12 Dec 2026 13:18:17 GMT</pubDate>
+    <item>
+      <title>vercel-labs/fx</title>
+      <link>https://github.com/vercel-labs/fx</link>
+      <description>Unix like coding agent</description>
+      <guid>https://github.com/vercel-labs/fx</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>4,315</stars>
+      <forks>505</forks>
+      <addStars>190</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/221089582?s=40&amp;v=4</avatar>
+          <name>fazxes</name>
+          <url>https://github.com/fazxes</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20717318?s=40&amp;v=4</avatar>
+          <name>suarezesteban</name>
+          <url>https://github.com/suarezesteban</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/108890394?s=40&amp;v=4</avatar>
+          <name>DarlingtonDeveloper</name>
+          <url>https://github.com/DarlingtonDeveloper</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/28912696?s=40&amp;v=4</avatar>
+          <name>samcx</name>
+          <url>https://github.com/samcx</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/865200?s=40&amp;v=4</avatar>
+          <name>andresriancho</name>
+          <url>https://github.com/andresriancho</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>ddalcu/mlx-serve</title>
       <link>https://github.com/ddalcu/mlx-serve</link>
@@ -11,7 +49,7 @@
       <guid>https://github.com/ddalcu/mlx-serve</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>2,836</stars>
+      <stars>2,837</stars>
       <forks>323</forks>
       <addStars>96</addStars>
       <contributors>
@@ -76,51 +114,13 @@
       </contributors>
     </item>
     <item>
-      <title>vercel-labs/fx</title>
-      <link>https://github.com/vercel-labs/fx</link>
-      <description>Unix like coding agent</description>
-      <guid>https://github.com/vercel-labs/fx</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>4,315</stars>
-      <forks>505</forks>
-      <addStars>190</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/221089582?s=40&amp;v=4</avatar>
-          <name>fazxes</name>
-          <url>https://github.com/fazxes</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20717318?s=40&amp;v=4</avatar>
-          <name>suarezesteban</name>
-          <url>https://github.com/suarezesteban</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/108890394?s=40&amp;v=4</avatar>
-          <name>DarlingtonDeveloper</name>
-          <url>https://github.com/DarlingtonDeveloper</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/28912696?s=40&amp;v=4</avatar>
-          <name>samcx</name>
-          <url>https://github.com/samcx</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/865200?s=40&amp;v=4</avatar>
-          <name>andresriancho</name>
-          <url>https://github.com/andresriancho</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>ziglang/zig</title>
       <link>https://github.com/ziglang/zig</link>
       <description>Moved to Codeberg</description>
       <guid>https://github.com/ziglang/zig</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>43,548</stars>
+      <stars>43,550</stars>
       <forks>3,078</forks>
       <addStars>115</addStars>
       <contributors>
@@ -158,8 +158,8 @@
       <guid>https://github.com/ghostty-org/ghostty</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>65,152</stars>
-      <forks>4,052</forks>
+      <stars>65,153</stars>
+      <forks>4,053</forks>
       <addStars>346</addStars>
       <contributors>
         <contributor>
@@ -186,7 +186,7 @@
       <guid>https://github.com/ashhart/TensorFold</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>2,723</stars>
+      <stars>2,724</stars>
       <forks>578</forks>
       <addStars>106</addStars>
       <contributors>
@@ -213,89 +213,13 @@
       </contributors>
     </item>
     <item>
-      <title>justrach/codegraff</title>
-      <link>https://github.com/justrach/codegraff</link>
-      <description>graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs</description>
-      <guid>https://github.com/justrach/codegraff</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>439</stars>
-      <forks>38</forks>
-      <addStars>51</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/54503978?s=40&amp;v=4</avatar>
-          <name>justrach</name>
-          <url>https://github.com/justrach</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/295582517?s=40&amp;v=4</avatar>
-          <name>blackfloofi</name>
-          <url>https://github.com/blackfloofi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
-          <name>cursoragent</name>
-          <url>https://github.com/cursoragent</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/85774423?s=40&amp;v=4</avatar>
-          <name>yxlyx</name>
-          <url>https://github.com/yxlyx</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>zigtools/zls</title>
-      <link>https://github.com/zigtools/zls</link>
-      <description>A language server for Zig supporting developers with features like autocomplete and goto definition</description>
-      <guid>https://github.com/zigtools/zls</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>5,487</stars>
-      <forks>489</forks>
-      <addStars>55</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19954306?s=40&amp;v=4</avatar>
-          <name>techatrix</name>
-          <url>https://github.com/techatrix</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/265903?s=40&amp;v=4</avatar>
-          <name>alexnask</name>
-          <url>https://github.com/alexnask</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19855629?s=40&amp;v=4</avatar>
-          <name>SuperAuguste</name>
-          <url>https://github.com/SuperAuguste</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/70830482?s=40&amp;v=4</avatar>
-          <name>FnControlOption</name>
-          <url>https://github.com/FnControlOption</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2286349?s=40&amp;v=4</avatar>
-          <name>leecannon</name>
-          <url>https://github.com/leecannon</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>tigerbeetle/tigerbeetle</title>
       <link>https://github.com/tigerbeetle/tigerbeetle</link>
       <description>The financial transactions database designed for mission critical safety and performance.</description>
       <guid>https://github.com/tigerbeetle/tigerbeetle</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>17,681</stars>
+      <stars>17,683</stars>
       <forks>955</forks>
       <addStars>101</addStars>
       <contributors>
@@ -327,40 +251,40 @@
       </contributors>
     </item>
     <item>
-      <title>zml/zml</title>
-      <link>https://github.com/zml/zml</link>
-      <description>Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild</description>
-      <guid>https://github.com/zml/zml</guid>
+      <title>justrach/codegraff</title>
+      <link>https://github.com/justrach/codegraff</link>
+      <description>graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs</description>
+      <guid>https://github.com/justrach/codegraff</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>4,534</stars>
-      <forks>225</forks>
-      <addStars>19</addStars>
+      <stars>438</stars>
+      <forks>38</forks>
+      <addStars>51</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1839807?s=40&amp;v=4</avatar>
-          <name>Corendos</name>
-          <url>https://github.com/Corendos</url>
+          <avatar>https://avatars.githubusercontent.com/u/54503978?s=40&amp;v=4</avatar>
+          <name>justrach</name>
+          <url>https://github.com/justrach</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/137467?s=40&amp;v=4</avatar>
-          <name>steeve</name>
-          <url>https://github.com/steeve</url>
+          <avatar>https://avatars.githubusercontent.com/u/295582517?s=40&amp;v=4</avatar>
+          <name>blackfloofi</name>
+          <url>https://github.com/blackfloofi</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5920036?s=40&amp;v=4</avatar>
-          <name>gwenzek</name>
-          <url>https://github.com/gwenzek</url>
+          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
+          <name>cursoragent</name>
+          <url>https://github.com/cursoragent</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/823630?s=40&amp;v=4</avatar>
-          <name>hugomano</name>
-          <url>https://github.com/hugomano</url>
+          <avatar>https://avatars.githubusercontent.com/u/85774423?s=40&amp;v=4</avatar>
+          <name>yxlyx</name>
+          <url>https://github.com/yxlyx</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7884413?s=40&amp;v=4</avatar>
-          <name>Finistere</name>
-          <url>https://github.com/Finistere</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
       </contributors>
     </item>
@@ -403,73 +327,78 @@
       </contributors>
     </item>
     <item>
-      <title>Loongphy/codex-auth</title>
-      <link>https://github.com/Loongphy/codex-auth</link>
-      <description>A CLI tool to switch and manage Codex accounts</description>
-      <guid>https://github.com/Loongphy/codex-auth</guid>
+      <title>zigtools/zls</title>
+      <link>https://github.com/zigtools/zls</link>
+      <description>A language server for Zig supporting developers with features like autocomplete and goto definition</description>
+      <guid>https://github.com/zigtools/zls</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>2,915</stars>
-      <forks>167</forks>
-      <addStars>15</addStars>
+      <stars>5,487</stars>
+      <forks>488</forks>
+      <addStars>55</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/42089082?s=40&amp;v=4</avatar>
-          <name>Loongphy</name>
-          <url>https://github.com/Loongphy</url>
+          <avatar>https://avatars.githubusercontent.com/u/19954306?s=40&amp;v=4</avatar>
+          <name>techatrix</name>
+          <url>https://github.com/techatrix</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/198355839?s=40&amp;v=4</avatar>
-          <name>DRanger666</name>
-          <url>https://github.com/DRanger666</url>
+          <avatar>https://avatars.githubusercontent.com/u/265903?s=40&amp;v=4</avatar>
+          <name>alexnask</name>
+          <url>https://github.com/alexnask</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
-          <name>cursoragent</name>
-          <url>https://github.com/cursoragent</url>
+          <avatar>https://avatars.githubusercontent.com/u/19855629?s=40&amp;v=4</avatar>
+          <name>SuperAuguste</name>
+          <url>https://github.com/SuperAuguste</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/201271?s=40&amp;v=4</avatar>
-          <name>johnknott</name>
-          <url>https://github.com/johnknott</url>
+          <avatar>https://avatars.githubusercontent.com/u/70830482?s=40&amp;v=4</avatar>
+          <name>FnControlOption</name>
+          <url>https://github.com/FnControlOption</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2286349?s=40&amp;v=4</avatar>
+          <name>leecannon</name>
+          <url>https://github.com/leecannon</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>neurosnap/zmx</title>
-      <link>https://github.com/neurosnap/zmx</link>
-      <description>Session attach/detach for the terminal</description>
-      <guid>https://github.com/neurosnap/zmx</guid>
+      <title>zml/zml</title>
+      <link>https://github.com/zml/zml</link>
+      <description>Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild</description>
+      <guid>https://github.com/zml/zml</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>2,333</stars>
-      <forks>192</forks>
-      <addStars>12</addStars>
+      <stars>4,534</stars>
+      <forks>225</forks>
+      <addStars>19</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1940365?s=40&amp;v=4</avatar>
-          <name>neurosnap</name>
-          <url>https://github.com/neurosnap</url>
+          <avatar>https://avatars.githubusercontent.com/u/1839807?s=40&amp;v=4</avatar>
+          <name>Corendos</name>
+          <url>https://github.com/Corendos</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/62671086?s=40&amp;v=4</avatar>
-          <name>barrettruth</name>
-          <url>https://github.com/barrettruth</url>
+          <avatar>https://avatars.githubusercontent.com/u/137467?s=40&amp;v=4</avatar>
+          <name>steeve</name>
+          <url>https://github.com/steeve</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6214221?s=40&amp;v=4</avatar>
-          <name>chronologos</name>
-          <url>https://github.com/chronologos</url>
+          <avatar>https://avatars.githubusercontent.com/u/5920036?s=40&amp;v=4</avatar>
+          <name>gwenzek</name>
+          <url>https://github.com/gwenzek</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1400401?s=40&amp;v=4</avatar>
-          <name>chancez</name>
-          <url>https://github.com/chancez</url>
+          <avatar>https://avatars.githubusercontent.com/u/823630?s=40&amp;v=4</avatar>
+          <name>hugomano</name>
+          <url>https://github.com/hugomano</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1858057?s=40&amp;v=4</avatar>
-          <name>mdsakalu</name>
-          <url>https://github.com/mdsakalu</url>
+          <avatar>https://avatars.githubusercontent.com/u/7884413?s=40&amp;v=4</avatar>
+          <name>Finistere</name>
+          <url>https://github.com/Finistere</url>
         </contributor>
       </contributors>
     </item>
@@ -550,44 +479,6 @@
       </contributors>
     </item>
     <item>
-      <title>Seafoam-Labs/Shelly-ALPM</title>
-      <link>https://github.com/Seafoam-Labs/Shelly-ALPM</link>
-      <description>Pacman alternative for ArchLinux, designed with you in mind.</description>
-      <guid>https://github.com/Seafoam-Labs/Shelly-ALPM</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>1,321</stars>
-      <forks>125</forks>
-      <addStars>19</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/40698010?s=40&amp;v=4</avatar>
-          <name>ZoeyErinBauer</name>
-          <url>https://github.com/ZoeyErinBauer</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/69315797?s=40&amp;v=4</avatar>
-          <name>caroberrie</name>
-          <url>https://github.com/caroberrie</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/142009768?s=40&amp;v=4</avatar>
-          <name>VinnyQF</name>
-          <url>https://github.com/VinnyQF</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6123841?s=40&amp;v=4</avatar>
-          <name>azdanov</name>
-          <url>https://github.com/azdanov</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6131799?s=40&amp;v=4</avatar>
-          <name>Henry2o1o</name>
-          <url>https://github.com/Henry2o1o</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>lightpanda-io/browser</title>
       <link>https://github.com/lightpanda-io/browser</link>
       <description>Lightpanda: the headless browser designed for AI and automation</description>
@@ -595,7 +486,7 @@
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
       <stars>43,139</stars>
-      <forks>2,193</forks>
+      <forks>2,194</forks>
       <addStars>279</addStars>
       <contributors>
         <contributor>
@@ -622,6 +513,39 @@
           <avatar>https://avatars.githubusercontent.com/u/4337696?s=40&amp;v=4</avatar>
           <name>nikneym</name>
           <url>https://github.com/nikneym</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>Loongphy/codex-auth</title>
+      <link>https://github.com/Loongphy/codex-auth</link>
+      <description>A CLI tool to switch and manage Codex accounts</description>
+      <guid>https://github.com/Loongphy/codex-auth</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>2,915</stars>
+      <forks>167</forks>
+      <addStars>15</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/42089082?s=40&amp;v=4</avatar>
+          <name>Loongphy</name>
+          <url>https://github.com/Loongphy</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/198355839?s=40&amp;v=4</avatar>
+          <name>DRanger666</name>
+          <url>https://github.com/DRanger666</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
+          <name>cursoragent</name>
+          <url>https://github.com/cursoragent</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/201271?s=40&amp;v=4</avatar>
+          <name>johnknott</name>
+          <url>https://github.com/johnknott</url>
         </contributor>
       </contributors>
     </item>

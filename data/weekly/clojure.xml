@@ -3,7 +3,45 @@
     <title>GitHub Clojure Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Clojure Languages in GitHub</description>
-    <pubDate>Sat, 12 Dec 2026 10:06:10 GMT</pubDate>
+    <pubDate>Sat, 12 Dec 2026 13:18:17 GMT</pubDate>
+    <item>
+      <title>metabase/metabase</title>
+      <link>https://github.com/metabase/metabase</link>
+      <description>The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data 📊</description>
+      <guid>https://github.com/metabase/metabase</guid>
+      <language>Clojure</language>
+      <languageColor>#db5855</languageColor>
+      <stars>50,897</stars>
+      <forks>7,131</forks>
+      <addStars>127</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1455846?s=40&amp;v=4</avatar>
+          <name>camsaul</name>
+          <url>https://github.com/camsaul</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/18193?s=40&amp;v=4</avatar>
+          <name>tlrobinson</name>
+          <url>https://github.com/tlrobinson</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1987787?s=40&amp;v=4</avatar>
+          <name>agilliland</name>
+          <url>https://github.com/agilliland</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/31325167?s=40&amp;v=4</avatar>
+          <name>nemanjaglumac</name>
+          <url>https://github.com/nemanjaglumac</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8542534?s=40&amp;v=4</avatar>
+          <name>ranquild</name>
+          <url>https://github.com/ranquild</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>logseq/logseq</title>
       <link>https://github.com/logseq/logseq</link>
@@ -39,44 +77,6 @@
           <avatar>https://avatars.githubusercontent.com/u/72891?s=40&amp;v=4</avatar>
           <name>andelf</name>
           <url>https://github.com/andelf</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>metabase/metabase</title>
-      <link>https://github.com/metabase/metabase</link>
-      <description>The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data 📊</description>
-      <guid>https://github.com/metabase/metabase</guid>
-      <language>Clojure</language>
-      <languageColor>#db5855</languageColor>
-      <stars>50,896</stars>
-      <forks>7,130</forks>
-      <addStars>127</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1455846?s=40&amp;v=4</avatar>
-          <name>camsaul</name>
-          <url>https://github.com/camsaul</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/18193?s=40&amp;v=4</avatar>
-          <name>tlrobinson</name>
-          <url>https://github.com/tlrobinson</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1987787?s=40&amp;v=4</avatar>
-          <name>agilliland</name>
-          <url>https://github.com/agilliland</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/31325167?s=40&amp;v=4</avatar>
-          <name>nemanjaglumac</name>
-          <url>https://github.com/nemanjaglumac</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8542534?s=40&amp;v=4</avatar>
-          <name>ranquild</name>
-          <url>https://github.com/ranquild</url>
         </contributor>
       </contributors>
     </item>
@@ -125,8 +125,8 @@
       <guid>https://github.com/penpot/penpot</guid>
       <language>Clojure</language>
       <languageColor>#db5855</languageColor>
-      <stars>63,416</stars>
-      <forks>4,561</forks>
+      <stars>63,422</stars>
+      <forks>4,562</forks>
       <addStars>273</addStars>
       <contributors>
         <contributor>
@@ -163,7 +163,7 @@
       <guid>https://github.com/tonsky/FiraCode</guid>
       <language>Clojure</language>
       <languageColor>#db5855</languageColor>
-      <stars>82,237</stars>
+      <stars>82,236</stars>
       <forks>3,196</forks>
       <addStars>32</addStars>
       <contributors>
@@ -191,44 +191,6 @@
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>cognitect-labs/test-runner</title>
-      <link>https://github.com/cognitect-labs/test-runner</link>
-      <description>A test runner for clojure.test</description>
-      <guid>https://github.com/cognitect-labs/test-runner</guid>
-      <language>Clojure</language>
-      <languageColor>#db5855</languageColor>
-      <stars>308</stars>
-      <forks>36</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/171129?s=40&amp;v=4</avatar>
-          <name>puredanger</name>
-          <url>https://github.com/puredanger</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/70788?s=40&amp;v=4</avatar>
-          <name>levand</name>
-          <url>https://github.com/levand</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6774?s=40&amp;v=4</avatar>
-          <name>mainej</name>
-          <url>https://github.com/mainej</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/829803?s=40&amp;v=4</avatar>
-          <name>ghadishayban</name>
-          <url>https://github.com/ghadishayban</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/953000?s=40&amp;v=4</avatar>
-          <name>enaeher</name>
-          <url>https://github.com/enaeher</url>
         </contributor>
       </contributors>
     </item>

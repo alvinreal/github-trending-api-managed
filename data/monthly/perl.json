@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Monthly Trending",
   "description": "Monthly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 10:06:10 GMT",
+  "pubDate": "Sat, 12 Dec 2026 13:18:17 GMT",
   "items": [
     {
       "title": "exiftool/exiftool",
@@ -10,8 +10,8 @@
       "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "5,400",
-      "forks": "516",
+      "stars": "5,401",
+      "forks": "517",
       "addStars": "151",
       "contributors": [
         {
@@ -23,6 +23,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
           "name": "r-downing",
           "url": "https://github.com/r-downing"
+        }
+      ]
+    },
+    {
+      "title": "holzschu/a-shell",
+      "url": "https://github.com/holzschu/a-shell",
+      "description": "A terminal for iOS, with multiple windows",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "4,083",
+      "forks": "239",
+      "addStars": "67",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1814380?s=40&v=4",
+          "name": "N-Holzschuch",
+          "url": "https://github.com/N-Holzschuch"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47463752?s=40&v=4",
+          "name": "demrom",
+          "url": "https://github.com/demrom"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8070736?s=40&v=4",
+          "name": "holzschu",
+          "url": "https://github.com/holzschu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46334387?s=40&v=4",
+          "name": "personalizedrefrigerator",
+          "url": "https://github.com/personalizedrefrigerator"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/601636?s=40&v=4",
+          "name": "kkebo",
+          "url": "https://github.com/kkebo"
         }
       ]
     },
@@ -60,43 +97,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/23263315?s=40&v=4",
           "name": "sctnightcore",
           "url": "https://github.com/sctnightcore"
-        }
-      ]
-    },
-    {
-      "title": "holzschu/a-shell",
-      "url": "https://github.com/holzschu/a-shell",
-      "description": "A terminal for iOS, with multiple windows",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "4,082",
-      "forks": "239",
-      "addStars": "67",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1814380?s=40&v=4",
-          "name": "N-Holzschuch",
-          "url": "https://github.com/N-Holzschuch"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47463752?s=40&v=4",
-          "name": "demrom",
-          "url": "https://github.com/demrom"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8070736?s=40&v=4",
-          "name": "holzschu",
-          "url": "https://github.com/holzschu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/46334387?s=40&v=4",
-          "name": "personalizedrefrigerator",
-          "url": "https://github.com/personalizedrefrigerator"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/601636?s=40&v=4",
-          "name": "kkebo",
-          "url": "https://github.com/kkebo"
         }
       ]
     },
@@ -143,7 +143,7 @@
       "description": "Stack trace visualizer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "19,872",
+      "stars": "19,873",
       "forks": "2,107",
       "addStars": "62",
       "contributors": [
@@ -171,43 +171,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/2149217?s=40&v=4",
           "name": "knittl",
           "url": "https://github.com/knittl"
-        }
-      ]
-    },
-    {
-      "title": "Difegue/LANraragi",
-      "url": "https://github.com/Difegue/LANraragi",
-      "description": "Web application for archival and reading of manga/doujinshi. Lightweight and Docker-ready for NAS/servers.",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "3,171",
-      "forks": "239",
-      "addStars": "29",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8237712?s=40&v=4",
-          "name": "Difegue",
-          "url": "https://github.com/Difegue"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/124937394?s=40&v=4",
-          "name": "siliconfeces",
-          "url": "https://github.com/siliconfeces"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/113860476?s=40&v=4",
-          "name": "psilabs-dev",
-          "url": "https://github.com/psilabs-dev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9023392?s=40&v=4",
-          "name": "Guerra24",
-          "url": "https://github.com/Guerra24"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10560038?s=40&v=4",
-          "name": "xiazeyu",
-          "url": "https://github.com/xiazeyu"
         }
       ]
     },
@@ -245,6 +208,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
           "name": "DecimalTurn",
           "url": "https://github.com/DecimalTurn"
+        }
+      ]
+    },
+    {
+      "title": "Difegue/LANraragi",
+      "url": "https://github.com/Difegue/LANraragi",
+      "description": "Web application for archival and reading of manga/doujinshi. Lightweight and Docker-ready for NAS/servers.",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "3,171",
+      "forks": "239",
+      "addStars": "29",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8237712?s=40&v=4",
+          "name": "Difegue",
+          "url": "https://github.com/Difegue"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/124937394?s=40&v=4",
+          "name": "siliconfeces",
+          "url": "https://github.com/siliconfeces"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/113860476?s=40&v=4",
+          "name": "psilabs-dev",
+          "url": "https://github.com/psilabs-dev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9023392?s=40&v=4",
+          "name": "Guerra24",
+          "url": "https://github.com/Guerra24"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10560038?s=40&v=4",
+          "name": "xiazeyu",
+          "url": "https://github.com/xiazeyu"
         }
       ]
     },
