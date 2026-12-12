@@ -2,7 +2,7 @@
   "title": "GitHub Emacs-lisp Languages Weekly Trending",
   "description": "Weekly Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 07:18:12 GMT",
+  "pubDate": "Sat, 12 Dec 2026 10:06:10 GMT",
   "items": [
     {
       "title": "melpa/melpa",
@@ -47,7 +47,7 @@
       "description": "Style guides for Google-originated open-source projects",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "39,936",
+      "stars": "39,939",
       "forks": "12,911",
       "addStars": "49",
       "contributors": [

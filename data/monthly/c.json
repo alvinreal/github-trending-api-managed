@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 07:18:12 GMT",
+  "pubDate": "Sat, 12 Dec 2026 10:06:10 GMT",
   "items": [
     {
       "title": "nginx/nginx",
@@ -10,7 +10,7 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "34,471",
+      "stars": "34,474",
       "forks": "8,566",
       "addStars": "2,496",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,372",
+      "stars": "7,373",
       "forks": "2,947",
       "addStars": "165",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,014",
+      "stars": "2,019",
       "forks": "184",
       "addStars": "1,007",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "anti-dpi software",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "6,761",
-      "forks": "326",
+      "stars": "6,766",
+      "forks": "327",
       "addStars": "815",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "80,816",
-      "forks": "11,563",
+      "stars": "80,827",
+      "forks": "11,564",
       "addStars": "2,340",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "157,146",
-      "forks": "14,390",
+      "stars": "157,155",
+      "forks": "14,391",
       "addStars": "2,795",
       "contributors": [
         {
@@ -269,7 +269,7 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,558",
+      "stars": "28,559",
       "forks": "2,751",
       "addStars": "389",
       "contributors": [
@@ -306,7 +306,7 @@
       "description": "General purpose TLS and crypto library",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "31,699",
+      "stars": "31,700",
       "forks": "11,710",
       "addStars": "334",
       "contributors": [
@@ -380,7 +380,7 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,100",
+      "stars": "28,102",
       "forks": "1,552",
       "addStars": "498",
       "contributors": [
@@ -417,7 +417,7 @@
       "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "77,930",
+      "stars": "77,932",
       "forks": "24,994",
       "addStars": "1,632",
       "contributors": [
@@ -454,7 +454,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "142,125",
+      "stars": "142,133",
       "forks": "8,778",
       "addStars": "1,565",
       "contributors": [
@@ -491,7 +491,7 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "5,401",
+      "stars": "5,402",
       "forks": "844",
       "addStars": "157",
       "contributors": [
@@ -513,8 +513,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,603",
-      "forks": "13,662",
+      "stars": "29,608",
+      "forks": "13,663",
       "addStars": "460",
       "contributors": [
         {
@@ -550,8 +550,8 @@
       "description": "A new lightweight, hybrid routing mesh protocol for packet radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,263",
-      "forks": "1,745",
+      "stars": "4,264",
+      "forks": "1,746",
       "addStars": "230",
       "contributors": [
         {

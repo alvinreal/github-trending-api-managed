@@ -2,7 +2,7 @@
   "title": "GitHub Powershell Languages Monthly Trending",
   "description": "Monthly Trending of Powershell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 07:18:12 GMT",
+  "pubDate": "Sat, 12 Dec 2026 10:06:10 GMT",
   "items": [
     {
       "title": "Raphire/Win11Debloat",
@@ -10,7 +10,7 @@
       "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "65,320",
+      "stars": "65,334",
       "forks": "2,927",
       "addStars": "3,188",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "An open and lightweight modification to Windows, designed to optimise performance, privacy and usability.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "22,557",
+      "stars": "22,562",
       "forks": "805",
       "addStars": "578",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "1,117",
+      "stars": "1,118",
       "forks": "70",
       "addStars": "260",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentesting and security research skill pack.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "587",
+      "stars": "588",
       "forks": "105",
       "addStars": "249",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "Claude Desktop Chinese Patch (macOS & Windows & Linux)",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "9,197",
+      "stars": "9,201",
       "forks": "453",
       "addStars": "836",
       "contributors": [
@@ -212,8 +212,8 @@
       "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "67,576",
-      "forks": "3,958",
+      "stars": "67,587",
+      "forks": "3,959",
       "addStars": "1,878",
       "contributors": [
         {
@@ -250,7 +250,7 @@
       "language": "PowerShell",
       "languageColor": "#012456",
       "stars": "1,896",
-      "forks": "1,239",
+      "forks": "1,240",
       "addStars": "15",
       "contributors": [
         {
@@ -372,7 +372,7 @@
       "description": "GitHub Actions runner images",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "13,651",
+      "stars": "13,652",
       "forks": "4,004",
       "addStars": "98",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Monthly Trending",
   "description": "Monthly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 07:18:12 GMT",
+  "pubDate": "Sat, 12 Dec 2026 10:06:10 GMT",
   "items": [
     {
       "title": "obsidianmd/obsidian-skills",
@@ -10,8 +10,8 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "58,231",
-      "forks": "4,061",
+      "stars": "58,255",
+      "forks": "4,062",
       "addStars": "6,611",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "336,555",
-      "forks": "30,039",
+      "stars": "336,619",
+      "forks": "30,041",
       "addStars": "24,376",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,364",
-      "forks": "334",
+      "stars": "3,370",
+      "forks": "333",
       "addStars": "696",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "96,318",
+      "stars": "96,319",
       "forks": "10,699",
       "addStars": "1,362",
       "contributors": [
@@ -148,8 +148,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "345,194",
-      "forks": "29,337",
+      "stars": "345,279",
+      "forks": "29,342",
       "addStars": "24,062",
       "contributors": [
         {
@@ -175,7 +175,7 @@
       "description": "OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "4,624",
+      "stars": "4,625",
       "forks": "741",
       "addStars": "771",
       "contributors": [
@@ -198,6 +198,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/139590059?s=40&v=4",
           "name": "Salzling",
           "url": "https://github.com/Salzling"
+        }
+      ]
+    },
+    {
+      "title": "tw93/Mole",
+      "url": "https://github.com/tw93/Mole",
+      "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": "77,903",
+      "forks": "2,838",
+      "addStars": "3,386",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8736212?s=40&v=4",
+          "name": "tw93",
+          "url": "https://github.com/tw93"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/269735352?s=40&v=4",
+          "name": "youxi798",
+          "url": "https://github.com/youxi798"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/62109266?s=40&v=4",
+          "name": "sebastianbreguel",
+          "url": "https://github.com/sebastianbreguel"
         }
       ]
     },
@@ -244,8 +271,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "174,296",
-      "forks": "28,532",
+      "stars": "174,306",
+      "forks": "28,537",
       "addStars": "6,934",
       "contributors": [
         {
@@ -281,7 +308,7 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "62,685",
+      "stars": "62,687",
       "forks": "3,424",
       "addStars": "930",
       "contributors": [
@@ -315,10 +342,10 @@
     {
       "title": "OthmanAdi/planning-with-files",
       "url": "https://github.com/OthmanAdi/planning-with-files",
-      "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
+      "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "28,513",
+      "stars": "28,519",
       "forks": "2,356",
       "addStars": "583",
       "contributors": [
@@ -377,7 +404,7 @@
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "191,151",
+      "stars": "191,153",
       "forks": "26,860",
       "addStars": "1,686",
       "contributors": [
@@ -409,8 +436,8 @@
       "description": "macOS inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "22,089",
-      "forks": "1,168",
+      "stars": "22,091",
+      "forks": "1,169",
       "addStars": "396",
       "contributors": [
         {

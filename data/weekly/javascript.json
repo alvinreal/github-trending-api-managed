@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 07:18:12 GMT",
+  "pubDate": "Sat, 12 Dec 2026 10:06:10 GMT",
   "items": [
     {
       "title": "jackwener/OpenCLI",
@@ -10,8 +10,8 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,200",
-      "forks": "3,330",
+      "stars": "33,215",
+      "forks": "3,331",
       "addStars": "1,558",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "37,114",
-      "forks": "2,504",
+      "stars": "37,267",
+      "forks": "2,510",
       "addStars": "1,630",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "108,135",
-      "forks": "7,484",
+      "stars": "108,283",
+      "forks": "7,495",
       "addStars": "4,660",
       "contributors": [
         {
@@ -112,7 +112,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": "52,806",
-      "forks": "5,103",
+      "forks": "5,104",
       "addStars": "354",
       "contributors": [
         {
@@ -138,8 +138,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "321,474",
-      "forks": "47,048",
+      "stars": "321,524",
+      "forks": "47,053",
       "addStars": "5,131",
       "contributors": [
         {
@@ -170,8 +170,8 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "65,854",
-      "forks": "9,807",
+      "stars": "65,876",
+      "forks": "9,809",
       "addStars": "1,518",
       "contributors": [
         {
@@ -208,7 +208,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": "52,262",
-      "forks": "3,708",
+      "forks": "3,709",
       "addStars": "607",
       "contributors": [
         {
@@ -245,7 +245,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": "27,714",
-      "forks": "5,214",
+      "forks": "5,216",
       "addStars": "65",
       "contributors": [
         {

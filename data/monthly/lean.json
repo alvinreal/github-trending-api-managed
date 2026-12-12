@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 07:18:12 GMT",
+  "pubDate": "Sat, 12 Dec 2026 10:06:10 GMT",
   "items": [
     {
       "title": "anthropics/formal-math",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,426",
-      "forks": "295",
+      "stars": "2,427",
+      "forks": "296",
       "addStars": "1,971",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "10,889",
+      "stars": "10,896",
       "forks": "1,196",
       "addStars": "949",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,521",
+      "stars": "1,522",
       "forks": "869",
       "addStars": "170",
       "contributors": [
@@ -491,7 +491,7 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "958",
+      "stars": "959",
       "forks": "282",
       "addStars": "127",
       "contributors": [
@@ -528,7 +528,7 @@
       "description": "Formally verify Erlang/Elixir programs through embedded LEAN proofs",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "404",
+      "stars": "405",
       "forks": "28",
       "addStars": "199",
       "contributors": [

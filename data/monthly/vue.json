@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Monthly Trending",
   "description": "Monthly Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 07:18:12 GMT",
+  "pubDate": "Sat, 12 Dec 2026 10:06:10 GMT",
   "items": [
     {
       "title": "FreeTubeApp/FreeTube",
@@ -10,7 +10,7 @@
       "description": "An Open Source YouTube app for privacy",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "22,688",
+      "stars": "22,686",
       "forks": "1,632",
       "addStars": "335",
       "contributors": [
@@ -43,7 +43,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "485",
-      "forks": "80,224",
+      "forks": "80,253",
       "addStars": "9",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "雅思词汇真经、雅思语法、听力 179、阅读 538 同义替换等。Everything during preparing for my IELTS exam.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "4,571",
+      "stars": "4,572",
       "forks": "503",
       "addStars": "460",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "25,427",
+      "stars": "25,432",
       "forks": "3,085",
       "addStars": "474",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "Practice English, one strike, one step forward",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "12,576",
+      "stars": "12,577",
       "forks": "1,521",
       "addStars": "846",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "Utility for mass-downloading LRC synced lyrics for your offline music library.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "3,455",
+      "stars": "3,456",
       "forks": "133",
       "addStars": "120",
       "contributors": [
@@ -397,7 +397,7 @@
       "description": "A Vue 3 admin dashboard template using Vite + TypeScript + Element Plus | vue3 admin | vue-admin — focused on user experience and visual design.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "6,055",
+      "stars": "6,054",
       "forks": "1,132",
       "addStars": "87",
       "contributors": [
@@ -540,7 +540,7 @@
       "description": "跨平台微信小程序反编译 GUI 工具，.wxapkg 文件扫描 + 解密 + 解包工具",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "4,473",
+      "stars": "4,474",
       "forks": "933",
       "addStars": "106",
       "contributors": [
@@ -562,8 +562,8 @@
       "description": "PanHub 网盘聚合搜索 · Netdisk Search Aggregator。一个搜索框聚合夸克/阿里云盘/百度/115/迅雷等网盘资源，多源聚合去重、智能排序、插件熔断隔离。零数据库轻量部署，支持 Docker / Vercel / Cloudflare。Aggregate netdisk links into one search.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "1,925",
-      "forks": "765",
+      "stars": "1,927",
+      "forks": "766",
       "addStars": "118",
       "contributors": [
         {

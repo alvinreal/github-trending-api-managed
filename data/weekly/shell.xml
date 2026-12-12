@@ -3,7 +3,7 @@
     <title>GitHub Shell Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Shell Languages in GitHub</description>
-    <pubDate>Sat, 12 Dec 2026 07:18:12 GMT</pubDate>
+    <pubDate>Sat, 12 Dec 2026 10:06:10 GMT</pubDate>
     <item>
       <title>wondelai/skills</title>
       <link>https://github.com/wondelai/skills</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/wondelai/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>3,364</stars>
-      <forks>334</forks>
+      <stars>3,370</stars>
+      <forks>333</forks>
       <addStars>428</addStars>
       <contributors>
         <contributor>
@@ -39,8 +39,8 @@
       <guid>https://github.com/mattpocock/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>345,194</stars>
-      <forks>29,337</forks>
+      <stars>345,279</stars>
+      <forks>29,342</forks>
       <addStars>5,812</addStars>
       <contributors>
         <contributor>
@@ -96,11 +96,11 @@
     <item>
       <title>OthmanAdi/planning-with-files</title>
       <link>https://github.com/OthmanAdi/planning-with-files</link>
-      <description>Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.</description>
+      <description>Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.</description>
       <guid>https://github.com/OthmanAdi/planning-with-files</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>28,513</stars>
+      <stars>28,519</stars>
       <forks>2,356</forks>
       <addStars>172</addStars>
       <contributors>
@@ -138,8 +138,8 @@
       <guid>https://github.com/dockur/macos</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>22,089</stars>
-      <forks>1,168</forks>
+      <stars>22,091</stars>
+      <forks>1,169</forks>
       <addStars>301</addStars>
       <contributors>
         <contributor>
@@ -166,8 +166,8 @@
       <guid>https://github.com/omacom/omarchy</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>48,481</stars>
-      <forks>6,625</forks>
+      <stars>48,483</stars>
+      <forks>6,627</forks>
       <addStars>447</addStars>
       <contributors>
         <contributor>
@@ -204,8 +204,8 @@
       <guid>https://github.com/obsidianmd/obsidian-skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>58,231</stars>
-      <forks>4,061</forks>
+      <stars>58,255</stars>
+      <forks>4,062</forks>
       <addStars>1,971</addStars>
       <contributors>
         <contributor>
@@ -242,7 +242,7 @@
       <guid>https://github.com/pi-hole/pi-hole</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>62,685</stars>
+      <stars>62,687</stars>
       <forks>3,424</forks>
       <addStars>350</addStars>
       <contributors>
@@ -280,8 +280,8 @@
       <guid>https://github.com/VoltAgent/awesome-claude-code-subagents</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>27,173</stars>
-      <forks>3,100</forks>
+      <stars>27,180</stars>
+      <forks>3,102</forks>
       <addStars>246</addStars>
       <contributors>
         <contributor>
@@ -356,7 +356,7 @@
       <guid>https://github.com/hq450/fancyss</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>13,865</stars>
+      <stars>13,864</stars>
       <forks>3,235</forks>
       <addStars>25</addStars>
       <contributors>
@@ -427,7 +427,7 @@
       <guid>https://github.com/rawfilejson/awesome-osint-arsenal</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>4,624</stars>
+      <stars>4,625</stars>
       <forks>741</forks>
       <addStars>207</addStars>
       <contributors>

@@ -2,7 +2,7 @@
   "title": "GitHub Mdx Languages Weekly Trending",
   "description": "Weekly Trending of Mdx Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 07:18:12 GMT",
+  "pubDate": "Sat, 12 Dec 2026 10:06:10 GMT",
   "items": [
     {
       "title": "cloudflare/cloudflare-docs",
@@ -10,8 +10,8 @@
       "description": "Cloudflare’s documentation",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "5,590",
-      "forks": "17,782",
+      "stars": "5,591",
+      "forks": "17,785",
       "addStars": "33",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "24,170",
+      "stars": "24,171",
       "forks": "1,361",
       "addStars": "228",
       "contributors": [
@@ -80,7 +80,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "309",
-      "forks": "266",
+      "forks": "267",
       "addStars": "1",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "This repository contains the Hugging Face Agents Course.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "36,291",
+      "stars": "36,296",
       "forks": "2,618",
       "addStars": "412",
       "contributors": [
@@ -186,7 +186,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "4,436",
-      "forks": "1,507",
+      "forks": "1,508",
       "addStars": "23",
       "contributors": [
         {
@@ -361,7 +361,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "469",
-      "forks": "2,876",
+      "forks": "2,878",
       "addStars": "6",
       "contributors": [
         {
@@ -526,7 +526,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "170",
-      "forks": "4,199",
+      "forks": "4,198",
       "addStars": "0",
       "contributors": [
         {
@@ -584,7 +584,7 @@
       "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "16,579",
+      "stars": "16,580",
       "forks": "2,003",
       "addStars": "48",
       "contributors": [
@@ -648,7 +648,7 @@
       "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "12,713",
+      "stars": "12,717",
       "forks": "1,205",
       "addStars": "193",
       "contributors": [

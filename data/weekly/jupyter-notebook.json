@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 07:18:12 GMT",
+  "pubDate": "Sat, 12 Dec 2026 10:06:10 GMT",
   "items": [
     {
       "title": "NVIDIA-NeMo/Nemotron",
@@ -10,7 +10,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,607",
+      "stars": "2,608",
       "forks": "547",
       "addStars": "148",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,153",
-      "forks": "6,881",
+      "stars": "56,158",
+      "forks": "6,882",
       "addStars": "490",
       "contributors": [
         {
@@ -154,7 +154,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "8,224",
-      "forks": "7,888",
+      "forks": "7,891",
       "addStars": "75",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular data to Gen AI. 100+ metrics.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,136",
+      "stars": "8,137",
       "forks": "1,000",
       "addStars": "37",
       "contributors": [
@@ -259,8 +259,8 @@
       "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,393",
-      "forks": "9,134",
+      "stars": "47,396",
+      "forks": "9,135",
       "addStars": "172",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "25,002",
+      "stars": "25,003",
       "forks": "3,003",
       "addStars": "37",
       "contributors": [
@@ -334,7 +334,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "171",
-      "forks": "447",
+      "forks": "448",
       "addStars": "14",
       "contributors": [
         {
@@ -370,7 +370,7 @@
       "description": "Get started with building Fullstack Agents using Gemini 2.5 and LangGraph",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,419",
+      "stars": "18,418",
       "forks": "3,061",
       "addStars": "24",
       "contributors": [
@@ -407,7 +407,7 @@
       "description": "Repositório do lab \"Contribuindo em um Projeto Open Source no GitHub\" da Digital Innovation One.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,730",
+      "stars": "8,731",
       "forks": "59,659",
       "addStars": "12",
       "contributors": [
@@ -439,8 +439,8 @@
       "description": "[WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,612",
-      "forks": "2,738",
+      "stars": "18,614",
+      "forks": "2,739",
       "addStars": "99",
       "contributors": [
         {
@@ -551,7 +551,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "20,338",
-      "forks": "2,627",
+      "forks": "2,626",
       "addStars": "54",
       "contributors": [
         {

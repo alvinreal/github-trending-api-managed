@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Daily Trending",
   "description": "Daily Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 07:18:12 GMT",
+  "pubDate": "Sat, 12 Dec 2026 10:06:10 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,7 +10,7 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,135",
+      "stars": "43,139",
       "forks": "2,193",
       "addStars": "32",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,314",
+      "stars": "4,315",
       "forks": "505",
       "addStars": "26",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,722",
-      "forks": "577",
+      "stars": "2,723",
+      "forks": "578",
       "addStars": "12",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "A CLI tool to switch and manage Codex accounts",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,914",
+      "stars": "2,915",
       "forks": "167",
       "addStars": "1",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,545",
+      "stars": "43,548",
       "forks": "3,078",
       "addStars": "5",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "438",
+      "stars": "439",
       "forks": "38",
       "addStars": "2",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "670",
+      "stars": "671",
       "forks": "68",
       "addStars": "3",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,833",
+      "stars": "2,836",
       "forks": "323",
       "addStars": "10",
       "contributors": [

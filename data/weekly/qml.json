@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Weekly Trending",
   "description": "Weekly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 07:18:12 GMT",
+  "pubDate": "Sat, 12 Dec 2026 10:06:10 GMT",
   "items": [
     {
       "title": "0-ss/MacShell",
@@ -158,8 +158,8 @@
       "description": "A cozy collection of sddm-themes & quickshell lockscreen setups.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "3,324",
-      "forks": "133",
+      "stars": "3,325",
+      "forks": "134",
       "addStars": "75",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,724",
-      "forks": "1,052",
+      "stars": "13,726",
+      "forks": "1,051",
       "addStars": "97",
       "contributors": [
         {
@@ -227,7 +227,7 @@
       "description": "Usability-first dotfiles",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "16,874",
+      "stars": "16,875",
       "forks": "1,449",
       "addStars": "79",
       "contributors": [
@@ -301,7 +301,7 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "7,992",
+      "stars": "7,994",
       "forks": "399",
       "addStars": "79",
       "contributors": [
