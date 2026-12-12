@@ -2,7 +2,7 @@
   "title": "GitHub Mojo Languages Weekly Trending",
   "description": "Weekly Trending of Mojo Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 12 Dec 2026 19:18:12 GMT",
   "items": [
     {
       "title": "modular/modular",
@@ -10,7 +10,7 @@
       "description": "The Modular Platform (includes MAX & Mojo)",
       "language": "Mojo",
       "languageColor": "#ff4c1f",
-      "stars": "30,283",
+      "stars": "30,285",
       "forks": "3,282",
       "addStars": "36",
       "contributors": [
