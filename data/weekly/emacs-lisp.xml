@@ -3,7 +3,7 @@
     <title>GitHub Emacs-lisp Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Emacs-lisp Languages in GitHub</description>
-    <pubDate>Sun, 13 Dec 2026 19:18:18 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 22:49:50 GMT</pubDate>
     <item>
       <title>melpa/melpa</title>
       <link>https://github.com/melpa/melpa</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/melpa/melpa</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>2,991</stars>
+      <stars>2,992</stars>
       <forks>2,856</forks>
       <addStars>3</addStars>
       <contributors>
@@ -82,7 +82,7 @@
       <guid>https://github.com/google-coral/coralnpu</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>2,755</stars>
+      <stars>2,756</stars>
       <forks>391</forks>
       <addStars>15</addStars>
       <contributors>
@@ -120,7 +120,7 @@
       <guid>https://github.com/xenodium/agent-shell</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>2,153</stars>
+      <stars>2,154</stars>
       <forks>278</forks>
       <addStars>14</addStars>
       <contributors>
@@ -197,7 +197,7 @@
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
       <stars>7,269</stars>
-      <forks>882</forks>
+      <forks>881</forks>
       <addStars>6</addStars>
       <contributors>
         <contributor>

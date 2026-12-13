@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "Homebrew/homebrew-cask",
@@ -10,8 +10,8 @@
       "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "22,347",
-      "forks": "12,269",
+      "stars": "22,348",
+      "forks": "12,270",
       "addStars": "17",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "23,899",
-      "forks": "5,729",
+      "forks": "5,730",
       "addStars": "22",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "A platform for community discussion. Free, open, simple.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "48,190",
-      "forks": "9,063",
+      "stars": "48,191",
+      "forks": "9,064",
       "addStars": "38",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,244",
-      "forks": "3,937",
+      "stars": "18,250",
+      "forks": "3,938",
       "addStars": "210",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,659",
+      "stars": "50,658",
       "forks": "7,567",
       "addStars": "94",
       "contributors": [
@@ -318,7 +318,7 @@
       "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "11,130",
+      "stars": "11,131",
       "forks": "438",
       "addStars": "47",
       "contributors": [
@@ -350,7 +350,7 @@
       "description": "Metasploit Framework",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "39,822",
+      "stars": "39,823",
       "forks": "15,098",
       "addStars": "78",
       "contributors": [

@@ -3,7 +3,7 @@
     <title>GitHub Lean Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Lean Languages in GitHub</description>
-    <pubDate>Sun, 13 Dec 2026 19:18:18 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 22:49:50 GMT</pubDate>
     <item>
       <title>anthropics/formal-math</title>
       <link>https://github.com/anthropics/formal-math</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/anthropics/formal-math</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>2,471</stars>
+      <stars>2,474</stars>
       <forks>299</forks>
       <addStars>1,983</addStars>
       <contributors>
@@ -49,7 +49,7 @@
       <guid>https://github.com/leanprover/lean4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>10,925</stars>
+      <stars>10,933</stars>
       <forks>1,199</forks>
       <addStars>960</addStars>
       <contributors>
@@ -126,7 +126,7 @@
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
       <stars>1,531</stars>
-      <forks>891</forks>
+      <forks>892</forks>
       <addStars>171</addStars>
       <contributors>
         <contributor>
@@ -201,7 +201,7 @@
       <guid>https://github.com/leanprover-community/aesop</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>427</stars>
+      <stars>428</stars>
       <forks>62</forks>
       <addStars>12</addStars>
       <contributors>
@@ -505,7 +505,7 @@
       <guid>https://github.com/leanprover/cslib</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>900</stars>
+      <stars>901</stars>
       <forks>252</forks>
       <addStars>98</addStars>
       <contributors>
@@ -581,7 +581,7 @@
       <guid>https://github.com/leanEthereum/leanVM</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>228</stars>
+      <stars>229</stars>
       <forks>120</forks>
       <addStars>39</addStars>
       <contributors>

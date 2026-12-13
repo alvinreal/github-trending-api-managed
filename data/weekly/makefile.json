@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Weekly Trending",
   "description": "Weekly Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "LibreELEC/LibreELEC.tv",
@@ -10,7 +10,7 @@
       "description": "Just enough OS for KODI",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "2,900",
+      "stars": "2,901",
       "forks": "1,232",
       "addStars": "17",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "Thumbnails for RetroArch",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "978",
+      "stars": "979",
       "forks": "130",
       "addStars": "12",
       "contributors": [
@@ -408,7 +408,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "197",
-      "forks": "2,864",
+      "forks": "2,865",
       "addStars": "2",
       "contributors": [
         {
@@ -518,7 +518,7 @@
       "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "249",
+      "stars": "250",
       "forks": "26",
       "addStars": "19",
       "contributors": [
@@ -740,8 +740,8 @@
       "description": "Standard Go Project Layout",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "56,760",
-      "forks": "5,404",
+      "stars": "56,759",
+      "forks": "5,403",
       "addStars": "25",
       "contributors": [
         {

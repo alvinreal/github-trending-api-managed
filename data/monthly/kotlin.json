@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Monthly Trending",
   "description": "Monthly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "realidkroo/Mochy-Music",
@@ -10,8 +10,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "7,261",
-      "forks": "259",
+      "stars": "7,321",
+      "forks": "262",
       "addStars": "5,315",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,099",
+      "stars": "4,100",
       "forks": "158",
       "addStars": "4,354",
       "contributors": [
@@ -74,8 +74,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "36,506",
-      "forks": "3,990",
+      "stars": "36,511",
+      "forks": "3,991",
       "addStars": "2,999",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "翻墙-科学上网",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "59,028",
-      "forks": "8,900",
+      "stars": "59,029",
+      "forks": "8,901",
       "addStars": "2,545",
       "contributors": [
         {
@@ -133,7 +133,7 @@
       "description": "安卓 TV 红果短剧客户端",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,589",
+      "stars": "2,590",
       "forks": "382",
       "addStars": "1,651",
       "contributors": [
@@ -207,7 +207,7 @@
       "description": "Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,420",
+      "stars": "8,425",
       "forks": "210",
       "addStars": "1,269",
       "contributors": [
@@ -266,7 +266,7 @@
       "description": "Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "922",
+      "stars": "924",
       "forks": "71",
       "addStars": "466",
       "contributors": [
@@ -298,8 +298,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "21,922",
-      "forks": "5,535",
+      "stars": "21,930",
+      "forks": "5,538",
       "addStars": "1,420",
       "contributors": [
         {
@@ -335,8 +335,8 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "14,673",
-      "forks": "865",
+      "stars": "14,682",
+      "forks": "867",
       "addStars": "1,464",
       "contributors": [
         {
@@ -372,7 +372,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "813",
+      "stars": "817",
       "forks": "97",
       "addStars": "298",
       "contributors": [
@@ -409,7 +409,7 @@
       "description": "Compose Multiplatform Liquid Glass effect",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,086",
+      "stars": "5,088",
       "forks": "423",
       "addStars": "484",
       "contributors": [
@@ -436,7 +436,7 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "53,790",
+      "stars": "53,788",
       "forks": "6,508",
       "addStars": "391",
       "contributors": [
@@ -473,7 +473,7 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "31,593",
+      "stars": "31,595",
       "forks": "1,658",
       "addStars": "1,093",
       "contributors": [
@@ -510,7 +510,7 @@
       "description": "CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,059",
+      "stars": "3,062",
       "forks": "173",
       "addStars": "1,908",
       "contributors": [
@@ -547,7 +547,7 @@
       "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,828",
+      "stars": "1,829",
       "forks": "91",
       "addStars": "1,120",
       "contributors": [
@@ -584,7 +584,7 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,678",
+      "stars": "3,685",
       "forks": "132",
       "addStars": "1,888",
       "contributors": [

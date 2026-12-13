@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -10,7 +10,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,348",
+      "stars": "38,351",
       "forks": "9,339",
       "addStars": "589",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,591",
+      "stars": "5,599",
       "forks": "494",
       "addStars": "816",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "79,488",
+      "stars": "79,489",
       "forks": "26,205",
       "addStars": "1,746",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "66,958",
-      "forks": "8,702",
+      "stars": "66,966",
+      "forks": "8,701",
       "addStars": "2,329",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,663",
-      "forks": "11,041",
+      "stars": "30,664",
+      "forks": "11,044",
       "addStars": "440",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "Termux add-on app which exposes device functionality as API to command line programs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,839",
+      "stars": "4,841",
       "forks": "1,069",
       "addStars": "211",
       "contributors": [
@@ -407,8 +407,8 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "479",
-      "forks": "90",
+      "stars": "483",
+      "forks": "93",
       "addStars": "230",
       "contributors": [
         {
@@ -435,7 +435,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "7,788",
-      "forks": "1,978",
+      "forks": "1,979",
       "addStars": "344",
       "contributors": [
         {
@@ -472,7 +472,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "60,357",
-      "forks": "39,581",
+      "forks": "39,591",
       "addStars": "133",
       "contributors": [
         {
@@ -509,7 +509,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "2,929",
-      "forks": "1,406",
+      "forks": "1,407",
       "addStars": "162",
       "contributors": [
         {
@@ -545,7 +545,7 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,393",
+      "stars": "41,395",
       "forks": "4,104",
       "addStars": "858",
       "contributors": [
@@ -582,8 +582,8 @@
       "description": "Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,545",
-      "forks": "109",
+      "stars": "1,548",
+      "forks": "110",
       "addStars": "292",
       "contributors": [
         {
@@ -656,7 +656,7 @@
       "description": "The launcher for Minecraft: Bedrock Edition on Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "793",
+      "stars": "795",
       "forks": "244",
       "addStars": "102",
       "contributors": [

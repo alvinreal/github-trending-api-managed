@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "xtool-org/xtool",
@@ -10,8 +10,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "18,008",
-      "forks": "1,254",
+      "stars": "18,028",
+      "forks": "1,256",
       "addStars": "266",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,701",
+      "stars": "70,699",
       "forks": "11,047",
       "addStars": "7",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "AI coding assistant for Xcode",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,438",
-      "forks": "2,133",
+      "stars": "6,441",
+      "forks": "2,134",
       "addStars": "2",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,896",
-      "forks": "11,266",
+      "stars": "120,901",
+      "forks": "11,271",
       "addStars": "168",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Nuvio tvOS client",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "530",
+      "stars": "531",
       "forks": "70",
       "addStars": "1",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "23,724",
+      "stars": "23,725",
       "forks": "2,322",
       "addStars": "18",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "Free Weather Forecast API for non-commercial use",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,812",
+      "stars": "6,811",
       "forks": "507",
       "addStars": "7",
       "contributors": [

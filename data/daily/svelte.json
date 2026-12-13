@@ -2,7 +2,7 @@
   "title": "GitHub Svelte Languages Daily Trending",
   "description": "Daily Trending of Svelte Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "open-webui/open-webui",
@@ -10,7 +10,7 @@
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "160,972",
+      "stars": "160,983",
       "forks": "23,332",
       "addStars": "91",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri & Svelte)",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "9,629",
+      "stars": "9,630",
       "forks": "324",
       "addStars": "3",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "best way to save what you love",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "47,935",
-      "forks": "4,339",
+      "stars": "47,937",
+      "forks": "4,340",
       "addStars": "27",
       "contributors": [
         {
@@ -239,7 +239,7 @@
       "description": "🖨 NIIMBOT custom web client/app. Design and print labels with NIIMBOT printers directly from your PC or mobile web browser!",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "894",
+      "stars": "895",
       "forks": "147",
       "addStars": "2",
       "contributors": [
@@ -276,7 +276,7 @@
       "description": "Install and update desktop apps directly from their official releases.",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "91",
+      "stars": "92",
       "forks": "4",
       "addStars": "3",
       "contributors": [

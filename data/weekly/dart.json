@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Weekly Trending",
   "description": "Weekly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "techjarves/Uncensored-Local-AI-Multiplatform",
@@ -10,8 +10,8 @@
       "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,954",
-      "forks": "443",
+      "stars": "1,957",
+      "forks": "446",
       "addStars": "115",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,513",
-      "forks": "291",
+      "stars": "2,516",
+      "forks": "292",
       "addStars": "360",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "103,708",
+      "stars": "103,723",
       "forks": "6,054",
       "addStars": "1,246",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,364",
+      "stars": "1,365",
       "forks": "256",
       "addStars": "104",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "Unlock the full potential of music: Stream effortlessly with one app!",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,563",
-      "forks": "453",
+      "stars": "4,564",
+      "forks": "454",
       "addStars": "61",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,051",
+      "stars": "31,054",
       "forks": "1,986",
       "addStars": "218",
       "contributors": [
@@ -260,7 +260,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "1,087",
-      "forks": "212",
+      "forks": "213",
       "addStars": "72",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,133",
+      "stars": "22,136",
       "forks": "1,876",
       "addStars": "344",
       "contributors": [
@@ -403,7 +403,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "676",
-      "forks": "122",
+      "forks": "123",
       "addStars": "38",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Ocaml Languages Weekly Trending",
   "description": "Weekly Trending of Ocaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "AeneasVerif/aeneas",
@@ -47,8 +47,8 @@
       "description": "🔎 Static code analysis engine to find security issues in code.",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "3,497",
-      "forks": "307",
+      "stars": "3,500",
+      "forks": "308",
       "addStars": "56",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "The Rocq Prover is an interactive theorem prover, or proof assistant. It provides a formal language to write mathematical definitions, executable algorithms and theorems together with an environment for semi-interactive development of machine-checked proofs.",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "5,708",
-      "forks": "784",
+      "stars": "5,709",
+      "forks": "785",
       "addStars": "18",
       "contributors": [
         {

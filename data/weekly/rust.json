@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,8 +10,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "18,898",
-      "forks": "1,589",
+      "stars": "18,984",
+      "forks": "1,597",
       "addStars": "8,325",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "135,131",
-      "forks": "22,201",
+      "stars": "135,148",
+      "forks": "22,204",
       "addStars": "1,607",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "46,806",
-      "forks": "7,355",
+      "stars": "46,805",
+      "forks": "7,354",
       "addStars": "776",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,457",
-      "forks": "399",
+      "stars": "4,470",
+      "forks": "400",
       "addStars": "1,406",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,360",
-      "forks": "553",
+      "stars": "6,394",
+      "forks": "558",
       "addStars": "2,859",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,424",
-      "forks": "230",
+      "stars": "1,437",
+      "forks": "231",
       "addStars": "542",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "17,846",
-      "forks": "589",
+      "stars": "17,968",
+      "forks": "595",
       "addStars": "10,857",
       "contributors": [
         {
@@ -249,7 +249,7 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,015",
+      "stars": "7,024",
       "forks": "249",
       "addStars": "1,390",
       "contributors": [
@@ -286,8 +286,8 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,307",
-      "forks": "319",
+      "stars": "4,319",
+      "forks": "320",
       "addStars": "2,033",
       "contributors": [
         {
@@ -323,7 +323,7 @@
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,640",
+      "stars": "35,646",
       "forks": "2,669",
       "addStars": "1,280",
       "contributors": [
@@ -355,7 +355,7 @@
       "description": "reims-vgpu is an experimental virtual GPU for macOS guests",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,192",
+      "stars": "1,195",
       "forks": "170",
       "addStars": "211",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,329",
+      "stars": "1,330",
       "forks": "297",
       "addStars": "296",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "Algorithm powering the For You feed on X",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "34,760",
+      "stars": "34,763",
       "forks": "5,573",
       "addStars": "190",
       "contributors": [

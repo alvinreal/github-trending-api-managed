@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "xtool-org/xtool",
@@ -10,8 +10,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "18,008",
-      "forks": "1,254",
+      "stars": "18,028",
+      "forks": "1,256",
       "addStars": "1,409",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,516",
+      "stars": "8,519",
       "forks": "489",
       "addStars": "404",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,896",
-      "forks": "11,266",
+      "stars": "120,901",
+      "forks": "11,271",
       "addStars": "631",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Let your agent use your real iPhone: errands across your apps, automations, even games. Works from any MCP client through macOS iPhone Mirroring, with nothing installed on the phone.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "539",
+      "stars": "541",
       "forks": "62",
       "addStars": "62",
       "contributors": [
@@ -175,7 +175,7 @@
       "description": "bluetooth mesh chat, IRC vibes",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "37,338",
+      "stars": "37,340",
       "forks": "5,912",
       "addStars": "75",
       "contributors": [
@@ -244,7 +244,7 @@
       "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,876",
+      "stars": "6,878",
       "forks": "536",
       "addStars": "231",
       "contributors": [
@@ -318,8 +318,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,632",
-      "forks": "3,553",
+      "stars": "9,633",
+      "forks": "3,573",
       "addStars": "67",
       "contributors": [
         {
@@ -355,7 +355,7 @@
       "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,272",
+      "stars": "8,275",
       "forks": "467",
       "addStars": "97",
       "contributors": [
@@ -393,7 +393,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "30,502",
-      "forks": "1,063",
+      "forks": "1,061",
       "addStars": "103",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Crystal Languages Daily Trending",
   "description": "Daily Trending of Crystal Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "owasp-noir/noir",
@@ -10,8 +10,8 @@
       "description": "Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface.",
       "language": "Crystal",
       "languageColor": "#000100",
-      "stars": "1,629",
-      "forks": "227",
+      "stars": "1,630",
+      "forks": "228",
       "addStars": "52",
       "contributors": [
         {
@@ -32,7 +32,7 @@
       "description": "Invidious is an alternative front-end to YouTube",
       "language": "Crystal",
       "languageColor": "#000100",
-      "stars": "26,376",
+      "stars": "26,377",
       "forks": "2,954",
       "addStars": "9",
       "contributors": [

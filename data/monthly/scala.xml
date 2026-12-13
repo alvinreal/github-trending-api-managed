@@ -3,7 +3,7 @@
     <title>GitHub Scala Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Scala Languages in GitHub</description>
-    <pubDate>Sun, 13 Dec 2026 19:18:18 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 22:49:50 GMT</pubDate>
     <item>
       <title>apache/spark</title>
       <link>https://github.com/apache/spark</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/apache/spark</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>44,780</stars>
-      <forks>29,564</forks>
+      <stars>44,782</stars>
+      <forks>29,565</forks>
       <addStars>375</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/lichess-org/lila</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>19,116</stars>
+      <stars>19,118</stars>
       <forks>2,848</forks>
       <addStars>171</addStars>
       <contributors>

@@ -3,7 +3,7 @@
     <title>GitHub C Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of C Languages in GitHub</description>
-    <pubDate>Sun, 13 Dec 2026 19:18:18 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 22:49:50 GMT</pubDate>
     <item>
       <title>facebookincubator/muse-gadget-sdk</title>
       <link>https://github.com/facebookincubator/muse-gadget-sdk</link>
@@ -12,7 +12,7 @@
       <language>C</language>
       <languageColor>#555555</languageColor>
       <stars>3,200</stars>
-      <forks>776</forks>
+      <forks>777</forks>
       <addStars>168</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/microsoft/PowerToys</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>142,193</stars>
+      <stars>142,198</stars>
       <forks>8,787</forks>
       <addStars>441</addStars>
       <contributors>
@@ -87,8 +87,8 @@
       <guid>https://github.com/openwrt/openwrt</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>29,637</stars>
-      <forks>13,678</forks>
+      <stars>29,639</stars>
+      <forks>13,680</forks>
       <addStars>145</addStars>
       <contributors>
         <contributor>
@@ -163,8 +163,8 @@
       <guid>https://github.com/Gamer92000/echo-dot-assist</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>2,200</stars>
-      <forks>196</forks>
+      <stars>2,239</stars>
+      <forks>199</forks>
       <addStars>382</addStars>
       <contributors>
         <contributor>
@@ -195,14 +195,52 @@
       </contributors>
     </item>
     <item>
+      <title>bol-van/zapret2</title>
+      <link>https://github.com/bol-van/zapret2</link>
+      <description>anti-dpi software</description>
+      <guid>https://github.com/bol-van/zapret2</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>6,795</stars>
+      <forks>329</forks>
+      <addStars>172</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9076680?s=40&amp;v=4</avatar>
+          <name>bol-van</name>
+          <url>https://github.com/bol-van</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/50713272?s=40&amp;v=4</avatar>
+          <name>Pavel4e5</name>
+          <url>https://github.com/Pavel4e5</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/164490047?s=40&amp;v=4</avatar>
+          <name>sasha-spb-ru</name>
+          <url>https://github.com/sasha-spb-ru</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/162756409?s=40&amp;v=4</avatar>
+          <name>goodrussian666</name>
+          <url>https://github.com/goodrussian666</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20772987?s=40&amp;v=4</avatar>
+          <name>maxsupermanhd</name>
+          <url>https://github.com/maxsupermanhd</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>optiscaler/OptiScaler</title>
       <link>https://github.com/optiscaler/OptiScaler</link>
       <description>OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.</description>
       <guid>https://github.com/optiscaler/OptiScaler</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>13,606</stars>
-      <forks>645</forks>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>13,609</stars>
+      <forks>644</forks>
       <addStars>284</addStars>
       <contributors>
         <contributor>
@@ -310,7 +348,7 @@
       <guid>https://github.com/luka-dev/mib2q-carplay-rgi</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>667</stars>
+      <stars>669</stars>
       <forks>103</forks>
       <addStars>104</addStars>
       <contributors>
@@ -348,8 +386,8 @@
       <guid>https://github.com/effekseer/Effekseer</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>2,578</stars>
-      <forks>413</forks>
+      <stars>2,580</stars>
+      <forks>414</forks>
       <addStars>195</addStars>
       <contributors>
         <contributor>

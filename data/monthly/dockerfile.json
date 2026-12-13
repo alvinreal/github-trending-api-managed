@@ -2,7 +2,7 @@
   "title": "GitHub Dockerfile Languages Monthly Trending",
   "description": "Monthly Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "goldbergyoni/nodebestpractices",
@@ -106,7 +106,7 @@
       "description": "",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "1,949",
+      "stars": "1,951",
       "forks": "1,322",
       "addStars": "182",
       "contributors": [
@@ -171,7 +171,7 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "299",
-      "forks": "2,205",
+      "forks": "2,206",
       "addStars": "4",
       "contributors": [
         {
@@ -202,7 +202,7 @@
       "description": "Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "23,803",
+      "stars": "23,807",
       "forks": "1,177",
       "addStars": "294",
       "contributors": [
@@ -271,7 +271,7 @@
       "description": "面向开发者的技术速查清单（Cheat Sheets）集合，整理常见技术、工具与开发流程，帮助快速查阅关键信息，提高开发效率。",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "15,254",
+      "stars": "15,255",
       "forks": "2,215",
       "addStars": "48",
       "contributors": [
@@ -320,8 +320,8 @@
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "21,584",
-      "forks": "4,816",
+      "stars": "21,586",
+      "forks": "4,818",
       "addStars": "108",
       "contributors": [
         {

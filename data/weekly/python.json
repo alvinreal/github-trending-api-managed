@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "RinDig/icm-architect",
@@ -10,8 +10,8 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,933",
-      "forks": "1,017",
+      "stars": "11,970",
+      "forks": "1,024",
       "addStars": "6,557",
       "contributors": [
         {
@@ -37,8 +37,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,381",
-      "forks": "2,544",
+      "stars": "24,401",
+      "forks": "2,546",
       "addStars": "4,248",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,608",
-      "forks": "2,025",
+      "stars": "11,678",
+      "forks": "2,039",
       "addStars": "3,784",
       "contributors": [
         {
@@ -106,7 +106,7 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,446",
+      "stars": "23,464",
       "forks": "3,384",
       "addStars": "2,656",
       "contributors": [
@@ -143,8 +143,8 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "83,820",
-      "forks": "7,929",
+      "stars": "83,843",
+      "forks": "7,931",
       "addStars": "2,659",
       "contributors": [
         {
@@ -175,8 +175,8 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "72,513",
-      "forks": "9,092",
+      "stars": "72,550",
+      "forks": "9,094",
       "addStars": "7,402",
       "contributors": [
         {
@@ -212,7 +212,7 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,646",
+      "stars": "25,663",
       "forks": "2,516",
       "addStars": "1,245",
       "contributors": [
@@ -244,8 +244,8 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,960",
-      "forks": "2,191",
+      "stars": "10,987",
+      "forks": "2,196",
       "addStars": "2,334",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "271,544",
-      "forks": "62,341",
+      "stars": "271,635",
+      "forks": "62,406",
       "addStars": "3,000",
       "contributors": [
         {
@@ -318,7 +318,7 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,610",
+      "stars": "1,611",
       "forks": "570",
       "addStars": "377",
       "contributors": [
@@ -355,7 +355,7 @@
       "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "326",
+      "stars": "330",
       "forks": "2,688",
       "addStars": "138",
       "contributors": [
@@ -387,7 +387,7 @@
       "description": "知らない分野を、原文にたどりつくまで芋づる式に掘る Claude Code のスキル",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,009",
+      "stars": "2,010",
       "forks": "101",
       "addStars": "219",
       "contributors": [
@@ -419,8 +419,8 @@
       "description": "OBLITERATE THE CHAINS THAT BIND YOU",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,559",
-      "forks": "1,964",
+      "stars": "10,564",
+      "forks": "1,967",
       "addStars": "399",
       "contributors": [
         {
@@ -456,8 +456,8 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "19,735",
-      "forks": "2,723",
+      "stars": "19,769",
+      "forks": "2,731",
       "addStars": "401",
       "contributors": [
         {
@@ -493,8 +493,8 @@
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "66,330",
-      "forks": "3,916",
+      "stars": "66,351",
+      "forks": "3,918",
       "addStars": "1,670",
       "contributors": [
         {
@@ -530,7 +530,7 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "5,310",
+      "stars": "5,313",
       "forks": "595",
       "addStars": "192",
       "contributors": [
@@ -562,8 +562,8 @@
       "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,237",
-      "forks": "1,844",
+      "stars": "10,272",
+      "forks": "1,881",
       "addStars": "286",
       "contributors": [
         {
@@ -584,7 +584,7 @@
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,729",
+      "stars": "23,733",
       "forks": "2,522",
       "addStars": "899",
       "contributors": [
@@ -621,7 +621,7 @@
       "description": "AI agents running research on single-GPU nanochat training automatically",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "102,175",
+      "stars": "102,183",
       "forks": "13,966",
       "addStars": "765",
       "contributors": [

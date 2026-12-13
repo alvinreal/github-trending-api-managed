@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Daily Trending",
   "description": "Daily Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "sudiptacmd/homedroid",
@@ -10,8 +10,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,291",
-      "forks": "278",
+      "stars": "3,325",
+      "forks": "281",
       "addStars": "231",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "36,506",
-      "forks": "3,990",
+      "stars": "36,511",
+      "forks": "3,991",
       "addStars": "158",
       "contributors": [
         {
@@ -84,9 +84,9 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "21,922",
-      "forks": "5,535",
-      "addStars": "104",
+      "stars": "21,930",
+      "forks": "5,538",
+      "addStars": "88",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4233744?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "Share your VPN connection over hotspot or repeater! (root required)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "6,877",
+      "stars": "6,878",
       "forks": "590",
-      "addStars": "62",
+      "addStars": "6",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3511321?s=40&v=4",
@@ -153,7 +153,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "813",
+      "stars": "817",
       "forks": "97",
       "addStars": "57",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,750",
+      "stars": "3,756",
       "forks": "384",
       "addStars": "21",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "Compose Multiplatform Liquid Glass effect",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,086",
+      "stars": "5,088",
       "forks": "423",
       "addStars": "16",
       "contributors": [
@@ -318,7 +318,7 @@
       "description": "安卓 TV 红果短剧客户端",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,589",
+      "stars": "2,590",
       "forks": "382",
       "addStars": "41",
       "contributors": [
@@ -355,8 +355,8 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "14,673",
-      "forks": "865",
+      "stars": "14,682",
+      "forks": "867",
       "addStars": "54",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "922",
+      "stars": "924",
       "forks": "71",
       "addStars": "22",
       "contributors": [
@@ -424,7 +424,7 @@
       "description": "The Magic Mask for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "64,767",
+      "stars": "64,769",
       "forks": "19,808",
       "addStars": "32",
       "contributors": [

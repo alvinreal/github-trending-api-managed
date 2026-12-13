@@ -2,7 +2,7 @@
   "title": "GitHub Svelte Languages Weekly Trending",
   "description": "Weekly Trending of Svelte Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "open-webui/open-webui",
@@ -10,7 +10,7 @@
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "160,972",
+      "stars": "160,983",
       "forks": "23,332",
       "addStars": "685",
       "contributors": [
@@ -198,7 +198,7 @@
       "language": "Svelte",
       "languageColor": "#ff3e00",
       "stars": "1,111",
-      "forks": "296",
+      "forks": "297",
       "addStars": "2",
       "contributors": [
         {

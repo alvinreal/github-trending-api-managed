@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "anthropics/prompt-eng-interactive-tutorial",
@@ -10,8 +10,8 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,614",
-      "forks": "4,563",
+      "stars": "40,622",
+      "forks": "4,565",
       "addStars": "61",
       "contributors": [
         {
@@ -32,7 +32,7 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,448",
+      "stars": "26,456",
       "forks": "3,834",
       "addStars": "47",
       "contributors": [
@@ -54,8 +54,8 @@
       "description": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "42,379",
-      "forks": "6,767",
+      "stars": "42,381",
+      "forks": "6,766",
       "addStars": "11",
       "contributors": [
         {
@@ -91,8 +91,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "109,928",
-      "forks": "16,995",
+      "stars": "109,932",
+      "forks": "16,996",
       "addStars": "52",
       "contributors": [
         {
@@ -128,8 +128,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,256",
-      "forks": "6,904",
+      "stars": "56,265",
+      "forks": "6,907",
       "addStars": "67",
       "contributors": [
         {
@@ -166,7 +166,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "8,238",
-      "forks": "7,901",
+      "forks": "7,902",
       "addStars": "13",
       "contributors": [
         {
@@ -197,8 +197,8 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "77,880",
-      "forks": "13,133",
+      "stars": "77,884",
+      "forks": "13,135",
       "addStars": "27",
       "contributors": [
         {
@@ -234,8 +234,8 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,747",
-      "forks": "2,776",
+      "stars": "23,752",
+      "forks": "2,777",
       "addStars": "17",
       "contributors": [
         {
@@ -271,7 +271,7 @@
       "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "44,266",
+      "stars": "44,284",
       "forks": "4,590",
       "addStars": "38",
       "contributors": [
@@ -367,8 +367,8 @@
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,101",
-      "forks": "4,551",
+      "stars": "18,103",
+      "forks": "4,553",
       "addStars": "16",
       "contributors": [
         {
@@ -436,8 +436,8 @@
       "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "24,026",
-      "forks": "2,732",
+      "stars": "24,025",
+      "forks": "2,734",
       "addStars": "5",
       "contributors": [
         {
@@ -473,7 +473,7 @@
       "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "20,329",
+      "stars": "20,328",
       "forks": "1,920",
       "addStars": "4",
       "contributors": [
@@ -511,7 +511,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "34,727",
-      "forks": "4,069",
+      "forks": "4,068",
       "addStars": "3",
       "contributors": [
         {
@@ -548,7 +548,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "50,583",
-      "forks": "19,156",
+      "forks": "19,157",
       "addStars": "8",
       "contributors": [
         {
@@ -584,7 +584,7 @@
       "description": "[WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,626",
+      "stars": "18,629",
       "forks": "2,742",
       "addStars": "8",
       "contributors": [

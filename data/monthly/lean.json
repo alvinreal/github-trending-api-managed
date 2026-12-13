@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
   "items": [
     {
       "title": "anthropics/formal-math",
@@ -10,7 +10,7 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,471",
+      "stars": "2,474",
       "forks": "299",
       "addStars": "1,983",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "10,925",
+      "stars": "10,933",
       "forks": "1,199",
       "addStars": "960",
       "contributors": [
@@ -122,7 +122,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "1,531",
-      "forks": "891",
+      "forks": "892",
       "addStars": "171",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "White-box automation for Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "427",
+      "stars": "428",
       "forks": "62",
       "addStars": "12",
       "contributors": [
@@ -491,7 +491,7 @@
       "description": "The Lean Computer Science Library (CSLib)",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "900",
+      "stars": "901",
       "forks": "252",
       "addStars": "98",
       "contributors": [
@@ -565,7 +565,7 @@
       "description": "Minimal zkVM for Ethereum.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "228",
+      "stars": "229",
       "forks": "120",
       "addStars": "39",
       "contributors": [
