@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 05:12:20 GMT",
+  "pubDate": "Sun, 13 Dec 2026 07:18:12 GMT",
   "items": [
     {
       "title": "xtool-org/xtool",
@@ -10,8 +10,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "17,880",
-      "forks": "1,266",
+      "stars": "17,910",
+      "forks": "1,252",
       "addStars": "1,409",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,497",
+      "stars": "8,499",
       "forks": "489",
       "addStars": "404",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "bluetooth mesh chat, IRC vibes",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "37,332",
-      "forks": "5,911",
+      "stars": "37,333",
+      "forks": "5,912",
       "addStars": "75",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "Run a virtual iPhone on an Apple Silicon Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "17,406",
-      "forks": "2,038",
+      "stars": "17,407",
+      "forks": "2,037",
       "addStars": "154",
       "contributors": [
         {
@@ -414,7 +414,7 @@
       "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,266",
+      "stars": "8,267",
       "forks": "466",
       "addStars": "97",
       "contributors": [
@@ -452,7 +452,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "30,502",
-      "forks": "1,062",
+      "forks": "1,063",
       "addStars": "103",
       "contributors": [
         {

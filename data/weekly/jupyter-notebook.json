@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 05:12:20 GMT",
+  "pubDate": "Sun, 13 Dec 2026 07:18:12 GMT",
   "items": [
     {
       "title": "NVIDIA-NeMo/Nemotron",
@@ -10,7 +10,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,618",
+      "stars": "2,619",
       "forks": "548",
       "addStars": "141",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,220",
+      "stars": "56,226",
       "forks": "6,890",
       "addStars": "490",
       "contributors": [
@@ -80,7 +80,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "22,068",
-      "forks": "2,916",
+      "forks": "2,915",
       "addStars": "85",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,406",
+      "stars": "47,407",
       "forks": "9,139",
       "addStars": "155",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,089",
+      "stars": "18,091",
       "forks": "4,549",
       "addStars": "49",
       "contributors": [
@@ -328,8 +328,8 @@
       "description": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "25,002",
-      "forks": "3,004",
+      "stars": "25,003",
+      "forks": "3,003",
       "addStars": "38",
       "contributors": [
         {
@@ -439,8 +439,8 @@
       "description": "Python Data Science Handbook: full text in Jupyter Notebooks",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "50,579",
-      "forks": "19,155",
+      "stars": "50,580",
+      "forks": "19,156",
       "addStars": "46",
       "contributors": [
         {
@@ -477,7 +477,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "171",
-      "forks": "455",
+      "forks": "456",
       "addStars": "17",
       "contributors": [
         {
@@ -514,7 +514,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "73,624",
-      "forks": "10,594",
+      "forks": "10,595",
       "addStars": "30",
       "contributors": [
         {
@@ -550,7 +550,7 @@
       "description": "Reference PyTorch implementation and models for DINOv3",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "11,919",
+      "stars": "11,918",
       "forks": "1,020",
       "addStars": "44",
       "contributors": [

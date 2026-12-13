@@ -3,7 +3,7 @@
     <title>GitHub Makefile Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Makefile Languages in GitHub</description>
-    <pubDate>Sun, 13 Dec 2026 05:12:20 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 07:18:12 GMT</pubDate>
     <item>
       <title>openwrt/packages</title>
       <link>https://github.com/openwrt/packages</link>
@@ -268,7 +268,7 @@
       <language>Makefile</language>
       <languageColor>#427819</languageColor>
       <stars>20</stars>
-      <forks>27</forks>
+      <forks>28</forks>
       <addStars>5</addStars>
       <contributors>
         <contributor>
@@ -627,7 +627,7 @@
       <guid>https://github.com/jobbole/awesome-python-cn</guid>
       <language>Makefile</language>
       <languageColor>#427819</languageColor>
-      <stars>30,723</stars>
+      <stars>30,722</stars>
       <forks>7,885</forks>
       <addStars>80</addStars>
       <contributors>

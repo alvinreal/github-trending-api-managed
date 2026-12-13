@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Monthly Trending",
   "description": "Monthly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 05:12:20 GMT",
+  "pubDate": "Sun, 13 Dec 2026 07:18:12 GMT",
   "items": [
     {
       "title": "vercel-labs/fx",
@@ -10,7 +10,7 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,320",
+      "stars": "4,321",
       "forks": "505",
       "addStars": "512",
       "contributors": [
@@ -48,7 +48,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "673",
-      "forks": "68",
+      "forks": "69",
       "addStars": "213",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,733",
-      "forks": "582",
+      "stars": "2,734",
+      "forks": "584",
       "addStars": "859",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,688",
+      "stars": "17,689",
       "forks": "957",
       "addStars": "369",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,176",
-      "forks": "4,055",
+      "stars": "65,177",
+      "forks": "4,054",
       "addStars": "1,315",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,845",
+      "stars": "2,846",
       "forks": "324",
       "addStars": "413",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Monthly Trending",
   "description": "Monthly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 05:12:20 GMT",
+  "pubDate": "Sun, 13 Dec 2026 07:18:12 GMT",
   "items": [
     {
       "title": "BaaRai/ARTEX",
@@ -10,8 +10,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "39,455",
-      "forks": "14,421",
+      "stars": "39,542",
+      "forks": "14,425",
       "addStars": "36,633",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,366",
-      "forks": "4,605",
+      "stars": "6,368",
+      "forks": "4,606",
       "addStars": "3,222",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "59,316",
+      "stars": "59,326",
       "forks": "4,698",
       "addStars": "9,629",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,594",
+      "stars": "47,595",
       "forks": "9,499",
       "addStars": "877",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "126,425",
-      "forks": "7,391",
+      "stars": "126,444",
+      "forks": "7,393",
       "addStars": "7,570",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "78,515",
+      "stars": "78,514",
       "forks": "15,093",
       "addStars": "1,033",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,733",
+      "stars": "40,740",
       "forks": "3,665",
       "addStars": "1,945",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "60,262",
+      "stars": "60,268",
       "forks": "7,906",
       "addStars": "4,586",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "11,007",
+      "stars": "11,008",
       "forks": "531",
       "addStars": "2,740",
       "contributors": [
@@ -365,8 +365,8 @@
       "description": "Agent Substrate: the core system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "8,998",
-      "forks": "1,022",
+      "stars": "8,999",
+      "forks": "1,024",
       "addStars": "2,497",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,699",
+      "stars": "3,700",
       "forks": "304",
       "addStars": "650",
       "contributors": [
@@ -466,7 +466,7 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,456",
+      "stars": "12,458",
       "forks": "602",
       "addStars": "3,519",
       "contributors": [
@@ -504,7 +504,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "18,394",
-      "forks": "1,822",
+      "forks": "1,823",
       "addStars": "1,202",
       "contributors": [
         {
@@ -540,8 +540,8 @@
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "81,886",
-      "forks": "6,769",
+      "stars": "81,887",
+      "forks": "6,770",
       "addStars": "618",
       "contributors": [
         {
@@ -577,8 +577,8 @@
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,816",
-      "forks": "2,231",
+      "stars": "3,819",
+      "forks": "2,236",
       "addStars": "2,047",
       "contributors": [
         {
@@ -614,7 +614,7 @@
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "46,812",
+      "stars": "46,815",
       "forks": "2,700",
       "addStars": "1,268",
       "contributors": [
@@ -642,7 +642,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "30,170",
-      "forks": "5,500",
+      "forks": "5,493",
       "addStars": "516",
       "contributors": [
         {
@@ -678,8 +678,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "190,021",
-      "forks": "19,581",
+      "stars": "190,034",
+      "forks": "19,584",
       "addStars": "4,190",
       "contributors": [
         {
@@ -715,8 +715,8 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "199,261",
-      "forks": "13,892",
+      "stars": "199,276",
+      "forks": "13,881",
       "addStars": "6,199",
       "contributors": [
         {
@@ -753,7 +753,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "18,231",
-      "forks": "1,152",
+      "forks": "1,155",
       "addStars": "341",
       "contributors": [
         {
@@ -789,7 +789,7 @@
       "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "72,377",
+      "stars": "72,379",
       "forks": "19,302",
       "addStars": "233",
       "contributors": [

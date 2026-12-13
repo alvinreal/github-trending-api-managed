@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 05:12:20 GMT",
+  "pubDate": "Sun, 13 Dec 2026 07:18:12 GMT",
   "items": [
     {
       "title": "elastic/elasticsearch",
@@ -11,7 +11,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "79,490",
-      "forks": "26,228",
+      "forks": "26,208",
       "addStars": "718",
       "contributors": [
         {
@@ -143,7 +143,7 @@
       "description": "A browser automation framework and ecosystem.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,660",
+      "stars": "34,659",
       "forks": "8,749",
       "addStars": "51",
       "contributors": [
@@ -181,7 +181,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "9,498",
-      "forks": "3,784",
+      "forks": "3,774",
       "addStars": "33",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,653",
-      "forks": "11,034",
+      "stars": "30,654",
+      "forks": "11,035",
       "addStars": "116",
       "contributors": [
         {
@@ -249,7 +249,7 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,381",
+      "stars": "41,383",
       "forks": "4,104",
       "addStars": "246",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,473",
+      "stars": "34,472",
       "forks": "16,808",
       "addStars": "104",
       "contributors": [
@@ -398,7 +398,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "26,208",
-      "forks": "4,752",
+      "forks": "4,747",
       "addStars": "47",
       "contributors": [
         {
@@ -466,7 +466,7 @@
       "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,965",
+      "stars": "40,967",
       "forks": "8,768",
       "addStars": "177",
       "contributors": [

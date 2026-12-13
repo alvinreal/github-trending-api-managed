@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 05:12:20 GMT",
+  "pubDate": "Sun, 13 Dec 2026 07:18:12 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -84,8 +84,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,853",
-      "forks": "11,243",
+      "stars": "120,861",
+      "forks": "11,245",
       "addStars": "2,707",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,799",
+      "stars": "2,802",
       "forks": "225",
       "addStars": "1,421",
       "contributors": [
@@ -149,7 +149,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "52,322",
-      "forks": "1,833",
+      "forks": "1,834",
       "addStars": "1,147",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,393",
-      "forks": "1,448",
+      "stars": "15,403",
+      "forks": "1,449",
       "addStars": "1,333",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "43,982",
-      "forks": "1,690",
+      "stars": "43,985",
+      "forks": "1,691",
       "addStars": "731",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "Protect your SSH keys with your Mac's Secure Enclave",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,708",
+      "stars": "9,709",
       "forks": "261",
       "addStars": "333",
       "contributors": [
@@ -498,7 +498,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,497",
+      "stars": "8,499",
       "forks": "489",
       "addStars": "766",
       "contributors": [
@@ -567,7 +567,7 @@
       "description": "Manga reading app for iOS, iPadOS, and macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,894",
+      "stars": "4,895",
       "forks": "364",
       "addStars": "182",
       "contributors": [
