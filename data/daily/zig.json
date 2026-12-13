@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Daily Trending",
   "description": "Daily Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 01:18:10 GMT",
+  "pubDate": "Sun, 13 Dec 2026 05:12:20 GMT",
   "items": [
     {
       "title": "vercel-labs/fx",
@@ -10,7 +10,7 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,319",
+      "stars": "4,320",
       "forks": "505",
       "addStars": "10",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,148",
-      "forks": "2,194",
+      "stars": "43,152",
+      "forks": "2,195",
       "addStars": "28",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,689",
+      "stars": "17,688",
       "forks": "957",
       "addStars": "8",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "6,354",
+      "stars": "6,353",
       "forks": "440",
       "addStars": "2",
       "contributors": [
@@ -158,7 +158,7 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,175",
+      "stars": "65,176",
       "forks": "4,055",
       "addStars": "21",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "A language server for Zig supporting developers with features like autocomplete and goto definition",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "5,489",
+      "stars": "5,490",
       "forks": "487",
       "addStars": "5",
       "contributors": [
@@ -260,7 +260,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "2,733",
-      "forks": "581",
+      "forks": "582",
       "addStars": "20",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,844",
-      "forks": "323",
+      "stars": "2,845",
+      "forks": "324",
       "addStars": "13",
       "contributors": [
         {

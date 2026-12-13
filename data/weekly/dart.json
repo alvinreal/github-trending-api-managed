@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Weekly Trending",
   "description": "Weekly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 01:18:10 GMT",
+  "pubDate": "Sun, 13 Dec 2026 05:12:20 GMT",
   "items": [
     {
       "title": "InlitX/GymMane",
@@ -10,8 +10,8 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,498",
-      "forks": "285",
+      "stars": "2,499",
+      "forks": "287",
       "addStars": "360",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,034",
+      "stars": "31,035",
       "forks": "1,983",
       "addStars": "218",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Unlock the full potential of music: Stream effortlessly with one app!",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,562",
+      "stars": "4,563",
       "forks": "453",
       "addStars": "61",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,923",
+      "stars": "1,929",
       "forks": "440",
       "addStars": "115",
       "contributors": [
@@ -191,7 +191,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "1,156",
-      "forks": "65",
+      "forks": "66",
       "addStars": "112",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,357",
-      "forks": "253",
+      "stars": "1,358",
+      "forks": "254",
       "addStars": "104",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,084",
-      "forks": "1,866",
+      "stars": "22,101",
+      "forks": "1,869",
       "addStars": "344",
       "contributors": [
         {
@@ -360,7 +360,7 @@
       "description": "A comic app",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,633",
+      "stars": "11,636",
       "forks": "720",
       "addStars": "82",
       "contributors": [
@@ -434,8 +434,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "103,543",
-      "forks": "6,046",
+      "stars": "103,570",
+      "forks": "6,047",
       "addStars": "1,246",
       "contributors": [
         {
@@ -471,7 +471,7 @@
       "description": "哔咔漫画(PicACG/Bika/Pica)第三方跨平台客户端，清爽无广告",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,861",
+      "stars": "1,862",
       "forks": "49",
       "addStars": "43",
       "contributors": [
