@@ -3,7 +3,7 @@
     <title>GitHub Java Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Java Languages in GitHub</description>
-    <pubDate>Mon, 14 Dec 2026 13:18:18 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 15:37:04 GMT</pubDate>
     <item>
       <title>keycloak/keycloak</title>
       <link>https://github.com/keycloak/keycloak</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/keycloak/keycloak</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>38,359</stars>
-      <forks>9,343</forks>
+      <stars>38,361</stars>
+      <forks>9,342</forks>
       <addStars>568</addStars>
       <contributors>
         <contributor>
@@ -44,7 +44,7 @@
       <guid>https://github.com/MorpheApp/morphe-patches</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>5,610</stars>
+      <stars>5,615</stars>
       <forks>499</forks>
       <addStars>830</addStars>
       <contributors>
@@ -82,8 +82,8 @@
       <guid>https://github.com/apache/kafka</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>34,479</stars>
-      <forks>16,906</forks>
+      <stars>34,480</stars>
+      <forks>16,908</forks>
       <addStars>434</addStars>
       <contributors>
         <contributor>
@@ -120,8 +120,8 @@
       <guid>https://github.com/elastic/elasticsearch</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>79,494</stars>
-      <forks>26,205</forks>
+      <stars>79,495</stars>
+      <forks>26,206</forks>
       <addStars>1,733</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/termux/termux-app</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>67,014</stars>
-      <forks>8,707</forks>
+      <stars>67,019</stars>
+      <forks>8,709</forks>
       <addStars>2,360</addStars>
       <contributors>
         <contributor>
@@ -191,7 +191,7 @@
       <guid>https://github.com/LiteLDev/LeviLauncher-Android</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>799</stars>
+      <stars>800</stars>
       <forks>247</forks>
       <addStars>103</addStars>
       <contributors>
@@ -267,8 +267,8 @@
       <guid>https://github.com/TelegramMessenger/Telegram-Android</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>30,674</stars>
-      <forks>11,052</forks>
+      <stars>30,676</stars>
+      <forks>11,053</forks>
       <addStars>452</addStars>
       <contributors>
         <contributor>
@@ -306,7 +306,7 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>4,847</stars>
-      <forks>1,069</forks>
+      <forks>1,068</forks>
       <addStars>211</addStars>
       <contributors>
         <contributor>
@@ -343,7 +343,7 @@
       <guid>https://github.com/apache/cassandra</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>10,182</stars>
+      <stars>10,181</stars>
       <forks>4,050</forks>
       <addStars>77</addStars>
       <contributors>
@@ -381,8 +381,8 @@
       <guid>https://github.com/LSPosed/LSPosed</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>25,976</stars>
-      <forks>3,599</forks>
+      <stars>25,978</stars>
+      <forks>3,600</forks>
       <addStars>592</addStars>
       <contributors>
         <contributor>
@@ -419,8 +419,8 @@
       <guid>https://github.com/ghorbelhamdi/buddy-android</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>504</stars>
-      <forks>95</forks>
+      <stars>507</stars>
+      <forks>96</forks>
       <addStars>262</addStars>
       <contributors>
         <contributor>
@@ -448,7 +448,7 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>60,357</stars>
-      <forks>39,715</forks>
+      <forks>39,747</forks>
       <addStars>134</addStars>
       <contributors>
         <contributor>
@@ -523,8 +523,8 @@
       <guid>https://github.com/moonlight-stream/moonlight-android</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>7,801</stars>
-      <forks>1,981</forks>
+      <stars>7,803</stars>
+      <forks>1,982</forks>
       <addStars>343</addStars>
       <contributors>
         <contributor>
@@ -561,7 +561,7 @@
       <guid>https://github.com/RikkaApps/Shizuku-API</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>2,935</stars>
+      <stars>2,937</stars>
       <forks>1,408</forks>
       <addStars>165</addStars>
       <contributors>
@@ -599,8 +599,8 @@
       <guid>https://github.com/TeamNewPipe/NewPipe</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>41,405</stars>
-      <forks>4,105</forks>
+      <stars>41,408</stars>
+      <forks>4,107</forks>
       <addStars>841</addStars>
       <contributors>
         <contributor>
@@ -665,7 +665,7 @@
       <guid>https://github.com/aleixrodriala/newtube</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>1,209</stars>
+      <stars>1,210</stars>
       <forks>85</forks>
       <addStars>443</addStars>
       <contributors>
@@ -704,7 +704,7 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>26,208</stars>
-      <forks>4,745</forks>
+      <forks>4,746</forks>
       <addStars>149</addStars>
       <contributors>
         <contributor>

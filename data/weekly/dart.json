@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Weekly Trending",
   "description": "Weekly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 13:18:18 GMT",
+  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
   "items": [
     {
       "title": "techjarves/Uncensored-Local-AI-Multiplatform",
@@ -10,7 +10,7 @@
       "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,969",
+      "stars": "1,971",
       "forks": "446",
       "addStars": "159",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "103,846",
-      "forks": "6,058",
+      "stars": "103,879",
+      "forks": "6,060",
       "addStars": "1,270",
       "contributors": [
         {
@@ -80,7 +80,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "2,522",
-      "forks": "294",
+      "forks": "295",
       "addStars": "226",
       "contributors": [
         {
@@ -154,7 +154,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "1,089",
-      "forks": "214",
+      "forks": "215",
       "addStars": "73",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Free, open-source app for anime, movies, series, manga and light novels — on Android, Android TV and iOS.. AppleTv(beta) Windows(beta) .",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "678",
+      "stars": "679",
       "forks": "84",
       "addStars": "49",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,369",
+      "stars": "1,370",
       "forks": "258",
       "addStars": "94",
       "contributors": [
@@ -259,8 +259,8 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,164",
-      "forks": "1,883",
+      "stars": "22,170",
+      "forks": "1,884",
       "addStars": "337",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "Immersion language-learning suite: EPUB reader, video subtitle lookup, audiobook sync, and one-tap Anki mining. Android / Windows / macOS / iOS.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,174",
+      "stars": "1,175",
       "forks": "69",
       "addStars": "109",
       "contributors": [
@@ -328,7 +328,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,066",
+      "stars": "31,067",
       "forks": "1,987",
       "addStars": "185",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "学习通/雨课堂课程管理，支持签到、随堂练习等功能",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "643",
+      "stars": "645",
       "forks": "65",
       "addStars": "43",
       "contributors": [
@@ -397,7 +397,7 @@
       "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "3,218",
+      "stars": "3,220",
       "forks": "471",
       "addStars": "81",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "Ares (formerly Hermes Android): one free, open-source Hermes Agent app for Android, iPhone, iPad, Mac and Windows. Chat with your own Hermes from any screen.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "679",
+      "stars": "680",
       "forks": "124",
       "addStars": "40",
       "contributors": [
@@ -493,7 +493,7 @@
       "description": "哔咔漫画(PicACG/Bika/Pica)第三方跨平台客户端，清爽无广告",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,874",
+      "stars": "1,875",
       "forks": "50",
       "addStars": "44",
       "contributors": [

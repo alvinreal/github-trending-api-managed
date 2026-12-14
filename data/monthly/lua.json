@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 13:18:18 GMT",
+  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,7 +10,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,066",
+      "stars": "38,073",
       "forks": "2,847",
       "addStars": "2,089",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "20,688",
+      "stars": "20,693",
       "forks": "1,220",
       "addStars": "564",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,265",
+      "stars": "2,268",
       "forks": "876",
       "addStars": "324",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "31,811",
+      "stars": "31,813",
       "forks": "2,100",
       "addStars": "763",
       "contributors": [
@@ -217,7 +217,7 @@
       "description": "Nvim Treesitter configurations and abstraction layer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,738",
+      "stars": "14,740",
       "forks": "1,452",
       "addStars": "240",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "Find, Filter, Preview, Pick. All lua, all the time.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "20,044",
+      "stars": "20,046",
       "forks": "983",
       "addStars": "258",
       "contributors": [
@@ -393,7 +393,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "21,955",
-      "forks": "674",
+      "forks": "675",
       "addStars": "295",
       "contributors": [
         {
@@ -562,7 +562,7 @@
       "description": "Library of 45+ independent Lua modules improving Neovim experience with minimal effort",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "9,710",
+      "stars": "9,709",
       "forks": "320",
       "addStars": "83",
       "contributors": [
@@ -600,7 +600,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "14,026",
-      "forks": "2,518",
+      "forks": "2,519",
       "addStars": "49",
       "contributors": [
         {
@@ -626,8 +626,8 @@
       "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,378",
-      "forks": "185",
+      "stars": "5,382",
+      "forks": "184",
       "addStars": "274",
       "contributors": [
         {
@@ -658,7 +658,7 @@
       "description": "Lightweight yet powerful formatter plugin for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,594",
+      "stars": "5,595",
       "forks": "337",
       "addStars": "214",
       "contributors": [

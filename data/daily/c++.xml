@@ -3,7 +3,7 @@
     <title>GitHub C++ Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of C++ Languages in GitHub</description>
-    <pubDate>Mon, 14 Dec 2026 13:18:18 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 15:37:04 GMT</pubDate>
     <item>
       <title>qbittorrent/qBittorrent</title>
       <link>https://github.com/qbittorrent/qBittorrent</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/qbittorrent/qBittorrent</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>42,491</stars>
-      <forks>5,104</forks>
+      <stars>42,516</stars>
+      <forks>5,105</forks>
       <addStars>40</addStars>
       <contributors>
         <contributor>
@@ -49,9 +49,9 @@
       <guid>https://github.com/hrydgard/ppsspp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>15,257</stars>
-      <forks>2,994</forks>
-      <addStars>42</addStars>
+      <stars>15,260</stars>
+      <forks>2,995</forks>
+      <addStars>30</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/130929?s=40&amp;v=4</avatar>
@@ -87,7 +87,7 @@
       <guid>https://github.com/RPCS3/rpcs3</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>20,632</stars>
+      <stars>20,633</stars>
       <forks>2,681</forks>
       <addStars>16</addStars>
       <contributors>
@@ -125,9 +125,9 @@
       <guid>https://github.com/ClickHouse/ClickHouse</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>51,574</stars>
-      <forks>9,442</forks>
-      <addStars>29</addStars>
+      <stars>51,578</stars>
+      <forks>9,441</forks>
+      <addStars>35</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/18581488?s=40&amp;v=4</avatar>
@@ -163,7 +163,7 @@
       <guid>https://github.com/AaronFeng753/Waifu2x-Extension-GUI</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>17,358</stars>
+      <stars>17,357</stars>
       <forks>1,065</forks>
       <addStars>20</addStars>
       <contributors>
@@ -196,7 +196,7 @@
       <guid>https://github.com/justcallmekoko/ESP32Marauder</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,421</stars>
+      <stars>13,422</stars>
       <forks>1,626</forks>
       <addStars>17</addStars>
       <contributors>
@@ -290,8 +290,8 @@
       <guid>https://github.com/SunshineStream/Sunshine</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>44,859</stars>
-      <forks>2,573</forks>
+      <stars>44,870</stars>
+      <forks>2,572</forks>
       <addStars>61</addStars>
       <contributors>
         <contributor>
@@ -318,7 +318,7 @@
       <guid>https://github.com/mw00/project-maya</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>3,968</stars>
+      <stars>3,977</stars>
       <forks>597</forks>
       <addStars>62</addStars>
       <contributors>
@@ -389,7 +389,7 @@
       <guid>https://github.com/x64dbg/x64dbg</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>50,591</stars>
+      <stars>50,593</stars>
       <forks>3,002</forks>
       <addStars>23</addStars>
       <contributors>

@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 13:18:18 GMT",
+  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
   "items": [
     {
       "title": "jesdga95/basalt",
@@ -10,8 +10,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "6,985",
-      "forks": "1,170",
+      "stars": "7,021",
+      "forks": "1,176",
       "addStars": "3,397",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "63,146",
-      "forks": "7,086",
+      "stars": "63,255",
+      "forks": "7,098",
       "addStars": "9,653",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,499",
+      "stars": "9,500",
       "forks": "798",
       "addStars": "348",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,181",
+      "stars": "4,193",
       "forks": "415",
       "addStars": "707",
       "contributors": [
@@ -158,7 +158,7 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "92,423",
+      "stars": "92,425",
       "forks": "39,743",
       "addStars": "908",
       "contributors": [
@@ -232,8 +232,8 @@
       "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "15,257",
-      "forks": "2,994",
+      "stars": "15,260",
+      "forks": "2,995",
       "addStars": "189",
       "contributors": [
         {
@@ -269,8 +269,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,125",
-      "forks": "1,151",
+      "stars": "13,127",
+      "forks": "1,152",
       "addStars": "345",
       "contributors": [
         {
@@ -301,7 +301,7 @@
       "description": "Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord: https://discord.gg/5xXzkMu8Zk",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "6,445",
+      "stars": "6,446",
       "forks": "607",
       "addStars": "86",
       "contributors": [
@@ -338,7 +338,7 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,277",
+      "stars": "5,279",
       "forks": "450",
       "addStars": "221",
       "contributors": [
@@ -375,7 +375,7 @@
       "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "36,550",
+      "stars": "36,553",
       "forks": "6,591",
       "addStars": "388",
       "contributors": [
@@ -412,8 +412,8 @@
       "description": "Private, fast, and honest web browser",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "23,781",
-      "forks": "764",
+      "stars": "23,784",
+      "forks": "763",
       "addStars": "361",
       "contributors": [
         {
@@ -449,8 +449,8 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,574",
-      "forks": "9,442",
+      "stars": "51,578",
+      "forks": "9,441",
       "addStars": "202",
       "contributors": [
         {
@@ -486,8 +486,8 @@
       "description": "为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。 | QQ Group 1043250162",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "2,852",
-      "forks": "217",
+      "stars": "2,856",
+      "forks": "218",
       "addStars": "416",
       "contributors": [
         {
@@ -518,8 +518,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "122,117",
-      "forks": "27,936",
+      "stars": "122,122",
+      "forks": "27,937",
       "addStars": "540",
       "contributors": [
         {
@@ -555,8 +555,8 @@
       "description": "Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "7,277",
-      "forks": "1,647",
+      "stars": "7,278",
+      "forks": "1,649",
       "addStars": "68",
       "contributors": [
         {
@@ -592,7 +592,7 @@
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,889",
+      "stars": "13,911",
       "forks": "1,511",
       "addStars": "1,677",
       "contributors": [

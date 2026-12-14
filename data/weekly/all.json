@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 13:18:18 GMT",
+  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,8 +10,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "19,371",
-      "forks": "1,633",
+      "stars": "19,430",
+      "forks": "1,644",
       "addStars": "8,800",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "39,929",
-      "forks": "2,828",
+      "stars": "40,036",
+      "forks": "2,832",
       "addStars": "3,596",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,656",
-      "forks": "2,563",
+      "stars": "24,692",
+      "forks": "2,566",
       "addStars": "4,981",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,184",
-      "forks": "1,045",
+      "stars": "12,233",
+      "forks": "1,050",
       "addStars": "5,251",
       "contributors": [
         {
@@ -138,8 +138,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,045",
-      "forks": "2,317",
+      "stars": "13,293",
+      "forks": "2,378",
       "addStars": "3,924",
       "contributors": [
         {
@@ -170,8 +170,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "6,983",
-      "forks": "1,170",
+      "stars": "7,021",
+      "forks": "1,176",
       "addStars": "3,397",
       "contributors": [
         {
@@ -207,7 +207,7 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "94,646",
+      "stars": "94,687",
       "forks": "15,015",
       "addStars": "2,340",
       "contributors": [
@@ -239,8 +239,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "181,958",
-      "forks": "11,729",
+      "stars": "182,286",
+      "forks": "11,746",
       "addStars": "19,830",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "63,146",
-      "forks": "7,085",
+      "stars": "63,252",
+      "forks": "7,098",
       "addStars": "9,653",
       "contributors": [
         {
@@ -313,8 +313,8 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,902",
-      "forks": "1,206",
+      "stars": "8,943",
+      "forks": "1,210",
       "addStars": "3,362",
       "contributors": [
         {
@@ -345,8 +345,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "23,586",
-      "forks": "1,645",
+      "stars": "23,611",
+      "forks": "1,644",
       "addStars": "4,643",
       "contributors": [
         {
@@ -382,7 +382,7 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "83,965",
+      "stars": "83,979",
       "forks": "7,939",
       "addStars": "2,418",
       "contributors": [
@@ -414,8 +414,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,531",
-      "forks": "3,391",
+      "stars": "23,543",
+      "forks": "3,392",
       "addStars": "2,385",
       "contributors": [
         {
@@ -451,8 +451,8 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "72,922",
-      "forks": "9,153",
+      "stars": "73,058",
+      "forks": "9,181",
       "addStars": "7,709",
       "contributors": [
         {
@@ -488,8 +488,8 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,617",
-      "forks": "568",
+      "stars": "1,622",
+      "forks": "569",
       "addStars": "404",
       "contributors": [
         {
@@ -525,8 +525,8 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "110,029",
-      "forks": "7,603",
+      "stars": "110,107",
+      "forks": "7,606",
       "addStars": "5,253",
       "contributors": [
         {
@@ -557,8 +557,8 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,099",
-      "forks": "2,214",
+      "stars": "11,143",
+      "forks": "2,221",
       "addStars": "2,271",
       "contributors": [
         {
@@ -594,8 +594,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "18,139",
-      "forks": "1,262",
+      "stars": "18,156",
+      "forks": "1,263",
       "addStars": "1,582",
       "contributors": [
         {

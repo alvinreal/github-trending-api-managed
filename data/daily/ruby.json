@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Daily Trending",
   "description": "Daily Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 13:18:18 GMT",
+  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
   "items": [
     {
       "title": "Homebrew/homebrew-core",
@@ -49,7 +49,7 @@
       "languageColor": "#701516",
       "stars": "23,900",
       "forks": "5,731",
-      "addStars": "5",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/16700?s=40&v=4",
@@ -85,7 +85,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "22,348",
-      "forks": "12,277",
+      "forks": "12,276",
       "addStars": "4",
       "contributors": [
         {
@@ -228,7 +228,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "59,066",
-      "forks": "22,810",
+      "forks": "22,809",
       "addStars": "5",
       "contributors": [
         {
@@ -333,8 +333,8 @@
       "description": "A platform for community discussion. Free, open, simple.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "48,194",
-      "forks": "9,065",
+      "stars": "48,195",
+      "forks": "9,064",
       "addStars": "5",
       "contributors": [
         {
@@ -403,7 +403,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "50,772",
-      "forks": "4,383",
+      "forks": "4,382",
       "addStars": "10",
       "contributors": [
         {
@@ -435,7 +435,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "39,825",
-      "forks": "15,101",
+      "forks": "15,098",
       "addStars": "11",
       "contributors": [
         {
@@ -508,7 +508,7 @@
       "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,648",
+      "stars": "42,649",
       "forks": "6,075",
       "addStars": "5",
       "contributors": [
@@ -742,7 +742,7 @@
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,288",
+      "stars": "18,293",
       "forks": "3,941",
       "addStars": "31",
       "contributors": [

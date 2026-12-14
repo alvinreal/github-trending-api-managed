@@ -2,7 +2,7 @@
   "title": "GitHub Hlsl Languages Monthly Trending",
   "description": "Monthly Trending of Hlsl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 13:18:18 GMT",
+  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
   "items": [
     {
       "title": "JamesCJ60/Universal-x86-Tuning-Utility",
@@ -47,7 +47,7 @@
       "description": "Luma is DX11 games modding framework based on the ReShade Addon system. Multiple mods are currently included, the biggest one being Prey (2017), which refactors its post processing rendering phase (e.g. adding HDR support, DLSS). Mod list here: https://github.com/Filoppi/Luma-Framework/wiki",
       "language": "HLSL",
       "languageColor": "#aace60",
-      "stars": "983",
+      "stars": "984",
       "forks": "88",
       "addStars": "58",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Renovation Engine for DirectX Games",
       "language": "HLSL",
       "languageColor": "#aace60",
-      "stars": "4,971",
+      "stars": "4,972",
       "forks": "238",
       "addStars": "171",
       "contributors": [

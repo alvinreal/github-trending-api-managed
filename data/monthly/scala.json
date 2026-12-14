@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Monthly Trending",
   "description": "Monthly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 13:18:18 GMT",
+  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
   "items": [
     {
       "title": "apache/spark",
@@ -11,7 +11,7 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "44,785",
-      "forks": "29,570",
+      "forks": "29,582",
       "addStars": "370",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "19,125",
+      "stars": "19,128",
       "forks": "2,849",
       "addStars": "169",
       "contributors": [
@@ -232,7 +232,7 @@
       "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "74,140",
+      "stars": "74,141",
       "forks": "13,212",
       "addStars": "164",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "3,710",
+      "stars": "3,709",
       "forks": "480",
       "addStars": "70",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "9,104",
+      "stars": "9,103",
       "forks": "2,237",
       "addStars": "40",
       "contributors": [
@@ -402,7 +402,7 @@
       "description": "TheHive is a Cybersecurity Incident Response Management (CIRM) platform, now distributed commercially. Learn more on the official website:",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "3,952",
+      "stars": "3,953",
       "forks": "717",
       "addStars": "7",
       "contributors": [

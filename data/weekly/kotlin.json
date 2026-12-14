@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 13:18:18 GMT",
+  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
   "items": [
     {
       "title": "sudiptacmd/homedroid",
@@ -10,8 +10,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,442",
-      "forks": "295",
+      "stars": "3,466",
+      "forks": "296",
       "addStars": "1,946",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "7,508",
-      "forks": "268",
+      "stars": "7,550",
+      "forks": "269",
       "addStars": "2,950",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,422",
+      "stars": "1,426",
       "forks": "244",
       "addStars": "380",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "36,593",
-      "forks": "3,999",
+      "stars": "36,614",
+      "forks": "4,003",
       "addStars": "855",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,715",
+      "stars": "3,717",
       "forks": "135",
       "addStars": "747",
       "contributors": [
@@ -217,8 +217,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "21,971",
-      "forks": "5,546",
+      "stars": "21,977",
+      "forks": "5,547",
       "addStars": "465",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,613",
-      "forks": "1,086",
+      "stars": "8,622",
+      "forks": "1,089",
       "addStars": "517",
       "contributors": [
         {
@@ -286,7 +286,7 @@
       "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,844",
+      "stars": "1,848",
       "forks": "128",
       "addStars": "464",
       "contributors": [
@@ -308,7 +308,7 @@
       "description": "Open source alternative to Nova launcher.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "675",
+      "stars": "676",
       "forks": "56",
       "addStars": "223",
       "contributors": [
@@ -335,8 +335,8 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,630",
-      "forks": "1,290",
+      "stars": "11,631",
+      "forks": "1,291",
       "addStars": "118",
       "contributors": [
         {
@@ -372,8 +372,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "828",
-      "forks": "97",
+      "stars": "830",
+      "forks": "98",
       "addStars": "167",
       "contributors": [
         {
@@ -409,7 +409,7 @@
       "description": "🌍 免 Root 的 SIM 卡国家码修改工具 | 解决国际漫游时的兼容性问题，帮助使用海外 SIM 卡获得更好的本地化体验，解锁运营商限制，突破区域限制",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "10,016",
+      "stars": "10,018",
       "forks": "735",
       "addStars": "155",
       "contributors": [

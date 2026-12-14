@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 13:18:18 GMT",
+  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -10,8 +10,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,359",
-      "forks": "9,343",
+      "stars": "38,361",
+      "forks": "9,342",
       "addStars": "568",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,610",
+      "stars": "5,615",
       "forks": "499",
       "addStars": "830",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,479",
-      "forks": "16,906",
+      "stars": "34,480",
+      "forks": "16,908",
       "addStars": "434",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "79,494",
-      "forks": "26,205",
+      "stars": "79,495",
+      "forks": "26,206",
       "addStars": "1,733",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,014",
-      "forks": "8,707",
+      "stars": "67,019",
+      "forks": "8,709",
       "addStars": "2,360",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "The launcher for Minecraft: Bedrock Edition on Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "799",
+      "stars": "800",
       "forks": "247",
       "addStars": "103",
       "contributors": [
@@ -259,8 +259,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,674",
-      "forks": "11,052",
+      "stars": "30,676",
+      "forks": "11,053",
       "addStars": "452",
       "contributors": [
         {
@@ -297,7 +297,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "4,847",
-      "forks": "1,069",
+      "forks": "1,068",
       "addStars": "211",
       "contributors": [
         {
@@ -333,7 +333,7 @@
       "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "10,182",
+      "stars": "10,181",
       "forks": "4,050",
       "addStars": "77",
       "contributors": [
@@ -370,8 +370,8 @@
       "description": "LSPosed Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "25,976",
-      "forks": "3,599",
+      "stars": "25,978",
+      "forks": "3,600",
       "addStars": "592",
       "contributors": [
         {
@@ -407,8 +407,8 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "504",
-      "forks": "95",
+      "stars": "507",
+      "forks": "96",
       "addStars": "262",
       "contributors": [
         {
@@ -435,7 +435,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "60,357",
-      "forks": "39,715",
+      "forks": "39,747",
       "addStars": "134",
       "contributors": [
         {
@@ -508,8 +508,8 @@
       "description": "GameStream client for Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "7,801",
-      "forks": "1,981",
+      "stars": "7,803",
+      "forks": "1,982",
       "addStars": "343",
       "contributors": [
         {
@@ -545,7 +545,7 @@
       "description": "The API and the developer guide for Shizuku and Sui.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,935",
+      "stars": "2,937",
       "forks": "1,408",
       "addStars": "165",
       "contributors": [
@@ -582,8 +582,8 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,405",
-      "forks": "4,105",
+      "stars": "41,408",
+      "forks": "4,107",
       "addStars": "841",
       "contributors": [
         {
@@ -646,7 +646,7 @@
       "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,209",
+      "stars": "1,210",
       "forks": "85",
       "addStars": "443",
       "contributors": [
@@ -684,7 +684,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "26,208",
-      "forks": "4,745",
+      "forks": "4,746",
       "addStars": "149",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 13:18:18 GMT",
+  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
   "items": [
     {
       "title": "qbittorrent/qBittorrent",
@@ -10,8 +10,8 @@
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "42,491",
-      "forks": "5,104",
+      "stars": "42,516",
+      "forks": "5,105",
       "addStars": "40",
       "contributors": [
         {
@@ -47,9 +47,9 @@
       "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "15,257",
-      "forks": "2,994",
-      "addStars": "42",
+      "stars": "15,260",
+      "forks": "2,995",
+      "addStars": "30",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/130929?s=40&v=4",
@@ -84,7 +84,7 @@
       "description": "PlayStation 3 emulator and debugger",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "20,632",
+      "stars": "20,633",
       "forks": "2,681",
       "addStars": "16",
       "contributors": [
@@ -121,9 +121,9 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,574",
-      "forks": "9,442",
-      "addStars": "29",
+      "stars": "51,578",
+      "forks": "9,441",
+      "addStars": "35",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18581488?s=40&v=4",
@@ -158,7 +158,7 @@
       "description": "Video, Image and GIF upscale/enlarge(Super-Resolution) and Video frame interpolation. Achieved with Waifu2x, Real-ESRGAN, Real-CUGAN, RTX Video Super Resolution VSR, SRMD, RealSR, Anime4K, RIFE, IFRNet, CAIN, DAIN, and ACNet.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "17,358",
+      "stars": "17,357",
       "forks": "1,065",
       "addStars": "20",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,421",
+      "stars": "13,422",
       "forks": "1,626",
       "addStars": "17",
       "contributors": [
@@ -281,8 +281,8 @@
       "description": "Self-hosted game stream host for Moonlight.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "44,859",
-      "forks": "2,573",
+      "stars": "44,870",
+      "forks": "2,572",
       "addStars": "61",
       "contributors": [
         {
@@ -308,7 +308,7 @@
       "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,968",
+      "stars": "3,977",
       "forks": "597",
       "addStars": "62",
       "contributors": [
@@ -377,7 +377,7 @@
       "description": "An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "50,591",
+      "stars": "50,593",
       "forks": "3,002",
       "addStars": "23",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 13:18:18 GMT",
+  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
   "items": [
     {
       "title": "luka-dev/mib2q-carplay-rgi",
@@ -10,7 +10,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "680",
+      "stars": "681",
       "forks": "104",
       "addStars": "104",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,324",
+      "stars": "2,336",
       "forks": "208",
       "addStars": "444",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,209",
-      "forks": "781",
+      "stars": "3,211",
+      "forks": "782",
       "addStars": "169",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,655",
-      "forks": "13,683",
+      "stars": "29,658",
+      "forks": "13,684",
       "addStars": "145",
       "contributors": [
         {
@@ -232,7 +232,7 @@
       "description": "Command-line JSON processor",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "36,650",
+      "stars": "36,651",
       "forks": "2,226",
       "addStars": "106",
       "contributors": [
@@ -265,7 +265,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "28,126",
-      "forks": "1,554",
+      "forks": "1,556",
       "addStars": "108",
       "contributors": [
         {
@@ -333,7 +333,7 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,612",
+      "stars": "2,618",
       "forks": "418",
       "addStars": "203",
       "contributors": [
@@ -365,8 +365,8 @@
       "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "16,801",
-      "forks": "2,883",
+      "stars": "16,802",
+      "forks": "2,885",
       "addStars": "232",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "ehviewer，用爱发电，快乐前行",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "30,453",
+      "stars": "30,459",
       "forks": "815",
       "addStars": "395",
       "contributors": [
@@ -513,8 +513,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "157,502",
-      "forks": "14,442",
+      "stars": "157,593",
+      "forks": "14,443",
       "addStars": "719",
       "contributors": [
         {

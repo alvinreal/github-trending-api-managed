@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Monthly Trending",
   "description": "Monthly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 13:18:18 GMT",
+  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
   "items": [
     {
       "title": "google-labs-code/stitch-skills",
@@ -10,8 +10,8 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "18,053",
-      "forks": "1,828",
+      "stars": "18,071",
+      "forks": "1,830",
       "addStars": "9,345",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "100,106",
-      "forks": "16,868",
+      "stars": "100,244",
+      "forks": "16,894",
       "addStars": "40,460",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "24,473",
-      "forks": "2,853",
+      "stars": "24,588",
+      "forks": "2,868",
       "addStars": "7,838",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "7,672",
-      "forks": "660",
+      "stars": "7,713",
+      "forks": "663",
       "addStars": "4,691",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "182,011",
-      "forks": "11,731",
+      "stars": "182,323",
+      "forks": "11,751",
       "addStars": "56,134",
       "contributors": [
         {
@@ -180,7 +180,7 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,380",
+      "stars": "17,383",
       "forks": "1,415",
       "addStars": "7,153",
       "contributors": [
@@ -217,8 +217,8 @@
       "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,843",
-      "forks": "1,659",
+      "stars": "16,876",
+      "forks": "1,666",
       "addStars": "9,307",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "220,251",
-      "forks": "11,613",
+      "stars": "220,285",
+      "forks": "11,615",
       "addStars": "19,349",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "23,590",
-      "forks": "1,645",
+      "stars": "23,616",
+      "forks": "1,644",
       "addStars": "8,303",
       "contributors": [
         {
@@ -318,8 +318,8 @@
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "102,493",
-      "forks": "7,177",
+      "stars": "102,503",
+      "forks": "7,178",
       "addStars": "2,550",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "43,641",
-      "forks": "3,911",
+      "stars": "43,657",
+      "forks": "3,915",
       "addStars": "4,426",
       "contributors": [
         {
@@ -387,8 +387,8 @@
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "65,419",
-      "forks": "9,806",
+      "stars": "65,480",
+      "forks": "9,813",
       "addStars": "13,919",
       "contributors": [
         {
@@ -424,7 +424,7 @@
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "22,894",
+      "stars": "22,896",
       "forks": "2,027",
       "addStars": "5,789",
       "contributors": [
@@ -461,8 +461,8 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "102,863",
-      "forks": "9,761",
+      "stars": "103,312",
+      "forks": "9,799",
       "addStars": "18,842",
       "contributors": [
         {
@@ -498,8 +498,8 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "47,247",
-      "forks": "7,226",
+      "stars": "47,273",
+      "forks": "7,227",
       "addStars": "3,830",
       "contributors": [
         {
@@ -535,8 +535,8 @@
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "32,295",
-      "forks": "4,651",
+      "stars": "32,313",
+      "forks": "4,653",
       "addStars": "10,370",
       "contributors": [
         {
@@ -572,8 +572,8 @@
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "28,041",
-      "forks": "3,480",
+      "stars": "28,046",
+      "forks": "3,484",
       "addStars": "4,178",
       "contributors": [
         {
@@ -599,8 +599,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "94,648",
-      "forks": "15,015",
+      "stars": "94,692",
+      "forks": "15,017",
       "addStars": "4,239",
       "contributors": [
         {
@@ -632,7 +632,7 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": "19,754",
-      "forks": "1,575",
+      "forks": "1,576",
       "addStars": "2,465",
       "contributors": [
         {
@@ -663,8 +663,8 @@
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "214,120",
-      "forks": "61,855",
+      "stars": "214,134",
+      "forks": "61,853",
       "addStars": "4,993",
       "contributors": [
         {
@@ -700,8 +700,8 @@
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "12,937",
-      "forks": "774",
+      "stars": "12,940",
+      "forks": "775",
       "addStars": "8,300",
       "contributors": [
         {
