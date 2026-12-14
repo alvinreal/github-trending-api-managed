@@ -2,7 +2,7 @@
   "title": "GitHub Starlark Languages Monthly Trending",
   "description": "Monthly Trending of Starlark Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
+  "pubDate": "Mon, 14 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "googleapis/googleapis",
@@ -10,9 +10,9 @@
       "description": "Public interface definitions of Google APIs.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": "8,864",
+      "stars": "8,865",
       "forks": "2,642",
-      "addStars": "50",
+      "addStars": "51",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/21183283?s=40&v=4",
@@ -44,7 +44,7 @@
       "languageColor": "#76d275",
       "stars": "23,352",
       "forks": "1,452",
-      "addStars": "125",
+      "addStars": "116",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1304826?s=40&v=4",
@@ -150,7 +150,7 @@
       "languageColor": "#76d275",
       "stars": "404",
       "forks": "1,006",
-      "addStars": "5",
+      "addStars": "3",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3775001?s=40&v=4",
@@ -256,7 +256,7 @@
       "languageColor": "#76d275",
       "stars": "858",
       "forks": "705",
-      "addStars": "5",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/26427366?s=40&v=4",

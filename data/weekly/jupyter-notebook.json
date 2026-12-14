@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
+  "pubDate": "Mon, 14 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "NVIDIA-NeMo/Nemotron",
@@ -10,9 +10,9 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,628",
-      "forks": "553",
-      "addStars": "141",
+      "stars": "2,631",
+      "forks": "554",
+      "addStars": "136",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/161380339?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,265",
+      "stars": "56,272",
       "forks": "6,907",
-      "addStars": "490",
+      "addStars": "511",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/346275?s=40&v=4",
@@ -80,8 +80,8 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "22,072",
-      "forks": "2,915",
-      "addStars": "85",
+      "forks": "2,914",
+      "addStars": "87",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28316913?s=40&v=4",
@@ -117,8 +117,8 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "8,238",
-      "forks": "7,902",
-      "addStars": "79",
+      "forks": "7,904",
+      "addStars": "73",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/96339824?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,103",
+      "stars": "18,106",
       "forks": "4,553",
-      "addStars": "49",
+      "addStars": "70",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/13262395?s=40&v=4",
@@ -182,7 +182,7 @@
       "languageColor": "#DA5B0B",
       "stars": "25,004",
       "forks": "3,004",
-      "addStars": "38",
+      "addStars": "36",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/74288839?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "A latent text-to-image diffusion model",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "73,625",
+      "stars": "73,626",
       "forks": "10,595",
-      "addStars": "30",
+      "addStars": "33",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/38811725?s=40&v=4",
@@ -256,7 +256,7 @@
       "languageColor": "#DA5B0B",
       "stars": "172",
       "forks": "462",
-      "addStars": "17",
+      "addStars": "13",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/96339824?s=40&v=4",
@@ -325,7 +325,7 @@
       "languageColor": "#DA5B0B",
       "stars": "8,141",
       "forks": "1,001",
-      "addStars": "37",
+      "addStars": "33",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/67064421?s=40&v=4",
@@ -360,9 +360,9 @@
       "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,413",
-      "forks": "9,139",
-      "addStars": "155",
+      "stars": "47,415",
+      "forks": "9,140",
+      "addStars": "143",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/875246?s=40&v=4",
@@ -397,9 +397,9 @@
       "description": "The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "20,340",
+      "stars": "20,341",
       "forks": "2,627",
-      "addStars": "48",
+      "addStars": "46",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6997335?s=40&v=4",
@@ -471,9 +471,9 @@
       "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "92,791",
-      "forks": "23,073",
-      "addStars": "173",
+      "stars": "92,793",
+      "forks": "23,072",
+      "addStars": "190",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1450004?s=40&v=4",
@@ -503,9 +503,9 @@
       "description": "Python Data Science Handbook: full text in Jupyter Notebooks",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "50,583",
+      "stars": "50,584",
       "forks": "19,157",
-      "addStars": "46",
+      "addStars": "47",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/781659?s=40&v=4",
@@ -542,7 +542,7 @@
       "languageColor": "#DA5B0B",
       "stars": "7,890",
       "forks": "1,461",
-      "addStars": "55",
+      "addStars": "47",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/875246?s=40&v=4",
@@ -579,7 +579,7 @@
       "languageColor": "#DA5B0B",
       "stars": "55,247",
       "forks": "6,419",
-      "addStars": "48",
+      "addStars": "44",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/36495476?s=40&v=4",
@@ -616,7 +616,7 @@
       "languageColor": "#DA5B0B",
       "stars": "34,727",
       "forks": "4,068",
-      "addStars": "36",
+      "addStars": "35",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/266841?s=40&v=4",

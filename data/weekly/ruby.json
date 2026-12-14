@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
+  "pubDate": "Mon, 14 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "Homebrew/homebrew-cask",
@@ -12,7 +12,7 @@
       "languageColor": "#701516",
       "stars": "22,348",
       "forks": "12,270",
-      "addStars": "17",
+      "addStars": "18",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1589480?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "The Ruby Programming Language",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "23,899",
-      "forks": "5,730",
-      "addStars": "22",
+      "stars": "23,897",
+      "forks": "5,731",
+      "addStars": "20",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/16700?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "A platform for community discussion. Free, open, simple.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "48,191",
+      "stars": "48,192",
       "forks": "9,064",
-      "addStars": "38",
+      "addStars": "40",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5213?s=40&v=4",
@@ -155,7 +155,7 @@
       "languageColor": "#701516",
       "stars": "19,331",
       "forks": "2,018",
-      "addStars": "103",
+      "addStars": "94",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5418788?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,250",
+      "stars": "18,260",
       "forks": "3,938",
-      "addStars": "210",
+      "addStars": "218",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/459462?s=40&v=4",
@@ -224,7 +224,7 @@
       "languageColor": "#701516",
       "stars": "13,853",
       "forks": "5,570",
-      "addStars": "26",
+      "addStars": "25",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4483?s=40&v=4",
@@ -259,9 +259,9 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,658",
-      "forks": "7,567",
-      "addStars": "94",
+      "stars": "50,659",
+      "forks": "7,566",
+      "addStars": "64",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/184731?s=40&v=4",
@@ -287,8 +287,8 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "5,908",
-      "forks": "1,638",
-      "addStars": "15",
+      "forks": "1,639",
+      "addStars": "17",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1144873?s=40&v=4",
@@ -320,7 +320,7 @@
       "languageColor": "#701516",
       "stars": "11,131",
       "forks": "438",
-      "addStars": "47",
+      "addStars": "46",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3738638?s=40&v=4",
@@ -351,8 +351,8 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "39,823",
-      "forks": "15,098",
-      "addStars": "78",
+      "forks": "15,100",
+      "addStars": "81",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1170914?s=40&v=4",
@@ -463,7 +463,7 @@
       "languageColor": "#701516",
       "stars": "22,846",
       "forks": "4,210",
-      "addStars": "12",
+      "addStars": "14",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3102842?s=40&v=4",
@@ -488,9 +488,9 @@
       "description": "Read-only mirror of https://gitlab.com/onetimesecret/onetimesecret. Keep passwords and other sensitive information out of your chat logs and inboxes.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "3,009",
+      "stars": "3,010",
       "forks": "456",
-      "addStars": "6",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1206?s=40&v=4",

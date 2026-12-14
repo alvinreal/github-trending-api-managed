@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Daily Trending",
   "description": "Daily Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
+  "pubDate": "Mon, 14 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "mksglu/context-mode",
@@ -10,9 +10,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "38,976",
-      "forks": "2,777",
-      "addStars": "1,067",
+      "stars": "39,104",
+      "forks": "2,785",
+      "addStars": "1,059",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "211,867",
-      "forks": "12,757",
-      "addStars": "1,323",
+      "stars": "212,011",
+      "forks": "12,787",
+      "addStars": "1,316",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/137048761?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "86,985",
-      "forks": "6,359",
-      "addStars": "835",
+      "stars": "87,051",
+      "forks": "6,392",
+      "addStars": "820",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/9935415?s=40&v=4",
@@ -106,9 +106,9 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "8,730",
-      "forks": "1,150",
-      "addStars": "44",
+      "stars": "8,734",
+      "forks": "1,152",
+      "addStars": "67",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
@@ -143,9 +143,9 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "109,618",
-      "forks": "7,569",
-      "addStars": "945",
+      "stars": "109,679",
+      "forks": "7,571",
+      "addStars": "863",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/53142663?s=40&v=4",
@@ -175,9 +175,9 @@
       "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,125",
-      "forks": "38,357",
-      "addStars": "15",
+      "stars": "12,126",
+      "forks": "38,360",
+      "addStars": "23",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/76603072?s=40&v=4",
@@ -212,9 +212,9 @@
       "description": "Fast, unopinionated, minimalist web framework for node.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "69,707",
-      "forks": "26,222",
-      "addStars": "8",
+      "stars": "69,706",
+      "forks": "26,250",
+      "addStars": "6",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25254?s=40&v=4",
@@ -249,9 +249,9 @@
       "description": "Automatically claims free games and DLCs on the Epic Games Store, Amazon Prime Gaming and GOG.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "4,508",
+      "stars": "4,513",
       "forks": "320",
-      "addStars": "51",
+      "addStars": "56",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/493741?s=40&v=4",

@@ -2,7 +2,7 @@
   "title": "GitHub Starlark Languages Weekly Trending",
   "description": "Weekly Trending of Starlark Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
+  "pubDate": "Mon, 14 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "bazelbuild/bazel-central-registry",
@@ -47,9 +47,9 @@
       "description": "Public interface definitions of Google APIs.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": "8,864",
+      "stars": "8,865",
       "forks": "2,642",
-      "addStars": "8",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/21183283?s=40&v=4",
@@ -84,14 +84,14 @@
       "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/490610?s=40&v=4",
-          "name": "IngmarStein",
-          "url": "https://github.com/IngmarStein"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/27781329?s=40&v=4",
           "name": "rjison",
           "url": "https://github.com/rjison"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/490610?s=40&v=4",
+          "name": "IngmarStein",
+          "url": "https://github.com/IngmarStein"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",

@@ -2,7 +2,7 @@
   "title": "GitHub Fluent Languages Monthly Trending",
   "description": "Monthly Trending of Fluent Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 22:49:50 GMT",
+  "pubDate": "Mon, 14 Dec 2026 01:18:15 GMT",
   "items": [
     {
       "title": "qarmin/czkawka",
@@ -10,9 +10,9 @@
       "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "36,129",
+      "stars": "36,134",
       "forks": "1,306",
-      "addStars": "1,032",
+      "addStars": "1,047",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/41945903?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "📚 Web app for browsing, reading and downloading eBooks stored in a Calibre database",
       "language": "Fluent",
       "languageColor": "#ffcc33",
-      "stars": "18,683",
-      "forks": "1,931",
-      "addStars": "161",
+      "stars": "18,684",
+      "forks": "1,932",
+      "addStars": "163",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6438895?s=40&v=4",
