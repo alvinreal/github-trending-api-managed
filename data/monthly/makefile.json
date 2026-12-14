@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Monthly Trending",
   "description": "Monthly Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
+  "pubDate": "Mon, 14 Dec 2026 19:18:12 GMT",
   "items": [
     {
       "title": "openwrt/packages",
@@ -191,7 +191,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "2,902",
-      "forks": "1,232",
+      "forks": "1,231",
       "addStars": "53",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "machine-readable data for https://awesome-selfhosted.net",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "1,275",
-      "forks": "1,583",
+      "stars": "1,276",
+      "forks": "1,584",
       "addStars": "56",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "The Uber Go Style Guide.",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "17,818",
+      "stars": "17,819",
       "forks": "1,816",
       "addStars": "74",
       "contributors": [
@@ -466,7 +466,7 @@
       "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "249",
+      "stars": "251",
       "forks": "26",
       "addStars": "65",
       "contributors": [

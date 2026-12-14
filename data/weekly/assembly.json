@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Weekly Trending",
   "description": "Weekly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
+  "pubDate": "Mon, 14 Dec 2026 19:18:12 GMT",
   "items": [
     {
       "title": "chrislgarry/Apollo-11",
@@ -10,7 +10,7 @@
       "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "77,456",
+      "stars": "77,461",
       "forks": "8,345",
       "addStars": "267",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "1,276",
+      "stars": "1,277",
       "forks": "578",
       "addStars": "2",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Secure, fast, and portable C90 implementation of ML-DSA / FIPS 204",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "152",
+      "stars": "153",
       "forks": "78",
       "addStars": "10",
       "contributors": [
@@ -260,7 +260,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "6,576",
-      "forks": "503",
+      "forks": "504",
       "addStars": "14",
       "contributors": [
         {
@@ -333,7 +333,7 @@
       "description": "An experiment.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "4,300",
+      "stars": "4,301",
       "forks": "827",
       "addStars": "48",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "Secure, fast, and portable C90 implementation of ML-KEM / FIPS 203",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "288",
+      "stars": "289",
       "forks": "92",
       "addStars": "9",
       "contributors": [
@@ -550,7 +550,7 @@
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,812",
+      "stars": "3,814",
       "forks": "138",
       "addStars": "36",
       "contributors": [

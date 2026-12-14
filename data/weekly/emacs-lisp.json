@@ -2,7 +2,7 @@
   "title": "GitHub Emacs-lisp Languages Weekly Trending",
   "description": "Weekly Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
+  "pubDate": "Mon, 14 Dec 2026 19:18:12 GMT",
   "items": [
     {
       "title": "melpa/melpa",
@@ -84,7 +84,7 @@
       "description": "Style guides for Google-originated open-source projects",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "39,945",
+      "stars": "39,947",
       "forks": "12,906",
       "addStars": "46",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "Mirror of GNU Emacs",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "5,267",
-      "forks": "1,432",
+      "stars": "5,268",
+      "forks": "1,433",
       "addStars": "8",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Terminal emulator powered by libghostty",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "1,205",
+      "stars": "1,206",
       "forks": "82",
       "addStars": "16",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "It's Magit! A Git Porcelain inside Emacs.",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "7,269",
+      "stars": "7,270",
       "forks": "882",
       "addStars": "5",
       "contributors": [

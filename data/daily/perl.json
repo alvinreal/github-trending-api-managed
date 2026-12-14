@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Daily Trending",
   "description": "Daily Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
+  "pubDate": "Mon, 14 Dec 2026 19:18:12 GMT",
   "items": [
     {
       "title": "AlDanial/cloc",
@@ -84,7 +84,7 @@
       "description": "A terminal for iOS, with multiple windows",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "4,085",
+      "stars": "4,086",
       "forks": "240",
       "addStars": "3",
       "contributors": [

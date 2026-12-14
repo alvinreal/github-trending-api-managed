@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
+  "pubDate": "Mon, 14 Dec 2026 19:18:12 GMT",
   "items": [
     {
       "title": "openai/skills",
@@ -10,9 +10,9 @@
       "description": "Skills Catalog for Codex",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "29,721",
-      "forks": "2,157",
-      "addStars": "99",
+      "stars": "29,787",
+      "forks": "2,182",
+      "addStars": "185",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/200841172?s=40&v=4",
@@ -47,8 +47,8 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "79,769",
-      "forks": "12,388",
+      "stars": "79,902",
+      "forks": "12,413",
       "addStars": "500",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "272,093",
-      "forks": "62,557",
+      "stars": "272,192",
+      "forks": "62,503",
       "addStars": "676",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "49,252",
-      "forks": "8,259",
+      "stars": "49,261",
+      "forks": "8,261",
       "addStars": "352",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "High-Quality Voice Cloning TTS for 600+ Languages",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "18,398",
-      "forks": "2,703",
+      "stars": "18,406",
+      "forks": "2,704",
       "addStars": "229",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "28,739",
-      "forks": "2,867",
+      "stars": "28,773",
+      "forks": "2,868",
       "addStars": "304",
       "contributors": [
         {
@@ -227,7 +227,7 @@
       "description": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "33,597",
+      "stars": "33,601",
       "forks": "3,650",
       "addStars": "54",
       "contributors": [
@@ -259,9 +259,9 @@
       "description": "GUI for a Vocal Remover that uses Deep Neural Networks.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,869",
+      "stars": "27,885",
       "forks": "2,158",
-      "addStars": "50",
+      "addStars": "142",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/68268275?s=40&v=4",
@@ -297,7 +297,7 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": "10,469",
-      "forks": "1,971",
+      "forks": "1,945",
       "addStars": "312",
       "contributors": [
         {
@@ -318,7 +318,7 @@
       "description": "An OSINT tool to search for accounts by username and email in social networks.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,167",
+      "stars": "11,179",
       "forks": "1,730",
       "addStars": "604",
       "contributors": [
@@ -355,8 +355,8 @@
       "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,036",
-      "forks": "2,666",
+      "stars": "10,066",
+      "forks": "2,676",
       "addStars": "179",
       "contributors": [
         {
@@ -377,8 +377,8 @@
       "description": "Design physical products with AI",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "28,748",
-      "forks": "2,747",
+      "stars": "28,756",
+      "forks": "2,749",
       "addStars": "89",
       "contributors": [
         {
@@ -404,9 +404,9 @@
       "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "41,286",
-      "forks": "3,539",
-      "addStars": "245",
+      "stars": "41,295",
+      "forks": "3,542",
+      "addStars": "78",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8255061?s=40&v=4",
@@ -441,9 +441,9 @@
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "148,073",
+      "stars": "148,081",
       "forks": "21,871",
-      "addStars": "259",
+      "addStars": "128",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31396011?s=40&v=4",
@@ -478,8 +478,8 @@
       "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,121",
-      "forks": "665",
+      "stars": "9,139",
+      "forks": "667",
       "addStars": "93",
       "contributors": [
         {

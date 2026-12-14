@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Weekly Trending",
   "description": "Weekly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
+  "pubDate": "Mon, 14 Dec 2026 19:18:12 GMT",
   "items": [
     {
       "title": "nextcloud/server",
@@ -10,8 +10,8 @@
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "37,850",
-      "forks": "5,480",
+      "stars": "37,854",
+      "forks": "5,478",
       "addStars": "121",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "26,035",
+      "stars": "26,047",
       "forks": "2,655",
       "addStars": "98",
       "contributors": [
@@ -85,7 +85,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "31,468",
-      "forks": "9,999",
+      "forks": "10,000",
       "addStars": "29",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "6,096",
+      "stars": "6,098",
       "forks": "1,170",
       "addStars": "96",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "The most popular open source electronic health records and medical practice management solution.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "5,694",
+      "stars": "5,695",
       "forks": "3,176",
       "addStars": "26",
       "contributors": [
@@ -227,8 +227,8 @@
       "description": "Pterodactyl® is a free, open-source game server management panel built with PHP, React, and Go. Designed with security in mind, Pterodactyl runs all game servers in isolated Docker containers while exposing a beautiful and intuitive UI to end users.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "9,654",
-      "forks": "2,762",
+      "stars": "9,658",
+      "forks": "2,761",
       "addStars": "79",
       "contributors": [
         {
@@ -264,8 +264,8 @@
       "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "10,704",
-      "forks": "2,844",
+      "stars": "10,706",
+      "forks": "2,845",
       "addStars": "53",
       "contributors": [
         {
@@ -301,8 +301,8 @@
       "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "75,318",
-      "forks": "25,208",
+      "stars": "75,326",
+      "forks": "25,207",
       "addStars": "156",
       "contributors": [
         {
@@ -407,7 +407,7 @@
       "description": "Free and Open Source ERP software",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "12,439",
+      "stars": "12,441",
       "forks": "659",
       "addStars": "84",
       "contributors": [
@@ -444,8 +444,8 @@
       "description": "Firefly III: a personal finances manager",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "25,488",
-      "forks": "2,433",
+      "stars": "25,489",
+      "forks": "2,430",
       "addStars": "85",
       "contributors": [
         {
@@ -467,7 +467,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "412",
-      "forks": "245",
+      "forks": "246",
       "addStars": "7",
       "contributors": [
         {
@@ -530,8 +530,8 @@
       "description": "MISP (core software) - Open Source Threat Intelligence and Sharing Platform",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "6,780",
-      "forks": "1,707",
+      "stars": "6,781",
+      "forks": "1,709",
       "addStars": "28",
       "contributors": [
         {
@@ -605,7 +605,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "1,861",
-      "forks": "923",
+      "forks": "924",
       "addStars": "0",
       "contributors": [
         {
@@ -752,8 +752,8 @@
       "description": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "24,347",
-      "forks": "1,720",
+      "stars": "24,348",
+      "forks": "1,719",
       "addStars": "81",
       "contributors": [
         {
@@ -826,7 +826,7 @@
       "description": "A tool to automatically fix PHP Coding Standards issues",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "13,580",
+      "stars": "13,581",
       "forks": "1,669",
       "addStars": "8",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Crystal Languages Weekly Trending",
   "description": "Weekly Trending of Crystal Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
+  "pubDate": "Mon, 14 Dec 2026 19:18:12 GMT",
   "items": [
     {
       "title": "owasp-noir/noir",
@@ -10,7 +10,7 @@
       "description": "Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface.",
       "language": "Crystal",
       "languageColor": "#000100",
-      "stars": "1,643",
+      "stars": "1,651",
       "forks": "228",
       "addStars": "106",
       "contributors": [
@@ -32,7 +32,7 @@
       "description": "The Crystal Programming Language",
       "language": "Crystal",
       "languageColor": "#000100",
-      "stars": "20,542",
+      "stars": "20,541",
       "forks": "1,762",
       "addStars": "16",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
+  "pubDate": "Mon, 14 Dec 2026 19:18:12 GMT",
   "items": [
     {
       "title": "horizon-rust/horizon",
@@ -10,8 +10,8 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "12,509",
-      "forks": "2,442",
+      "stars": "12,705",
+      "forks": "2,479",
       "addStars": "131",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "40,616",
-      "forks": "2,860",
+      "stars": "40,675",
+      "forks": "2,900",
       "addStars": "553",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Lightweight coding agent that runs in your terminal",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "138,454",
-      "forks": "21,918",
+      "stars": "138,474",
+      "forks": "21,922",
       "addStars": "255",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "19,493",
-      "forks": "648",
+      "stars": "19,661",
+      "forks": "656",
       "addStars": "2,047",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,531",
-      "forks": "240",
+      "stars": "1,547",
+      "forks": "243",
       "addStars": "152",
       "contributors": [
         {
@@ -180,7 +180,7 @@
       "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,399",
+      "stars": "21,401",
       "forks": "2,222",
       "addStars": "13",
       "contributors": [
@@ -217,8 +217,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,631",
-      "forks": "558",
+      "stars": "6,677",
+      "forks": "460",
       "addStars": "310",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,315",
-      "forks": "4,474",
+      "stars": "32,322",
+      "forks": "4,475",
       "addStars": "44",
       "contributors": [
         {

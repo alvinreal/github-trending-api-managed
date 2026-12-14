@@ -2,7 +2,7 @@
   "title": "GitHub Yaml Languages Weekly Trending",
   "description": "Weekly Trending of Yaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
+  "pubDate": "Mon, 14 Dec 2026 19:18:12 GMT",
   "items": [
     {
       "title": "aquaproj/aqua-registry",
@@ -11,7 +11,7 @@
       "language": "YAML",
       "languageColor": "#cb171e",
       "stars": "441",
-      "forks": "481",
+      "forks": "482",
       "addStars": "5",
       "contributors": [
         {
@@ -69,12 +69,39 @@
       ]
     },
     {
+      "title": "joryirving/home-ops",
+      "url": "https://github.com/joryirving/home-ops",
+      "description": "Wife tolerated HomeOps driven by Kubernetes, and Gitops via Flux.",
+      "language": "YAML",
+      "languageColor": "#cb171e",
+      "stars": "235",
+      "forks": "11",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46251616?s=40&v=4",
+          "name": "joryirving",
+          "url": "https://github.com/joryirving"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/263493777?s=40&v=4",
+          "name": "itsmiso-ai",
+          "url": "https://github.com/itsmiso-ai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/213795?s=40&v=4",
+          "name": "onedr0p",
+          "url": "https://github.com/onedr0p"
+        }
+      ]
+    },
+    {
       "title": "GTFOBins/GTFOBins.github.io",
       "url": "https://github.com/GTFOBins/GTFOBins.github.io",
       "description": "GTFOBins is a curated list of Unix-like executables that can be used to bypass local security restrictions in misconfigured systems.",
       "language": "YAML",
       "languageColor": "#cb171e",
-      "stars": "13,964",
+      "stars": "13,967",
       "forks": "1,746",
       "addStars": "29",
       "contributors": [
@@ -112,7 +139,7 @@
       "language": "YAML",
       "languageColor": "#cb171e",
       "stars": "95",
-      "forks": "475",
+      "forks": "476",
       "addStars": "1",
       "contributors": [
         {
@@ -185,7 +212,7 @@
       "description": "Exploring how to present Web platform features adoptability",
       "language": "YAML",
       "languageColor": "#cb171e",
-      "stars": "972",
+      "stars": "971",
       "forks": "348",
       "addStars": "4",
       "contributors": [

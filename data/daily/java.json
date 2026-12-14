@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Daily Trending",
   "description": "Daily Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
+  "pubDate": "Mon, 14 Dec 2026 19:18:12 GMT",
   "items": [
     {
       "title": "NationalSecurityAgency/ghidra",
@@ -10,8 +10,8 @@
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "103,028",
-      "forks": "11,805",
+      "stars": "103,049",
+      "forks": "11,810",
       "addStars": "89",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,019",
-      "forks": "8,709",
+      "stars": "67,036",
+      "forks": "8,710",
       "addStars": "86",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "507",
-      "forks": "96",
+      "stars": "509",
+      "forks": "97",
       "addStars": "57",
       "contributors": [
         {
@@ -106,9 +106,9 @@
       "description": "OpenRefine is a free, open source power tool for working with messy data and improving it",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,215",
-      "forks": "2,236",
-      "addStars": "22",
+      "stars": "12,217",
+      "forks": "2,237",
+      "addStars": "11",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/309908?s=40&v=4",
@@ -138,7 +138,7 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,744",
+      "stars": "15,746",
       "forks": "3,452",
       "addStars": "19",
       "contributors": [
@@ -175,7 +175,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "586",
+      "stars": "587",
       "forks": "35",
       "addStars": "19",
       "contributors": [
@@ -239,7 +239,7 @@
       "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,210",
+      "stars": "1,213",
       "forks": "85",
       "addStars": "10",
       "contributors": [
@@ -277,7 +277,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "13,600",
-      "forks": "4,136",
+      "forks": "4,076",
       "addStars": "7",
       "contributors": [
         {
@@ -350,7 +350,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,615",
+      "stars": "5,618",
       "forks": "499",
       "addStars": "28",
       "contributors": [
@@ -387,7 +387,7 @@
       "description": "Run Android on iOS. Natively or Emulated.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "3,775",
+      "stars": "3,779",
       "forks": "293",
       "addStars": "15",
       "contributors": [
@@ -425,7 +425,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "2,034",
-      "forks": "620",
+      "forks": "621",
       "addStars": "17",
       "contributors": [
         {
@@ -461,8 +461,8 @@
       "description": "Browse media content with your own rules on Android TV",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "37,212",
-      "forks": "2,433",
+      "stars": "37,220",
+      "forks": "2,435",
       "addStars": "36",
       "contributors": [
         {
@@ -498,8 +498,8 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,888",
-      "forks": "3,576",
+      "stars": "12,889",
+      "forks": "3,577",
       "addStars": "6",
       "contributors": [
         {
@@ -535,7 +535,7 @@
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,006",
+      "stars": "6,007",
       "forks": "994",
       "addStars": "1",
       "contributors": [
@@ -610,7 +610,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "9,582",
-      "forks": "2,796",
+      "forks": "2,798",
       "addStars": "2",
       "contributors": [
         {

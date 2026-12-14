@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
+  "pubDate": "Mon, 14 Dec 2026 19:18:12 GMT",
   "items": [
     {
       "title": "xtool-org/xtool",
@@ -10,9 +10,9 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "18,157",
-      "forks": "1,263",
-      "addStars": "253",
+      "stars": "18,191",
+      "forks": "1,241",
+      "addStars": "178",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/12706786?s=40&v=4",
@@ -84,7 +84,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,491",
+      "stars": "15,498",
       "forks": "1,461",
       "addStars": "72",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "47,533",
+      "stars": "47,535",
       "forks": "3,032",
       "addStars": "13",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,239",
-      "forks": "1,888",
+      "stars": "15,242",
+      "forks": "1,890",
       "addStars": "16",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "bluetooth mesh chat, IRC vibes",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "37,348",
+      "stars": "37,351",
       "forks": "5,914",
       "addStars": "16",
       "contributors": [
@@ -232,8 +232,8 @@
       "description": "A Gecko-based web browser for iOS 13+.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,119",
-      "forks": "199",
+      "stars": "2,121",
+      "forks": "200",
       "addStars": "9",
       "contributors": [
         {
@@ -269,8 +269,8 @@
       "description": "Apple Wallet Card Skinner for iOS 18+ (No Jailbreak Required)",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "7,347",
-      "forks": "535",
+      "stars": "7,348",
+      "forks": "536",
       "addStars": "8",
       "contributors": [
         {

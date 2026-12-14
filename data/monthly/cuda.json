@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Monthly Trending",
   "description": "Monthly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 15:37:04 GMT",
+  "pubDate": "Mon, 14 Dec 2026 19:18:12 GMT",
   "items": [
     {
       "title": "karpathy/llm.c",
@@ -11,7 +11,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "31,706",
-      "forks": "3,853",
+      "forks": "3,852",
       "addStars": "264",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "7,860",
+      "stars": "7,861",
       "forks": "979",
       "addStars": "170",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "7,112",
-      "forks": "1,941",
+      "stars": "7,113",
+      "forks": "1,943",
       "addStars": "194",
       "contributors": [
         {
@@ -196,7 +196,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "4,044",
-      "forks": "579",
+      "forks": "580",
       "addStars": "44",
       "contributors": [
         {
@@ -306,7 +306,7 @@
       "description": "Mirage Persistent Kernel: Compiling LLMs into a MegaKernel",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "2,664",
+      "stars": "2,665",
       "forks": "289",
       "addStars": "54",
       "contributors": [
@@ -343,7 +343,7 @@
       "description": "GPU accelerated decision optimization",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "1,153",
+      "stars": "1,155",
       "forks": "273",
       "addStars": "44",
       "contributors": [
