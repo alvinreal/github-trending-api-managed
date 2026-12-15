@@ -3,7 +3,7 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Mon, 14 Dec 2026 19:18:12 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 01:18:16 GMT</pubDate>
     <item>
       <title>heygen-com/hyperframes</title>
       <link>https://github.com/heygen-com/hyperframes</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/heygen-com/hyperframes</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>103,738</stars>
-      <forks>9,854</forks>
-      <addStars>1,923</addStars>
+      <stars>104,261</stars>
+      <forks>9,930</forks>
+      <addStars>1,514</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/229591595?s=40&amp;v=4</avatar>
@@ -49,9 +49,9 @@
       <guid>https://github.com/mksglu/context-mode</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>40,157</stars>
-      <forks>2,760</forks>
-      <addStars>1,524</addStars>
+      <stars>40,332</stars>
+      <forks>2,728</forks>
+      <addStars>1,527</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/6067714?s=40&amp;v=4</avatar>
@@ -82,9 +82,9 @@
       <guid>https://github.com/abhinavxd/libredesk</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>4,831</stars>
-      <forks>654</forks>
-      <addStars>773</addStars>
+      <stars>4,976</stars>
+      <forks>700</forks>
+      <addStars>768</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/48166553?s=40&amp;v=4</avatar>
@@ -115,9 +115,9 @@
       <guid>https://github.com/horizon-rust/horizon</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>12,695</stars>
-      <forks>2,475</forks>
-      <addStars>131</addStars>
+      <stars>12,929</stars>
+      <forks>2,512</forks>
+      <addStars>85</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/136255825?s=40&amp;v=4</avatar>
@@ -153,9 +153,9 @@
       <guid>https://github.com/openai/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>29,783</stars>
-      <forks>2,176</forks>
-      <addStars>185</addStars>
+      <stars>29,872</stars>
+      <forks>2,230</forks>
+      <addStars>95</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/200841172?s=40&amp;v=4</avatar>
@@ -191,9 +191,9 @@
       <guid>https://github.com/Alishahryar1/free-claude-code</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>79,895</stars>
-      <forks>12,409</forks>
-      <addStars>500</addStars>
+      <stars>80,031</stars>
+      <forks>12,461</forks>
+      <addStars>496</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/20476625?s=40&amp;v=4</avatar>
@@ -224,14 +224,19 @@
       <guid>https://github.com/twobirdsfly/Hentai-Park</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>14,783</stars>
-      <forks>1,824</forks>
-      <addStars>3,388</addStars>
+      <stars>15,000</stars>
+      <forks>1,817</forks>
+      <addStars>3,377</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/96719161?s=40&amp;v=4</avatar>
           <name>twobirdsfly</name>
           <url>https://github.com/twobirdsfly</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/160712409?s=40&amp;v=4</avatar>
+          <name>GdUniverse</name>
+          <url>https://github.com/GdUniverse</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/241889220?s=40&amp;v=4</avatar>
@@ -248,11 +253,6 @@
           <name>wym572</name>
           <url>https://github.com/wym572</url>
         </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/980101?s=40&amp;v=4</avatar>
-          <name>rangerTao</name>
-          <url>https://github.com/rangerTao</url>
-        </contributor>
       </contributors>
     </item>
     <item>
@@ -262,9 +262,9 @@
       <guid>https://github.com/AlexsJones/llmfit</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>40,668</stars>
-      <forks>2,899</forks>
-      <addStars>553</addStars>
+      <stars>40,763</stars>
+      <forks>2,934</forks>
+      <addStars>547</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4</avatar>
@@ -290,9 +290,9 @@
       <guid>https://github.com/KeygraphHQ/shannon</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>53,962</stars>
-      <forks>6,596</forks>
-      <addStars>672</addStars>
+      <stars>54,076</stars>
+      <forks>6,632</forks>
+      <addStars>673</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/178829317?s=40&amp;v=4</avatar>
@@ -328,9 +328,9 @@
       <guid>https://github.com/NousResearch/hermes-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>272,184</stars>
-      <forks>62,506</forks>
-      <addStars>676</addStars>
+      <stars>272,309</stars>
+      <forks>62,449</forks>
+      <addStars>671</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/127238744?s=40&amp;v=4</avatar>
@@ -366,9 +366,9 @@
       <guid>https://github.com/qbittorrent/qBittorrent</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>42,554</stars>
-      <forks>5,134</forks>
-      <addStars>110</addStars>
+      <stars>42,608</stars>
+      <forks>5,160</forks>
+      <addStars>45</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/9395168?s=40&amp;v=4</avatar>
@@ -404,9 +404,9 @@
       <guid>https://github.com/openai/openai-cookbook</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>78,054</stars>
-      <forks>13,211</forks>
-      <addStars>70</addStars>
+      <stars>78,134</stars>
+      <forks>13,253</forks>
+      <addStars>61</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/95656834?s=40&amp;v=4</avatar>
@@ -442,9 +442,9 @@
       <guid>https://github.com/Genymobile/scrcpy</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>157,678</stars>
-      <forks>14,469</forks>
-      <addStars>310</addStars>
+      <stars>157,814</stars>
+      <forks>14,512</forks>
+      <addStars>174</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/543275?s=40&amp;v=4</avatar>
