@@ -3,7 +3,7 @@
     <title>GitHub Markdown Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Markdown Languages in GitHub</description>
-    <pubDate>Tue, 15 Dec 2026 14:39:33 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 19:18:17 GMT</pubDate>
     <item>
       <title>mdn/content</title>
       <link>https://github.com/mdn/content</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/mdn/content</guid>
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
-      <stars>11,211</stars>
-      <forks>23,315</forks>
+      <stars>11,212</stars>
+      <forks>23,314</forks>
       <addStars>26</addStars>
       <contributors>
         <contributor>
@@ -50,7 +50,7 @@
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
       <stars>11,027</stars>
-      <forks>21,700</forks>
+      <forks>21,701</forks>
       <addStars>2</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/emilkowalski/skills</guid>
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
-      <stars>65,514</stars>
-      <forks>3,964</forks>
+      <stars>65,602</stars>
+      <forks>3,966</forks>
       <addStars>1,869</addStars>
       <contributors>
         <contributor>
@@ -121,7 +121,7 @@
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
       <stars>4,712</stars>
-      <forks>8,631</forks>
+      <forks>8,634</forks>
       <addStars>5</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/jakubkrehel/skills</guid>
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
-      <stars>14,168</stars>
-      <forks>569</forks>
+      <stars>14,178</stars>
+      <forks>568</forks>
       <addStars>384</addStars>
       <contributors>
         <contributor>
@@ -186,8 +186,8 @@
       <guid>https://github.com/DigitalPlatDev/FreeDomain</guid>
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
-      <stars>211,252</stars>
-      <forks>4,738</forks>
+      <stars>211,269</stars>
+      <forks>4,737</forks>
       <addStars>938</addStars>
       <contributors>
         <contributor>
@@ -209,8 +209,8 @@
       <guid>https://github.com/tldr-pages/tldr</guid>
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
-      <stars>64,422</stars>
-      <forks>5,652</forks>
+      <stars>64,421</stars>
+      <forks>5,653</forks>
       <addStars>69</addStars>
       <contributors>
         <contributor>
@@ -248,7 +248,7 @@
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
       <stars>6,725</stars>
-      <forks>5,845</forks>
+      <forks>5,846</forks>
       <addStars>7</addStars>
       <contributors>
         <contributor>
@@ -280,8 +280,8 @@
       <guid>https://github.com/ellisonleao/magictools</guid>
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
-      <stars>18,033</stars>
-      <forks>1,449</forks>
+      <stars>18,039</stars>
+      <forks>1,451</forks>
       <addStars>62</addStars>
       <contributors>
         <contributor>
@@ -346,57 +346,6 @@
           <avatar>https://avatars.githubusercontent.com/u/95667791?s=40&amp;v=4</avatar>
           <name>JeremyParishTheBuilder</name>
           <url>https://github.com/JeremyParishTheBuilder</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>tiekoettercom/searx-instances-uptime</title>
-      <link>https://github.com/tiekoettercom/searx-instances-uptime</link>
-      <description>📈 Uptime monitor and status page for SearXNG and SearX instances</description>
-      <guid>https://github.com/tiekoettercom/searx-instances-uptime</guid>
-      <language>Markdown</language>
-      <languageColor>#083fa1</languageColor>
-      <stars>25</stars>
-      <forks>2</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/102522440?s=40&amp;v=4</avatar>
-          <name>tiekoetter-bot</name>
-          <url>https://github.com/tiekoetter-bot</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/73812536?s=40&amp;v=4</avatar>
-          <name>upptime-bot</name>
-          <url>https://github.com/upptime-bot</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/77782671?s=40&amp;v=4</avatar>
-          <name>tiekoetter</name>
-          <url>https://github.com/tiekoetter</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>HDVinnie/TrackerHub</title>
-      <link>https://github.com/HDVinnie/TrackerHub</link>
-      <description>Monitor tracker uptime</description>
-      <guid>https://github.com/HDVinnie/TrackerHub</guid>
-      <language>Markdown</language>
-      <languageColor>#083fa1</languageColor>
-      <stars>196</stars>
-      <forks>5</forks>
-      <addStars>1</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/73812536?s=40&amp;v=4</avatar>
-          <name>upptime-bot</name>
-          <url>https://github.com/upptime-bot</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12850699?s=40&amp;v=4</avatar>
-          <name>HDVinnie</name>
-          <url>https://github.com/HDVinnie</url>
         </contributor>
       </contributors>
     </item>

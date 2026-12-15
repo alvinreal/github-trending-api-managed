@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Weekly Trending",
   "description": "Weekly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
+  "pubDate": "Tue, 15 Dec 2026 19:18:17 GMT",
   "items": [
     {
       "title": "chrislgarry/Apollo-11",
@@ -10,8 +10,8 @@
       "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "77,483",
-      "forks": "8,344",
+      "stars": "77,492",
+      "forks": "8,346",
       "addStars": "254",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "901",
-      "forks": "259",
+      "forks": "260",
       "addStars": "11",
       "contributors": [
         {
@@ -196,7 +196,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "500",
-      "forks": "505",
+      "forks": "506",
       "addStars": "9",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "6,577",
+      "stars": "6,578",
       "forks": "504",
       "addStars": "14",
       "contributors": [
@@ -371,7 +371,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "291",
-      "forks": "92",
+      "forks": "93",
       "addStars": "12",
       "contributors": [
         {
@@ -408,7 +408,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "153",
-      "forks": "78",
+      "forks": "80",
       "addStars": "11",
       "contributors": [
         {
@@ -481,7 +481,7 @@
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,817",
+      "stars": "3,819",
       "forks": "138",
       "addStars": "39",
       "contributors": [

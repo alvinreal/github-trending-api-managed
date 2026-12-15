@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
+  "pubDate": "Tue, 15 Dec 2026 19:18:17 GMT",
   "items": [
     {
       "title": "xtool-org/xtool",
@@ -10,8 +10,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "18,424",
-      "forks": "1,256",
+      "stars": "18,449",
+      "forks": "1,263",
       "addStars": "1,687",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,645",
-      "forks": "3,617",
+      "stars": "9,649",
+      "forks": "3,620",
       "addStars": "52",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,016",
-      "forks": "11,345",
+      "stars": "121,037",
+      "forks": "11,358",
       "addStars": "613",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "Run a virtual iPhone on an Apple Silicon Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "17,443",
-      "forks": "2,045",
+      "stars": "17,446",
+      "forks": "2,047",
       "addStars": "145",
       "contributors": [
         {
@@ -180,7 +180,7 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,412",
+      "stars": "3,413",
       "forks": "567",
       "addStars": "43",
       "contributors": [
@@ -217,8 +217,8 @@
       "description": "bluetooth mesh chat, IRC vibes",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "37,355",
-      "forks": "5,915",
+      "stars": "37,354",
+      "forks": "5,914",
       "addStars": "93",
       "contributors": [
         {
@@ -255,7 +255,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "2,258",
-      "forks": "300",
+      "forks": "301",
       "addStars": "143",
       "contributors": [
         {
@@ -291,7 +291,7 @@
       "description": "一款简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Translator macOS App for looking up words and translating text.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,642",
+      "stars": "15,643",
       "forks": "848",
       "addStars": "90",
       "contributors": [
@@ -328,8 +328,8 @@
       "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,945",
-      "forks": "537",
+      "stars": "6,956",
+      "forks": "538",
       "addStars": "267",
       "contributors": [
         {

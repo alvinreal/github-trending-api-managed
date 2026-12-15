@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
+  "pubDate": "Tue, 15 Dec 2026 19:18:17 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,8 +10,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "20,202",
-      "forks": "1,669",
+      "stars": "20,368",
+      "forks": "1,680",
       "addStars": "8,440",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,701",
-      "forks": "322",
+      "stars": "4,749",
+      "forks": "325",
       "addStars": "1,889",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "41,070",
-      "forks": "2,953",
+      "stars": "41,118",
+      "forks": "2,955",
       "addStars": "1,000",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "46,896",
-      "forks": "7,428",
+      "stars": "46,906",
+      "forks": "7,432",
       "addStars": "957",
       "contributors": [
         {
@@ -133,7 +133,7 @@
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,605",
+      "stars": "4,625",
       "forks": "415",
       "addStars": "1,034",
       "contributors": [
@@ -170,7 +170,7 @@
       "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,921",
+      "stars": "22,958",
       "forks": "1,443",
       "addStars": "806",
       "contributors": [
@@ -207,7 +207,7 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,642",
+      "stars": "4,655",
       "forks": "396",
       "addStars": "546",
       "contributors": [
@@ -244,7 +244,7 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,922",
+      "stars": "6,975",
       "forks": "317",
       "addStars": "3,679",
       "contributors": [
@@ -281,8 +281,8 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,670",
-      "forks": "267",
+      "stars": "1,694",
+      "forks": "268",
       "addStars": "919",
       "contributors": [
         {
@@ -313,8 +313,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "20,816",
-      "forks": "703",
+      "stars": "21,115",
+      "forks": "714",
       "addStars": "11,576",
       "contributors": [
         {
@@ -350,8 +350,8 @@
       "description": "reims-vgpu is an experimental virtual GPU for macOS guests",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,242",
-      "forks": "175",
+      "stars": "1,244",
+      "forks": "177",
       "addStars": "228",
       "contributors": [
         {
@@ -387,8 +387,8 @@
       "description": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,969",
-      "forks": "764",
+      "stars": "11,992",
+      "forks": "768",
       "addStars": "472",
       "contributors": [
         {
