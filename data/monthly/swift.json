@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -10,7 +10,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,707",
+      "stars": "70,708",
       "forks": "11,047",
       "addStars": "244",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,010",
+      "stars": "121,016",
       "forks": "11,345",
       "addStars": "2,713",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,913",
+      "stars": "2,915",
       "forks": "228",
       "addStars": "1,448",
       "contributors": [
@@ -149,7 +149,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "4,749",
-      "forks": "594",
+      "forks": "596",
       "addStars": "1,844",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,526",
+      "stars": "15,530",
       "forks": "1,464",
       "addStars": "1,346",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,644",
+      "stars": "9,645",
       "forks": "3,617",
       "addStars": "233",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "44,039",
+      "stars": "44,040",
       "forks": "1,698",
       "addStars": "709",
       "contributors": [
@@ -439,7 +439,7 @@
       "description": "An ultra-light MacOS utility that helps hide menu bar icons",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,832",
+      "stars": "15,835",
       "forks": "559",
       "addStars": "465",
       "contributors": [
@@ -476,7 +476,7 @@
       "description": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "5,398",
+      "stars": "5,399",
       "forks": "525",
       "addStars": "302",
       "contributors": [
@@ -514,7 +514,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "8,305",
-      "forks": "509",
+      "forks": "508",
       "addStars": "183",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Monthly Trending",
   "description": "Monthly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "realidkroo/Mochy-Music",
@@ -10,7 +10,7 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "7,826",
+      "stars": "7,858",
       "forks": "278",
       "addStars": "5,951",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,122",
+      "stars": "4,123",
       "forks": "160",
       "addStars": "4,293",
       "contributors": [
@@ -74,8 +74,8 @@
       "description": "安卓 TV 红果短剧客户端",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,653",
-      "forks": "386",
+      "stars": "2,658",
+      "forks": "387",
       "addStars": "1,646",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "36,750",
-      "forks": "4,013",
+      "stars": "36,759",
+      "forks": "4,014",
       "addStars": "3,134",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "翻墙-科学上网",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "59,102",
+      "stars": "59,106",
       "forks": "8,903",
       "addStars": "2,589",
       "contributors": [
@@ -170,7 +170,7 @@
       "description": "Android GUI proxy utility (Empowered by sing-box)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,377",
+      "stars": "1,379",
       "forks": "108",
       "addStars": "578",
       "contributors": [
@@ -244,7 +244,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "853",
+      "stars": "858",
       "forks": "99",
       "addStars": "355",
       "contributors": [
@@ -313,8 +313,8 @@
       "description": "Compose Multiplatform Liquid Glass effect",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,123",
-      "forks": "425",
+      "stars": "5,126",
+      "forks": "426",
       "addStars": "497",
       "contributors": [
         {
@@ -340,8 +340,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "22,047",
-      "forks": "5,570",
+      "stars": "22,050",
+      "forks": "5,571",
       "addStars": "1,499",
       "contributors": [
         {
@@ -377,7 +377,7 @@
       "description": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "16,080",
+      "stars": "16,081",
       "forks": "714",
       "addStars": "578",
       "contributors": [
@@ -409,7 +409,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "14,749",
+      "stars": "14,752",
       "forks": "880",
       "addStars": "1,453",
       "contributors": [
@@ -483,7 +483,7 @@
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "29,613",
+      "stars": "29,614",
       "forks": "3,606",
       "addStars": "797",
       "contributors": [
@@ -557,7 +557,7 @@
       "description": "CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,168",
+      "stars": "3,173",
       "forks": "173",
       "addStars": "1,923",
       "contributors": [
@@ -594,7 +594,7 @@
       "description": "Modern Xposed Framework",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "13,597",
+      "stars": "13,595",
       "forks": "939",
       "addStars": "502",
       "contributors": [

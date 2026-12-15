@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "PaperMC/Paper",
@@ -84,7 +84,7 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "523",
+      "stars": "525",
       "forks": "98",
       "addStars": "107",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,095",
+      "stars": "67,104",
       "forks": "8,720",
       "addStars": "567",
       "contributors": [
@@ -143,8 +143,8 @@
       "description": "The launcher for Minecraft: Bedrock Edition on Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "805",
-      "forks": "248",
+      "stars": "806",
+      "forks": "249",
       "addStars": "32",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,761",
-      "forks": "3,455",
+      "stars": "15,762",
+      "forks": "3,456",
       "addStars": "120",
       "contributors": [
         {
@@ -254,7 +254,7 @@
       "description": "Apache Iceberg",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "9,502",
+      "stars": "9,503",
       "forks": "3,764",
       "addStars": "32",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "32,588",
+      "stars": "32,589",
       "forks": "1,114",
       "addStars": "71",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "598",
+      "stars": "602",
       "forks": "36",
       "addStars": "60",
       "contributors": [
@@ -409,7 +409,7 @@
       "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "23,630",
+      "stars": "23,631",
       "forks": "2,043",
       "addStars": "57",
       "contributors": [
@@ -483,7 +483,7 @@
       "description": "This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + interview preparation bootcamp of WeMakeDevs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "24,281",
+      "stars": "24,283",
       "forks": "13,633",
       "addStars": "39",
       "contributors": [
@@ -520,7 +520,7 @@
       "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "13,823",
+      "stars": "13,822",
       "forks": "644",
       "addStars": "99",
       "contributors": [

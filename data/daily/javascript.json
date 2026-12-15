@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Daily Trending",
   "description": "Daily Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "mksglu/context-mode",
@@ -10,8 +10,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "40,848",
-      "forks": "2,699",
+      "stars": "40,886",
+      "forks": "2,702",
       "addStars": "970",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "8,914",
-      "forks": "1,175",
+      "stars": "8,945",
+      "forks": "1,176",
       "addStars": "62",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "213,578",
-      "forks": "12,665",
+      "stars": "213,634",
+      "forks": "12,668",
       "addStars": "1,526",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "10,701",
+      "stars": "10,705",
       "forks": "1,286",
       "addStars": "107",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,005",
+      "stars": "33,010",
       "forks": "3,037",
       "addStars": "75",
       "contributors": [
@@ -227,8 +227,8 @@
       "description": "JavaScript animation engine",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "75,870",
-      "forks": "5,179",
+      "stars": "75,872",
+      "forks": "5,180",
       "addStars": "110",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "6,359",
+      "stars": "6,362",
       "forks": "250",
       "addStars": "80",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "Обход цензуры Яндекс Музыки: оригинальные версии треков и удалённые альбомы",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "534",
+      "stars": "538",
       "forks": "11",
       "addStars": "109",
       "contributors": [

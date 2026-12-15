@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Monthly Trending",
   "description": "Monthly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "0-ss/MacShell",
@@ -79,7 +79,7 @@
       "description": "a material 3 expressive shell for hyprland based on illogical-impulse",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "316",
+      "stars": "317",
       "forks": "47",
       "addStars": "147",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "A dynamic desktop shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "489",
+      "stars": "490",
       "forks": "34",
       "addStars": "138",
       "contributors": [
@@ -301,7 +301,7 @@
       "description": "Usability-first dotfiles",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "16,896",
+      "stars": "16,892",
       "forks": "1,453",
       "addStars": "347",
       "contributors": [
@@ -338,7 +338,7 @@
       "description": "✿ A plugin-based desktop setup system for Arch-based distros",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "717",
+      "stars": "718",
       "forks": "60",
       "addStars": "82",
       "contributors": [
@@ -375,7 +375,7 @@
       "description": "Series of modern looking themes for SDDM.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "3,447",
+      "stars": "3,448",
       "forks": "216",
       "addStars": "77",
       "contributors": [
@@ -449,8 +449,8 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,765",
-      "forks": "1,057",
+      "stars": "13,764",
+      "forks": "1,058",
       "addStars": "409",
       "contributors": [
         {

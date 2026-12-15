@@ -2,7 +2,7 @@
   "title": "GitHub Dockerfile Languages Monthly Trending",
   "description": "Monthly Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "corretto/corretto-docker",
@@ -74,8 +74,8 @@
       "description": "",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "1,957",
-      "forks": "1,342",
+      "stars": "1,958",
+      "forks": "1,344",
       "addStars": "177",
       "contributors": [
         {
@@ -138,8 +138,8 @@
       "description": "✅ The Node.js best practices list (July 2026)",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "105,810",
-      "forks": "10,706",
+      "stars": "105,811",
+      "forks": "10,707",
       "addStars": "183",
       "contributors": [
         {
@@ -170,7 +170,7 @@
       "description": "Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "23,816",
+      "stars": "23,817",
       "forks": "1,177",
       "addStars": "290",
       "contributors": [
@@ -298,7 +298,7 @@
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "21,586",
+      "stars": "21,588",
       "forks": "4,821",
       "addStars": "112",
       "contributors": [
@@ -454,7 +454,7 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "29",
-      "forks": "4,121",
+      "forks": "4,123",
       "addStars": "1",
       "contributors": [
         {

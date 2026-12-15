@@ -2,7 +2,7 @@
   "title": "GitHub Mdx Languages Daily Trending",
   "description": "Daily Trending of Mdx Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "adongwanai/AgentGuide",
@@ -10,7 +10,7 @@
       "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "12,801",
+      "stars": "12,804",
       "forks": "1,213",
       "addStars": "29",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "80,814",
-      "forks": "8,831",
+      "stars": "80,815",
+      "forks": "8,832",
       "addStars": "42",
       "contributors": [
         {
@@ -313,7 +313,7 @@
       "description": "This repository contains the Hugging Face Agents Course.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "36,529",
+      "stars": "36,530",
       "forks": "2,636",
       "addStars": "82",
       "contributors": [
@@ -419,7 +419,7 @@
       "description": "Cross-Platform React Native UI Toolkit",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "25,873",
+      "stars": "25,874",
       "forks": "4,641",
       "addStars": "1",
       "contributors": [
@@ -456,7 +456,7 @@
       "description": "Official Discord Developer Docs",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "6,550",
+      "stars": "6,551",
       "forks": "1,399",
       "addStars": "1",
       "contributors": [
@@ -594,8 +594,8 @@
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "180,082",
-      "forks": "22,868",
+      "stars": "180,088",
+      "forks": "22,869",
       "addStars": "81",
       "contributors": [
         {
@@ -631,7 +631,7 @@
       "description": "A fully open-source humanoid arm for physical AI research and deployment in contact-rich environments.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "3,774",
+      "stars": "3,775",
       "forks": "410",
       "addStars": "5",
       "contributors": [

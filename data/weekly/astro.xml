@@ -3,7 +3,7 @@
     <title>GitHub Astro Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Astro Languages in GitHub</description>
-    <pubDate>Tue, 15 Dec 2026 13:18:20 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 14:39:33 GMT</pubDate>
     <item>
       <title>arthelokyo/astrowind</title>
       <link>https://github.com/arthelokyo/astrowind</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/arthelokyo/astrowind</guid>
       <language>Astro</language>
       <languageColor>#ff5a03</languageColor>
-      <stars>6,195</stars>
+      <stars>6,194</stars>
       <forks>1,715</forks>
       <addStars>25</addStars>
       <contributors>
@@ -88,7 +88,7 @@
       <language>Astro</language>
       <languageColor>#ff5a03</languageColor>
       <stars>122</stars>
-      <forks>288</forks>
+      <forks>289</forks>
       <addStars>1</addStars>
       <contributors>
         <contributor>
@@ -242,6 +242,39 @@
           <avatar>https://avatars.githubusercontent.com/u/68255024?s=40&amp;v=4</avatar>
           <name>amaher-ms</name>
           <url>https://github.com/amaher-ms</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>satnaing/astro-paper</title>
+      <link>https://github.com/satnaing/astro-paper</link>
+      <description>A minimal, accessible and SEO-friendly Astro blog theme.</description>
+      <guid>https://github.com/satnaing/astro-paper</guid>
+      <language>Astro</language>
+      <languageColor>#ff5a03</languageColor>
+      <stars>5,252</stars>
+      <forks>1,149</forks>
+      <addStars>14</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/53733092?s=40&amp;v=4</avatar>
+          <name>satnaing</name>
+          <url>https://github.com/satnaing</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/40914272?s=40&amp;v=4</avatar>
+          <name>tanishqmanuja</name>
+          <url>https://github.com/tanishqmanuja</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6358755?s=40&amp;v=4</avatar>
+          <name>eerison</name>
+          <url>https://github.com/eerison</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16855550?s=40&amp;v=4</avatar>
+          <name>charles-hood</name>
+          <url>https://github.com/charles-hood</url>
         </contributor>
       </contributors>
     </item>

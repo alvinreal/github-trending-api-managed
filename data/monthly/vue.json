@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Monthly Trending",
   "description": "Monthly Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "FreeTubeApp/FreeTube",
@@ -43,7 +43,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "488",
-      "forks": "80,875",
+      "forks": "80,890",
       "addStars": "11",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "雅思词汇真经、雅思语法、听力 179、阅读 538 同义替换等。Everything during preparing for my IELTS exam.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "4,601",
+      "stars": "4,606",
       "forks": "506",
       "addStars": "456",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Open public JSON dataset of 800+ exercises, schema validated, linted, and structured for easy integration, complete with a demo explorable web frontend",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "2,254",
+      "stars": "2,253",
       "forks": "550",
       "addStars": "122",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "27,217",
+      "stars": "27,218",
       "forks": "1,990",
       "addStars": "275",
       "contributors": [
@@ -217,7 +217,7 @@
       "description": "Utility for mass-downloading LRC synced lyrics for your offline music library.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "3,471",
+      "stars": "3,472",
       "forks": "134",
       "addStars": "122",
       "contributors": [
@@ -282,7 +282,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "14,517",
-      "forks": "2,220",
+      "forks": "2,221",
       "addStars": "48",
       "contributors": [
         {
@@ -350,7 +350,7 @@
       "description": "🍀 A cross-platform instant messaging desktop application with exceptional performance built on Rust + Vue3, compatible with Windows, macOS, Linux, Android, and iOS（一款基于Rust+Vue3极致性能的跨平台即时通讯桌面应用，兼容Windows、MacOS、Linux、Android、IOS）",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "7,905",
+      "stars": "7,904",
       "forks": "1,086",
       "addStars": "88",
       "contributors": [
@@ -424,7 +424,7 @@
       "description": "📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions, no limits. (Buffer alternative)",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "4,018",
+      "stars": "4,019",
       "forks": "618",
       "addStars": "88",
       "contributors": [

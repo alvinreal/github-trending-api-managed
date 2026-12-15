@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Daily Trending",
   "description": "Daily Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "lissy93/dashy",
@@ -10,7 +10,7 @@
       "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "27,217",
+      "stars": "27,218",
       "forks": "1,990",
       "addStars": "12",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "Practice English, one strike, one step forward",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "12,624",
+      "stars": "12,623",
       "forks": "1,534",
       "addStars": "14",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "雅思词汇真经、雅思语法、听力 179、阅读 538 同义替换等。Everything during preparing for my IELTS exam.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "4,601",
+      "stars": "4,606",
       "forks": "506",
       "addStars": "10",
       "contributors": [
@@ -355,7 +355,7 @@
       "description": "Mainsail is the popular web interface for managing and controlling 3D printers with Klipper.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "2,261",
+      "stars": "2,262",
       "forks": "638",
       "addStars": "1",
       "contributors": [
@@ -419,7 +419,7 @@
       "description": "🍀 A cross-platform instant messaging desktop application with exceptional performance built on Rust + Vue3, compatible with Windows, macOS, Linux, Android, and iOS（一款基于Rust+Vue3极致性能的跨平台即时通讯桌面应用，兼容Windows、MacOS、Linux、Android、IOS）",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "7,905",
+      "stars": "7,904",
       "forks": "1,086",
       "addStars": "1",
       "contributors": [
@@ -456,7 +456,7 @@
       "description": "Open public JSON dataset of 800+ exercises, schema validated, linted, and structured for easy integration, complete with a demo explorable web frontend",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "2,254",
+      "stars": "2,253",
       "forks": "550",
       "addStars": "6",
       "contributors": [
@@ -520,7 +520,7 @@
       "description": "一款开源简洁高颜值的酷狗第三方客户端 An open-source, concise, and aesthetically pleasing third-party client for KuGou that supports Windows / macOS / Linux / Web",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "7,425",
+      "stars": "7,426",
       "forks": "473",
       "addStars": "7",
       "contributors": [
@@ -557,7 +557,7 @@
       "description": "PowerPoint-ist（/'pauəpɔintist/）, An online presentation application that replicates most of the commonly used features of MS PowerPoint, allowing for the editing and presentation of PPT online. It also supports AIPPT and local PPTX file preview.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "9,548",
+      "stars": "9,549",
       "forks": "1,783",
       "addStars": "3",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Hcl Languages Monthly Trending",
   "description": "Monthly Trending of Hcl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "terraform-google-modules/terraform-google-kubernetes-engine",
@@ -43,7 +43,7 @@
       "language": "HCL",
       "languageColor": "#844FBA",
       "stars": "1,332",
-      "forks": "646",
+      "forks": "647",
       "addStars": "37",
       "contributors": [
         {

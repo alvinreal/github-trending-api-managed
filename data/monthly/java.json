@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -10,8 +10,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,382",
-      "forks": "9,349",
+      "stars": "38,385",
+      "forks": "9,350",
       "addStars": "570",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,631",
+      "stars": "5,633",
       "forks": "502",
       "addStars": "827",
       "contributors": [
@@ -80,7 +80,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "34,489",
-      "forks": "16,917",
+      "forks": "16,918",
       "addStars": "441",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,095",
+      "stars": "67,104",
       "forks": "8,720",
       "addStars": "2,365",
       "contributors": [
@@ -222,8 +222,8 @@
       "description": "The launcher for Minecraft: Bedrock Edition on Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "805",
-      "forks": "248",
+      "stars": "806",
+      "forks": "249",
       "addStars": "107",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,688",
-      "forks": "11,066",
+      "stars": "30,691",
+      "forks": "11,068",
       "addStars": "457",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,343",
+      "stars": "6,344",
       "forks": "1,265",
       "addStars": "167",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "LSPosed Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "25,999",
+      "stars": "26,001",
       "forks": "3,603",
       "addStars": "594",
       "contributors": [
@@ -407,8 +407,8 @@
       "description": "Spring Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "60,361",
-      "forks": "39,817",
+      "stars": "60,362",
+      "forks": "39,819",
       "addStars": "135",
       "contributors": [
         {
@@ -481,7 +481,7 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "523",
+      "stars": "525",
       "forks": "98",
       "addStars": "284",
       "contributors": [
@@ -508,7 +508,7 @@
       "description": "GameStream client for Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "7,808",
+      "stars": "7,809",
       "forks": "1,983",
       "addStars": "351",
       "contributors": [
@@ -545,7 +545,7 @@
       "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,004",
+      "stars": "41,003",
       "forks": "8,770",
       "addStars": "662",
       "contributors": [
@@ -582,7 +582,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "598",
+      "stars": "602",
       "forks": "36",
       "addStars": "223",
       "contributors": [
@@ -647,7 +647,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "8,336",
-      "forks": "3,553",
+      "forks": "3,554",
       "addStars": "217",
       "contributors": [
         {

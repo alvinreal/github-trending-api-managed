@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Daily Trending",
   "description": "Daily Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "ComicSparks/jasmine",
@@ -10,7 +10,7 @@
       "description": "JM漫画全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,734",
+      "stars": "5,737",
       "forks": "376",
       "addStars": "19",
       "contributors": [
@@ -69,7 +69,7 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "104,060",
+      "stars": "104,082",
       "forks": "6,068",
       "addStars": "210",
       "contributors": [
@@ -143,7 +143,7 @@
       "description": "Clash Mihomo for iOS/MacOS/Android/Windows/Linux",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,166",
+      "stars": "11,167",
       "forks": "687",
       "addStars": "29",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "Ares (formerly Hermes Android): one free, open-source Hermes Agent app for Android, iPhone, iPad, Mac and Windows. Chat with your own Hermes from any screen.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "685",
+      "stars": "686",
       "forks": "126",
       "addStars": "7",
       "contributors": [
@@ -356,7 +356,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "5,356",
-      "forks": "4,169",
+      "forks": "4,170",
       "addStars": "1",
       "contributors": [
         {
@@ -456,7 +456,7 @@
       "description": "KitchenOwl is a self-hosted grocery list and recipe manager. The backend is made with Flask and the frontend with Flutter. Easily add items to your shopping list before you go shopping. You can also create recipes and add items based on what you want to cook.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "3,934",
+      "stars": "3,935",
       "forks": "299",
       "addStars": "5",
       "contributors": [

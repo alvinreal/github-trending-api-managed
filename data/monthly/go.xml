@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Go Languages in GitHub</description>
-    <pubDate>Tue, 15 Dec 2026 13:18:20 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 14:39:33 GMT</pubDate>
     <item>
       <title>BaaRai/ARTEX</title>
       <link>https://github.com/BaaRai/ARTEX</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/BaaRai/ARTEX</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>42,298</stars>
-      <forks>15,228</forks>
+      <stars>42,399</stars>
+      <forks>15,263</forks>
       <addStars>38,397</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/multica-ai/multica</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>60,542</stars>
-      <forks>7,952</forks>
+      <stars>60,544</stars>
+      <forks>7,953</forks>
       <addStars>4,550</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/cli/cli</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>47,558</stars>
-      <forks>9,514</forks>
+      <stars>47,559</stars>
+      <forks>9,516</forks>
       <addStars>866</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/grafana/grafana</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>78,554</stars>
-      <forks>15,089</forks>
+      <stars>78,555</stars>
+      <forks>15,092</forks>
       <addStars>1,022</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/jiwoochris/artex-global</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>6,508</stars>
-      <forks>4,667</forks>
+      <stars>6,511</stars>
+      <forks>4,670</forks>
       <addStars>3,218</addStars>
       <contributors>
         <contributor>
@@ -196,8 +196,8 @@
       <guid>https://github.com/JuliusBrussee/caveman</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>126,853</stars>
-      <forks>7,424</forks>
+      <stars>126,866</stars>
+      <forks>7,425</forks>
       <addStars>7,412</addStars>
       <contributors>
         <contributor>
@@ -262,7 +262,7 @@
       <guid>https://github.com/tailscale/tailscale</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>40,821</stars>
+      <stars>40,828</stars>
       <forks>3,654</forks>
       <addStars>1,974</addStars>
       <contributors>
@@ -300,7 +300,7 @@
       <guid>https://github.com/google-gemini/gemini-api-cli</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,187</stars>
+      <stars>5,190</stars>
       <forks>366</forks>
       <addStars>4,699</addStars>
       <contributors>
@@ -338,7 +338,7 @@
       <guid>https://github.com/agent-substrate/substrate</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>9,063</stars>
+      <stars>9,064</stars>
       <forks>1,033</forks>
       <addStars>2,445</addStars>
       <contributors>
@@ -376,7 +376,7 @@
       <guid>https://github.com/GopeedLab/gopeed</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>29,972</stars>
+      <stars>29,973</stars>
       <forks>1,972</forks>
       <addStars>2,360</addStars>
       <contributors>
@@ -409,8 +409,8 @@
       <guid>https://github.com/alibaba/open-code-review</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>59,442</stars>
-      <forks>4,704</forks>
+      <stars>59,448</stars>
+      <forks>4,706</forks>
       <addStars>8,574</addStars>
       <contributors>
         <contributor>
@@ -447,8 +447,8 @@
       <guid>https://github.com/getarcaneapp/arcane</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>11,052</stars>
-      <forks>533</forks>
+      <stars>11,054</stars>
+      <forks>534</forks>
       <addStars>2,740</addStars>
       <contributors>
         <contributor>
@@ -513,7 +513,7 @@
       <guid>https://github.com/docker/compose</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>39,241</stars>
+      <stars>39,247</stars>
       <forks>6,007</forks>
       <addStars>1,699</addStars>
       <contributors>
@@ -584,7 +584,7 @@
       <guid>https://github.com/tailscale/tailcat</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>12,493</stars>
+      <stars>12,494</stars>
       <forks>601</forks>
       <addStars>2,786</addStars>
       <contributors>
@@ -622,8 +622,8 @@
       <guid>https://github.com/opensandbox-group/OpenSandbox</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>18,453</stars>
-      <forks>1,837</forks>
+      <stars>18,454</stars>
+      <forks>1,839</forks>
       <addStars>1,184</addStars>
       <contributors>
         <contributor>
@@ -660,7 +660,7 @@
       <guid>https://github.com/avelino/awesome-go</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>199,693</stars>
+      <stars>199,705</stars>
       <forks>13,872</forks>
       <addStars>6,219</addStars>
       <contributors>

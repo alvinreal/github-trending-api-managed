@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,113",
-      "forks": "2,852",
+      "stars": "38,118",
+      "forks": "2,853",
       "addStars": "2,091",
       "contributors": [
         {
@@ -107,7 +107,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "2,289",
-      "forks": "653",
+      "forks": "655",
       "addStars": "340",
       "contributors": [
         {
@@ -207,7 +207,7 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "31,829",
+      "stars": "31,830",
       "forks": "2,097",
       "addStars": "779",
       "contributors": [

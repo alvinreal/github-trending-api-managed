@@ -2,7 +2,7 @@
   "title": "GitHub Mdx Languages Monthly Trending",
   "description": "Monthly Trending of Mdx Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "huggingface/agents-course",
@@ -10,7 +10,7 @@
       "description": "This repository contains the Hugging Face Agents Course.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "36,529",
+      "stars": "36,530",
       "forks": "2,636",
       "addStars": "1,642",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "24,217",
+      "stars": "24,219",
       "forks": "1,366",
       "addStars": "975",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "80,814",
-      "forks": "8,831",
+      "stars": "80,815",
+      "forks": "8,832",
       "addStars": "909",
       "contributors": [
         {
@@ -292,7 +292,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "309",
-      "forks": "287",
+      "forks": "288",
       "addStars": "2",
       "contributors": [
         {
@@ -616,7 +616,7 @@
       "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "12,801",
+      "stars": "12,804",
       "forks": "1,213",
       "addStars": "848",
       "contributors": [

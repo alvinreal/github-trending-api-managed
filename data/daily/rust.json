@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "horizon-rust/horizon",
@@ -10,8 +10,8 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,540",
-      "forks": "2,534",
+      "stars": "13,607",
+      "forks": "2,535",
       "addStars": "1,215",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,504",
-      "forks": "183",
+      "stars": "1,563",
+      "forks": "188",
       "addStars": "616",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "41,051",
+      "stars": "41,070",
       "forks": "2,953",
       "addStars": "529",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,674",
-      "forks": "276",
+      "stars": "6,676",
+      "forks": "277",
       "addStars": "49",
       "contributors": [
         {
@@ -133,8 +133,8 @@
       "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,905",
-      "forks": "1,444",
+      "stars": "22,921",
+      "forks": "1,443",
       "addStars": "490",
       "contributors": [
         {
@@ -170,7 +170,7 @@
       "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "42,667",
+      "stars": "42,681",
       "forks": "4,076",
       "addStars": "162",
       "contributors": [
@@ -207,8 +207,8 @@
       "description": "Coding agent that runs in your terminal",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "138,600",
-      "forks": "21,944",
+      "stars": "138,607",
+      "forks": "21,942",
       "addStars": "263",
       "contributors": [
         {
@@ -244,8 +244,8 @@
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "121,491",
-      "forks": "16,533",
+      "stars": "121,494",
+      "forks": "16,532",
       "addStars": "67",
       "contributors": [
         {
@@ -281,7 +281,7 @@
       "description": "WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitoring / check-in / transfer to API.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "619",
+      "stars": "623",
       "forks": "128",
       "addStars": "25",
       "contributors": [

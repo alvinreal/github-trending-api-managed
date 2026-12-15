@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Weekly Trending",
   "description": "Weekly Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "RikkaApps/websites",
@@ -11,7 +11,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "488",
-      "forks": "80,875",
+      "forks": "80,890",
       "addStars": "4",
       "contributors": [
         {
@@ -80,7 +80,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "1,862",
-      "forks": "635",
+      "forks": "636",
       "addStars": "3",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "27,217",
+      "stars": "27,218",
       "forks": "1,990",
       "addStars": "62",
       "contributors": [
@@ -345,7 +345,7 @@
       "description": "Mainsail is the popular web interface for managing and controlling 3D printers with Klipper.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "2,261",
+      "stars": "2,262",
       "forks": "638",
       "addStars": "2",
       "contributors": [
@@ -479,7 +479,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "14,517",
-      "forks": "2,220",
+      "forks": "2,221",
       "addStars": "7",
       "contributors": [
         {
@@ -510,7 +510,7 @@
       "description": "Utility for mass-downloading LRC synced lyrics for your offline music library.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "3,471",
+      "stars": "3,472",
       "forks": "134",
       "addStars": "29",
       "contributors": [
@@ -547,7 +547,7 @@
       "description": "📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions, no limits. (Buffer alternative)",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "4,018",
+      "stars": "4,019",
       "forks": "618",
       "addStars": "19",
       "contributors": [

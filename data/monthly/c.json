@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "nginx/nginx",
@@ -10,7 +10,7 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "34,498",
+      "stars": "34,499",
       "forks": "8,555",
       "addStars": "2,509",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,139",
-      "forks": "14,533",
+      "stars": "158,145",
+      "forks": "14,534",
       "addStars": "3,068",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,406",
+      "stars": "2,408",
       "forks": "212",
       "addStars": "1,208",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "A new bootable USB solution.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "81,938",
+      "stars": "81,944",
       "forks": "5,138",
       "addStars": "1,868",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "142,307",
-      "forks": "8,773",
+      "stars": "142,314",
+      "forks": "8,774",
       "addStars": "1,608",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,502",
+      "stars": "28,503",
       "forks": "2,767",
       "addStars": "385",
       "contributors": [
@@ -233,7 +233,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "31,726",
-      "forks": "11,716",
+      "forks": "11,715",
       "addStars": "323",
       "contributors": [
         {
@@ -269,7 +269,7 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,067",
+      "stars": "28,068",
       "forks": "1,561",
       "addStars": "487",
       "contributors": [
@@ -306,8 +306,8 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,396",
-      "forks": "2,948",
+      "stars": "7,397",
+      "forks": "2,949",
       "addStars": "175",
       "contributors": [
         {
@@ -381,7 +381,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "17,212",
-      "forks": "3,231",
+      "forks": "3,232",
       "addStars": "252",
       "contributors": [
         {
@@ -417,7 +417,7 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,670",
+      "stars": "29,671",
       "forks": "13,694",
       "addStars": "497",
       "contributors": [

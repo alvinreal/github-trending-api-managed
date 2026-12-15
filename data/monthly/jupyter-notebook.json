@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "anthropics/claude-cookbooks",
@@ -10,7 +10,7 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,341",
+      "stars": "56,342",
       "forks": "6,924",
       "addStars": "1,762",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,773",
+      "stars": "23,774",
       "forks": "2,787",
       "addStars": "733",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,706",
+      "stars": "40,708",
       "forks": "4,575",
       "addStars": "1,431",
       "contributors": [
@@ -106,7 +106,7 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "78,315",
+      "stars": "78,317",
       "forks": "13,267",
       "addStars": "1,065",
       "contributors": [
@@ -143,7 +143,7 @@
       "description": "Google Research",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "39,783",
+      "stars": "39,785",
       "forks": "8,557",
       "addStars": "606",
       "contributors": [
@@ -175,8 +175,8 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,659",
-      "forks": "559",
+      "stars": "2,661",
+      "forks": "560",
       "addStars": "309",
       "contributors": [
         {
@@ -244,8 +244,8 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,518",
-      "forks": "3,839",
+      "stars": "26,519",
+      "forks": "3,840",
       "addStars": "897",
       "contributors": [
         {
@@ -266,7 +266,7 @@
       "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "55,249",
+      "stars": "55,250",
       "forks": "6,419",
       "addStars": "206",
       "contributors": [
@@ -303,8 +303,8 @@
       "description": "The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "20,358",
-      "forks": "2,625",
+      "stars": "20,359",
+      "forks": "2,626",
       "addStars": "225",
       "contributors": [
         {
@@ -410,7 +410,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "7,912",
-      "forks": "1,465",
+      "forks": "1,466",
       "addStars": "251",
       "contributors": [
         {
@@ -446,7 +446,7 @@
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,119",
+      "stars": "18,120",
       "forks": "4,553",
       "addStars": "253",
       "contributors": [
@@ -478,7 +478,7 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,233",
+      "stars": "18,234",
       "forks": "2,869",
       "addStars": "312",
       "contributors": [
@@ -515,7 +515,7 @@
       "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "50,436",
+      "stars": "50,437",
       "forks": "7,852",
       "addStars": "473",
       "contributors": [
@@ -537,7 +537,7 @@
       "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,622",
+      "stars": "30,625",
       "forks": "5,509",
       "addStars": "469",
       "contributors": [

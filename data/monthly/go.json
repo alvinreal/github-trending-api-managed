@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Monthly Trending",
   "description": "Monthly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 13:18:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 14:39:33 GMT",
   "items": [
     {
       "title": "BaaRai/ARTEX",
@@ -10,8 +10,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "42,298",
-      "forks": "15,228",
+      "stars": "42,399",
+      "forks": "15,263",
       "addStars": "38,397",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "60,542",
-      "forks": "7,952",
+      "stars": "60,544",
+      "forks": "7,953",
       "addStars": "4,550",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,558",
-      "forks": "9,514",
+      "stars": "47,559",
+      "forks": "9,516",
       "addStars": "866",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "78,554",
-      "forks": "15,089",
+      "stars": "78,555",
+      "forks": "15,092",
       "addStars": "1,022",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,508",
-      "forks": "4,667",
+      "stars": "6,511",
+      "forks": "4,670",
       "addStars": "3,218",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "126,853",
-      "forks": "7,424",
+      "stars": "126,866",
+      "forks": "7,425",
       "addStars": "7,412",
       "contributors": [
         {
@@ -254,7 +254,7 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,821",
+      "stars": "40,828",
       "forks": "3,654",
       "addStars": "1,974",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,187",
+      "stars": "5,190",
       "forks": "366",
       "addStars": "4,699",
       "contributors": [
@@ -328,7 +328,7 @@
       "description": "Agent Substrate: the core system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "9,063",
+      "stars": "9,064",
       "forks": "1,033",
       "addStars": "2,445",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "29,972",
+      "stars": "29,973",
       "forks": "1,972",
       "addStars": "2,360",
       "contributors": [
@@ -397,8 +397,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "59,442",
-      "forks": "4,704",
+      "stars": "59,448",
+      "forks": "4,706",
       "addStars": "8,574",
       "contributors": [
         {
@@ -434,8 +434,8 @@
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "11,052",
-      "forks": "533",
+      "stars": "11,054",
+      "forks": "534",
       "addStars": "2,740",
       "contributors": [
         {
@@ -498,7 +498,7 @@
       "description": "Define and run multi-container applications with Docker",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "39,241",
+      "stars": "39,247",
       "forks": "6,007",
       "addStars": "1,699",
       "contributors": [
@@ -567,7 +567,7 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,493",
+      "stars": "12,494",
       "forks": "601",
       "addStars": "2,786",
       "contributors": [
@@ -604,8 +604,8 @@
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "18,453",
-      "forks": "1,837",
+      "stars": "18,454",
+      "forks": "1,839",
       "addStars": "1,184",
       "contributors": [
         {
@@ -641,7 +641,7 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "199,693",
+      "stars": "199,705",
       "forks": "13,872",
       "addStars": "6,219",
       "contributors": [
