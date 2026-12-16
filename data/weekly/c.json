@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,7 +10,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,440",
+      "stars": "2,441",
       "forks": "214",
       "addStars": "569",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,237",
-      "forks": "14,548",
+      "stars": "158,249",
+      "forks": "14,549",
       "addStars": "1,378",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,250",
-      "forks": "791",
+      "stars": "3,257",
+      "forks": "792",
       "addStars": "160",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,680",
+      "stars": "29,681",
       "forks": "13,696",
       "addStars": "143",
       "contributors": [
@@ -338,7 +338,7 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,685",
+      "stars": "2,688",
       "forks": "428",
       "addStars": "248",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "ehviewer，用爱发电，快乐前行",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "30,521",
+      "stars": "30,526",
       "forks": "817",
       "addStars": "416",
       "contributors": [
@@ -408,7 +408,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "1,137",
-      "forks": "183",
+      "forks": "184",
       "addStars": "109",
       "contributors": [
         {
@@ -444,7 +444,7 @@
       "description": "Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "312",
+      "stars": "313",
       "forks": "30",
       "addStars": "56",
       "contributors": [

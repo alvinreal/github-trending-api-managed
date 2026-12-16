@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Daily Trending",
   "description": "Daily Trending of Nix Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "NixOS/nixpkgs",
@@ -11,7 +11,7 @@
       "language": "Nix",
       "languageColor": "#7e7eff",
       "stars": "27,178",
-      "forks": "21,093",
+      "forks": "21,094",
       "addStars": "10",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Manage a user environment using Nix [maintainer=@khaneliman, @rycee]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "10,622",
+      "stars": "10,624",
       "forks": "2,542",
       "addStars": "2",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "Declarative disk partitioning and formatting using nix [maintainers=@lassulus @Enzime @iFreilicht @Mic92 @phaer]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "3,495",
+      "stars": "3,494",
       "forks": "349",
       "addStars": "5",
       "contributors": [

@@ -3,7 +3,7 @@
     <title>GitHub Kotlin Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Kotlin Languages in GitHub</description>
-    <pubDate>Wed, 16 Dec 2026 07:18:14 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 08:55:37 GMT</pubDate>
     <item>
       <title>sudiptacmd/homedroid</title>
       <link>https://github.com/sudiptacmd/homedroid</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/sudiptacmd/homedroid</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>3,765</stars>
+      <stars>3,770</stars>
       <forks>333</forks>
       <addStars>1,859</addStars>
       <contributors>
@@ -44,8 +44,8 @@
       <guid>https://github.com/realidkroo/Mochy-Music</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>8,104</stars>
-      <forks>283</forks>
+      <stars>8,117</stars>
+      <forks>286</forks>
       <addStars>3,117</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/SimonSchubert/omalauncher</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>1,470</stars>
-      <forks>250</forks>
+      <stars>1,472</stars>
+      <forks>251</forks>
       <addStars>355</addStars>
       <contributors>
         <contributor>
@@ -120,8 +120,8 @@
       <guid>https://github.com/RikkaApps/Shizuku</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>36,841</stars>
-      <forks>4,028</forks>
+      <stars>36,856</stars>
+      <forks>4,029</forks>
       <addStars>974</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/tiann/KernelSU</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>22,074</stars>
-      <forks>5,582</forks>
+      <stars>22,078</stars>
+      <forks>5,583</forks>
       <addStars>519</addStars>
       <contributors>
         <contributor>
@@ -196,7 +196,7 @@
       <guid>https://github.com/recloudstream/cloudstream</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>11,642</stars>
+      <stars>11,644</stars>
       <forks>1,293</forks>
       <addStars>109</addStars>
       <contributors>
@@ -234,7 +234,7 @@
       <guid>https://github.com/rushiranpise/Shizuku-Next</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>3,781</stars>
+      <stars>3,785</stars>
       <forks>141</forks>
       <addStars>403</addStars>
       <contributors>
@@ -267,8 +267,8 @@
       <guid>https://github.com/aquamarine5/ChaoxingSignFaker</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>1,917</stars>
-      <forks>130</forks>
+      <stars>1,921</stars>
+      <forks>131</forks>
       <addStars>554</addStars>
       <contributors>
         <contributor>
@@ -290,8 +290,8 @@
       <guid>https://github.com/kushagrasinghx/BitChord</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>8,713</stars>
-      <forks>1,124</forks>
+      <stars>8,722</stars>
+      <forks>1,125</forks>
       <addStars>496</addStars>
       <contributors>
         <contributor>
@@ -323,7 +323,7 @@
       <guid>https://github.com/maxrave-dev/SimpMusic</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>14,782</stars>
+      <stars>14,785</stars>
       <forks>885</forks>
       <addStars>347</addStars>
       <contributors>
@@ -361,7 +361,7 @@
       <guid>https://github.com/Mahmud0808/TeleDrive</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>867</stars>
+      <stars>869</stars>
       <forks>99</forks>
       <addStars>166</addStars>
       <contributors>
@@ -393,13 +393,41 @@
       </contributors>
     </item>
     <item>
+      <title>tanujnotes/Supernova</title>
+      <link>https://github.com/tanujnotes/Supernova</link>
+      <description>Open source alternative to Nova launcher.</description>
+      <guid>https://github.com/tanujnotes/Supernova</guid>
+      <language>Kotlin</language>
+      <languageColor>#A97BFF</languageColor>
+      <stars>704</stars>
+      <forks>58</forks>
+      <addStars>158</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11060605?s=40&amp;v=4</avatar>
+          <name>tanujnotes</name>
+          <url>https://github.com/tanujnotes</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5720296?s=40&amp;v=4</avatar>
+          <name>skay1994</name>
+          <url>https://github.com/skay1994</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/96864989?s=40&amp;v=4</avatar>
+          <name>R7010A</name>
+          <url>https://github.com/R7010A</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>Ackites/Nrfr</title>
       <link>https://github.com/Ackites/Nrfr</link>
       <description>🌍 免 Root 的 SIM 卡国家码修改工具 | 解决国际漫游时的兼容性问题，帮助使用海外 SIM 卡获得更好的本地化体验，解锁运营商限制，突破区域限制</description>
       <guid>https://github.com/Ackites/Nrfr</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>10,053</stars>
+      <stars>10,054</stars>
       <forks>733</forks>
       <addStars>167</addStars>
       <contributors>

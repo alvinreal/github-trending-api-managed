@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -10,7 +10,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,712",
+      "stars": "70,713",
       "forks": "11,048",
       "addStars": "248",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,068",
-      "forks": "11,380",
+      "stars": "121,074",
+      "forks": "11,382",
       "addStars": "2,702",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,924",
+      "stars": "2,926",
       "forks": "231",
       "addStars": "1,505",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,759",
+      "stars": "4,761",
       "forks": "599",
       "addStars": "1,815",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,547",
-      "forks": "1,463",
+      "stars": "15,551",
+      "forks": "1,465",
       "addStars": "1,343",
       "contributors": [
         {
@@ -223,7 +223,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "9,651",
-      "forks": "3,619",
+      "forks": "3,621",
       "addStars": "238",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "44,061",
+      "stars": "44,063",
       "forks": "1,702",
       "addStars": "726",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "25,090",
+      "stars": "25,091",
       "forks": "2,173",
       "addStars": "525",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,564",
+      "stars": "8,566",
       "forks": "491",
       "addStars": "786",
       "contributors": [
@@ -439,7 +439,7 @@
       "description": "An ultra-light MacOS utility that helps hide menu bar icons",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,850",
+      "stars": "15,852",
       "forks": "561",
       "addStars": "471",
       "contributors": [

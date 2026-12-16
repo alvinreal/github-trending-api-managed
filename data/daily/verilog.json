@@ -2,7 +2,7 @@
   "title": "GitHub Verilog Languages Daily Trending",
   "description": "Daily Trending of Verilog Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "EttusResearch/uhd",
@@ -48,7 +48,7 @@
       "language": "Verilog",
       "languageColor": "#b2b7f8",
       "stars": "3,398",
-      "forks": "1,115",
+      "forks": "1,116",
       "addStars": "2",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "OpenROAD's scripts implementing an RTL-to-GDS Flow. Documentation at https://openroad-flow-scripts.readthedocs.io/en/latest/",
       "language": "Verilog",
       "languageColor": "#b2b7f8",
-      "stars": "853",
+      "stars": "854",
       "forks": "575",
       "addStars": "1",
       "contributors": [

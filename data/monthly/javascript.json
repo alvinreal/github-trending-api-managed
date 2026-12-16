@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Monthly Trending",
   "description": "Monthly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "mksglu/context-mode",
@@ -10,8 +10,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,412",
-      "forks": "2,739",
+      "stars": "41,497",
+      "forks": "2,761",
       "addStars": "7,104",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "66,609",
-      "forks": "9,950",
+      "stars": "66,628",
+      "forks": "9,953",
       "addStars": "6,184",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "9,375",
-      "forks": "1,202",
+      "stars": "9,417",
+      "forks": "1,218",
       "addStars": "1,138",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "214,159",
-      "forks": "12,721",
+      "stars": "214,262",
+      "forks": "12,723",
       "addStars": "23,289",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "323,647",
-      "forks": "47,330",
+      "stars": "323,686",
+      "forks": "47,338",
       "addStars": "20,889",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "121,333",
-      "forks": "37,309",
+      "stars": "121,344",
+      "forks": "37,311",
       "addStars": "2,953",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "34,579",
+      "stars": "34,583",
       "forks": "2,614",
       "addStars": "2,287",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "28,138",
+      "stars": "28,160",
       "forks": "1,588",
       "addStars": "5,235",
       "contributors": [
@@ -333,8 +333,8 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,518",
-      "forks": "3,272",
+      "stars": "33,522",
+      "forks": "3,273",
       "addStars": "2,516",
       "contributors": [
         {
@@ -370,8 +370,8 @@
       "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "6,927",
-      "forks": "423",
+      "stars": "6,930",
+      "forks": "424",
       "addStars": "2,111",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "42,168",
+      "stars": "42,169",
       "forks": "5,588",
       "addStars": "1,128",
       "contributors": [
@@ -420,7 +420,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": "52,369",
-      "forks": "3,776",
+      "forks": "3,780",
       "addStars": "1,064",
       "contributors": [
         {
@@ -456,8 +456,8 @@
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "32,355",
-      "forks": "2,600",
+      "stars": "32,361",
+      "forks": "2,601",
       "addStars": "1,694",
       "contributors": [
         {

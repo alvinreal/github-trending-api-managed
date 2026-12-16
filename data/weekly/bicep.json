@@ -2,7 +2,7 @@
   "title": "GitHub Bicep Languages Weekly Trending",
   "description": "Weekly Trending of Bicep Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "Azure/bicep-registry-modules",
@@ -42,7 +42,7 @@
       "description": "Azure Quickstart Templates",
       "language": "Bicep",
       "languageColor": "#519aba",
-      "stars": "14,932",
+      "stars": "14,933",
       "forks": "16,158",
       "addStars": "10",
       "contributors": [

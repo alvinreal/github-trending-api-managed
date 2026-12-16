@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "NVIDIA-NeMo/Nemotron",
@@ -42,8 +42,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,366",
-      "forks": "6,928",
+      "stars": "56,368",
+      "forks": "6,927",
       "addStars": "522",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "78,356",
-      "forks": "13,270",
+      "stars": "78,362",
+      "forks": "13,271",
       "addStars": "616",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,735",
-      "forks": "4,576",
+      "stars": "40,738",
+      "forks": "4,577",
       "addStars": "403",
       "contributors": [
         {
@@ -170,7 +170,7 @@
       "description": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "22,080",
+      "stars": "22,081",
       "forks": "2,914",
       "addStars": "88",
       "contributors": [
@@ -207,7 +207,7 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,238",
+      "stars": "18,239",
       "forks": "2,866",
       "addStars": "74",
       "contributors": [
@@ -244,8 +244,8 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,537",
-      "forks": "3,840",
+      "stars": "26,540",
+      "forks": "3,841",
       "addStars": "297",
       "contributors": [
         {
@@ -266,7 +266,7 @@
       "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "92,843",
+      "stars": "92,844",
       "forks": "23,089",
       "addStars": "204",
       "contributors": [
@@ -409,8 +409,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,039",
-      "forks": "17,015",
+      "stars": "110,044",
+      "forks": "17,016",
       "addStars": "354",
       "contributors": [
         {
@@ -446,8 +446,8 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,262",
-      "forks": "7,928",
+      "stars": "8,263",
+      "forks": "7,929",
       "addStars": "66",
       "contributors": [
         {
@@ -479,7 +479,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "50,589",
-      "forks": "19,157",
+      "forks": "19,156",
       "addStars": "45",
       "contributors": [
         {
@@ -515,7 +515,7 @@
       "description": "仅需Python基础，从0构建自己的具身智能机器人；从0逐步构建VLA/OpenVLA/SmolVLA/Pi0， 深入理解具身智能",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "4,776",
+      "stars": "4,782",
       "forks": "452",
       "addStars": "78",
       "contributors": [
@@ -580,7 +580,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "47,473",
-      "forks": "9,142",
+      "forks": "9,143",
       "addStars": "154",
       "contributors": [
         {

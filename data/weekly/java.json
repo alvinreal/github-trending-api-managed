@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "PaperMC/Paper",
@@ -10,8 +10,8 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,899",
-      "forks": "3,580",
+      "stars": "12,900",
+      "forks": "3,581",
       "addStars": "44",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "79,532",
-      "forks": "26,148",
+      "forks": "26,149",
       "addStars": "613",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "528",
+      "stars": "529",
       "forks": "99",
       "addStars": "111",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,161",
-      "forks": "8,733",
+      "stars": "67,165",
+      "forks": "8,735",
       "addStars": "586",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "A browser automation framework and ecosystem.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,659",
+      "stars": "34,660",
       "forks": "8,750",
       "addStars": "52",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,770",
+      "stars": "15,771",
       "forks": "3,458",
       "addStars": "129",
       "contributors": [
@@ -265,7 +265,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "9,503",
-      "forks": "3,767",
+      "forks": "3,768",
       "addStars": "34",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "32,588",
+      "stars": "32,587",
       "forks": "1,115",
       "addStars": "62",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "656",
+      "stars": "662",
       "forks": "40",
       "addStars": "73",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,701",
+      "stars": "40,705",
       "forks": "10,307",
       "addStars": "154",
       "contributors": [
@@ -419,7 +419,7 @@
       "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "23,639",
+      "stars": "23,640",
       "forks": "2,045",
       "addStars": "55",
       "contributors": [
@@ -456,8 +456,8 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,465",
-      "forks": "2,902",
+      "stars": "30,466",
+      "forks": "2,903",
       "addStars": "48",
       "contributors": [
         {
@@ -493,8 +493,8 @@
       "description": "This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + interview preparation bootcamp of WeMakeDevs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "24,284",
-      "forks": "13,633",
+      "stars": "24,285",
+      "forks": "13,634",
       "addStars": "38",
       "contributors": [
         {

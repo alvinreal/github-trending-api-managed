@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Monthly Trending",
   "description": "Monthly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "laravel/framework",
@@ -47,7 +47,7 @@
       "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "68,355",
+      "stars": "68,358",
       "forks": "6,299",
       "addStars": "2,390",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "37,870",
+      "stars": "37,873",
       "forks": "5,483",
       "addStars": "442",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "1,437",
+      "stars": "1,438",
       "forks": "180",
       "addStars": "1,137",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "A free open source IT asset/license management system",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "15,387",
+      "stars": "15,389",
       "forks": "4,124",
       "addStars": "229",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "MISP (core software) - Open Source Threat Intelligence and Sharing Platform",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "6,786",
+      "stars": "6,788",
       "forks": "1,710",
       "addStars": "123",
       "contributors": [
@@ -223,7 +223,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "31,471",
-      "forks": "10,001",
+      "forks": "10,000",
       "addStars": "205",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "26,069",
-      "forks": "2,656",
+      "stars": "26,070",
+      "forks": "2,657",
       "addStars": "339",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "6,117",
+      "stars": "6,118",
       "forks": "1,171",
       "addStars": "223",
       "contributors": [
@@ -439,7 +439,7 @@
       "description": "Mautic: Open Source Marketing Automation Software.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "11,230",
+      "stars": "11,231",
       "forks": "3,607",
       "addStars": "254",
       "contributors": [
@@ -514,7 +514,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "3,580",
-      "forks": "951",
+      "forks": "952",
       "addStars": "36",
       "contributors": [
         {
@@ -656,7 +656,7 @@
       "description": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "7,978",
+      "stars": "7,979",
       "forks": "3,665",
       "addStars": "114",
       "contributors": [
@@ -693,7 +693,7 @@
       "description": "Free and Open Source ERP software",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "12,456",
+      "stars": "12,457",
       "forks": "662",
       "addStars": "249",
       "contributors": [
@@ -730,7 +730,7 @@
       "description": "Firefly III: a personal finances manager",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "25,507",
+      "stars": "25,508",
       "forks": "2,429",
       "addStars": "310",
       "contributors": [

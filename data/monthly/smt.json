@@ -2,7 +2,7 @@
   "title": "GitHub Smt Languages Monthly Trending",
   "description": "Monthly Trending of Smt Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "adafruit/Adafruit_CAD_Parts",
@@ -47,7 +47,7 @@
       "description": "MOSS: a small, mostly 3D-printed litter-picking rover. Cleaner streets, one maker at a time.",
       "language": "SMT",
       "languageColor": "#ccc",
-      "stars": "179",
+      "stars": "181",
       "forks": "13",
       "addStars": "34",
       "contributors": [

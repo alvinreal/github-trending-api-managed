@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "project-chip/connectedhomeip",
@@ -42,7 +42,7 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,548",
+      "stars": "51,549",
       "forks": "9,452",
       "addStars": "38",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,075",
+      "stars": "4,080",
       "forks": "609",
       "addStars": "60",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "WinUI: a modern UI framework with a rich set of controls and styles to build dynamic and high-performing Windows applications.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,710",
+      "stars": "8,711",
       "forks": "987",
       "addStars": "12",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Super Repository for Coding Interview Preperation",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,426",
+      "stars": "5,425",
       "forks": "2,185",
       "addStars": "7",
       "contributors": [
@@ -244,7 +244,7 @@
       "description": "Rhubarb Lip Sync is a command-line tool that automatically creates 2D mouth animation from voice recordings. You can use it for characters in computer games, in animated cartoons, or in any other project that requires animating mouths based on existing recordings.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "2,893",
+      "stars": "2,895",
       "forks": "353",
       "addStars": "8",
       "contributors": [
@@ -313,7 +313,7 @@
       "description": "Fast C++ logging library.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "29,926",
+      "stars": "29,929",
       "forks": "5,306",
       "addStars": "6",
       "contributors": [

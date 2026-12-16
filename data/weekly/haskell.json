@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Weekly Trending",
   "description": "Weekly Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "monoscope-tech/monoscope",
@@ -69,7 +69,7 @@
       "description": "Universal markup converter",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "47,303",
+      "stars": "47,304",
       "forks": "4,294",
       "addStars": "121",
       "contributors": [
@@ -138,7 +138,7 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "40,467",
+      "stars": "40,468",
       "forks": "1,996",
       "addStars": "26",
       "contributors": [
@@ -175,7 +175,7 @@
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "19,906",
+      "stars": "19,909",
       "forks": "1,304",
       "addStars": "66",
       "contributors": [
@@ -281,7 +281,7 @@
       "description": "REST API for any Postgres database",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "27,788",
+      "stars": "27,789",
       "forks": "1,248",
       "addStars": "17",
       "contributors": [

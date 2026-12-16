@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "anthropics/claude-cookbooks",
@@ -10,8 +10,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,366",
-      "forks": "6,928",
+      "stars": "56,368",
+      "forks": "6,927",
       "addStars": "1,735",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,735",
-      "forks": "4,576",
+      "stars": "40,738",
+      "forks": "4,577",
       "addStars": "1,366",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "78,356",
-      "forks": "13,270",
+      "stars": "78,362",
+      "forks": "13,271",
       "addStars": "1,305",
       "contributors": [
         {
@@ -244,8 +244,8 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,537",
-      "forks": "3,840",
+      "stars": "26,540",
+      "forks": "3,841",
       "addStars": "854",
       "contributors": [
         {
@@ -266,8 +266,8 @@
       "description": "21 Lessons, Get Started Building with Generative AI",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "125,492",
-      "forks": "67,830",
+      "stars": "125,498",
+      "forks": "67,834",
       "addStars": "2,071",
       "contributors": [
         {
@@ -299,7 +299,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "55,254",
-      "forks": "6,421",
+      "forks": "6,420",
       "addStars": "212",
       "contributors": [
         {
@@ -372,8 +372,8 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,262",
-      "forks": "7,928",
+      "stars": "8,263",
+      "forks": "7,929",
       "addStars": "300",
       "contributors": [
         {
@@ -405,7 +405,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "7,860",
-      "forks": "663",
+      "forks": "664",
       "addStars": "427",
       "contributors": [
         {
@@ -441,8 +441,8 @@
       "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,915",
-      "forks": "1,467",
+      "stars": "7,916",
+      "forks": "1,468",
       "addStars": "262",
       "contributors": [
         {
@@ -510,7 +510,7 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,238",
+      "stars": "18,239",
       "forks": "2,866",
       "addStars": "316",
       "contributors": [
@@ -569,7 +569,7 @@
       "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,637",
+      "stars": "30,638",
       "forks": "5,505",
       "addStars": "464",
       "contributors": [

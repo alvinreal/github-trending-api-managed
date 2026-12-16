@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Weekly Trending",
   "description": "Weekly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "snowarch/iNiR",
@@ -47,7 +47,7 @@
       "description": "A dynamic desktop shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "507",
+      "stars": "510",
       "forks": "36",
       "addStars": "57",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "8,065",
+      "stars": "8,064",
       "forks": "404",
       "addStars": "122",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,769",
-      "forks": "1,058",
+      "stars": "13,767",
+      "forks": "1,059",
       "addStars": "98",
       "contributors": [
         {
@@ -228,7 +228,7 @@
       "language": "QML",
       "languageColor": "#44a51c",
       "stars": "16,901",
-      "forks": "1,455",
+      "forks": "1,454",
       "addStars": "80",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "Interface for Pond",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "216",
+      "stars": "217",
       "forks": "29",
       "addStars": "26",
       "contributors": [

@@ -3,7 +3,7 @@
     <title>GitHub C Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of C Languages in GitHub</description>
-    <pubDate>Wed, 16 Dec 2026 07:18:14 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 08:55:37 GMT</pubDate>
     <item>
       <title>nginx/nginx</title>
       <link>https://github.com/nginx/nginx</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/nginx/nginx</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>34,505</stars>
+      <stars>34,508</stars>
       <forks>8,555</forks>
       <addStars>2,513</addStars>
       <contributors>
@@ -49,8 +49,8 @@
       <guid>https://github.com/Genymobile/scrcpy</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>158,237</stars>
-      <forks>14,548</forks>
+      <stars>158,249</stars>
+      <forks>14,549</forks>
       <addStars>3,545</addStars>
       <contributors>
         <contributor>
@@ -125,7 +125,7 @@
       <guid>https://github.com/Gamer92000/echo-dot-assist</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>2,440</stars>
+      <stars>2,441</stars>
       <forks>214</forks>
       <addStars>1,235</addStars>
       <contributors>
@@ -163,7 +163,7 @@
       <guid>https://github.com/ventoy/Ventoy</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>81,977</stars>
+      <stars>81,982</stars>
       <forks>5,144</forks>
       <addStars>1,905</addStars>
       <contributors>
@@ -201,8 +201,8 @@
       <guid>https://github.com/microsoft/PowerToys</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>142,367</stars>
-      <forks>8,776</forks>
+      <stars>142,374</stars>
+      <forks>8,775</forks>
       <addStars>1,658</addStars>
       <contributors>
         <contributor>
@@ -239,8 +239,8 @@
       <guid>https://github.com/meta/zstd</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>28,507</stars>
-      <forks>2,771</forks>
+      <stars>28,509</stars>
+      <forks>2,772</forks>
       <addStars>385</addStars>
       <contributors>
         <contributor>
@@ -277,8 +277,8 @@
       <guid>https://github.com/openssl/openssl</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>31,732</stars>
-      <forks>11,722</forks>
+      <stars>31,735</stars>
+      <forks>11,723</forks>
       <addStars>324</addStars>
       <contributors>
         <contributor>
@@ -315,7 +315,7 @@
       <guid>https://github.com/valkey-io/valkey</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>28,070</stars>
+      <stars>28,071</stars>
       <forks>1,567</forks>
       <addStars>492</addStars>
       <contributors>
@@ -391,7 +391,7 @@
       <guid>https://github.com/openssh/openssh-portable</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>4,242</stars>
+      <stars>4,243</stars>
       <forks>2,265</forks>
       <addStars>145</addStars>
       <contributors>
@@ -467,7 +467,7 @@
       <guid>https://github.com/openwrt/openwrt</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>29,680</stars>
+      <stars>29,681</stars>
       <forks>13,696</forks>
       <addStars>502</addStars>
       <contributors>
@@ -505,8 +505,8 @@
       <guid>https://github.com/nmap/nmap</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>14,288</stars>
-      <forks>3,042</forks>
+      <stars>14,289</stars>
+      <forks>3,043</forks>
       <addStars>321</addStars>
       <contributors>
         <contributor>
@@ -543,7 +543,7 @@
       <guid>https://github.com/flipperdevices/flipperzero-firmware</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>17,191</stars>
+      <stars>17,192</stars>
       <forks>3,596</forks>
       <addStars>313</addStars>
       <contributors>

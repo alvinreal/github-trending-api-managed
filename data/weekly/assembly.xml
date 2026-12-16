@@ -3,7 +3,45 @@
     <title>GitHub Assembly Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Assembly Languages in GitHub</description>
-    <pubDate>Wed, 16 Dec 2026 07:18:14 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 08:55:37 GMT</pubDate>
+    <item>
+      <title>ZigZagBoi1/V14.00-v14.23-Research</title>
+      <link>https://github.com/ZigZagBoi1/V14.00-v14.23-Research</link>
+      <description>Open-source PS5 14.00-14.23 jailbreak research. Proven WebKit code execution and forged-vtable RIP control on retail 14.00, a full WebKit-to-kernel chain in code with per-firmware offsets, 417 kernel decompilations, 4000+ on-console probes, and every confirmed bug and dead end. Kernel R/W in active development. Clone it and build your own.</description>
+      <guid>https://github.com/ZigZagBoi1/V14.00-v14.23-Research</guid>
+      <language>Assembly</language>
+      <languageColor>#6E4C13</languageColor>
+      <stars>773</stars>
+      <forks>152</forks>
+      <addStars>179</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/225966405?s=40&amp;v=4</avatar>
+          <name>ng643</name>
+          <url>https://github.com/ng643</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/66926735?s=40&amp;v=4</avatar>
+          <name>ZigZagBoi1</name>
+          <url>https://github.com/ZigZagBoi1</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/268842018?s=40&amp;v=4</avatar>
+          <name>ArjunD717</name>
+          <url>https://github.com/ArjunD717</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/62601652?s=40&amp;v=4</avatar>
+          <name>4TheDoctor</name>
+          <url>https://github.com/4TheDoctor</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>chrislgarry/Apollo-11</title>
       <link>https://github.com/chrislgarry/Apollo-11</link>
@@ -49,7 +87,7 @@
       <guid>https://github.com/aws/aws-lc</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>901</stars>
+      <stars>902</stars>
       <forks>260</forks>
       <addStars>11</addStars>
       <contributors>
@@ -125,7 +163,7 @@
       <guid>https://github.com/openhwfoundation/cva6</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>3,250</stars>
+      <stars>3,251</stars>
       <forks>1,085</forks>
       <addStars>11</addStars>
       <contributors>
@@ -404,6 +442,39 @@
           <avatar>https://avatars.githubusercontent.com/u/22537733?s=40&amp;v=4</avatar>
           <name>rod-chapman</name>
           <url>https://github.com/rod-chapman</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>minio/minlz</title>
+      <link>https://github.com/minio/minlz</link>
+      <description>MinLZ is a LZ77 compressor, focused on realtime data compression</description>
+      <guid>https://github.com/minio/minlz</guid>
+      <language>Assembly</language>
+      <languageColor>#6E4C13</languageColor>
+      <stars>197</stars>
+      <forks>23</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5663952?s=40&amp;v=4</avatar>
+          <name>klauspost</name>
+          <url>https://github.com/klauspost</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/614704?s=40&amp;v=4</avatar>
+          <name>lizthegrey</name>
+          <url>https://github.com/lizthegrey</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6016937?s=40&amp;v=4</avatar>
+          <name>amstedy</name>
+          <url>https://github.com/amstedy</url>
         </contributor>
       </contributors>
     </item>

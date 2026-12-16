@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Monthly Trending",
   "description": "Monthly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "realidkroo/Mochy-Music",
@@ -10,8 +10,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,104",
-      "forks": "283",
+      "stars": "8,117",
+      "forks": "286",
       "addStars": "6,198",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,130",
+      "stars": "4,129",
       "forks": "160",
       "addStars": "4,221",
       "contributors": [
@@ -69,50 +69,13 @@
       ]
     },
     {
-      "title": "ravindu644/Droidspaces-OSS",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "3,714",
-      "forks": "409",
-      "addStars": "1,199",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/126038496?s=40&v=4",
-          "name": "ravindu644",
-          "url": "https://github.com/ravindu644"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
-          "name": "weblate",
-          "url": "https://github.com/weblate"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/82716291?s=40&v=4",
-          "name": "yoshi3jp",
-          "url": "https://github.com/yoshi3jp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/447101?s=40&v=4",
-          "name": "snowwolf725",
-          "url": "https://github.com/snowwolf725"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63958697?s=40&v=4",
-          "name": "seriaTvT",
-          "url": "https://github.com/seriaTvT"
-        }
-      ]
-    },
-    {
       "title": "N3urda/hongguoTV",
       "url": "https://github.com/N3urda/hongguoTV",
       "description": "安卓 TV 红果短剧客户端",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,678",
-      "forks": "389",
+      "stars": "2,683",
+      "forks": "390",
       "addStars": "1,654",
       "contributors": [
         {
@@ -148,8 +111,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "36,841",
-      "forks": "4,028",
+      "stars": "36,856",
+      "forks": "4,029",
       "addStars": "3,206",
       "contributors": [
         {
@@ -185,8 +148,8 @@
       "description": "翻墙-科学上网",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "59,123",
-      "forks": "8,908",
+      "stars": "59,133",
+      "forks": "8,909",
       "addStars": "2,607",
       "contributors": [
         {
@@ -244,7 +207,7 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,846",
+      "stars": "4,849",
       "forks": "175",
       "addStars": "690",
       "contributors": [
@@ -281,7 +244,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "867",
+      "stars": "869",
       "forks": "99",
       "addStars": "377",
       "contributors": [
@@ -350,7 +313,7 @@
       "description": "Compose Multiplatform Liquid Glass effect",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,138",
+      "stars": "5,141",
       "forks": "426",
       "addStars": "495",
       "contributors": [
@@ -377,8 +340,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "22,074",
-      "forks": "5,582",
+      "stars": "22,078",
+      "forks": "5,583",
       "addStars": "1,523",
       "contributors": [
         {
@@ -414,7 +377,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "14,782",
+      "stars": "14,785",
       "forks": "885",
       "addStars": "1,446",
       "contributors": [
@@ -452,7 +415,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "53,803",
-      "forks": "6,509",
+      "forks": "6,510",
       "addStars": "391",
       "contributors": [
         {
@@ -489,7 +452,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "29,627",
-      "forks": "3,607",
+      "forks": "3,608",
       "addStars": "799",
       "contributors": [
         {
@@ -562,7 +525,7 @@
       "description": "CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,214",
+      "stars": "3,221",
       "forks": "176",
       "addStars": "1,907",
       "contributors": [
@@ -599,7 +562,7 @@
       "description": "Modern Xposed Framework",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "13,605",
+      "stars": "13,608",
       "forks": "941",
       "addStars": "503",
       "contributors": [

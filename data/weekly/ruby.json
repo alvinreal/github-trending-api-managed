@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:18:14 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:55:37 GMT",
   "items": [
     {
       "title": "Homebrew/homebrew-cask",
@@ -11,7 +11,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "22,350",
-      "forks": "12,283",
+      "forks": "12,284",
       "addStars": "17",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,357",
+      "stars": "18,359",
       "forks": "3,949",
       "addStars": "248",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,657",
+      "stars": "42,658",
       "forks": "6,076",
       "addStars": "61",
       "contributors": [
@@ -217,8 +217,8 @@
       "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "13,854",
-      "forks": "5,571",
+      "stars": "13,855",
+      "forks": "5,572",
       "addStars": "21",
       "contributors": [
         {
@@ -255,7 +255,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "357",
-      "forks": "5,212",
+      "forks": "5,214",
       "addStars": "2",
       "contributors": [
         {
@@ -356,7 +356,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "23,902",
-      "forks": "5,731",
+      "forks": "5,732",
       "addStars": "22",
       "contributors": [
         {
@@ -562,8 +562,8 @@
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "41,531",
-      "forks": "10,144",
+      "stars": "41,538",
+      "forks": "10,146",
       "addStars": "362",
       "contributors": [
         {
