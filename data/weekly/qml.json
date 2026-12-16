@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Weekly Trending",
   "description": "Weekly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "Sn3akyy1/lucid",
@@ -10,7 +10,7 @@
       "description": "A dynamic desktop shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "519",
+      "stars": "521",
       "forks": "37",
       "addStars": "57",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,772",
+      "stars": "13,773",
       "forks": "1,061",
       "addStars": "98",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "Usability-first dotfiles",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "16,903",
+      "stars": "16,904",
       "forks": "1,453",
       "addStars": "80",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "8,064",
+      "stars": "8,065",
       "forks": "404",
       "addStars": "122",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "// A Shell // now with less bloat and more stuff!",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "2,070",
+      "stars": "2,071",
       "forks": "127",
       "addStars": "25",
       "contributors": [
@@ -334,7 +334,7 @@
       "language": "QML",
       "languageColor": "#44a51c",
       "stars": "26,630",
-      "forks": "1,054",
+      "forks": "1,055",
       "addStars": "18",
       "contributors": [
         {
@@ -370,7 +370,7 @@
       "description": "MacOS Tahoe-like shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "594",
+      "stars": "595",
       "forks": "59",
       "addStars": "30",
       "contributors": [

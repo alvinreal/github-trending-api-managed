@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -11,7 +11,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "70,716",
-      "forks": "11,051",
+      "forks": "11,052",
       "addStars": "248",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,930",
+      "stars": "2,932",
       "forks": "231",
       "addStars": "1,505",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,099",
-      "forks": "11,405",
+      "stars": "121,107",
+      "forks": "11,409",
       "addStars": "2,702",
       "contributors": [
         {
@@ -112,7 +112,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "233",
-      "forks": "159",
+      "forks": "160",
       "addStars": "125",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,777",
-      "forks": "600",
+      "stars": "4,783",
+      "forks": "602",
       "addStars": "1,815",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,563",
+      "stars": "15,566",
       "forks": "1,467",
       "addStars": "1,343",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "44,071",
+      "stars": "44,072",
       "forks": "1,702",
       "addStars": "726",
       "contributors": [
@@ -440,7 +440,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "15,860",
-      "forks": "561",
+      "forks": "562",
       "addStars": "471",
       "contributors": [
         {
@@ -476,8 +476,8 @@
       "description": "A Gecko-based web browser for iOS 13+.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,131",
-      "forks": "200",
+      "stars": "2,132",
+      "forks": "202",
       "addStars": "186",
       "contributors": [
         {
@@ -513,7 +513,7 @@
       "description": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "5,402",
+      "stars": "5,405",
       "forks": "526",
       "addStars": "311",
       "contributors": [

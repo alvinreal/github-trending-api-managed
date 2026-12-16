@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Weekly Trending",
   "description": "Weekly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "leanprover-community/mathlib4",
@@ -11,7 +11,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "4,869",
-      "forks": "2,072",
+      "forks": "2,073",
       "addStars": "66",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,006",
-      "forks": "1,210",
+      "stars": "11,008",
+      "forks": "1,212",
       "addStars": "225",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "The Graph of Mathematics to accelerate Science and Engineering",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "386",
-      "forks": "84",
+      "stars": "387",
+      "forks": "85",
       "addStars": "22",
       "contributors": [
         {
@@ -159,7 +159,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "99",
-      "forks": "75",
+      "forks": "76",
       "addStars": "8",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "The Lean Computer Science Library (CSLib)",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "906",
+      "stars": "907",
       "forks": "255",
       "addStars": "18",
       "contributors": [
@@ -307,7 +307,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "975",
-      "forks": "289",
+      "forks": "290",
       "addStars": "26",
       "contributors": [
         {
@@ -343,7 +343,7 @@
       "description": "A Lean library for machine-checked cryptographic proofs.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "193",
+      "stars": "194",
       "forks": "70",
       "addStars": "5",
       "contributors": [
@@ -380,8 +380,8 @@
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,543",
-      "forks": "922",
+      "stars": "1,544",
+      "forks": "923",
       "addStars": "41",
       "contributors": [
         {

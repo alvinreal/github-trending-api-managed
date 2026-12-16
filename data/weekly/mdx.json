@@ -2,7 +2,7 @@
   "title": "GitHub Mdx Languages Weekly Trending",
   "description": "Weekly Trending of Mdx Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "huggingface/agents-course",
@@ -10,7 +10,7 @@
       "description": "This repository contains the Hugging Face Agents Course.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "36,585",
+      "stars": "36,587",
       "forks": "2,638",
       "addStars": "478",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Cloudflare’s documentation",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "5,603",
+      "stars": "5,604",
       "forks": "17,821",
       "addStars": "34",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "80,853",
+      "stars": "80,854",
       "forks": "8,834",
       "addStars": "226",
       "contributors": [
@@ -552,8 +552,8 @@
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "180,151",
-      "forks": "22,873",
+      "stars": "180,155",
+      "forks": "22,872",
       "addStars": "625",
       "contributors": [
         {

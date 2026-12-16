@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Monthly Trending",
   "description": "Monthly Trending of Nix Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "NixOS/nixpkgs",
@@ -84,7 +84,7 @@
       "description": "Manage your macOS using Nix",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "6,148",
+      "stars": "6,149",
       "forks": "687",
       "addStars": "80",
       "contributors": [
@@ -143,7 +143,7 @@
       "description": "Atomic secret provisioning for NixOS based on sops",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "3,348",
+      "stars": "3,347",
       "forks": "249",
       "addStars": "73",
       "contributors": [
@@ -229,7 +229,7 @@
       "description": "NixOS MicroVMs",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "3,155",
+      "stars": "3,156",
       "forks": "250",
       "addStars": "68",
       "contributors": [

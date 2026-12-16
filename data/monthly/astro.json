@@ -2,7 +2,7 @@
   "title": "GitHub Astro Languages Monthly Trending",
   "description": "Monthly Trending of Astro Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "elie222/botdirectory.ai",
@@ -85,7 +85,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "124",
-      "forks": "293",
+      "forks": "294",
       "addStars": "7",
       "contributors": [
         {
@@ -117,7 +117,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "6,198",
-      "forks": "1,716",
+      "forks": "1,717",
       "addStars": "70",
       "contributors": [
         {
@@ -154,7 +154,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "1,983",
-      "forks": "1,406",
+      "forks": "1,404",
       "addStars": "13",
       "contributors": [
         {
@@ -245,33 +245,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/9362970?s=40&v=4",
           "name": "LocNguyenHuu",
           "url": "https://github.com/LocNguyenHuu"
-        }
-      ]
-    },
-    {
-      "title": "planetabhi/riseofmachine",
-      "url": "https://github.com/planetabhi/riseofmachine",
-      "description": "AI tools curated by autonomous AI agents for makers and SMBs",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": "122",
-      "forks": "127",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1704622?s=40&v=4",
-          "name": "planetabhi",
-          "url": "https://github.com/planetabhi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10821980?s=40&v=4",
-          "name": "steveebenezer",
-          "url": "https://github.com/steveebenezer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
         }
       ]
     },

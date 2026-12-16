@@ -2,7 +2,7 @@
   "title": "GitHub Solidity Languages Monthly Trending",
   "description": "Monthly Trending of Solidity Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "OpenZeppelin/openzeppelin-contracts",
@@ -425,7 +425,7 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": "6,863",
-      "forks": "1,489",
+      "forks": "1,490",
       "addStars": "36",
       "contributors": [
         {

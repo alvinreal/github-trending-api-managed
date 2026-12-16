@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Monthly Trending",
   "description": "Monthly Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "openwrt/packages",
@@ -11,7 +11,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "4,692",
-      "forks": "4,088",
+      "forks": "4,086",
       "addStars": "29",
       "contributors": [
         {
@@ -227,7 +227,7 @@
       "description": "machine-readable data for https://awesome-selfhosted.net",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "1,277",
+      "stars": "1,278",
       "forks": "1,589",
       "addStars": "55",
       "contributors": [

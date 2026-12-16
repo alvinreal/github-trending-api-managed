@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Monthly Trending",
   "description": "Monthly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "laravel/framework",
@@ -10,8 +10,8 @@
       "description": "Laravel is a web application framework with expressive, elegant syntax.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "35,423",
-      "forks": "12,215",
+      "stars": "35,424",
+      "forks": "12,216",
       "addStars": "479",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "37,873",
-      "forks": "5,485",
+      "forks": "5,486",
       "addStars": "442",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "68,386",
-      "forks": "6,301",
+      "stars": "68,391",
+      "forks": "6,302",
       "addStars": "2,390",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "1,445",
+      "stars": "1,448",
       "forks": "181",
       "addStars": "1,137",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "A free open source IT asset/license management system",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "15,392",
+      "stars": "15,393",
       "forks": "4,123",
       "addStars": "229",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "MISP (core software) - Open Source Threat Intelligence and Sharing Platform",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "6,788",
+      "stars": "6,789",
       "forks": "1,710",
       "addStars": "123",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "26,075",
+      "stars": "26,076",
       "forks": "2,658",
       "addStars": "339",
       "contributors": [
@@ -260,7 +260,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "31,472",
-      "forks": "10,001",
+      "forks": "10,002",
       "addStars": "205",
       "contributors": [
         {
@@ -371,7 +371,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "11,231",
-      "forks": "3,610",
+      "forks": "3,611",
       "addStars": "254",
       "contributors": [
         {
@@ -476,8 +476,8 @@
       "description": "An open-source framework for building polished, maintainable business software with Laravel.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "32,736",
-      "forks": "4,270",
+      "stars": "32,738",
+      "forks": "4,271",
       "addStars": "285",
       "contributors": [
         {
@@ -577,8 +577,8 @@
       "description": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "7,979",
-      "forks": "3,665",
+      "stars": "7,980",
+      "forks": "3,666",
       "addStars": "114",
       "contributors": [
         {
@@ -614,7 +614,7 @@
       "description": "Firefly III: a personal finances manager",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "25,512",
+      "stars": "25,511",
       "forks": "2,430",
       "addStars": "310",
       "contributors": [
@@ -674,7 +674,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "4,957",
-      "forks": "1,396",
+      "forks": "1,397",
       "addStars": "113",
       "contributors": [
         {
@@ -710,7 +710,7 @@
       "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "28,557",
+      "stars": "28,558",
       "forks": "3,431",
       "addStars": "216",
       "contributors": [

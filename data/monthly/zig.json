@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Monthly Trending",
   "description": "Monthly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "vercel-labs/fx",
@@ -116,7 +116,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,627",
+      "stars": "17,626",
       "forks": "960",
       "addStars": "364",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,221",
-      "forks": "4,076",
+      "stars": "65,227",
+      "forks": "4,077",
       "addStars": "1,349",
       "contributors": [
         {
@@ -286,7 +286,7 @@
       "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "6,365",
+      "stars": "6,366",
       "forks": "441",
       "addStars": "179",
       "contributors": [
@@ -393,7 +393,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "1,327",
-      "forks": "124",
+      "forks": "125",
       "addStars": "83",
       "contributors": [
         {
@@ -429,7 +429,7 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,325",
+      "stars": "43,331",
       "forks": "2,214",
       "addStars": "1,320",
       "contributors": [

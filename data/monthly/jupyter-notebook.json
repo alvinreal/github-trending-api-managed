@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "anthropics/claude-cookbooks",
@@ -10,7 +10,7 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,385",
+      "stars": "56,389",
       "forks": "6,931",
       "addStars": "1,735",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "78,381",
-      "forks": "13,272",
+      "stars": "78,385",
+      "forks": "13,270",
       "addStars": "1,305",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,760",
+      "stars": "40,765",
       "forks": "4,582",
       "addStars": "1,366",
       "contributors": [
@@ -207,7 +207,7 @@
       "description": "A Comprehensive Guide for Generative AI, Agentic AI, Multimodal AI, Physical AI Interviews. Proven Formula for multiple FAANG offers and more",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "10,794",
+      "stars": "10,795",
       "forks": "1,883",
       "addStars": "805",
       "contributors": [
@@ -276,12 +276,49 @@
       ]
     },
     {
+      "title": "microsoft/AI-For-Beginners",
+      "url": "https://github.com/microsoft/AI-For-Beginners",
+      "description": "12 Weeks, 24 Lessons, AI for All!",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "71,939",
+      "forks": "14,090",
+      "addStars": "1,153",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2511341?s=40&v=4",
+          "name": "leestott",
+          "url": "https://github.com/leestott"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/99078115?s=40&v=4",
+          "name": "skytin1004",
+          "url": "https://github.com/skytin1004"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1450004?s=40&v=4",
+          "name": "jlooper",
+          "url": "https://github.com/jlooper"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2892110?s=40&v=4",
+          "name": "shwars",
+          "url": "https://github.com/shwars"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44121227?s=40&v=4",
+          "name": "BethanyJep",
+          "url": "https://github.com/BethanyJep"
+        }
+      ]
+    },
+    {
       "title": "karpathy/nn-zero-to-hero",
       "url": "https://github.com/karpathy/nn-zero-to-hero",
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,545",
+      "stars": "26,546",
       "forks": "3,843",
       "addStars": "854",
       "contributors": [
@@ -303,8 +340,8 @@
       "description": "21 Lessons, Get Started Building with Generative AI",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "125,528",
-      "forks": "67,845",
+      "stars": "125,532",
+      "forks": "67,847",
       "addStars": "2,071",
       "contributors": [
         {
@@ -335,7 +372,7 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,242",
+      "stars": "18,243",
       "forks": "2,866",
       "addStars": "316",
       "contributors": [
@@ -373,7 +410,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "8,268",
-      "forks": "7,935",
+      "forks": "7,937",
       "addStars": "300",
       "contributors": [
         {
@@ -441,7 +478,7 @@
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,133",
+      "stars": "18,134",
       "forks": "4,556",
       "addStars": "225",
       "contributors": [
@@ -473,7 +510,7 @@
       "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,863",
+      "stars": "7,867",
       "forks": "664",
       "addStars": "427",
       "contributors": [
@@ -510,8 +547,8 @@
       "description": "The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "20,367",
-      "forks": "2,625",
+      "stars": "20,369",
+      "forks": "2,626",
       "addStars": "235",
       "contributors": [
         {
@@ -547,8 +584,8 @@
       "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,479",
-      "forks": "9,144",
+      "stars": "47,480",
+      "forks": "9,145",
       "addStars": "655",
       "contributors": [
         {
@@ -584,7 +621,7 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,061",
+      "stars": "110,071",
       "forks": "17,025",
       "addStars": "1,761",
       "contributors": [

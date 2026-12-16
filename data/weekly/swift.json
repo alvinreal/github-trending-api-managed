@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "xtool-org/xtool",
@@ -10,8 +10,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "18,562",
-      "forks": "1,276",
+      "stars": "18,583",
+      "forks": "1,278",
       "addStars": "1,943",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,991",
+      "stars": "6,993",
       "forks": "541",
       "addStars": "210",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Let your agent use your real iPhone: errands across your apps, automations, even games. Works from any MCP client through macOS iPhone Mirroring, with nothing installed on the phone.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "574",
+      "stars": "575",
       "forks": "66",
       "addStars": "66",
       "contributors": [
@@ -148,8 +148,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,099",
-      "forks": "11,405",
+      "stars": "121,107",
+      "forks": "11,409",
       "addStars": "621",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,419",
-      "forks": "568",
+      "stars": "3,420",
+      "forks": "569",
       "addStars": "41",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "Native iPhone app for your Hermes agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,277",
+      "stars": "2,278",
       "forks": "301",
       "addStars": "146",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "Run a virtual iPhone on an Apple Silicon Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "17,470",
+      "stars": "17,472",
       "forks": "2,049",
       "addStars": "150",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "Free Weather Forecast API for non-commercial use",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,828",
+      "stars": "6,829",
       "forks": "510",
       "addStars": "41",
       "contributors": [

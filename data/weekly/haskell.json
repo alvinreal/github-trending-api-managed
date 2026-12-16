@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Weekly Trending",
   "description": "Weekly Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "monoscope-tech/monoscope",
@@ -10,7 +10,7 @@
       "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "2,238",
+      "stars": "2,239",
       "forks": "94",
       "addStars": "51",
       "contributors": [
@@ -38,7 +38,7 @@
       "language": "Haskell",
       "languageColor": "#5e5086",
       "stars": "19,910",
-      "forks": "1,305",
+      "forks": "1,304",
       "addStars": "66",
       "contributors": [
         {
@@ -249,7 +249,7 @@
       "description": "Universal markup converter",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "47,306",
+      "stars": "47,307",
       "forks": "4,293",
       "addStars": "121",
       "contributors": [

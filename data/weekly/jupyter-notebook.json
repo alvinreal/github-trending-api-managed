@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "NVIDIA-NeMo/Nemotron",
@@ -42,8 +42,8 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "78,381",
-      "forks": "13,272",
+      "stars": "78,385",
+      "forks": "13,270",
       "addStars": "616",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,385",
+      "stars": "56,389",
       "forks": "6,931",
       "addStars": "522",
       "contributors": [
@@ -117,7 +117,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "22,083",
-      "forks": "2,916",
+      "forks": "2,917",
       "addStars": "88",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,760",
+      "stars": "40,765",
       "forks": "4,582",
       "addStars": "403",
       "contributors": [
@@ -207,7 +207,7 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,545",
+      "stars": "26,546",
       "forks": "3,843",
       "addStars": "297",
       "contributors": [
@@ -229,7 +229,7 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,242",
+      "stars": "18,243",
       "forks": "2,866",
       "addStars": "74",
       "contributors": [
@@ -266,7 +266,7 @@
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,133",
+      "stars": "18,134",
       "forks": "4,556",
       "addStars": "77",
       "contributors": [
@@ -368,7 +368,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "8,268",
-      "forks": "7,935",
+      "forks": "7,937",
       "addStars": "66",
       "contributors": [
         {
@@ -436,7 +436,7 @@
       "description": "NVIDIA curated collection of educational resources related to general purpose GPU programming.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,332",
+      "stars": "2,333",
       "forks": "392",
       "addStars": "44",
       "contributors": [
@@ -473,8 +473,8 @@
       "description": "Course Files for Complete Python 3 Bootcamp Course on Udemy",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "29,855",
-      "forks": "86,910",
+      "stars": "29,854",
+      "forks": "86,909",
       "addStars": "19",
       "contributors": [
         {
@@ -574,8 +574,8 @@
       "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,479",
-      "forks": "9,144",
+      "stars": "47,480",
+      "forks": "9,145",
       "addStars": "154",
       "contributors": [
         {
@@ -611,8 +611,8 @@
       "description": "A latent text-to-image diffusion model",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "73,626",
-      "forks": "10,592",
+      "stars": "73,625",
+      "forks": "10,591",
       "addStars": "29",
       "contributors": [
         {

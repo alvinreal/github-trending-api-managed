@@ -2,7 +2,7 @@
   "title": "GitHub Dockerfile Languages Monthly Trending",
   "description": "Monthly Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "corretto/corretto-docker",
@@ -74,7 +74,7 @@
       "description": "",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "1,970",
+      "stars": "1,972",
       "forks": "1,350",
       "addStars": "177",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "21,589",
+      "stars": "21,590",
       "forks": "4,821",
       "addStars": "116",
       "contributors": [
@@ -341,7 +341,7 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "29",
-      "forks": "4,128",
+      "forks": "4,130",
       "addStars": "1",
       "contributors": [
         {
@@ -417,7 +417,7 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "299",
-      "forks": "2,206",
+      "forks": "2,207",
       "addStars": "4",
       "contributors": [
         {

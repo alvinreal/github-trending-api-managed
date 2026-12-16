@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,7 +10,7 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "104,319",
+      "stars": "104,339",
       "forks": "6,086",
       "addStars": "5,281",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "Flutter 多端独立影视应用",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,901",
-      "forks": "628",
+      "stars": "4,902",
+      "forks": "629",
       "addStars": "3,330",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,124",
+      "stars": "35,126",
       "forks": "3,349",
       "addStars": "1,217",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,111",
+      "stars": "31,113",
       "forks": "1,999",
       "addStars": "1,031",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "80,544",
+      "stars": "80,549",
       "forks": "6,495",
       "addStars": "1,703",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,000",
+      "stars": "2,001",
       "forks": "449",
       "addStars": "365",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,883",
+      "stars": "2,884",
       "forks": "248",
       "addStars": "1,256",
       "contributors": [
@@ -281,7 +281,7 @@
       "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "34,053",
+      "stars": "34,054",
       "forks": "4,685",
       "addStars": "537",
       "contributors": [
@@ -309,7 +309,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "22,239",
-      "forks": "1,886",
+      "forks": "1,887",
       "addStars": "1,445",
       "contributors": [
         {
@@ -345,8 +345,8 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,550",
-      "forks": "302",
+      "stars": "2,551",
+      "forks": "303",
       "addStars": "809",
       "contributors": [
         {
@@ -419,8 +419,8 @@
       "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "3,239",
-      "forks": "475",
+      "stars": "3,240",
+      "forks": "474",
       "addStars": "337",
       "contributors": [
         {
@@ -526,7 +526,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "686",
-      "forks": "84",
+      "forks": "85",
       "addStars": "146",
       "contributors": [
         {
@@ -557,8 +557,8 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,689",
-      "forks": "754",
+      "stars": "22,691",
+      "forks": "752",
       "addStars": "1,186",
       "contributors": [
         {

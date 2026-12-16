@@ -3,7 +3,7 @@
     <title>GitHub Lean Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Lean Languages in GitHub</description>
-    <pubDate>Wed, 16 Dec 2026 19:18:13 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 21:41:53 GMT</pubDate>
     <item>
       <title>leanprover-community/mathlib4</title>
       <link>https://github.com/leanprover-community/mathlib4</link>
@@ -12,7 +12,7 @@
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
       <stars>4,869</stars>
-      <forks>2,072</forks>
+      <forks>2,073</forks>
       <addStars>66</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/leanprover/lean4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>11,006</stars>
-      <forks>1,210</forks>
+      <stars>11,008</stars>
+      <forks>1,212</forks>
       <addStars>225</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/facebookresearch/atlas-lean</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>386</stars>
-      <forks>84</forks>
+      <stars>387</stars>
+      <forks>85</forks>
       <addStars>22</addStars>
       <contributors>
         <contributor>
@@ -164,7 +164,7 @@
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
       <stars>99</stars>
-      <forks>75</forks>
+      <forks>76</forks>
       <addStars>8</addStars>
       <contributors>
         <contributor>
@@ -201,7 +201,7 @@
       <guid>https://github.com/leanprover/cslib</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>906</stars>
+      <stars>907</stars>
       <forks>255</forks>
       <addStars>18</addStars>
       <contributors>
@@ -316,7 +316,7 @@
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
       <stars>975</stars>
-      <forks>289</forks>
+      <forks>290</forks>
       <addStars>26</addStars>
       <contributors>
         <contributor>
@@ -353,7 +353,7 @@
       <guid>https://github.com/Verified-zkEVM/VCVio</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>193</stars>
+      <stars>194</stars>
       <forks>70</forks>
       <addStars>5</addStars>
       <contributors>
@@ -391,8 +391,8 @@
       <guid>https://github.com/google-deepmind/formal-conjectures</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>1,543</stars>
-      <forks>922</forks>
+      <stars>1,544</stars>
+      <forks>923</forks>
       <addStars>41</addStars>
       <contributors>
         <contributor>

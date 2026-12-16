@@ -3,7 +3,7 @@
     <title>GitHub Dockerfile Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Dockerfile Languages in GitHub</description>
-    <pubDate>Wed, 16 Dec 2026 19:18:13 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 21:41:53 GMT</pubDate>
     <item>
       <title>anthropics/oss-scanner</title>
       <link>https://github.com/anthropics/oss-scanner</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/anthropics/oss-scanner</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>1,970</stars>
+      <stars>1,972</stars>
       <forks>1,350</forks>
       <addStars>33</addStars>
       <contributors>
@@ -238,7 +238,7 @@
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
       <stars>299</stars>
-      <forks>2,206</forks>
+      <forks>2,207</forks>
       <addStars>0</addStars>
       <contributors>
         <contributor>
@@ -346,7 +346,7 @@
       <guid>https://github.com/vulhub/vulhub</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>21,589</stars>
+      <stars>21,590</stars>
       <forks>4,821</forks>
       <addStars>28</addStars>
       <contributors>

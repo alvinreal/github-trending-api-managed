@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Monthly Trending",
   "description": "Monthly Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "RikkaApps/websites",
@@ -11,7 +11,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "489",
-      "forks": "81,119",
+      "forks": "81,141",
       "addStars": "12",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "An Open Source YouTube app for privacy",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "22,725",
+      "stars": "22,727",
       "forks": "1,651",
       "addStars": "315",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Open public JSON dataset of 800+ exercises, schema validated, linted, and structured for easy integration, complete with a demo explorable web frontend",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "2,258",
+      "stars": "2,259",
       "forks": "551",
       "addStars": "121",
       "contributors": [
@@ -382,7 +382,7 @@
       "description": "跨平台微信小程序反编译 GUI 工具，.wxapkg 文件扫描 + 解密 + 解包工具",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "4,482",
+      "stars": "4,483",
       "forks": "933",
       "addStars": "108",
       "contributors": [

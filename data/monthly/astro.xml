@@ -3,7 +3,7 @@
     <title>GitHub Astro Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Astro Languages in GitHub</description>
-    <pubDate>Wed, 16 Dec 2026 19:18:13 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 21:41:53 GMT</pubDate>
     <item>
       <title>elie222/botdirectory.ai</title>
       <link>https://github.com/elie222/botdirectory.ai</link>
@@ -88,7 +88,7 @@
       <language>Astro</language>
       <languageColor>#ff5a03</languageColor>
       <stars>124</stars>
-      <forks>293</forks>
+      <forks>294</forks>
       <addStars>7</addStars>
       <contributors>
         <contributor>
@@ -121,7 +121,7 @@
       <language>Astro</language>
       <languageColor>#ff5a03</languageColor>
       <stars>6,198</stars>
-      <forks>1,716</forks>
+      <forks>1,717</forks>
       <addStars>70</addStars>
       <contributors>
         <contributor>
@@ -159,7 +159,7 @@
       <language>Astro</language>
       <languageColor>#ff5a03</languageColor>
       <stars>1,983</stars>
-      <forks>1,406</forks>
+      <forks>1,404</forks>
       <addStars>13</addStars>
       <contributors>
         <contributor>
@@ -252,34 +252,6 @@
           <avatar>https://avatars.githubusercontent.com/u/9362970?s=40&amp;v=4</avatar>
           <name>LocNguyenHuu</name>
           <url>https://github.com/LocNguyenHuu</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>planetabhi/riseofmachine</title>
-      <link>https://github.com/planetabhi/riseofmachine</link>
-      <description>AI tools curated by autonomous AI agents for makers and SMBs</description>
-      <guid>https://github.com/planetabhi/riseofmachine</guid>
-      <language>Astro</language>
-      <languageColor>#ff5a03</languageColor>
-      <stars>122</stars>
-      <forks>127</forks>
-      <addStars>2</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1704622?s=40&amp;v=4</avatar>
-          <name>planetabhi</name>
-          <url>https://github.com/planetabhi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10821980?s=40&amp;v=4</avatar>
-          <name>steveebenezer</name>
-          <url>https://github.com/steveebenezer</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
         </contributor>
       </contributors>
     </item>

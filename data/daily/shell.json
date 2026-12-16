@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Daily Trending",
   "description": "Daily Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "mattpocock/skills",
@@ -10,8 +10,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "349,414",
-      "forks": "29,676",
+      "stars": "349,498",
+      "forks": "29,680",
       "addStars": "1,313",
       "contributors": [
         {
@@ -37,8 +37,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "339,135",
-      "forks": "30,254",
+      "stars": "339,173",
+      "forks": "30,253",
       "addStars": "849",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "176,424",
-      "forks": "28,852",
+      "stars": "176,444",
+      "forks": "28,856",
       "addStars": "617",
       "contributors": [
         {
@@ -144,7 +144,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "3,537",
-      "forks": "2,867",
+      "forks": "2,868",
       "addStars": "3",
       "contributors": [
         {
@@ -176,7 +176,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "1,186",
-      "forks": "360",
+      "forks": "361",
       "addStars": "2",
       "contributors": [
         {
@@ -207,7 +207,7 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "96,373",
+      "stars": "96,376",
       "forks": "10,695",
       "addStars": "20",
       "contributors": [
@@ -244,7 +244,7 @@
       "description": "Quickly create and run optimised Windows, macOS and Linux virtual machines",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "16,907",
+      "stars": "16,908",
       "forks": "772",
       "addStars": "16",
       "contributors": [
@@ -362,7 +362,7 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "62,792",
+      "stars": "62,795",
       "forks": "3,428",
       "addStars": "41",
       "contributors": [
@@ -399,7 +399,7 @@
       "description": "",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "2,182",
+      "stars": "2,181",
       "forks": "245",
       "addStars": "9",
       "contributors": [
@@ -431,7 +431,7 @@
       "description": "Lynis - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists with compliance testing (HIPAA/ISO27001/PCI DSS) and system hardening. Agentless, and installation optional.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "16,936",
+      "stars": "16,940",
       "forks": "1,666",
       "addStars": "7",
       "contributors": [

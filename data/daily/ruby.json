@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Daily Trending",
   "description": "Daily Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "rails/rails",
@@ -122,7 +122,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "22,351",
-      "forks": "12,283",
+      "forks": "12,284",
       "addStars": "4",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "41,549",
-      "forks": "10,152",
+      "stars": "41,555",
+      "forks": "10,155",
       "addStars": "63",
       "contributors": [
         {
@@ -366,7 +366,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "5,909",
-      "forks": "1,640",
+      "forks": "1,641",
       "addStars": "3",
       "contributors": [
         {
@@ -614,7 +614,7 @@
       "description": "Metasploit Framework",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "39,836",
+      "stars": "39,838",
       "forks": "15,104",
       "addStars": "11",
       "contributors": [

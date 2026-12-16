@@ -2,7 +2,7 @@
   "title": "GitHub Cmake Languages Monthly Trending",
   "description": "Monthly Trending of Cmake Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "microsoft/vcpkg",
@@ -11,7 +11,7 @@
       "language": "CMake",
       "languageColor": "#DA3434",
       "stars": "27,671",
-      "forks": "7,863",
+      "forks": "7,865",
       "addStars": "104",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Clojure Languages Daily Trending",
   "description": "Daily Trending of Clojure Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "metabase/metabase",
@@ -10,8 +10,8 @@
       "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data 📊",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "50,972",
-      "forks": "7,142",
+      "stars": "50,973",
+      "forks": "7,141",
       "addStars": "19",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link: http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "45,911",
+      "stars": "45,914",
       "forks": "2,909",
       "addStars": "26",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "63,547",
-      "forks": "4,573",
+      "stars": "63,550",
+      "forks": "4,575",
       "addStars": "38",
       "contributors": [
         {

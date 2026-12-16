@@ -3,7 +3,7 @@
     <title>GitHub Ruby Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Ruby Languages in GitHub</description>
-    <pubDate>Wed, 16 Dec 2026 19:18:13 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 21:41:53 GMT</pubDate>
     <item>
       <title>rails/rails</title>
       <link>https://github.com/rails/rails</link>
@@ -126,7 +126,7 @@
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
       <stars>22,351</stars>
-      <forks>12,283</forks>
+      <forks>12,284</forks>
       <addStars>4</addStars>
       <contributors>
         <contributor>
@@ -300,8 +300,8 @@
       <guid>https://github.com/chatwoot/chatwoot</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>41,549</stars>
-      <forks>10,152</forks>
+      <stars>41,555</stars>
+      <forks>10,155</forks>
       <addStars>63</addStars>
       <contributors>
         <contributor>
@@ -377,7 +377,7 @@
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
       <stars>5,909</stars>
-      <forks>1,640</forks>
+      <forks>1,641</forks>
       <addStars>3</addStars>
       <contributors>
         <contributor>
@@ -632,7 +632,7 @@
       <guid>https://github.com/rapid7/metasploit-framework</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>39,836</stars>
+      <stars>39,838</stars>
       <forks>15,104</forks>
       <addStars>11</addStars>
       <contributors>

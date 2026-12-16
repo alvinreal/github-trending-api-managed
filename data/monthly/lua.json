@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,7 +10,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,166",
+      "stars": "38,170",
       "forks": "2,855",
       "addStars": "2,082",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "💤 A modern plugin manager for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "21,875",
+      "stars": "21,878",
       "forks": "677",
       "addStars": "301",
       "contributors": [
@@ -74,8 +74,8 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "31,844",
-      "forks": "2,100",
+      "stars": "31,845",
+      "forks": "2,101",
       "addStars": "777",
       "contributors": [
         {
@@ -143,7 +143,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,299",
+      "stars": "2,305",
       "forks": "665",
       "addStars": "359",
       "contributors": [
@@ -175,7 +175,7 @@
       "description": "Git integration for buffers",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,328",
+      "stars": "7,329",
       "forks": "316",
       "addStars": "251",
       "contributors": [
@@ -276,7 +276,7 @@
       "description": "Find, Filter, Preview, Pick. All lua, all the time.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "19,967",
+      "stars": "19,966",
       "forks": "984",
       "addStars": "259",
       "contributors": [
@@ -525,7 +525,7 @@
       "description": "Improve viewing Markdown in Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,334",
+      "stars": "5,335",
       "forks": "163",
       "addStars": "97",
       "contributors": [
@@ -562,7 +562,7 @@
       "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,386",
+      "stars": "5,387",
       "forks": "185",
       "addStars": "283",
       "contributors": [
@@ -594,7 +594,7 @@
       "description": "Neovim config for the lazy",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "28,003",
+      "stars": "28,004",
       "forks": "1,841",
       "addStars": "182",
       "contributors": [

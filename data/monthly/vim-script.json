@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Monthly Trending",
   "description": "Monthly Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "neovim/neovim",
@@ -10,8 +10,8 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "104,344",
-      "forks": "7,368",
+      "stars": "104,350",
+      "forks": "7,369",
       "addStars": "2,279",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Neovim plugin for GitHub Copilot",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "11,730",
+      "stars": "11,731",
       "forks": "854",
       "addStars": "34",
       "contributors": [
@@ -107,7 +107,7 @@
       "language": "Vim Script",
       "languageColor": "#199f4b",
       "stars": "41,399",
-      "forks": "6,257",
+      "forks": "6,260",
       "addStars": "785",
       "contributors": [
         {
@@ -143,7 +143,7 @@
       "description": "fugitive.vim: A Git wrapper so awesome, it should be illegal",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "21,829",
+      "stars": "21,828",
       "forks": "1,089",
       "addStars": "25",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "lean & mean status/tabline for vim that's light as air",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "17,955",
+      "stars": "17,956",
       "forks": "1,098",
       "addStars": "7",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "fzf ❤️ vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "10,287",
+      "stars": "10,286",
       "forks": "605",
       "addStars": "13",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "📝 Today I Learned",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "14,182",
+      "stars": "14,181",
       "forks": "748",
       "addStars": "30",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "Retro groove color scheme for Vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "15,872",
+      "stars": "15,873",
       "forks": "1,121",
       "addStars": "59",
       "contributors": [

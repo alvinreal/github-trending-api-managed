@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Weekly Trending",
   "description": "Weekly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 19:18:13 GMT",
+  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
   "items": [
     {
       "title": "BaaRai/ARTEX",
@@ -10,8 +10,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "43,844",
-      "forks": "15,782",
+      "stars": "43,951",
+      "forks": "15,810",
       "addStars": "7,894",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,368",
+      "stars": "5,371",
       "forks": "720",
       "addStars": "2,031",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Information gathering framework for phone numbers",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "18,954",
+      "stars": "18,956",
       "forks": "6,563",
       "addStars": "122",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "26,228",
+      "stars": "26,229",
       "forks": "816",
       "addStars": "117",
       "contributors": [
@@ -207,7 +207,7 @@
       "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,694",
+      "stars": "2,695",
       "forks": "363",
       "addStars": "275",
       "contributors": [
@@ -244,7 +244,7 @@
       "description": "Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,517",
+      "stars": "6,518",
       "forks": "598",
       "addStars": "82",
       "contributors": [
@@ -281,7 +281,7 @@
       "description": "Open Source workflow engine for building your own software factory.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "10,560",
+      "stars": "10,561",
       "forks": "759",
       "addStars": "252",
       "contributors": [
@@ -318,8 +318,8 @@
       "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,926",
-      "forks": "270",
+      "stars": "1,929",
+      "forks": "271",
       "addStars": "147",
       "contributors": [
         {
@@ -350,7 +350,7 @@
       "description": "Glamourous agentic coding for all 💘",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "29,735",
+      "stars": "29,739",
       "forks": "2,431",
       "addStars": "446",
       "contributors": [
@@ -387,7 +387,7 @@
       "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "10,994",
+      "stars": "10,999",
       "forks": "385",
       "addStars": "329",
       "contributors": [
@@ -436,7 +436,7 @@
       "description": "Backrest is a web UI and orchestrator for restic backup.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "8,177",
+      "stars": "8,179",
       "forks": "277",
       "addStars": "94",
       "contributors": [
@@ -463,8 +463,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "190,390",
-      "forks": "19,645",
+      "stars": "190,398",
+      "forks": "19,644",
       "addStars": "947",
       "contributors": [
         {
@@ -500,8 +500,8 @@
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "30,040",
-      "forks": "1,977",
+      "stars": "30,042",
+      "forks": "1,976",
       "addStars": "727",
       "contributors": [
         {
@@ -532,7 +532,7 @@
       "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,500",
+      "stars": "6,501",
       "forks": "335",
       "addStars": "775",
       "contributors": [
@@ -596,7 +596,7 @@
       "description": "Develop desktop apps with native UI or web frontend in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "8,488",
+      "stars": "8,489",
       "forks": "597",
       "addStars": "572",
       "contributors": [
@@ -628,8 +628,8 @@
       "description": "The Prometheus monitoring system and time series database.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "68,394",
-      "forks": "11,144",
+      "stars": "68,399",
+      "forks": "11,147",
       "addStars": "306",
       "contributors": [
         {
@@ -660,7 +660,7 @@
       "description": "An open, programmable decision layer for models and compute.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,726",
+      "stars": "6,727",
       "forks": "1,241",
       "addStars": "61",
       "contributors": [
