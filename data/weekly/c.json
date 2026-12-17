@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
+  "pubDate": "Thu, 17 Dec 2026 19:18:16 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,8 +10,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,492",
-      "forks": "222",
+      "stars": "2,499",
+      "forks": "223",
       "addStars": "568",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,373",
-      "forks": "14,477",
+      "stars": "158,393",
+      "forks": "14,478",
       "addStars": "1,408",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,284",
-      "forks": "799",
+      "stars": "3,288",
+      "forks": "800",
       "addStars": "177",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "27,386",
+      "stars": "27,387",
       "forks": "4,042",
       "addStars": "18",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,747",
-      "forks": "1,327",
+      "stars": "14,762",
+      "forks": "1,332",
       "addStars": "405",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,620",
-      "forks": "317",
+      "stars": "1,630",
+      "forks": "321",
       "addStars": "71",
       "contributors": [
         {
@@ -232,8 +232,8 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,707",
-      "forks": "434",
+      "stars": "2,714",
+      "forks": "436",
       "addStars": "231",
       "contributors": [
         {
@@ -370,7 +370,7 @@
       "description": "ehviewer，用爱发电，快乐前行",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "30,601",
+      "stars": "30,614",
       "forks": "820",
       "addStars": "430",
       "contributors": [
@@ -407,8 +407,8 @@
       "description": "An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,125",
-      "forks": "3,060",
+      "stars": "7,126",
+      "forks": "3,061",
       "addStars": "17",
       "contributors": [
         {
@@ -444,7 +444,7 @@
       "description": "hekate - A GUI based Nintendo Switch Bootloader",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "9,151",
+      "stars": "9,152",
       "forks": "718",
       "addStars": "50",
       "contributors": [

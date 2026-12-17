@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
+  "pubDate": "Thu, 17 Dec 2026 19:18:16 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,8 +10,8 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,438",
-      "forks": "2,228",
+      "stars": "43,440",
+      "forks": "2,227",
       "addStars": "332",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,906",
+      "stars": "2,907",
       "forks": "329",
       "addStars": "95",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,367",
-      "forks": "509",
+      "stars": "4,369",
+      "forks": "510",
       "addStars": "114",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,248",
-      "forks": "4,084",
+      "stars": "65,257",
+      "forks": "4,085",
       "addStars": "282",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,775",
-      "forks": "604",
+      "stars": "2,777",
+      "forks": "603",
       "addStars": "96",
       "contributors": [
         {
@@ -286,7 +286,7 @@
       "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,539",
+      "stars": "4,540",
       "forks": "226",
       "addStars": "12",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "Toolkit for building native desktop apps",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "7,892",
+      "stars": "7,893",
       "forks": "338",
       "addStars": "12",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "A CLI tool to switch and manage Codex accounts",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,927",
+      "stars": "2,928",
       "forks": "170",
       "addStars": "18",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "An ultra-high performance and flexible EVM. Written in zig",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "179",
+      "stars": "180",
       "forks": "6",
       "addStars": "0",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "6,366",
+      "stars": "6,367",
       "forks": "442",
       "addStars": "22",
       "contributors": [
