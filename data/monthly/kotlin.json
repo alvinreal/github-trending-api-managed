@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Monthly Trending",
   "description": "Monthly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 19:18:16 GMT",
+  "pubDate": "Thu, 17 Dec 2026 22:47:56 GMT",
   "items": [
     {
       "title": "realidkroo/Mochy-Music",
@@ -10,8 +10,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,531",
-      "forks": "296",
+      "stars": "8,562",
+      "forks": "298",
       "addStars": "6,445",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "36,998",
-      "forks": "4,043",
+      "stars": "37,008",
+      "forks": "4,045",
       "addStars": "3,234",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "安卓 TV 红果短剧客户端",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,740",
+      "stars": "2,741",
       "forks": "397",
       "addStars": "1,646",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,138",
+      "stars": "4,139",
       "forks": "162",
       "addStars": "3,973",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "890",
+      "stars": "893",
       "forks": "101",
       "addStars": "384",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,704",
+      "stars": "11,708",
       "forks": "337",
       "addStars": "1,229",
       "contributors": [
@@ -259,8 +259,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "22,167",
-      "forks": "5,620",
+      "stars": "22,169",
+      "forks": "5,621",
       "addStars": "1,540",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,870",
+      "stars": "4,873",
       "forks": "179",
       "addStars": "683",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "Compose Multiplatform Liquid Glass effect",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,175",
+      "stars": "5,178",
       "forks": "426",
       "addStars": "516",
       "contributors": [
@@ -397,7 +397,7 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "53,808",
+      "stars": "53,809",
       "forks": "6,510",
       "addStars": "392",
       "contributors": [
@@ -434,7 +434,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "14,850",
+      "stars": "14,854",
       "forks": "893",
       "addStars": "1,427",
       "contributors": [
@@ -471,7 +471,7 @@
       "description": "CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,296",
+      "stars": "3,297",
       "forks": "181",
       "addStars": "1,901",
       "contributors": [
@@ -508,7 +508,7 @@
       "description": "Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,604",
+      "stars": "8,607",
       "forks": "215",
       "addStars": "1,198",
       "contributors": [
@@ -535,8 +535,8 @@
       "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,882",
-      "forks": "95",
+      "stars": "1,885",
+      "forks": "96",
       "addStars": "1,148",
       "contributors": [
         {
@@ -572,8 +572,8 @@
       "description": "Modern Xposed Framework",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "13,622",
-      "forks": "944",
+      "stars": "13,624",
+      "forks": "943",
       "addStars": "500",
       "contributors": [
         {

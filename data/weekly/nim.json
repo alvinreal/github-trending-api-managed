@@ -2,7 +2,7 @@
   "title": "GitHub Nim Languages Weekly Trending",
   "description": "Weekly Trending of Nim Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 19:18:16 GMT",
+  "pubDate": "Thu, 17 Dec 2026 22:47:56 GMT",
   "items": [
     {
       "title": "nim-lang/Nim",
@@ -153,7 +153,7 @@
       "description": "Pythonic bindings for FFmpeg's libraries.",
       "language": "Nim",
       "languageColor": "#ffc200",
-      "stars": "3,359",
+      "stars": "3,360",
       "forks": "474",
       "addStars": "8",
       "contributors": [

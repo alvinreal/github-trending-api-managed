@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Daily Trending",
   "description": "Daily Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 19:18:16 GMT",
+  "pubDate": "Thu, 17 Dec 2026 22:47:56 GMT",
   "items": [
     {
       "title": "zammad/zammad",
@@ -10,7 +10,7 @@
       "description": "Zammad is a web based open source helpdesk/customer support system.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "6,213",
+      "stars": "6,214",
       "forks": "1,128",
       "addStars": "7",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "🌐 Jekyll is a blog-aware static site generator in Ruby",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "51,834",
+      "stars": "51,833",
       "forks": "10,312",
       "addStars": "2",
       "contributors": [
@@ -149,7 +149,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "22,354",
-      "forks": "12,276",
+      "forks": "12,278",
       "addStars": "4",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,699",
+      "stars": "50,702",
       "forks": "7,573",
       "addStars": "15",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "11,162",
+      "stars": "11,164",
       "forks": "442",
       "addStars": "10",
       "contributors": [
@@ -355,7 +355,7 @@
       "description": "A platform for community discussion. Free, open, simple.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "48,204",
+      "stars": "48,205",
       "forks": "9,064",
       "addStars": "8",
       "contributors": [
@@ -388,7 +388,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "15,732",
-      "forks": "14,018",
+      "forks": "14,017",
       "addStars": "1",
       "contributors": [
         {
@@ -424,8 +424,8 @@
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "41,599",
-      "forks": "10,166",
+      "stars": "41,610",
+      "forks": "10,167",
       "addStars": "56",
       "contributors": [
         {
@@ -462,7 +462,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "23,908",
-      "forks": "5,731",
+      "forks": "5,732",
       "addStars": "3",
       "contributors": [
         {

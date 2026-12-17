@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Weekly Trending",
   "description": "Weekly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 19:18:16 GMT",
+  "pubDate": "Thu, 17 Dec 2026 22:47:56 GMT",
   "items": [
     {
       "title": "Sn3akyy1/lucid",
@@ -84,7 +84,7 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,785",
+      "stars": "13,788",
       "forks": "1,065",
       "addStars": "91",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "a material 3 expressive shell for hyprland based on illogical-impulse",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "331",
+      "stars": "333",
       "forks": "47",
       "addStars": "59",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "8,070",
+      "stars": "8,071",
       "forks": "405",
       "addStars": "113",
       "contributors": [
@@ -228,7 +228,7 @@
       "language": "QML",
       "languageColor": "#44a51c",
       "stars": "664",
-      "forks": "106",
+      "forks": "107",
       "addStars": "21",
       "contributors": [
         {
@@ -254,12 +254,49 @@
       ]
     },
     {
+      "title": "snowarch/iNiR",
+      "url": "https://github.com/snowarch/iNiR",
+      "description": "// A Shell // now with less bloat and more stuff!",
+      "language": "QML",
+      "languageColor": "#44a51c",
+      "stars": "2,071",
+      "forks": "126",
+      "addStars": "23",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/190140834?s=40&v=4",
+          "name": "snowarch",
+          "url": "https://github.com/snowarch"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/128908897?s=40&v=4",
+          "name": "yukazakiri",
+          "url": "https://github.com/yukazakiri"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/187355587?s=40&v=4",
+          "name": "orcusforyou",
+          "url": "https://github.com/orcusforyou"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/198324830?s=40&v=4",
+          "name": "everyoneexe",
+          "url": "https://github.com/everyoneexe"
+        }
+      ]
+    },
+    {
       "title": "end-4/dots-hyprland",
       "url": "https://github.com/end-4/dots-hyprland",
       "description": "Usability-first dotfiles",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "16,906",
+      "stars": "16,908",
       "forks": "1,454",
       "addStars": "73",
       "contributors": [
@@ -333,7 +370,7 @@
       "description": "A good looking terminal emulator which mimics the old cathode display...",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "26,631",
+      "stars": "26,632",
       "forks": "1,056",
       "addStars": "21",
       "contributors": [

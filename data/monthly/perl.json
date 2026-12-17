@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Monthly Trending",
   "description": "Monthly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 19:18:16 GMT",
+  "pubDate": "Thu, 17 Dec 2026 22:47:56 GMT",
   "items": [
     {
       "title": "exiftool/exiftool",
@@ -10,7 +10,7 @@
       "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "5,437",
+      "stars": "5,438",
       "forks": "522",
       "addStars": "175",
       "contributors": [
@@ -69,7 +69,7 @@
       "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "23,722",
+      "stars": "23,723",
       "forks": "1,130",
       "addStars": "75",
       "contributors": [
@@ -217,7 +217,7 @@
       "description": "Stack trace visualizer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "19,883",
+      "stars": "19,882",
       "forks": "2,108",
       "addStars": "54",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Markdown Languages Daily Trending",
   "description": "Daily Trending of Markdown Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 19:18:16 GMT",
+  "pubDate": "Thu, 17 Dec 2026 22:47:56 GMT",
   "items": [
     {
       "title": "emilkowalski/skills",
@@ -10,8 +10,8 @@
       "description": "Skills for Designers and Engineers.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "66,325",
-      "forks": "4,023",
+      "stars": "66,362",
+      "forks": "4,027",
       "addStars": "362",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "569,744",
+      "stars": "569,763",
       "forks": "53,148",
       "addStars": "242",
       "contributors": [
@@ -80,7 +80,7 @@
       "language": "Markdown",
       "languageColor": "#083fa1",
       "stars": "11,030",
-      "forks": "21,702",
+      "forks": "21,701",
       "addStars": "3",
       "contributors": [
         {
@@ -143,12 +143,34 @@
       ]
     },
     {
+      "title": "HDVinnie/TrackerHub",
+      "url": "https://github.com/HDVinnie/TrackerHub",
+      "description": "Monitor tracker uptime",
+      "language": "Markdown",
+      "languageColor": "#083fa1",
+      "stars": "197",
+      "forks": "5",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/73812536?s=40&v=4",
+          "name": "upptime-bot",
+          "url": "https://github.com/upptime-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12850699?s=40&v=4",
+          "name": "HDVinnie",
+          "url": "https://github.com/HDVinnie"
+        }
+      ]
+    },
+    {
       "title": "DigitalPlatDev/FreeDomain",
       "url": "https://github.com/DigitalPlatDev/FreeDomain",
       "description": "Free domain registration and practical DNS learning resources for everyone.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "211,502",
+      "stars": "211,506",
       "forks": "4,745",
       "addStars": "151",
       "contributors": [

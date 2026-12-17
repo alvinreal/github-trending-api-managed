@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Monthly Trending",
   "description": "Monthly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 19:18:16 GMT",
+  "pubDate": "Thu, 17 Dec 2026 22:47:56 GMT",
   "items": [
     {
       "title": "vercel-labs/fx",
@@ -10,7 +10,7 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,369",
+      "stars": "4,370",
       "forks": "510",
       "addStars": "495",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,629",
+      "stars": "17,630",
       "forks": "961",
       "addStars": "359",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,257",
-      "forks": "4,085",
+      "stars": "65,261",
+      "forks": "4,088",
       "addStars": "1,344",
       "contributors": [
         {
@@ -218,7 +218,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "3,632",
-      "forks": "279",
+      "forks": "280",
       "addStars": "30",
       "contributors": [
         {
@@ -397,8 +397,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,777",
-      "forks": "603",
+      "stars": "2,778",
+      "forks": "605",
       "addStars": "506",
       "contributors": [
         {
@@ -430,7 +430,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "33",
-      "forks": "8",
+      "forks": "7",
       "addStars": "12",
       "contributors": [
         {
@@ -467,7 +467,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "1,328",
-      "forks": "125",
+      "forks": "126",
       "addStars": "79",
       "contributors": [
         {
