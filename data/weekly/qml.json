@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Weekly Trending",
   "description": "Weekly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
+  "pubDate": "Thu, 17 Dec 2026 01:18:11 GMT",
   "items": [
     {
       "title": "Sn3akyy1/lucid",
@@ -10,9 +10,9 @@
       "description": "A dynamic desktop shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "521",
+      "stars": "524",
       "forks": "37",
-      "addStars": "57",
+      "addStars": "76",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,773",
+      "stars": "13,771",
       "forks": "1,061",
-      "addStars": "98",
+      "addStars": "91",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61896496?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "A cozy collection of sddm-themes & quickshell lockscreen setups.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "3,343",
+      "stars": "3,344",
       "forks": "135",
-      "addStars": "71",
+      "addStars": "63",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/91195954?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Usability-first dotfiles",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "16,904",
+      "stars": "16,902",
       "forks": "1,453",
-      "addStars": "80",
+      "addStars": "73",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/97237370?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "8,065",
+      "stars": "8,066",
       "forks": "404",
-      "addStars": "122",
+      "addStars": "113",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/142908366?s=40&v=4",
@@ -227,9 +227,9 @@
       "description": "// A Shell // now with less bloat and more stuff!",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "2,071",
+      "stars": "2,070",
       "forks": "127",
-      "addStars": "25",
+      "addStars": "23",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/190140834?s=40&v=4",
@@ -266,7 +266,7 @@
       "languageColor": "#44a51c",
       "stars": "218",
       "forks": "29",
-      "addStars": "26",
+      "addStars": "20",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/112230288?s=40&v=4",
@@ -333,9 +333,9 @@
       "description": "A good looking terminal emulator which mimics the old cathode display...",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "26,630",
+      "stars": "26,631",
       "forks": "1,055",
-      "addStars": "18",
+      "addStars": "21",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6009070?s=40&v=4",
@@ -372,7 +372,7 @@
       "languageColor": "#44a51c",
       "stars": "595",
       "forks": "59",
-      "addStars": "30",
+      "addStars": "27",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/186504400?s=40&v=4",

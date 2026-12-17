@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 21:41:53 GMT",
+  "pubDate": "Thu, 17 Dec 2026 01:18:11 GMT",
   "items": [
     {
       "title": "elastic/elasticsearch",
@@ -10,9 +10,9 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "79,537",
-      "forks": "26,146",
-      "addStars": "613",
+      "stars": "79,536",
+      "forks": "26,129",
+      "addStars": "379",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/58790826?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,203",
-      "forks": "8,739",
-      "addStars": "586",
+      "stars": "67,211",
+      "forks": "8,740",
+      "addStars": "599",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31106828?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "671",
+      "stars": "674",
       "forks": "40",
-      "addStars": "73",
+      "addStars": "133",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32096750?s=40&v=4",
@@ -106,9 +106,9 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "537",
+      "stars": "538",
       "forks": "100",
-      "addStars": "111",
+      "addStars": "113",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/33120058?s=40&v=4",
@@ -182,7 +182,7 @@
       "languageColor": "#b07219",
       "stars": "809",
       "forks": "250",
-      "addStars": "35",
+      "addStars": "34",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/198057285?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,774",
-      "forks": "3,460",
-      "addStars": "129",
+      "stars": "15,773",
+      "forks": "3,461",
+      "addStars": "124",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/994036?s=40&v=4",
@@ -254,9 +254,9 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,402",
+      "stars": "2,407",
       "forks": "360",
-      "addStars": "146",
+      "addStars": "151",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/73614708?s=40&v=4",
@@ -292,8 +292,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "8,351",
-      "forks": "3,557",
-      "addStars": "59",
+      "forks": "3,559",
+      "addStars": "65",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1161863?s=40&v=4",
@@ -329,8 +329,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "4,386",
-      "forks": "926",
-      "addStars": "11",
+      "forks": "867",
+      "addStars": "14",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2758593?s=40&v=4",
@@ -355,9 +355,9 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,407",
-      "forks": "9,364",
-      "addStars": "121",
+      "stars": "38,408",
+      "forks": "9,365",
+      "addStars": "123",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2271511?s=40&v=4",
@@ -387,9 +387,9 @@
       "description": "A browser automation framework and ecosystem.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,661",
+      "stars": "34,659",
       "forks": "8,748",
-      "addStars": "52",
+      "addStars": "44",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28229?s=40&v=4",
@@ -424,9 +424,9 @@
       "description": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "32,585",
+      "stars": "32,586",
       "forks": "1,116",
-      "addStars": "62",
+      "addStars": "51",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/202610049?s=40&v=4",
@@ -461,7 +461,7 @@
       "description": "OpenRefine is a free, open source power tool for working with messy data and improving it",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,234",
+      "stars": "12,233",
       "forks": "2,237",
       "addStars": "66",
       "contributors": [
@@ -493,9 +493,9 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,708",
-      "forks": "11,080",
-      "addStars": "111",
+      "stars": "30,707",
+      "forks": "11,079",
+      "addStars": "114",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/56611696?s=40&v=4",
@@ -532,7 +532,7 @@
       "languageColor": "#b07219",
       "stars": "40,707",
       "forks": "10,307",
-      "addStars": "154",
+      "addStars": "142",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/21301288?s=40&v=4",
@@ -564,7 +564,7 @@
       "languageColor": "#b07219",
       "stars": "9,506",
       "forks": "3,771",
-      "addStars": "34",
+      "addStars": "31",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87915?s=40&v=4",
