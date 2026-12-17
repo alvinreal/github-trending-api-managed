@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 13:18:18 GMT",
+  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
   "items": [
     {
       "title": "sudiptacmd/homedroid",
@@ -10,8 +10,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,893",
-      "forks": "351",
+      "stars": "3,900",
+      "forks": "353",
       "addStars": "1,705",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,417",
+      "stars": "8,444",
       "forks": "294",
       "addStars": "2,768",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "36,977",
-      "forks": "4,040",
+      "stars": "36,985",
+      "forks": "4,041",
       "addStars": "1,029",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "22,152",
-      "forks": "5,611",
+      "stars": "22,157",
+      "forks": "5,614",
       "addStars": "526",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,419",
+      "stars": "1,425",
       "forks": "128",
       "addStars": "359",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "14,840",
+      "stars": "14,842",
       "forks": "892",
       "addStars": "347",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,691",
+      "stars": "11,695",
       "forks": "336",
       "addStars": "296",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,948",
+      "stars": "1,951",
       "forks": "133",
       "addStars": "571",
       "contributors": [
@@ -424,7 +424,7 @@
       "description": "The patching of Android kernel and Android system",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,373",
+      "stars": "8,372",
       "forks": "839",
       "addStars": "74",
       "contributors": [
@@ -456,7 +456,7 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,499",
+      "stars": "1,502",
       "forks": "256",
       "addStars": "246",
       "contributors": [
@@ -493,7 +493,7 @@
       "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,800",
+      "stars": "8,799",
       "forks": "1,147",
       "addStars": "522",
       "contributors": [

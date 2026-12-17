@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 13:18:18 GMT",
+  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
   "items": [
     {
       "title": "BitterSecurity/Decepticon",
@@ -10,8 +10,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "18,643",
-      "forks": "3,192",
+      "stars": "18,709",
+      "forks": "3,199",
       "addStars": "7,756",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "19,077",
-      "forks": "1,954",
+      "stars": "19,108",
+      "forks": "1,956",
       "addStars": "12,710",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,988",
-      "forks": "2,765",
+      "stars": "42,010",
+      "forks": "2,769",
       "addStars": "6,499",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,482",
-      "forks": "2,360",
+      "stars": "25,499",
+      "forks": "2,364",
       "addStars": "5,035",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,523",
-      "forks": "1,755",
+      "stars": "21,551",
+      "forks": "1,760",
       "addStars": "6,972",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "95,338",
-      "forks": "14,612",
+      "stars": "95,347",
+      "forks": "14,614",
       "addStars": "3,507",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "10,769",
-      "forks": "1,308",
+      "stars": "10,819",
+      "forks": "1,316",
       "addStars": "907",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,738",
-      "forks": "440",
+      "stars": "3,741",
+      "forks": "441",
       "addStars": "1,071",
       "contributors": [
         {
@@ -286,7 +286,7 @@
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,076",
+      "stars": "24,080",
       "forks": "2,501",
       "addStars": "1,082",
       "contributors": [
@@ -323,8 +323,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "71,996",
-      "forks": "7,075",
+      "stars": "72,051",
+      "forks": "7,079",
       "addStars": "1,319",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "273,768",
-      "forks": "62,485",
+      "stars": "273,783",
+      "forks": "62,490",
       "addStars": "4,237",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "7,886",
+      "stars": "7,897",
       "forks": "1,263",
       "addStars": "2,714",
       "contributors": [
@@ -429,8 +429,8 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "74,347",
-      "forks": "9,195",
+      "stars": "74,382",
+      "forks": "9,202",
       "addStars": "7,890",
       "contributors": [
         {
@@ -466,8 +466,8 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,741",
-      "forks": "472",
+      "stars": "1,743",
+      "forks": "473",
       "addStars": "483",
       "contributors": [
         {
@@ -503,8 +503,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "215,121",
-      "forks": "12,602",
+      "stars": "215,156",
+      "forks": "12,606",
       "addStars": "7,014",
       "contributors": [
         {

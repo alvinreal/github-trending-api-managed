@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 13:18:18 GMT",
+  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -10,7 +10,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,417",
+      "stars": "38,418",
       "forks": "9,368",
       "addStars": "589",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,494",
-      "forks": "16,923",
+      "stars": "34,495",
+      "forks": "15,769",
       "addStars": "450",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,663",
-      "forks": "514",
+      "stars": "5,665",
+      "forks": "515",
       "addStars": "798",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,250",
-      "forks": "8,746",
+      "stars": "67,254",
+      "forks": "8,745",
       "addStars": "2,374",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,713",
+      "stars": "30,714",
       "forks": "11,082",
       "addStars": "467",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "HyperOS enhancement module - Make HyperOS Great Again!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,985",
+      "stars": "5,986",
       "forks": "509",
       "addStars": "250",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "The API and the developer guide for Shizuku and Sui.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,951",
+      "stars": "2,952",
       "forks": "1,410",
       "addStars": "169",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "10,180",
+      "stars": "10,181",
       "forks": "4,020",
       "addStars": "80",
       "contributors": [
@@ -471,7 +471,7 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "14,201",
+      "stars": "14,202",
       "forks": "1,918",
       "addStars": "312",
       "contributors": [
@@ -508,8 +508,8 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "687",
-      "forks": "40",
+      "stars": "688",
+      "forks": "41",
       "addStars": "295",
       "contributors": [
         {
@@ -536,7 +536,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "8,355",
-      "forks": "3,559",
+      "forks": "3,560",
       "addStars": "229",
       "contributors": [
         {

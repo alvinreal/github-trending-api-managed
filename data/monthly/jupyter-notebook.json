@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 13:18:18 GMT",
+  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
   "items": [
     {
       "title": "anthropics/claude-cookbooks",
@@ -10,8 +10,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,414",
-      "forks": "6,934",
+      "stars": "56,415",
+      "forks": "6,933",
       "addStars": "1,720",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "78,406",
+      "stars": "78,405",
       "forks": "13,179",
       "addStars": "1,317",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,785",
+      "stars": "40,788",
       "forks": "4,584",
       "addStars": "1,373",
       "contributors": [
@@ -175,7 +175,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,689",
+      "stars": "2,690",
       "forks": "566",
       "addStars": "336",
       "contributors": [
@@ -245,7 +245,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "7,928",
-      "forks": "1,470",
+      "forks": "1,469",
       "addStars": "254",
       "contributors": [
         {
@@ -281,7 +281,7 @@
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "71,969",
+      "stars": "71,968",
       "forks": "14,098",
       "addStars": "1,149",
       "contributors": [
@@ -318,8 +318,8 @@
       "description": "21 Lessons, Get Started Building with Generative AI",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "125,573",
-      "forks": "67,870",
+      "stars": "125,577",
+      "forks": "67,871",
       "addStars": "2,067",
       "contributors": [
         {
@@ -387,7 +387,7 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,560",
+      "stars": "26,561",
       "forks": "3,845",
       "addStars": "816",
       "contributors": [
@@ -410,7 +410,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "8,273",
-      "forks": "7,943",
+      "forks": "7,944",
       "addStars": "289",
       "contributors": [
         {
@@ -547,8 +547,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,106",
-      "forks": "17,034",
+      "stars": "110,108",
+      "forks": "17,033",
       "addStars": "1,762",
       "contributors": [
         {
@@ -584,7 +584,7 @@
       "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,646",
+      "stars": "30,649",
       "forks": "5,508",
       "addStars": "460",
       "contributors": [

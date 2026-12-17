@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Daily Trending",
   "description": "Daily Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 13:18:18 GMT",
+  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
   "items": [
     {
       "title": "open-metadata/OpenMetadata",
@@ -10,7 +10,7 @@
       "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,079",
+      "stars": "16,080",
       "forks": "2,573",
       "addStars": "35",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,417",
+      "stars": "38,418",
       "forks": "9,368",
       "addStars": "23",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Design patterns implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "94,970",
+      "stars": "94,971",
       "forks": "27,280",
       "addStars": "55",
       "contributors": [
@@ -107,7 +107,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "67,546",
-      "forks": "21,562",
+      "forks": "21,563",
       "addStars": "40",
       "contributors": [
         {
@@ -139,7 +139,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "43,964",
-      "forks": "9,024",
+      "forks": "9,023",
       "addStars": "29",
       "contributors": [
         {
@@ -170,8 +170,8 @@
       "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "26,909",
-      "forks": "7,809",
+      "stars": "26,910",
+      "forks": "7,808",
       "addStars": "5",
       "contributors": [
         {
@@ -202,8 +202,8 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "81,951",
-      "forks": "41,984",
+      "stars": "81,952",
+      "forks": "41,985",
       "addStars": "23",
       "contributors": [
         {
@@ -271,7 +271,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "994",
+      "stars": "996",
       "forks": "132",
       "addStars": "104",
       "contributors": [
@@ -308,8 +308,8 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,663",
-      "forks": "514",
+      "stars": "5,665",
+      "forks": "515",
       "addStars": "14",
       "contributors": [
         {
@@ -382,7 +382,7 @@
       "description": "Open source IaC Automation and Collaboration Software.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,110",
+      "stars": "1,109",
       "forks": "174",
       "addStars": "14",
       "contributors": [
@@ -414,8 +414,8 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "687",
-      "forks": "40",
+      "stars": "688",
+      "forks": "41",
       "addStars": "61",
       "contributors": [
         {
@@ -441,8 +441,8 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "3,727",
-      "forks": "729",
+      "stars": "3,732",
+      "forks": "731",
       "addStars": "109",
       "contributors": [
         {
@@ -479,7 +479,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "35,075",
-      "forks": "16,782",
+      "forks": "16,787",
       "addStars": "3",
       "contributors": [
         {

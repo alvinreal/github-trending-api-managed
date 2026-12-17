@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 13:18:18 GMT",
+  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
   "items": [
     {
       "title": "xtool-org/xtool",
@@ -10,7 +10,7 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "18,702",
+      "stars": "18,711",
       "forks": "1,282",
       "addStars": "2,042",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Let your agent use your real iPhone: errands across your apps, automations, even games. Works from any MCP client through macOS iPhone Mirroring, with nothing installed on the phone.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "585",
+      "stars": "586",
       "forks": "66",
       "addStars": "82",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,147",
-      "forks": "11,436",
+      "stars": "121,152",
+      "forks": "11,437",
       "addStars": "620",
       "contributors": [
         {
@@ -143,7 +143,7 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,653",
+      "stars": "9,654",
       "forks": "3,566",
       "addStars": "46",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "Native iPhone app for your Hermes agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,288",
+      "stars": "2,289",
       "forks": "303",
       "addStars": "148",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "The open-source project HeyClicky grew out of. The official HeyClicky app, an AI buddy for Mac and Windows: heyclicky.com",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,172",
+      "stars": "8,173",
       "forks": "1,637",
       "addStars": "67",
       "contributors": [
@@ -350,7 +350,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,580",
+      "stars": "15,582",
       "forks": "1,468",
       "addStars": "299",
       "contributors": [
@@ -387,7 +387,7 @@
       "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "7,015",
+      "stars": "7,016",
       "forks": "544",
       "addStars": "203",
       "contributors": [

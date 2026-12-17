@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 13:18:18 GMT",
+  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
   "items": [
     {
       "title": "farzaa/clicky",
@@ -10,7 +10,7 @@
       "description": "The open-source project HeyClicky grew out of. The official HeyClicky app, an AI buddy for Mac and Windows: heyclicky.com",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,172",
+      "stars": "8,173",
       "forks": "1,637",
       "addStars": "15",
       "contributors": [
@@ -37,7 +37,7 @@
       "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "13,636",
+      "stars": "13,637",
       "forks": "1,049",
       "addStars": "40",
       "contributors": [
@@ -74,7 +74,7 @@
       "description": "Let your agent use your real iPhone: errands across your apps, automations, even games. Works from any MCP client through macOS iPhone Mirroring, with nothing installed on the phone.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "585",
+      "stars": "586",
       "forks": "66",
       "addStars": "12",
       "contributors": [
@@ -101,8 +101,8 @@
       "description": "An ultra-light MacOS utility that helps hide menu bar icons",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,871",
-      "forks": "561",
+      "stars": "15,874",
+      "forks": "560",
       "addStars": "18",
       "contributors": [
         {
@@ -139,7 +139,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "29,233",
-      "forks": "2,758",
+      "forks": "2,759",
       "addStars": "25",
       "contributors": [
         {
@@ -175,7 +175,7 @@
       "description": "Ultra-light native desktop client (macOS & Windows) for Meta Muse (muse.ai): isolated multi-account switching, live quota handoff, E2EE mobile sync, group chat & SKILL/MCP management",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "125",
+      "stars": "126",
       "forks": "38",
       "addStars": "23",
       "contributors": [
@@ -197,7 +197,7 @@
       "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "7,015",
+      "stars": "7,016",
       "forks": "544",
       "addStars": "30",
       "contributors": [
@@ -372,8 +372,8 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "52,419",
-      "forks": "1,817",
+      "stars": "52,420",
+      "forks": "1,818",
       "addStars": "26",
       "contributors": [
         {
@@ -409,7 +409,7 @@
       "description": "Powerful menu bar manager for macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "30,245",
+      "stars": "30,246",
       "forks": "1,086",
       "addStars": "13",
       "contributors": [
@@ -505,7 +505,7 @@
       "description": "A native Apple TV app for Plex, Jellyfin, and Live TV",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "435",
+      "stars": "436",
       "forks": "83",
       "addStars": "6",
       "contributors": [

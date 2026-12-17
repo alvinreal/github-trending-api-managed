@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Weekly Trending",
   "description": "Weekly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 13:18:18 GMT",
+  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
   "items": [
     {
       "title": "invoiceninja/invoiceninja",
@@ -47,7 +47,7 @@
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "26,088",
+      "stars": "26,089",
       "forks": "2,660",
       "addStars": "105",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative)",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "4,726",
+      "stars": "4,729",
       "forks": "778",
       "addStars": "22",
       "contributors": [
@@ -264,8 +264,8 @@
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "37,882",
-      "forks": "5,490",
+      "stars": "37,883",
+      "forks": "5,491",
       "addStars": "125",
       "contributors": [
         {
@@ -301,7 +301,7 @@
       "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "75,373",
+      "stars": "75,374",
       "forks": "25,208",
       "addStars": "172",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "6,126",
+      "stars": "6,125",
       "forks": "1,171",
       "addStars": "83",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "AI features and experiments for WordPress. Modular framework for testing AI capabilities.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "413",
+      "stars": "412",
       "forks": "247",
       "addStars": "5",
       "contributors": [
@@ -582,7 +582,7 @@
       "description": "Free and Open Source ERP software",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "12,465",
+      "stars": "12,466",
       "forks": "667",
       "addStars": "64",
       "contributors": [
@@ -656,7 +656,7 @@
       "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "28,563",
+      "stars": "28,564",
       "forks": "3,430",
       "addStars": "55",
       "contributors": [

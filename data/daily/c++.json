@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 13:18:18 GMT",
+  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
   "items": [
     {
       "title": "harry7557558/spirula-studio",
@@ -84,8 +84,8 @@
       "description": "Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "18,278",
-      "forks": "2,690",
+      "stars": "18,279",
+      "forks": "2,691",
       "addStars": "23",
       "contributors": [
         {
@@ -122,7 +122,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "7,118",
-      "forks": "833",
+      "forks": "834",
       "addStars": "32",
       "contributors": [
         {
@@ -227,9 +227,9 @@
       "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,154",
-      "forks": "617",
-      "addStars": "66",
+      "stars": "4,157",
+      "forks": "618",
+      "addStars": "58",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/14845178?s=40&v=4",
@@ -264,7 +264,7 @@
       "description": "Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,033",
+      "stars": "9,034",
       "forks": "2,515",
       "addStars": "3",
       "contributors": [
@@ -372,7 +372,7 @@
       "languageColor": "#f34b7d",
       "stars": "29,396",
       "forks": "5,797",
-      "addStars": "10",
+      "addStars": "6",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/454682?s=40&v=4",
@@ -403,8 +403,8 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "8,781",
-      "forks": "2,282",
-      "addStars": "9",
+      "forks": "2,283",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20552695?s=40&v=4",
@@ -439,8 +439,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "122,326",
-      "forks": "27,997",
+      "stars": "122,328",
+      "forks": "27,996",
       "addStars": "70",
       "contributors": [
         {
@@ -476,7 +476,7 @@
       "description": "A sleek, customizable desktop shell crafted for Wayland.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "12,760",
+      "stars": "12,763",
       "forks": "1,095",
       "addStars": "22",
       "contributors": [
@@ -513,7 +513,7 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,571",
+      "stars": "51,572",
       "forks": "9,468",
       "addStars": "24",
       "contributors": [

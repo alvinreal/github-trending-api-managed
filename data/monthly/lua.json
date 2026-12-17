@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 13:18:18 GMT",
+  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,190",
-      "forks": "2,855",
+      "stars": "38,195",
+      "forks": "2,854",
       "addStars": "2,073",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "31,858",
-      "forks": "2,101",
+      "stars": "31,861",
+      "forks": "2,102",
       "addStars": "762",
       "contributors": [
         {
@@ -171,7 +171,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "2,316",
-      "forks": "633",
+      "forks": "634",
       "addStars": "372",
       "contributors": [
         {
@@ -520,7 +520,7 @@
       "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,390",
+      "stars": "5,391",
       "forks": "185",
       "addStars": "292",
       "contributors": [
@@ -653,7 +653,7 @@
       "description": "MCP server for Adobe Lightroom Classic",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "284",
+      "stars": "285",
       "forks": "59",
       "addStars": "68",
       "contributors": [

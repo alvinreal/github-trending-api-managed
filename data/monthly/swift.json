@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 13:18:18 GMT",
+  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -10,7 +10,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,718",
+      "stars": "70,719",
       "forks": "11,045",
       "addStars": "255",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,147",
-      "forks": "11,436",
+      "stars": "121,152",
+      "forks": "11,437",
       "addStars": "2,708",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,968",
+      "stars": "2,970",
       "forks": "234",
       "addStars": "1,506",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,580",
+      "stars": "15,582",
       "forks": "1,468",
       "addStars": "1,330",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,653",
+      "stars": "9,654",
       "forks": "3,566",
       "addStars": "238",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "44,083",
+      "stars": "44,085",
       "forks": "1,704",
       "addStars": "717",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,309",
+      "stars": "8,311",
       "forks": "507",
       "addStars": "180",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "54,324",
+      "stars": "54,325",
       "forks": "7,032",
       "addStars": "374",
       "contributors": [
@@ -439,7 +439,7 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "47,570",
+      "stars": "47,572",
       "forks": "3,033",
       "addStars": "485",
       "contributors": [
@@ -476,7 +476,7 @@
       "description": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "5,412",
+      "stars": "5,415",
       "forks": "528",
       "addStars": "303",
       "contributors": [
@@ -513,7 +513,7 @@
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "25,103",
+      "stars": "25,102",
       "forks": "2,172",
       "addStars": "527",
       "contributors": [

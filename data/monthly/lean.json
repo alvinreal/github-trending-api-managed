@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 13:18:18 GMT",
+  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
   "items": [
     {
       "title": "anthropics/formal-math",
@@ -10,7 +10,7 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,535",
+      "stars": "2,537",
       "forks": "302",
       "addStars": "2,071",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,020",
-      "forks": "1,214",
+      "stars": "11,022",
+      "forks": "1,215",
       "addStars": "1,011",
       "contributors": [
         {
@@ -85,7 +85,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "4,869",
-      "forks": "2,076",
+      "forks": "2,077",
       "addStars": "390",
       "contributors": [
         {

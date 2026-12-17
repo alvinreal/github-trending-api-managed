@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 13:18:18 GMT",
+  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
   "items": [
     {
       "title": "mksglu/context-mode",
@@ -10,8 +10,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,991",
-      "forks": "2,765",
+      "stars": "42,012",
+      "forks": "2,769",
       "addStars": "6,499",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "10,776",
-      "forks": "1,309",
+      "stars": "10,833",
+      "forks": "1,316",
       "addStars": "907",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "215,131",
-      "forks": "12,602",
+      "stars": "215,162",
+      "forks": "12,606",
       "addStars": "7,014",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "111,727",
+      "stars": "111,752",
       "forks": "7,642",
       "addStars": "4,780",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "88,446",
+      "stars": "88,459",
       "forks": "6,076",
       "addStars": "4,808",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "52,385",
+      "stars": "52,388",
       "forks": "3,803",
       "addStars": "664",
       "contributors": [
@@ -223,7 +223,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": "12,163",
-      "forks": "38,796",
+      "forks": "38,808",
       "addStars": "149",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "JavaScript animation engine",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "76,007",
-      "forks": "5,188",
+      "stars": "76,009",
+      "forks": "5,190",
       "addStars": "403",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "6,656",
+      "stars": "6,658",
       "forks": "585",
       "addStars": "556",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "28,348",
+      "stars": "28,353",
       "forks": "1,594",
       "addStars": "1,256",
       "contributors": [
@@ -408,7 +408,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": "13,574",
-      "forks": "3,852",
+      "forks": "3,854",
       "addStars": "78",
       "contributors": [
         {

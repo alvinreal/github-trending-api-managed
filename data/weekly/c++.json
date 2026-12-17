@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 13:18:18 GMT",
+  "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT",
   "items": [
     {
       "title": "jesdga95/basalt",
@@ -10,7 +10,7 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "7,887",
+      "stars": "7,897",
       "forks": "1,263",
       "addStars": "2,714",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,216",
+      "stars": "13,217",
       "forks": "1,142",
       "addStars": "281",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,357",
-      "forks": "437",
+      "stars": "4,359",
+      "forks": "436",
       "addStars": "594",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Private, fast, and honest web browser",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "23,932",
+      "stars": "23,934",
       "forks": "774",
       "addStars": "427",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "65,210",
-      "forks": "7,228",
+      "stars": "65,246",
+      "forks": "7,232",
       "addStars": "6,262",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "15,309",
+      "stars": "15,308",
       "forks": "2,878",
       "addStars": "230",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,353",
+      "stars": "5,354",
       "forks": "466",
       "addStars": "196",
       "contributors": [
@@ -338,8 +338,8 @@
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "42,804",
-      "forks": "5,093",
+      "stars": "42,803",
+      "forks": "5,094",
       "addStars": "489",
       "contributors": [
         {
@@ -375,7 +375,7 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,867",
+      "stars": "4,868",
       "forks": "639",
       "addStars": "161",
       "contributors": [
@@ -412,7 +412,7 @@
       "description": "Industry-standard navigation-mesh toolset for games",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,785",
+      "stars": "8,786",
       "forks": "1,937",
       "addStars": "193",
       "contributors": [
@@ -486,7 +486,7 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,571",
+      "stars": "51,572",
       "forks": "9,468",
       "addStars": "187",
       "contributors": [
