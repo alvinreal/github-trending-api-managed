@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Weekly Trending",
   "description": "Weekly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:18:15 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
   "items": [
     {
       "title": "mattpocock/skills",
@@ -10,8 +10,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "351,567",
-      "forks": "29,808",
+      "stars": "351,601",
+      "forks": "29,813",
       "addStars": "6,668",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "176,768",
+      "stars": "176,769",
       "forks": "28,908",
       "addStars": "2,756",
       "contributors": [
@@ -276,7 +276,7 @@
       "description": "Personal VPN using Shadowsocks and v2ray",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "2,585",
+      "stars": "2,586",
       "forks": "1,454",
       "addStars": "53",
       "contributors": [
@@ -325,7 +325,7 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "28,659",
+      "stars": "28,661",
       "forks": "2,368",
       "addStars": "184",
       "contributors": [
@@ -363,7 +363,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "2,191",
-      "forks": "247",
+      "forks": "248",
       "addStars": "45",
       "contributors": [
         {

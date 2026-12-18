@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:18:15 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,7 +10,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,240",
+      "stars": "38,242",
       "forks": "2,857",
       "addStars": "2,056",
       "contributors": [
@@ -133,8 +133,8 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "31,875",
-      "forks": "2,105",
+      "stars": "31,877",
+      "forks": "2,106",
       "addStars": "761",
       "contributors": [
         {
@@ -409,7 +409,7 @@
       "description": "🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "8,359",
+      "stars": "8,360",
       "forks": "560",
       "addStars": "204",
       "contributors": [
@@ -547,7 +547,7 @@
       "description": "Neovim config for the lazy",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "28,017",
+      "stars": "28,018",
       "forks": "1,841",
       "addStars": "182",
       "contributors": [

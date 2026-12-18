@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:18:15 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
   "items": [
     {
       "title": "jesdga95/basalt",
@@ -10,8 +10,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,193",
-      "forks": "1,311",
+      "stars": "8,199",
+      "forks": "1,312",
       "addStars": "2,461",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,252",
+      "stars": "13,253",
       "forks": "1,150",
       "addStars": "263",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "65,714",
-      "forks": "7,288",
+      "stars": "65,727",
+      "forks": "7,289",
       "addStars": "5,827",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,428",
+      "stars": "4,429",
       "forks": "443",
       "addStars": "536",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,759",
+      "stars": "1,762",
       "forks": "138",
       "addStars": "560",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Private, fast, and honest web browser",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "23,976",
+      "stars": "23,977",
       "forks": "776",
       "addStars": "399",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "42,820",
+      "stars": "42,822",
       "forks": "5,095",
       "addStars": "487",
       "contributors": [
@@ -444,7 +444,7 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,371",
+      "stars": "5,372",
       "forks": "470",
       "addStars": "196",
       "contributors": [

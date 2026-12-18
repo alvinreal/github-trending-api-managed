@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:18:15 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -43,7 +43,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "34,505",
-      "forks": "15,773",
+      "forks": "15,774",
       "addStars": "448",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,685",
-      "forks": "518",
+      "stars": "5,686",
+      "forks": "519",
       "addStars": "779",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,321",
-      "forks": "8,761",
+      "stars": "67,324",
+      "forks": "8,763",
       "addStars": "2,366",
       "contributors": [
         {
@@ -333,7 +333,7 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "14,214",
+      "stars": "14,215",
       "forks": "1,924",
       "addStars": "310",
       "contributors": [
@@ -471,7 +471,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "739",
+      "stars": "741",
       "forks": "42",
       "addStars": "307",
       "contributors": [
@@ -498,7 +498,7 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,732",
+      "stars": "40,734",
       "forks": "10,305",
       "addStars": "480",
       "contributors": [
@@ -567,8 +567,8 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,456",
-      "forks": "366",
+      "stars": "2,457",
+      "forks": "365",
       "addStars": "381",
       "contributors": [
         {

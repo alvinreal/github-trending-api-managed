@@ -2,7 +2,7 @@
   "title": "GitHub Powershell Languages Monthly Trending",
   "description": "Monthly Trending of Powershell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:18:15 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
   "items": [
     {
       "title": "Atlas-OS/Atlas",
@@ -47,8 +47,8 @@
       "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "65,904",
-      "forks": "2,956",
+      "stars": "65,920",
+      "forks": "2,957",
       "addStars": "2,905",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentesting and security research skill pack.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "620",
+      "stars": "624",
       "forks": "109",
       "addStars": "269",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "67,969",
-      "forks": "3,968",
+      "stars": "67,975",
+      "forks": "3,969",
       "addStars": "1,889",
       "contributors": [
         {

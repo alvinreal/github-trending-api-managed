@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Weekly Trending",
   "description": "Weekly Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:18:15 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
   "items": [
     {
       "title": "monoscope-tech/monoscope",
@@ -101,8 +101,8 @@
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "19,916",
-      "forks": "1,294",
+      "stars": "19,917",
+      "forks": "1,295",
       "addStars": "57",
       "contributors": [
         {
@@ -281,7 +281,7 @@
       "description": "Universal markup converter",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "47,312",
+      "stars": "47,314",
       "forks": "4,095",
       "addStars": "104",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:18:15 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
   "items": [
     {
       "title": "nginx/nginx",
@@ -47,7 +47,7 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,469",
+      "stars": "158,470",
       "forks": "14,483",
       "addStars": "3,593",
       "contributors": [
@@ -122,7 +122,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "17,230",
-      "forks": "3,245",
+      "forks": "3,246",
       "addStars": "253",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "142,509",
-      "forks": "8,774",
+      "stars": "142,512",
+      "forks": "8,775",
       "addStars": "1,711",
       "contributors": [
         {
@@ -269,8 +269,8 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,429",
-      "forks": "2,957",
+      "stars": "7,430",
+      "forks": "2,958",
       "addStars": "200",
       "contributors": [
         {
@@ -417,7 +417,7 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,828",
+      "stars": "14,830",
       "forks": "1,334",
       "addStars": "1,484",
       "contributors": [
@@ -492,7 +492,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "43,853",
-      "forks": "7,585",
+      "forks": "7,584",
       "addStars": "610",
       "contributors": [
         {

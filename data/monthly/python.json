@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Monthly Trending",
   "description": "Monthly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:18:15 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
   "items": [
     {
       "title": "elementalsouls/Claude-BugHunter",
@@ -10,7 +10,7 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "39,359",
+      "stars": "39,366",
       "forks": "3,638",
       "addStars": "31,430",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "85,548",
+      "stars": "85,550",
       "forks": "7,742",
       "addStars": "17,109",
       "contributors": [
@@ -74,8 +74,8 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "74,536",
-      "forks": "6,841",
+      "stars": "74,541",
+      "forks": "6,842",
       "addStars": "15,649",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "47,709",
-      "forks": "10,171",
+      "stars": "47,715",
+      "forks": "10,176",
       "addStars": "6,440",
       "contributors": [
         {
@@ -143,7 +143,7 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "209,263",
+      "stars": "209,273",
       "forks": "24,498",
       "addStars": "13,113",
       "contributors": [
@@ -217,7 +217,7 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "17,612",
+      "stars": "17,615",
       "forks": "1,342",
       "addStars": "9,967",
       "contributors": [
@@ -244,7 +244,7 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "84,568",
+      "stars": "84,570",
       "forks": "7,918",
       "addStars": "5,009",
       "contributors": [
@@ -308,7 +308,7 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,783",
+      "stars": "11,784",
       "forks": "2,326",
       "addStars": "5,587",
       "contributors": [
@@ -345,7 +345,7 @@
       "description": "Skills Catalog for Codex",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,458",
+      "stars": "30,459",
       "forks": "2,180",
       "addStars": "1,744",
       "contributors": [
@@ -382,7 +382,7 @@
       "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,869",
+      "stars": "23,870",
       "forks": "2,629",
       "addStars": "2,799",
       "contributors": [
@@ -404,7 +404,7 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,775",
+      "stars": "1,776",
       "forks": "476",
       "addStars": "588",
       "contributors": [
@@ -441,8 +441,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "165,219",
-      "forks": "17,316",
+      "stars": "165,231",
+      "forks": "17,317",
       "addStars": "14,702",
       "contributors": [
         {
@@ -478,8 +478,8 @@
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "82,038",
-      "forks": "6,530",
+      "stars": "82,045",
+      "forks": "6,531",
       "addStars": "11,858",
       "contributors": [
         {
@@ -515,8 +515,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "274,118",
-      "forks": "62,607",
+      "stars": "274,128",
+      "forks": "62,610",
       "addStars": "10,985",
       "contributors": [
         {
@@ -552,7 +552,7 @@
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,061",
+      "stars": "11,062",
       "forks": "1,617",
       "addStars": "4,314",
       "contributors": [
@@ -584,8 +584,8 @@
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "39,830",
-      "forks": "3,739",
+      "stars": "39,836",
+      "forks": "3,742",
       "addStars": "4,995",
       "contributors": [
         {

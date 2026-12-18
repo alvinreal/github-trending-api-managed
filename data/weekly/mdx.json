@@ -2,7 +2,7 @@
   "title": "GitHub Mdx Languages Weekly Trending",
   "description": "Weekly Trending of Mdx Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:18:15 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
   "items": [
     {
       "title": "huggingface/agents-course",
@@ -10,7 +10,7 @@
       "description": "This repository contains the Hugging Face Agents Course.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "36,701",
+      "stars": "36,702",
       "forks": "2,646",
       "addStars": "498",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "80,902",
-      "forks": "8,837",
+      "stars": "80,903",
+      "forks": "8,836",
       "addStars": "245",
       "contributors": [
         {
@@ -468,7 +468,7 @@
       "description": "A fully open-source humanoid arm for physical AI research and deployment in contact-rich environments.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "3,783",
+      "stars": "3,784",
       "forks": "412",
       "addStars": "22",
       "contributors": [
@@ -533,7 +533,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "297",
-      "forks": "10",
+      "forks": "11",
       "addStars": "10",
       "contributors": [
         {

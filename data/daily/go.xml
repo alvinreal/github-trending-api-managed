@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Go Languages in GitHub</description>
-    <pubDate>Fri, 18 Dec 2026 13:18:15 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 13:49:41 GMT</pubDate>
     <item>
       <title>aquasecurity/trivy</title>
       <link>https://github.com/aquasecurity/trivy</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/aquasecurity/trivy</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>40,987</stars>
+      <stars>40,995</stars>
       <forks>1,085</forks>
       <addStars>320</addStars>
       <contributors>
@@ -44,7 +44,7 @@
       <guid>https://github.com/gofiber/fiber</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>41,082</stars>
+      <stars>41,083</stars>
       <forks>2,254</forks>
       <addStars>246</addStars>
       <contributors>
@@ -115,7 +115,7 @@
       <guid>https://github.com/skydive-project/skydive</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,082</stars>
+      <stars>3,083</stars>
       <forks>468</forks>
       <addStars>64</addStars>
       <contributors>
@@ -154,7 +154,7 @@
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
       <stars>30,178</stars>
-      <forks>2,891</forks>
+      <forks>2,890</forks>
       <addStars>68</addStars>
       <contributors>
         <contributor>
@@ -186,7 +186,7 @@
       <guid>https://github.com/Wei-Shaw/sub2api</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>47,723</stars>
+      <stars>47,725</stars>
       <forks>10,403</forks>
       <addStars>75</addStars>
       <contributors>
@@ -224,7 +224,7 @@
       <guid>https://github.com/golang/go</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>138,358</stars>
+      <stars>138,359</stars>
       <forks>19,622</forks>
       <addStars>55</addStars>
       <contributors>
@@ -422,7 +422,7 @@
       <guid>https://github.com/AlexxIT/go2rtc</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>14,947</stars>
+      <stars>14,948</stars>
       <forks>1,594</forks>
       <addStars>19</addStars>
       <contributors>
@@ -607,8 +607,8 @@
       <guid>https://github.com/yetone/magpie</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>50,140</stars>
-      <forks>4,728</forks>
+      <stars>50,149</stars>
+      <forks>4,729</forks>
       <addStars>400</addStars>
       <contributors>
         <contributor>
@@ -645,7 +645,7 @@
       <guid>https://github.com/infiniflow/ragflow</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>95,664</stars>
+      <stars>95,665</stars>
       <forks>11,644</forks>
       <addStars>38</addStars>
       <contributors>

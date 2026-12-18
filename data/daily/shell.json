@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Daily Trending",
   "description": "Daily Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:18:15 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
   "items": [
     {
       "title": "mattpocock/skills",
@@ -10,8 +10,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "351,567",
-      "forks": "29,808",
+      "stars": "351,601",
+      "forks": "29,813",
       "addStars": "1,242",
       "contributors": [
         {
@@ -37,8 +37,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "340,167",
-      "forks": "30,283",
+      "stars": "340,179",
+      "forks": "30,285",
       "addStars": "715",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,733",
+      "stars": "3,734",
       "forks": "397",
       "addStars": "24",
       "contributors": [
@@ -112,7 +112,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "2,811",
-      "forks": "350",
+      "forks": "351",
       "addStars": "715",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "96,436",
+      "stars": "96,437",
       "forks": "10,698",
       "addStars": "36",
       "contributors": [
@@ -217,7 +217,7 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "12,549",
+      "stars": "12,554",
       "forks": "426",
       "addStars": "196",
       "contributors": [
@@ -244,7 +244,7 @@
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "191,347",
+      "stars": "191,348",
       "forks": "26,495",
       "addStars": "55",
       "contributors": [
@@ -308,7 +308,7 @@
       "description": "Windows inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "54,597",
+      "stars": "54,598",
       "forks": "5,315",
       "addStars": "20",
       "contributors": [
@@ -473,7 +473,7 @@
       "description": "Quickly create and run optimised Windows, macOS and Linux virtual machines",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "16,922",
+      "stars": "16,924",
       "forks": "773",
       "addStars": "11",
       "contributors": [

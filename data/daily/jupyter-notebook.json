@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:18:15 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
   "items": [
     {
       "title": "fastai/fastbook",
@@ -10,7 +10,7 @@
       "description": "The fastai book, published as Jupyter Notebooks",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "25,590",
+      "stars": "25,591",
       "forks": "9,489",
       "addStars": "13",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Repo for the Complete Agentic AI Engineering Course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "6,795",
+      "stars": "6,796",
       "forks": "5,904",
       "addStars": "8",
       "contributors": [
@@ -461,8 +461,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,157",
-      "forks": "17,043",
+      "stars": "110,158",
+      "forks": "17,044",
       "addStars": "59",
       "contributors": [
         {

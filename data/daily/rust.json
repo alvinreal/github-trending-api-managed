@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:18:15 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
   "items": [
     {
       "title": "fastrepl/anarlog",
@@ -10,8 +10,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,291",
-      "forks": "877",
+      "stars": "10,301",
+      "forks": "878",
       "addStars": "16",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "127,984",
+      "stars": "127,997",
       "forks": "7,811",
       "addStars": "429",
       "contributors": [
@@ -74,7 +74,7 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,725",
+      "stars": "4,728",
       "forks": "620",
       "addStars": "143",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "36,303",
+      "stars": "36,304",
       "forks": "2,748",
       "addStars": "139",
       "contributors": [
@@ -143,7 +143,7 @@
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,093",
+      "stars": "5,094",
       "forks": "454",
       "addStars": "114",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,033",
+      "stars": "5,041",
       "forks": "434",
       "addStars": "120",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "The open source coding agent.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "234,103",
+      "stars": "234,108",
       "forks": "32,179",
       "addStars": "406",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "Turn any screen into a second monitor: use an iPhone, iPad, Android device or spare laptop as a true extended display for your Mac or Linux computer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,002",
+      "stars": "7,003",
       "forks": "526",
       "addStars": "23",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "25,263",
+      "stars": "25,265",
       "forks": "744",
       "addStars": "37",
       "contributors": [
@@ -429,8 +429,8 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,205",
-      "forks": "336",
+      "stars": "3,208",
+      "forks": "337",
       "addStars": "315",
       "contributors": [
         {
@@ -466,7 +466,7 @@
       "description": "❄️ ChatGPT Desktop Application (Mac, Windows and Linux)",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "54,771",
+      "stars": "54,772",
       "forks": "6,157",
       "addStars": "17",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:18:15 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,7 +10,7 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "104,670",
+      "stars": "104,672",
       "forks": "6,106",
       "addStars": "5,397",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "80,620",
+      "stars": "80,622",
       "forks": "6,506",
       "addStars": "1,676",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,576",
+      "stars": "2,577",
       "forks": "308",
       "addStars": "775",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,915",
+      "stars": "2,917",
       "forks": "251",
       "addStars": "1,193",
       "contributors": [
@@ -382,7 +382,7 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,289",
+      "stars": "22,291",
       "forks": "1,893",
       "addStars": "1,411",
       "contributors": [

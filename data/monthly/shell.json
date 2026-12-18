@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Monthly Trending",
   "description": "Monthly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:18:15 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
   "items": [
     {
       "title": "obra/superpowers",
@@ -10,8 +10,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "340,167",
-      "forks": "30,283",
+      "stars": "340,179",
+      "forks": "30,285",
       "addStars": "23,443",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "176,768",
+      "stars": "176,769",
       "forks": "28,908",
       "addStars": "8,152",
       "contributors": [
@@ -143,8 +143,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "351,567",
-      "forks": "29,808",
+      "stars": "351,601",
+      "forks": "29,813",
       "addStars": "25,107",
       "contributors": [
         {
@@ -202,7 +202,7 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "28,659",
+      "stars": "28,661",
       "forks": "2,368",
       "addStars": "622",
       "contributors": [
@@ -239,7 +239,7 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,733",
+      "stars": "3,734",
       "forks": "397",
       "addStars": "360",
       "contributors": [
