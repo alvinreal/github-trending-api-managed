@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "xtool-org/xtool",
@@ -10,7 +10,7 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "18,808",
+      "stars": "18,812",
       "forks": "1,293",
       "addStars": "1,875",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,206",
-      "forks": "11,457",
+      "stars": "121,210",
+      "forks": "11,458",
       "addStars": "629",
       "contributors": [
         {
@@ -144,7 +144,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "9,657",
-      "forks": "3,572",
+      "forks": "3,571",
       "addStars": "47",
       "contributors": [
         {
@@ -180,7 +180,7 @@
       "description": "Native iPhone app for your Hermes agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,293",
+      "stars": "2,294",
       "forks": "303",
       "addStars": "136",
       "contributors": [
@@ -250,7 +250,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "17,492",
-      "forks": "2,052",
+      "forks": "2,053",
       "addStars": "149",
       "contributors": [
         {
@@ -351,7 +351,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "15,604",
-      "forks": "1,471",
+      "forks": "1,470",
       "addStars": "293",
       "contributors": [
         {

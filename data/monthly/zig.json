@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Monthly Trending",
   "description": "Monthly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "vercel-labs/fx",
@@ -10,7 +10,7 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,371",
+      "stars": "4,372",
       "forks": "510",
       "addStars": "485",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,273",
+      "stars": "65,274",
       "forks": "4,090",
       "addStars": "1,355",
       "contributors": [

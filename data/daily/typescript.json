@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Daily Trending",
   "description": "Daily Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "clash-verge-rev/clash-verge-rev",
@@ -10,8 +10,8 @@
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "165,553",
-      "forks": "11,850",
+      "stars": "165,566",
+      "forks": "11,851",
       "addStars": "322",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Let's use AI to Earn!",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "30,066",
-      "forks": "5,122",
+      "stars": "30,086",
+      "forks": "5,125",
       "addStars": "321",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "503,213",
-      "forks": "120,445",
+      "stars": "503,261",
+      "forks": "120,455",
       "addStars": "1,215",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,117",
-      "forks": "222",
+      "stars": "3,150",
+      "forks": "228",
       "addStars": "812",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "109,770",
-      "forks": "10,224",
+      "stars": "109,786",
+      "forks": "10,228",
       "addStars": "1,463",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat. Help us build the next generation of Expensify by sharing feedback and contributing to the code.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "5,144",
+      "stars": "5,145",
       "forks": "4,192",
       "addStars": "5",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "7,435",
+      "stars": "7,438",
       "forks": "545",
       "addStars": "151",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "30,261",
+      "stars": "30,263",
       "forks": "3,231",
       "addStars": "24",
       "contributors": [
@@ -387,8 +387,8 @@
       "description": "autonomous red teaming platform; multi-agent offensive-security meta-harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "7,397",
-      "forks": "1,572",
+      "stars": "7,400",
+      "forks": "1,574",
       "addStars": "92",
       "contributors": [
         {
@@ -461,7 +461,7 @@
       "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "12,092",
+      "stars": "12,093",
       "forks": "1,520",
       "addStars": "68",
       "contributors": [
@@ -498,7 +498,7 @@
       "description": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "7,250",
+      "stars": "7,251",
       "forks": "623",
       "addStars": "279",
       "contributors": [

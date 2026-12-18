@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "harry7557558/spirula-studio",
@@ -48,7 +48,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "72,242",
-      "forks": "16,402",
+      "forks": "16,403",
       "addStars": "6",
       "contributors": [
         {
@@ -227,7 +227,7 @@
       "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,186",
+      "stars": "4,189",
       "forks": "624",
       "addStars": "59",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "NVIDIA Inference Xfer Library (NIXL)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,422",
+      "stars": "1,423",
       "forks": "570",
       "addStars": "1",
       "contributors": [
@@ -476,7 +476,7 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "122,387",
+      "stars": "122,391",
       "forks": "28,003",
       "addStars": "74",
       "contributors": [

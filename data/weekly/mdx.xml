@@ -3,7 +3,7 @@
     <title>GitHub Mdx Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Mdx Languages in GitHub</description>
-    <pubDate>Fri, 18 Dec 2026 06:32:34 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 07:18:35 GMT</pubDate>
     <item>
       <title>huggingface/agents-course</title>
       <link>https://github.com/huggingface/agents-course</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/huggingface/agents-course</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>36,683</stars>
+      <stars>36,684</stars>
       <forks>2,644</forks>
       <addStars>498</addStars>
       <contributors>
@@ -50,7 +50,7 @@
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
       <stars>5,604</stars>
-      <forks>17,830</forks>
+      <forks>17,832</forks>
       <addStars>30</addStars>
       <contributors>
         <contributor>
@@ -159,7 +159,7 @@
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
       <stars>309</stars>
-      <forks>314</forks>
+      <forks>312</forks>
       <addStars>0</addStars>
       <contributors>
         <contributor>
@@ -333,7 +333,7 @@
       <guid>https://github.com/adongwanai/AgentGuide</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>12,856</stars>
+      <stars>12,858</stars>
       <forks>1,216</forks>
       <addStars>175</addStars>
       <contributors>
@@ -374,6 +374,34 @@
           <avatar>https://avatars.githubusercontent.com/u/7679720?s=40&amp;v=4</avatar>
           <name>IEvangelist</name>
           <url>https://github.com/IEvangelist</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>OpenRouterTeam/docs</title>
+      <link>https://github.com/OpenRouterTeam/docs</link>
+      <description/>
+      <guid>https://github.com/OpenRouterTeam/docs</guid>
+      <language>MDX</language>
+      <languageColor>#fcb32c</languageColor>
+      <stars>20</stars>
+      <forks>22</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/50294294?s=40&amp;v=4</avatar>
+          <name>DeweyMarco</name>
+          <url>https://github.com/DeweyMarco</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3719829?s=40&amp;v=4</avatar>
+          <name>w0nche0l</name>
+          <url>https://github.com/w0nche0l</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/286443603?s=40&amp;v=4</avatar>
+          <name>jackyliang-openrouter</name>
+          <url>https://github.com/jackyliang-openrouter</url>
         </contributor>
       </contributors>
     </item>
@@ -620,8 +648,8 @@
       <guid>https://github.com/huggingface/course</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>4,456</stars>
-      <forks>1,513</forks>
+      <stars>4,457</stars>
+      <forks>1,514</forks>
       <addStars>25</addStars>
       <contributors>
         <contributor>

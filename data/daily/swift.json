@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "farzaa/clicky",
@@ -38,7 +38,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "13,660",
-      "forks": "1,051",
+      "forks": "1,052",
       "addStars": "40",
       "contributors": [
         {
@@ -101,7 +101,7 @@
       "description": "An ultra-light MacOS utility that helps hide menu bar icons",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,879",
+      "stars": "15,880",
       "forks": "560",
       "addStars": "21",
       "contributors": [
@@ -138,7 +138,7 @@
       "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "29,237",
+      "stars": "29,236",
       "forks": "2,763",
       "addStars": "32",
       "contributors": [
@@ -175,7 +175,7 @@
       "description": "Ultra-light native desktop client (macOS & Windows) for Meta Muse (muse.ai): isolated multi-account switching, live quota handoff, E2EE mobile sync, group chat & SKILL/MCP management",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "129",
+      "stars": "130",
       "forks": "39",
       "addStars": "17",
       "contributors": [
@@ -372,7 +372,7 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "52,426",
+      "stars": "52,427",
       "forks": "1,819",
       "addStars": "25",
       "contributors": [
@@ -447,7 +447,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "19,823",
-      "forks": "2,360",
+      "forks": "2,361",
       "addStars": "2",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Monthly Trending",
   "description": "Monthly Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "freebsd/freebsd-ports",
@@ -296,7 +296,7 @@
       "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "264",
+      "stars": "263",
       "forks": "26",
       "addStars": "76",
       "contributors": [
@@ -577,7 +577,7 @@
       "description": "Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "813",
+      "stars": "812",
       "forks": "86",
       "addStars": "37",
       "contributors": [

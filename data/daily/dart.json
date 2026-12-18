@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Daily Trending",
   "description": "Daily Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "AneryCoft/course_helper",
@@ -10,8 +10,8 @@
       "description": "学习通/雨课堂课程管理，支持签到、随堂练习等功能",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "714",
-      "forks": "69",
+      "stars": "716",
+      "forks": "70",
       "addStars": "16",
       "contributors": [
         {
@@ -43,7 +43,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "2,141",
-      "forks": "322",
+      "forks": "323",
       "addStars": "19",
       "contributors": [
         {
@@ -149,7 +149,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "22,744",
-      "forks": "753",
+      "forks": "754",
       "addStars": "41",
       "contributors": [
         {
@@ -281,7 +281,7 @@
       "description": "Clash Mihomo for iOS/MacOS/Android/Windows/Linux",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,231",
+      "stars": "11,232",
       "forks": "693",
       "addStars": "36",
       "contributors": [
@@ -319,7 +319,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "80,611",
-      "forks": "6,504",
+      "forks": "6,505",
       "addStars": "63",
       "contributors": [
         {
@@ -355,7 +355,7 @@
       "description": "Minimal, private, ad-free habit tracker built with Flutter — track habits, build streaks, all offline.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,395",
+      "stars": "1,396",
       "forks": "90",
       "addStars": "10",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "Featuring powerful AI capabilities and supporting various e-book formats, it makes reading smarter and more focused.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,424",
+      "stars": "9,425",
       "forks": "699",
       "addStars": "6",
       "contributors": [

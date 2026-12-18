@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -47,8 +47,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,206",
-      "forks": "11,457",
+      "stars": "121,210",
+      "forks": "11,458",
       "addStars": "2,682",
       "contributors": [
         {
@@ -149,7 +149,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "15,604",
-      "forks": "1,471",
+      "forks": "1,470",
       "addStars": "1,314",
       "contributors": [
         {
@@ -223,7 +223,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "9,657",
-      "forks": "3,572",
+      "forks": "3,571",
       "addStars": "234",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "44,100",
+      "stars": "44,104",
       "forks": "1,706",
       "addStars": "705",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "818",
+      "stars": "819",
       "forks": "221",
       "addStars": "291",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,312",
+      "stars": "8,313",
       "forks": "507",
       "addStars": "178",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "54,334",
+      "stars": "54,336",
       "forks": "7,033",
       "addStars": "373",
       "contributors": [
@@ -439,7 +439,7 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "47,578",
+      "stars": "47,579",
       "forks": "3,034",
       "addStars": "493",
       "contributors": [

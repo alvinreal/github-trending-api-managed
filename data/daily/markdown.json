@@ -2,7 +2,7 @@
   "title": "GitHub Markdown Languages Daily Trending",
   "description": "Daily Trending of Markdown Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "emilkowalski/skills",
@@ -10,8 +10,8 @@
       "description": "Skills for Designers and Engineers.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "66,433",
-      "forks": "4,030",
+      "stars": "66,443",
+      "forks": "4,032",
       "addStars": "308",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "569,817",
+      "stars": "569,825",
       "forks": "53,151",
       "addStars": "230",
       "contributors": [
@@ -143,12 +143,34 @@
       ]
     },
     {
+      "title": "HDVinnie/TrackerHub",
+      "url": "https://github.com/HDVinnie/TrackerHub",
+      "description": "Monitor tracker uptime",
+      "language": "Markdown",
+      "languageColor": "#083fa1",
+      "stars": "197",
+      "forks": "5",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/73812536?s=40&v=4",
+          "name": "upptime-bot",
+          "url": "https://github.com/upptime-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12850699?s=40&v=4",
+          "name": "HDVinnie",
+          "url": "https://github.com/HDVinnie"
+        }
+      ]
+    },
+    {
       "title": "DigitalPlatDev/FreeDomain",
       "url": "https://github.com/DigitalPlatDev/FreeDomain",
       "description": "Free domain registration and practical DNS learning resources for everyone.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "211,538",
+      "stars": "211,544",
       "forks": "4,745",
       "addStars": "154",
       "contributors": [

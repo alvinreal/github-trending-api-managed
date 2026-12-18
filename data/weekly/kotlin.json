@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "sudiptacmd/homedroid",
@@ -10,7 +10,7 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,977",
+      "stars": "3,984",
       "forks": "360",
       "addStars": "1,494",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,672",
-      "forks": "303",
+      "stars": "8,686",
+      "forks": "304",
       "addStars": "2,660",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "37,045",
+      "stars": "37,049",
       "forks": "4,050",
       "addStars": "993",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "29,660",
+      "stars": "29,661",
       "forks": "3,617",
       "addStars": "232",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "22,182",
+      "stars": "22,187",
       "forks": "5,630",
       "addStars": "529",
       "contributors": [
@@ -223,7 +223,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "1,450",
-      "forks": "131",
+      "forks": "132",
       "addStars": "395",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "14,868",
+      "stars": "14,869",
       "forks": "894",
       "addStars": "347",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,963",
+      "stars": "1,966",
       "forks": "134",
       "addStars": "510",
       "contributors": [
@@ -456,7 +456,7 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,515",
+      "stars": "1,517",
       "forks": "259",
       "addStars": "198",
       "contributors": [
@@ -493,7 +493,7 @@
       "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,823",
+      "stars": "8,826",
       "forks": "1,155",
       "addStars": "508",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Weekly Trending",
   "description": "Weekly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "VoltAgent/awesome-claude-code-subagents",
@@ -11,7 +11,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "27,389",
-      "forks": "3,141",
+      "forks": "3,142",
       "addStars": "298",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "351,180",
-      "forks": "29,775",
+      "stars": "351,232",
+      "forks": "29,778",
       "addStars": "6,668",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,569",
+      "stars": "3,570",
       "forks": "354",
       "addStars": "269",
       "contributors": [
@@ -101,8 +101,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "176,713",
-      "forks": "28,898",
+      "stars": "176,721",
+      "forks": "28,902",
       "addStars": "2,756",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "Proxmox VE Helper-Scripts (Community Edition)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "30,357",
-      "forks": "2,987",
+      "stars": "30,358",
+      "forks": "2,988",
       "addStars": "84",
       "contributors": [
         {
@@ -501,7 +501,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "1,892",
-      "forks": "4,338",
+      "forks": "4,339",
       "addStars": "2",
       "contributors": [
         {

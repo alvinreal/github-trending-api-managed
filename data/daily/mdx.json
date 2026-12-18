@@ -2,7 +2,7 @@
   "title": "GitHub Mdx Languages Daily Trending",
   "description": "Daily Trending of Mdx Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "langchain-ai/docs",
@@ -175,7 +175,7 @@
       "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "12,856",
+      "stars": "12,858",
       "forks": "1,216",
       "addStars": "19",
       "contributors": [
@@ -542,6 +542,33 @@
       ]
     },
     {
+      "title": "OpenRouterTeam/docs",
+      "url": "https://github.com/OpenRouterTeam/docs",
+      "description": "",
+      "language": "MDX",
+      "languageColor": "#fcb32c",
+      "stars": "20",
+      "forks": "22",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50294294?s=40&v=4",
+          "name": "DeweyMarco",
+          "url": "https://github.com/DeweyMarco"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3719829?s=40&v=4",
+          "name": "w0nche0l",
+          "url": "https://github.com/w0nche0l"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/286443603?s=40&v=4",
+          "name": "jackyliang-openrouter",
+          "url": "https://github.com/jackyliang-openrouter"
+        }
+      ]
+    },
+    {
       "title": "newrelic/docs-website",
       "url": "https://github.com/newrelic/docs-website",
       "description": "Source code for @newrelic docs. We welcome pull requests and questions on our docs!",
@@ -644,7 +671,7 @@
       "language": "MDX",
       "languageColor": "#fcb32c",
       "stars": "309",
-      "forks": "314",
+      "forks": "312",
       "addStars": "0",
       "contributors": [
         {

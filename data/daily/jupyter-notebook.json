@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "microsoft/AI-For-Beginners",
@@ -10,7 +10,7 @@
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "71,986",
+      "stars": "71,988",
       "forks": "14,103",
       "addStars": "38",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python using Scikit-Learn, PyTorch, and Hugging Face libraries.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,350",
+      "stars": "2,351",
       "forks": "725",
       "addStars": "4",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Repo for the Complete Agentic AI Engineering Course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "6,793",
+      "stars": "6,794",
       "forks": "5,903",
       "addStars": "8",
       "contributors": [
@@ -158,7 +158,7 @@
       "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,770",
+      "stars": "30,771",
       "forks": "3,748",
       "addStars": "11",
       "contributors": [
@@ -412,8 +412,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,140",
-      "forks": "17,040",
+      "stars": "110,144",
+      "forks": "17,041",
       "addStars": "59",
       "contributors": [
         {

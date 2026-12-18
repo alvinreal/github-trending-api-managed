@@ -2,7 +2,7 @@
   "title": "GitHub C# Languages Daily Trending",
   "description": "Daily Trending of C# Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "VirtualBox/virtualbox",
@@ -10,7 +10,7 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,644",
+      "stars": "1,646",
       "forks": "327",
       "addStars": "23",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,517",
+      "stars": "28,518",
       "forks": "2,776",
       "addStars": "7",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "57,017",
+      "stars": "57,022",
       "forks": "6,884",
       "addStars": "191",
       "contributors": [
@@ -232,7 +232,7 @@
       "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "27,390",
+      "stars": "27,391",
       "forks": "4,042",
       "addStars": "4",
       "contributors": [
@@ -306,7 +306,7 @@
       "description": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "6,072",
+      "stars": "6,073",
       "forks": "352",
       "addStars": "49",
       "contributors": [
@@ -343,7 +343,7 @@
       "description": "Eclipse Mosquitto - An open source MQTT broker",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,584",
+      "stars": "11,585",
       "forks": "2,690",
       "addStars": "9",
       "contributors": [
@@ -381,7 +381,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "17,378",
-      "forks": "10,755",
+      "forks": "10,758",
       "addStars": "8",
       "contributors": [
         {
@@ -417,7 +417,7 @@
       "description": "UNIX-like reverse engineering framework and command-line toolset",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,672",
+      "stars": "25,673",
       "forks": "3,497",
       "addStars": "14",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "jesdga95/basalt",
@@ -10,8 +10,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,100",
-      "forks": "1,301",
+      "stars": "8,112",
+      "forks": "1,305",
       "addStars": "2,461",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,241",
+      "stars": "13,242",
       "forks": "1,149",
       "addStars": "263",
       "contributors": [
@@ -80,7 +80,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "4,410",
-      "forks": "439",
+      "forks": "440",
       "addStars": "536",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Private, fast, and honest web browser",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "23,964",
+      "stars": "23,965",
       "forks": "775",
       "addStars": "399",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "65,544",
-      "forks": "7,264",
+      "stars": "65,568",
+      "forks": "7,268",
       "addStars": "5,827",
       "contributors": [
         {
@@ -338,7 +338,7 @@
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "42,812",
+      "stars": "42,815",
       "forks": "5,096",
       "addStars": "487",
       "contributors": [
@@ -375,8 +375,8 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,885",
-      "forks": "644",
+      "stars": "4,886",
+      "forks": "645",
       "addStars": "160",
       "contributors": [
         {
@@ -412,7 +412,7 @@
       "description": "Industry-standard navigation-mesh toolset for games",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,797",
+      "stars": "8,798",
       "forks": "1,941",
       "addStars": "182",
       "contributors": [

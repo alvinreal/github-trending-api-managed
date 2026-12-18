@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Daily Trending",
   "description": "Daily Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "mattpocock/skills",
@@ -10,8 +10,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "351,180",
-      "forks": "29,775",
+      "stars": "351,232",
+      "forks": "29,778",
       "addStars": "1,347",
       "contributors": [
         {
@@ -37,8 +37,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "339,973",
-      "forks": "30,270",
+      "stars": "339,992",
+      "forks": "30,272",
       "addStars": "571",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "12,475",
+      "stars": "12,486",
       "forks": "426",
       "addStars": "196",
       "contributors": [
@@ -101,8 +101,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "176,713",
-      "forks": "28,898",
+      "stars": "176,721",
+      "forks": "28,902",
       "addStars": "238",
       "contributors": [
         {
@@ -139,7 +139,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "8,934",
-      "forks": "1,024",
+      "forks": "1,025",
       "addStars": "11",
       "contributors": [
         {
@@ -298,7 +298,7 @@
       "description": "The Void source packages collection",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,537",
+      "stars": "3,538",
       "forks": "2,868",
       "addStars": "1",
       "contributors": [

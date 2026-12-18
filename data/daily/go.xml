@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Go Languages in GitHub</description>
-    <pubDate>Fri, 18 Dec 2026 06:32:34 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 07:18:35 GMT</pubDate>
     <item>
       <title>gofiber/fiber</title>
       <link>https://github.com/gofiber/fiber</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/gofiber/fiber</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>41,037</stars>
+      <stars>41,046</stars>
       <forks>2,253</forks>
       <addStars>385</addStars>
       <contributors>
@@ -44,7 +44,7 @@
       <guid>https://github.com/aquasecurity/trivy</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>40,895</stars>
+      <stars>40,909</stars>
       <forks>1,083</forks>
       <addStars>369</addStars>
       <contributors>
@@ -143,8 +143,8 @@
       <guid>https://github.com/vxcontrol/pentagi</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>36,455</stars>
-      <forks>6,020</forks>
+      <stars>36,457</stars>
+      <forks>6,021</forks>
       <addStars>96</addStars>
       <contributors>
         <contributor>
@@ -181,7 +181,7 @@
       <guid>https://github.com/seaweedfs/seaweedfs</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>36,650</stars>
+      <stars>36,654</stars>
       <forks>3,179</forks>
       <addStars>18</addStars>
       <contributors>
@@ -214,7 +214,7 @@
       <guid>https://github.com/traefik/traefik</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>66,009</stars>
+      <stars>66,010</stars>
       <forks>6,381</forks>
       <addStars>19</addStars>
       <contributors>
@@ -252,7 +252,7 @@
       <guid>https://github.com/yetone/magpie</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>49,999</stars>
+      <stars>50,021</stars>
       <forks>4,716</forks>
       <addStars>400</addStars>
       <contributors>
@@ -399,7 +399,7 @@
       <guid>https://github.com/golangci/golangci-lint</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>19,604</stars>
+      <stars>19,603</stars>
       <forks>1,653</forks>
       <addStars>5</addStars>
       <contributors>
@@ -521,7 +521,7 @@
       <guid>https://github.com/gitleaks/gitleaks</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>31,919</stars>
+      <stars>31,920</stars>
       <forks>2,487</forks>
       <addStars>48</addStars>
       <contributors>
@@ -631,7 +631,7 @@
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
       <stars>6,383</stars>
-      <forks>932</forks>
+      <forks>933</forks>
       <addStars>6</addStars>
       <contributors>
         <contributor>
@@ -658,7 +658,7 @@
       <guid>https://github.com/open-telemetry/opentelemetry-collector-contrib</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,109</stars>
+      <stars>5,110</stars>
       <forks>4,241</forks>
       <addStars>5</addStars>
       <contributors>

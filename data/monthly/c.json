@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "nginx/nginx",
@@ -47,8 +47,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,435",
-      "forks": "14,480",
+      "stars": "158,443",
+      "forks": "14,481",
       "addStars": "3,593",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,226",
+      "stars": "17,227",
       "forks": "3,245",
       "addStars": "253",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,703",
+      "stars": "29,704",
       "forks": "13,713",
       "addStars": "506",
       "contributors": [
@@ -232,7 +232,7 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,078",
+      "stars": "28,080",
       "forks": "1,575",
       "addStars": "493",
       "contributors": [
@@ -269,7 +269,7 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,517",
+      "stars": "28,518",
       "forks": "2,776",
       "addStars": "391",
       "contributors": [
@@ -306,7 +306,7 @@
       "description": "Inference Llama 2 in one file of pure C",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "20,574",
+      "stars": "20,573",
       "forks": "2,708",
       "addStars": "302",
       "contributors": [
@@ -381,7 +381,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "31,743",
-      "forks": "11,732",
+      "forks": "11,733",
       "addStars": "323",
       "contributors": [
         {
@@ -417,7 +417,7 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,426",
+      "stars": "7,427",
       "forks": "2,957",
       "addStars": "200",
       "contributors": [
@@ -565,7 +565,7 @@
       "description": "Open-source vector similarity search for Postgres",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,055",
+      "stars": "24,056",
       "forks": "1,443",
       "addStars": "371",
       "contributors": [

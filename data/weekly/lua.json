@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Weekly Trending",
   "description": "Weekly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
@@ -69,7 +69,7 @@
       "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "20,757",
+      "stars": "20,759",
       "forks": "1,222",
       "addStars": "163",
       "contributors": [
@@ -165,7 +165,7 @@
       "description": "🍿 A collection of QoL plugins for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "8,278",
+      "stars": "8,279",
       "forks": "539",
       "addStars": "14",
       "contributors": [
@@ -197,7 +197,7 @@
       "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,391",
+      "stars": "5,392",
       "forks": "185",
       "addStars": "76",
       "contributors": [
@@ -229,8 +229,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,222",
-      "forks": "2,856",
+      "stars": "38,224",
+      "forks": "2,857",
       "addStars": "350",
       "contributors": [
         {
@@ -298,7 +298,7 @@
       "description": "Nvim Treesitter configurations and abstraction layer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,681",
+      "stars": "14,682",
       "forks": "1,453",
       "addStars": "38",
       "contributors": [

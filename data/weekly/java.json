@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "hxreborn/morphe-patches",
@@ -10,7 +10,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "707",
+      "stars": "710",
       "forks": "41",
       "addStars": "145",
       "contributors": [
@@ -37,7 +37,7 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,301",
+      "stars": "67,303",
       "forks": "8,755",
       "addStars": "606",
       "contributors": [
@@ -106,8 +106,8 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,444",
-      "forks": "363",
+      "stars": "2,446",
+      "forks": "364",
       "addStars": "172",
       "contributors": [
         {
@@ -218,7 +218,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "38,432",
-      "forks": "9,370",
+      "forks": "9,371",
       "addStars": "116",
       "contributors": [
         {
@@ -382,7 +382,7 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "552",
+      "stars": "553",
       "forks": "100",
       "addStars": "115",
       "contributors": [
@@ -483,7 +483,7 @@
       "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "23,657",
+      "stars": "23,658",
       "forks": "2,051",
       "addStars": "64",
       "contributors": [

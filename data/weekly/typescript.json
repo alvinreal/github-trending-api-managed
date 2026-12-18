@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Weekly Trending",
   "description": "Weekly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "twobirdsfly/Hentai-Park",
@@ -10,8 +10,8 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "19,499",
-      "forks": "1,993",
+      "stars": "19,539",
+      "forks": "1,997",
       "addStars": "13,305",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "95,474",
+      "stars": "95,475",
       "forks": "14,627",
       "addStars": "3,418",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,798",
+      "stars": "3,808",
       "forks": "443",
       "addStars": "940",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,797",
+      "stars": "9,803",
       "forks": "1,255",
       "addStars": "2,708",
       "contributors": [
@@ -148,8 +148,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "192,836",
-      "forks": "12,464",
+      "stars": "192,960",
+      "forks": "12,473",
       "addStars": "19,640",
       "contributors": [
         {
@@ -186,7 +186,7 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": "4,968",
-      "forks": "8,087",
+      "forks": "8,089",
       "addStars": "692",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,117",
-      "forks": "222",
+      "stars": "3,150",
+      "forks": "228",
       "addStars": "1,093",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "BookOrbit: Your Reading Space",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,315",
-      "forks": "622",
+      "stars": "8,317",
+      "forks": "623",
       "addStars": "808",
       "contributors": [
         {
@@ -313,7 +313,7 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "54,767",
+      "stars": "54,771",
       "forks": "6,441",
       "addStars": "1,898",
       "contributors": [
@@ -350,7 +350,7 @@
       "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,298",
+      "stars": "15,302",
       "forks": "2,038",
       "addStars": "1,221",
       "contributors": [
@@ -387,7 +387,7 @@
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "144,718",
+      "stars": "144,725",
       "forks": "21,464",
       "addStars": "1,392",
       "contributors": [
@@ -473,8 +473,8 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "109,770",
-      "forks": "10,224",
+      "stars": "109,786",
+      "forks": "10,228",
       "addStars": "11,441",
       "contributors": [
         {
@@ -547,7 +547,7 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "47,779",
+      "stars": "47,788",
       "forks": "7,335",
       "addStars": "1,092",
       "contributors": [
@@ -584,7 +584,7 @@
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,469",
+      "stars": "8,471",
       "forks": "712",
       "addStars": "1,821",
       "contributors": [
@@ -606,8 +606,8 @@
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "396,382",
-      "forks": "83,247",
+      "stars": "396,384",
+      "forks": "83,246",
       "addStars": "813",
       "contributors": [
         {

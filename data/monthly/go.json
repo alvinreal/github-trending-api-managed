@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Monthly Trending",
   "description": "Monthly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 06:32:34 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:18:35 GMT",
   "items": [
     {
       "title": "BaaRai/ARTEX",
@@ -10,8 +10,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "45,382",
-      "forks": "16,318",
+      "stars": "45,422",
+      "forks": "16,331",
       "addStars": "39,703",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,889",
-      "forks": "979",
+      "stars": "6,894",
+      "forks": "980",
       "addStars": "4,644",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "60,829",
+      "stars": "60,833",
       "forks": "8,008",
       "addStars": "4,537",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "78,598",
+      "stars": "78,599",
       "forks": "15,095",
       "addStars": "1,005",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "41,052",
-      "forks": "3,680",
+      "stars": "41,058",
+      "forks": "3,681",
       "addStars": "2,074",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "127,339",
-      "forks": "7,462",
+      "stars": "127,346",
+      "forks": "7,464",
       "addStars": "6,829",
       "contributors": [
         {
@@ -254,7 +254,7 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,271",
+      "stars": "5,272",
       "forks": "373",
       "addStars": "4,785",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "30,111",
+      "stars": "30,113",
       "forks": "1,977",
       "addStars": "2,448",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "200,174",
+      "stars": "200,176",
       "forks": "13,866",
       "addStars": "6,213",
       "contributors": [
@@ -397,7 +397,7 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,547",
+      "stars": "12,548",
       "forks": "599",
       "addStars": "2,545",
       "contributors": [
@@ -434,7 +434,7 @@
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "46,996",
+      "stars": "46,998",
       "forks": "2,695",
       "addStars": "1,265",
       "contributors": [
@@ -530,7 +530,7 @@
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "81,947",
+      "stars": "81,949",
       "forks": "6,772",
       "addStars": "622",
       "contributors": [
@@ -567,8 +567,8 @@
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,624",
-      "forks": "4,728",
+      "stars": "6,625",
+      "forks": "4,729",
       "addStars": "2,913",
       "contributors": [
         {
@@ -604,7 +604,7 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,895",
+      "stars": "40,910",
       "forks": "1,083",
       "addStars": "1,290",
       "contributors": [
@@ -673,8 +673,8 @@
       "description": "Open Source Continuous File Synchronization",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "91,803",
-      "forks": "5,684",
+      "stars": "91,804",
+      "forks": "5,685",
       "addStars": "1,641",
       "contributors": [
         {
