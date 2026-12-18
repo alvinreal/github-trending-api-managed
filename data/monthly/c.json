@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 22:47:56 GMT",
+  "pubDate": "Fri, 18 Dec 2026 01:18:12 GMT",
   "items": [
     {
       "title": "nginx/nginx",
@@ -10,9 +10,9 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "34,517",
+      "stars": "34,518",
       "forks": "8,534",
-      "addStars": "2,513",
+      "addStars": "2,511",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/201187?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,402",
+      "stars": "158,410",
       "forks": "14,480",
-      "addStars": "3,591",
+      "addStars": "3,593",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/543275?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,509",
-      "forks": "223",
-      "addStars": "1,252",
+      "stars": "2,515",
+      "forks": "224",
+      "addStars": "1,250",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,224",
+      "stars": "17,225",
       "forks": "3,245",
-      "addStars": "252",
+      "addStars": "253",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2100061?s=40&v=4",
@@ -158,9 +158,9 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "142,480",
+      "stars": "142,486",
       "forks": "8,773",
-      "addStars": "1,702",
+      "addStars": "1,711",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1462282?s=40&v=4",
@@ -197,7 +197,7 @@
       "languageColor": "#555555",
       "stars": "29,705",
       "forks": "13,712",
-      "addStars": "508",
+      "addStars": "506",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/19352056?s=40&v=4",
@@ -233,7 +233,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "28,077",
-      "forks": "1,572",
+      "forks": "1,573",
       "addStars": "493",
       "contributors": [
         {
@@ -269,9 +269,9 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,516",
-      "forks": "2,774",
-      "addStars": "387",
+      "stars": "28,517",
+      "forks": "2,775",
+      "addStars": "391",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/750081?s=40&v=4",
@@ -306,9 +306,9 @@
       "description": "Inference Llama 2 in one file of pure C",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "20,572",
+      "stars": "20,573",
       "forks": "2,708",
-      "addStars": "305",
+      "addStars": "302",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/241138?s=40&v=4",
@@ -345,7 +345,7 @@
       "languageColor": "#555555",
       "stars": "4,249",
       "forks": "2,266",
-      "addStars": "149",
+      "addStars": "151",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/170281?s=40&v=4",
@@ -382,7 +382,7 @@
       "languageColor": "#555555",
       "stars": "31,744",
       "forks": "11,732",
-      "addStars": "322",
+      "addStars": "323",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/698918?s=40&v=4",
@@ -417,9 +417,9 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,420",
+      "stars": "7,421",
       "forks": "2,957",
-      "addStars": "186",
+      "addStars": "200",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/240717?s=40&v=4",
@@ -456,7 +456,7 @@
       "languageColor": "#555555",
       "stars": "14,302",
       "forks": "3,042",
-      "addStars": "319",
+      "addStars": "317",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/768278?s=40&v=4",
@@ -491,9 +491,9 @@
       "description": "Flipper Zero firmware source code",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,202",
+      "stars": "17,203",
       "forks": "3,599",
-      "addStars": "317",
+      "addStars": "313",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1633132?s=40&v=4",
@@ -529,8 +529,8 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "43,848",
-      "forks": "7,582",
-      "addStars": "612",
+      "forks": "7,583",
+      "addStars": "610",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/177011?s=40&v=4",
@@ -565,9 +565,9 @@
       "description": "Open-source vector similarity search for Postgres",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,052",
+      "stars": "24,053",
       "forks": "1,443",
-      "addStars": "378",
+      "addStars": "371",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/220358?s=40&v=4",

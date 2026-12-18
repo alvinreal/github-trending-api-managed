@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Weekly Trending",
   "description": "Weekly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 22:47:56 GMT",
+  "pubDate": "Fri, 18 Dec 2026 01:18:12 GMT",
   "items": [
     {
       "title": "leanprover-community/mathlib4",
@@ -11,8 +11,8 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "4,871",
-      "forks": "2,079",
-      "addStars": "62",
+      "forks": "2,080",
+      "addStars": "57",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
@@ -49,7 +49,7 @@
       "languageColor": "#3d6ac9",
       "stars": "235",
       "forks": "123",
-      "addStars": "20",
+      "addStars": "16",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101908066?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "99",
+      "stars": "100",
       "forks": "77",
-      "addStars": "4",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10200200?s=40&v=4",
@@ -123,7 +123,7 @@
       "languageColor": "#3d6ac9",
       "stars": "392",
       "forks": "87",
-      "addStars": "23",
+      "addStars": "26",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1993519?s=40&v=4",
@@ -158,9 +158,9 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,030",
+      "stars": "11,032",
       "forks": "1,215",
-      "addStars": "203",
+      "addStars": "188",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2778936?s=40&v=4",
@@ -183,9 +183,9 @@
           "url": "https://github.com/tydeu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/313929?s=40&v=4",
-          "name": "gebner",
-          "url": "https://github.com/gebner"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     },
@@ -306,9 +306,9 @@
       "description": "A Lean library for machine-checked cryptographic proofs.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "196",
+      "stars": "197",
       "forks": "71",
-      "addStars": "6",
+      "addStars": "7",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/23745784?s=40&v=4",
@@ -377,7 +377,7 @@
       "languageColor": "#3d6ac9",
       "stars": "977",
       "forks": "294",
-      "addStars": "27",
+      "addStars": "26",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/72603918?s=40&v=4",

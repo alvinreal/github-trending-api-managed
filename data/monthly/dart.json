@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 22:47:56 GMT",
+  "pubDate": "Fri, 18 Dec 2026 01:18:12 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,9 +10,9 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "104,543",
-      "forks": "6,095",
-      "addStars": "5,345",
+      "stars": "104,566",
+      "forks": "6,097",
+      "addStars": "5,397",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/38380847?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Flutter 多端独立影视应用",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,924",
-      "forks": "633",
-      "addStars": "3,238",
+      "stars": "4,927",
+      "forks": "632",
+      "addStars": "3,175",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/52587647?s=40&v=4",
@@ -79,7 +79,7 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,159",
+      "stars": "35,160",
       "forks": "3,351",
       "addStars": "1,230",
       "contributors": [
@@ -116,9 +116,9 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,142",
-      "forks": "2,001",
-      "addStars": "983",
+      "stars": "31,143",
+      "forks": "2,000",
+      "addStars": "986",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/24503581?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "80,604",
-      "forks": "6,500",
-      "addStars": "1,680",
+      "stars": "80,606",
+      "forks": "6,502",
+      "addStars": "1,676",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/86001920?s=40&v=4",
@@ -190,7 +190,7 @@
       "description": "A comic app",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,669",
+      "stars": "11,670",
       "forks": "731",
       "addStars": "328",
       "contributors": [
@@ -229,7 +229,7 @@
       "languageColor": "#00B4AB",
       "stars": "34,073",
       "forks": "4,688",
-      "addStars": "545",
+      "addStars": "550",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/68148142?s=40&v=4",
@@ -254,9 +254,9 @@
       "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,011",
+      "stars": "2,012",
       "forks": "450",
-      "addStars": "367",
+      "addStars": "368",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/54399984?s=40&v=4",
@@ -288,7 +288,7 @@
       "languageColor": "#00B4AB",
       "stars": "2,905",
       "forks": "250",
-      "addStars": "1,224",
+      "addStars": "1,193",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/56110960?s=40&v=4",
@@ -308,9 +308,9 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,272",
+      "stars": "22,274",
       "forks": "1,891",
-      "addStars": "1,423",
+      "addStars": "1,411",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/114972867?s=40&v=4",
@@ -345,9 +345,9 @@
       "description": "Clash Mihomo for iOS/MacOS/Android/Windows/Linux",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,224",
+      "stars": "11,225",
       "forks": "693",
-      "addStars": "722",
+      "addStars": "736",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/167741400?s=40&v=4",
@@ -384,7 +384,7 @@
       "languageColor": "#00B4AB",
       "stars": "2,568",
       "forks": "305",
-      "addStars": "784",
+      "addStars": "775",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/193412982?s=40&v=4",
@@ -451,7 +451,7 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,386",
+      "stars": "1,389",
       "forks": "266",
       "addStars": "366",
       "contributors": [
@@ -488,9 +488,9 @@
       "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "3,246",
+      "stars": "3,247",
       "forks": "474",
-      "addStars": "313",
+      "addStars": "311",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/24407484?s=40&v=4",
@@ -520,9 +520,9 @@
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,045",
+      "stars": "5,047",
       "forks": "585",
-      "addStars": "536",
+      "addStars": "502",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/49580479?s=40&v=4",
@@ -559,7 +559,7 @@
       "languageColor": "#00B4AB",
       "stars": "1,258",
       "forks": "64",
-      "addStars": "517",
+      "addStars": "495",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/52709412?s=40&v=4",
@@ -574,9 +574,9 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,731",
+      "stars": "22,736",
       "forks": "754",
-      "addStars": "1,189",
+      "addStars": "1,194",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/30463115?s=40&v=4",

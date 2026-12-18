@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 22:47:56 GMT",
+  "pubDate": "Fri, 18 Dec 2026 01:18:12 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -10,9 +10,9 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,720",
+      "stars": "70,721",
       "forks": "11,044",
-      "addStars": "255",
+      "addStars": "254",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/15467072?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,180",
-      "forks": "11,444",
-      "addStars": "2,708",
+      "stars": "121,187",
+      "forks": "11,448",
+      "addStars": "2,682",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1680273?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,975",
+      "stars": "2,976",
       "forks": "236",
-      "addStars": "1,506",
+      "addStars": "1,533",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -113,7 +113,7 @@
       "languageColor": "#F05138",
       "stars": "234",
       "forks": "161",
-      "addStars": "126",
+      "addStars": "125",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/327445525?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,593",
-      "forks": "1,470",
-      "addStars": "1,330",
+      "stars": "15,595",
+      "forks": "1,471",
+      "addStars": "1,314",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/60165378?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,803",
+      "stars": "4,804",
       "forks": "605",
-      "addStars": "1,810",
+      "addStars": "1,751",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -205,14 +205,14 @@
           "url": "https://github.com/oddharsh"
         },
         {
+          "avatar": "https://avatars.githubusercontent.com/u/62983047?s=40&v=4",
+          "name": "Skyline-23",
+          "url": "https://github.com/Skyline-23"
+        },
+        {
           "avatar": "https://avatars.githubusercontent.com/u/76271600?s=40&v=4",
           "name": "ubeann",
           "url": "https://github.com/ubeann"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/183273290?s=40&v=4",
-          "name": "aaravmaloo",
-          "url": "https://github.com/aaravmaloo"
         }
       ]
     },
@@ -222,9 +222,9 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,656",
+      "stars": "9,655",
       "forks": "3,571",
-      "addStars": "238",
+      "addStars": "234",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/491013?s=40&v=4",
@@ -259,9 +259,9 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "44,091",
-      "forks": "1,704",
-      "addStars": "717",
+      "stars": "44,094",
+      "forks": "1,705",
+      "addStars": "705",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/13332412?s=40&v=4",
@@ -296,9 +296,9 @@
       "description": "Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "815",
+      "stars": "816",
       "forks": "216",
-      "addStars": "310",
+      "addStars": "291",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/501632?s=40&v=4",
@@ -335,7 +335,7 @@
       "languageColor": "#F05138",
       "stars": "8,312",
       "forks": "507",
-      "addStars": "180",
+      "addStars": "178",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/189663?s=40&v=4",
@@ -365,9 +365,9 @@
       "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "54,328",
+      "stars": "54,330",
       "forks": "7,033",
-      "addStars": "374",
+      "addStars": "373",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6511079?s=40&v=4",
@@ -404,7 +404,7 @@
       "languageColor": "#F05138",
       "stars": "1,266",
       "forks": "88",
-      "addStars": "168",
+      "addStars": "166",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42140194?s=40&v=4",
@@ -441,7 +441,7 @@
       "languageColor": "#F05138",
       "stars": "47,580",
       "forks": "3,033",
-      "addStars": "485",
+      "addStars": "493",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8478049?s=40&v=4",
@@ -476,9 +476,9 @@
       "description": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "5,420",
+      "stars": "5,422",
       "forks": "529",
-      "addStars": "303",
+      "addStars": "305",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/97859147?s=40&v=4",
@@ -513,9 +513,9 @@
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "25,106",
+      "stars": "25,109",
       "forks": "2,173",
-      "addStars": "527",
+      "addStars": "521",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/400659?s=40&v=4",
