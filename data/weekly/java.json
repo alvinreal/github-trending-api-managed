@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:18:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
   "items": [
     {
       "title": "microg/GmsCore",
@@ -10,8 +10,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,800",
-      "forks": "3,471",
+      "stars": "15,801",
+      "forks": "3,472",
       "addStars": "129",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "768",
+      "stars": "771",
       "forks": "46",
       "addStars": "145",
       "contributors": [
@@ -74,7 +74,7 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,460",
+      "stars": "2,462",
       "forks": "365",
       "addStars": "172",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,907",
-      "forks": "3,581",
+      "stars": "12,909",
+      "forks": "3,582",
       "addStars": "38",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,338",
-      "forks": "8,769",
+      "stars": "67,346",
+      "forks": "8,770",
       "addStars": "606",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "3,900",
-      "forks": "750",
+      "stars": "3,983",
+      "forks": "752",
       "addStars": "181",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "OpenRefine is a free, open source power tool for working with messy data and improving it",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,238",
+      "stars": "12,239",
       "forks": "2,243",
       "addStars": "66",
       "contributors": [
@@ -250,7 +250,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "4,389",
-      "forks": "870",
+      "forks": "871",
       "addStars": "13",
       "contributors": [
         {
@@ -277,7 +277,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "94,985",
-      "forks": "27,280",
+      "forks": "27,279",
       "addStars": "92",
       "contributors": [
         {
@@ -303,7 +303,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,445",
+      "stars": "38,447",
       "forks": "9,373",
       "addStars": "116",
       "contributors": [
@@ -335,8 +335,8 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "556",
-      "forks": "101",
+      "stars": "559",
+      "forks": "102",
       "addStars": "115",
       "contributors": [
         {
@@ -409,7 +409,7 @@
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,014",
+      "stars": "6,015",
       "forks": "1,001",
       "addStars": "21",
       "contributors": [
@@ -447,7 +447,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "8,744",
-      "forks": "4,808",
+      "forks": "4,809",
       "addStars": "12",
       "contributors": [
         {
@@ -478,8 +478,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "14,214",
-      "forks": "1,924",
+      "stars": "14,217",
+      "forks": "1,925",
       "addStars": "95",
       "contributors": [
         {
@@ -515,7 +515,7 @@
       "description": "Official repository of Trino, the distributed SQL query engine for big data, formerly known as PrestoSQL (https://trino.io)",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "13,609",
+      "stars": "13,610",
       "forks": "3,943",
       "addStars": "32",
       "contributors": [
@@ -552,7 +552,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,010",
+      "stars": "1,011",
       "forks": "133",
       "addStars": "171",
       "contributors": [
@@ -585,7 +585,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "40,736",
-      "forks": "10,308",
+      "forks": "10,309",
       "addStars": "130",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:18:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -11,7 +11,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "70,723",
-      "forks": "11,047",
+      "forks": "11,048",
       "addStars": "254",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,249",
-      "forks": "11,474",
+      "stars": "121,259",
+      "forks": "11,476",
       "addStars": "2,682",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,813",
+      "stars": "4,814",
       "forks": "605",
       "addStars": "1,751",
       "contributors": [
@@ -223,7 +223,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "9,657",
-      "forks": "3,576",
+      "forks": "3,578",
       "addStars": "234",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "44,108",
+      "stars": "44,112",
       "forks": "1,707",
       "addStars": "705",
       "contributors": [
@@ -402,8 +402,8 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "47,587",
-      "forks": "3,034",
+      "stars": "47,589",
+      "forks": "3,035",
       "addStars": "493",
       "contributors": [
         {
@@ -439,8 +439,8 @@
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "25,112",
-      "forks": "2,176",
+      "stars": "25,116",
+      "forks": "2,177",
       "addStars": "521",
       "contributors": [
         {

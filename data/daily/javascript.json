@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Daily Trending",
   "description": "Daily Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:18:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
   "items": [
     {
       "title": "openai/plugins",
@@ -10,8 +10,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "11,922",
-      "forks": "1,399",
+      "stars": "11,969",
+      "forks": "1,400",
       "addStars": "1,117",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "130,956",
-      "forks": "8,881",
+      "stars": "131,000",
+      "forks": "8,888",
       "addStars": "574",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,389",
-      "forks": "2,257",
+      "stars": "41,393",
+      "forks": "2,258",
       "addStars": "157",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Monthly Trending",
   "description": "Monthly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:18:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
   "items": [
     {
       "title": "vercel-labs/fx",
@@ -10,7 +10,7 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,380",
+      "stars": "4,381",
       "forks": "510",
       "addStars": "485",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,635",
+      "stars": "17,636",
       "forks": "961",
       "addStars": "357",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,916",
+      "stars": "2,918",
       "forks": "331",
       "addStars": "433",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "708",
+      "stars": "710",
       "forks": "77",
       "addStars": "212",
       "contributors": [
@@ -191,7 +191,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "65,285",
-      "forks": "4,093",
+      "forks": "4,096",
       "addStars": "1,355",
       "contributors": [
         {
@@ -324,7 +324,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "6,370",
-      "forks": "442",
+      "forks": "441",
       "addStars": "181",
       "contributors": [
         {
@@ -397,7 +397,7 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,783",
+      "stars": "2,786",
       "forks": "608",
       "addStars": "482",
       "contributors": [

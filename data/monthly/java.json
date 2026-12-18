@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:18:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -10,7 +10,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,445",
+      "stars": "38,447",
       "forks": "9,373",
       "addStars": "588",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,688",
+      "stars": "5,691",
       "forks": "522",
       "addStars": "779",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,338",
-      "forks": "8,769",
+      "stars": "67,346",
+      "forks": "8,770",
       "addStars": "2,366",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,351",
-      "forks": "1,268",
+      "stars": "6,352",
+      "forks": "1,269",
       "addStars": "166",
       "contributors": [
         {
@@ -260,7 +260,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "30,731",
-      "forks": "11,099",
+      "forks": "11,101",
       "addStars": "464",
       "contributors": [
         {
@@ -333,8 +333,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "14,214",
-      "forks": "1,924",
+      "stars": "14,217",
+      "forks": "1,925",
       "addStars": "310",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "HushGram v0.0.26: Morphe patches for Instagram that hide ads, suggested posts and much more. 217 patches for Instagram 459.0.0.47.68.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "641",
+      "stars": "642",
       "forks": "50",
       "addStars": "216",
       "contributors": [
@@ -471,7 +471,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "768",
+      "stars": "771",
       "forks": "46",
       "addStars": "307",
       "contributors": [
@@ -499,7 +499,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "40,736",
-      "forks": "10,308",
+      "forks": "10,309",
       "addStars": "480",
       "contributors": [
         {
@@ -567,7 +567,7 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,460",
+      "stars": "2,462",
       "forks": "365",
       "addStars": "381",
       "contributors": [

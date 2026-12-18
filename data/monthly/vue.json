@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Monthly Trending",
   "description": "Monthly Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:18:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
   "items": [
     {
       "title": "FreeTubeApp/FreeTube",
@@ -10,8 +10,8 @@
       "description": "An Open Source YouTube app for privacy",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "22,745",
-      "forks": "1,658",
+      "stars": "22,746",
+      "forks": "1,659",
       "addStars": "332",
       "contributors": [
         {
@@ -43,7 +43,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "490",
-      "forks": "81,547",
+      "forks": "81,570",
       "addStars": "12",
       "contributors": [
         {
@@ -345,7 +345,7 @@
       "description": "Open source, self-hosted social media management and scheduler. Publish to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "4,033",
+      "stars": "4,034",
       "forks": "622",
       "addStars": "92",
       "contributors": [
@@ -457,7 +457,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "21,757",
-      "forks": "3,879",
+      "forks": "3,878",
       "addStars": "62",
       "contributors": [
         {

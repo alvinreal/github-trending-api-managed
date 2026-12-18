@@ -2,7 +2,7 @@
   "title": "GitHub Solidity Languages Weekly Trending",
   "description": "Weekly Trending of Solidity Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:18:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
   "items": [
     {
       "title": "OpenZeppelin/openzeppelin-contracts",
@@ -387,7 +387,7 @@
       "description": "Onchain authorization and capture for trust-minimized commerce.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": "157",
+      "stars": "158",
       "forks": "63",
       "addStars": "2",
       "contributors": [

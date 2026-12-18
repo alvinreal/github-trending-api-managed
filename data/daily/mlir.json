@@ -2,7 +2,7 @@
   "title": "GitHub Mlir Languages Daily Trending",
   "description": "Daily Trending of Mlir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:18:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
   "items": [
     {
       "title": "triton-lang/triton-ascend",
@@ -48,7 +48,7 @@
       "language": "MLIR",
       "languageColor": "#5EC8DB",
       "stars": "20,779",
-      "forks": "3,526",
+      "forks": "3,527",
       "addStars": "8",
       "contributors": [
         {

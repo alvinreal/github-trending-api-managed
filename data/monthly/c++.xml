@@ -3,7 +3,7 @@
     <title>GitHub C++ Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of C++ Languages in GitHub</description>
-    <pubDate>Fri, 18 Dec 2026 19:18:17 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 22:45:43 GMT</pubDate>
     <item>
       <title>bitcoin/bitcoin</title>
       <link>https://github.com/bitcoin/bitcoin</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/bitcoin/bitcoin</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>92,478</stars>
-      <forks>39,647</forks>
+      <stars>92,479</stars>
+      <forks>39,649</forks>
       <addStars>1,983</addStars>
       <contributors>
         <contributor>
@@ -50,7 +50,7 @@
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
       <stars>56,235</stars>
-      <forks>6,421</forks>
+      <forks>6,423</forks>
       <addStars>1,176</addStars>
       <contributors>
         <contributor>
@@ -88,7 +88,7 @@
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
       <stars>9,552</stars>
-      <forks>799</forks>
+      <forks>800</forks>
       <addStars>683</addStars>
       <contributors>
         <contributor>
@@ -125,7 +125,7 @@
       <guid>https://github.com/jrouwe/JoltPhysics</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,268</stars>
+      <stars>13,272</stars>
       <forks>1,152</forks>
       <addStars>954</addStars>
       <contributors>
@@ -158,8 +158,8 @@
       <guid>https://github.com/incoai/splash</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>4,440</stars>
-      <forks>448</forks>
+      <stars>4,447</stars>
+      <forks>451</forks>
       <addStars>2,043</addStars>
       <contributors>
         <contributor>
@@ -196,8 +196,8 @@
       <guid>https://github.com/jesdga95/basalt</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>8,269</stars>
-      <forks>1,328</forks>
+      <stars>8,302</stars>
+      <forks>1,340</forks>
       <addStars>6,823</addStars>
       <contributors>
         <contributor>
@@ -234,7 +234,7 @@
       <guid>https://github.com/kunkundi/crossdesk</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>14,346</stars>
+      <stars>14,355</stars>
       <forks>1,559</forks>
       <addStars>9,630</addStars>
       <contributors>
@@ -272,8 +272,8 @@
       <guid>https://github.com/SunshineStream/Sunshine</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>45,065</stars>
-      <forks>2,585</forks>
+      <stars>45,071</stars>
+      <forks>2,587</forks>
       <addStars>1,654</addStars>
       <contributors>
         <contributor>
@@ -300,8 +300,8 @@
       <guid>https://github.com/Niko1221/Strata</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>65,861</stars>
-      <forks>7,319</forks>
+      <stars>65,915</stars>
+      <forks>7,327</forks>
       <addStars>20,517</addStars>
       <contributors>
         <contributor>
@@ -338,8 +338,8 @@
       <guid>https://github.com/Likely7/Veyra-NRVideo</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>7,254</stars>
-      <forks>554</forks>
+      <stars>7,256</stars>
+      <forks>555</forks>
       <addStars>4,128</addStars>
       <contributors>
         <contributor>
@@ -376,8 +376,8 @@
       <guid>https://github.com/ggml-org/llama.cpp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>139,739</stars>
-      <forks>27,395</forks>
+      <stars>139,757</stars>
+      <forks>27,401</forks>
       <addStars>5,262</addStars>
       <contributors>
         <contributor>
@@ -414,7 +414,7 @@
       <guid>https://github.com/hypery11/flipper-tesla-fsd</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>1,989</stars>
+      <stars>1,990</stars>
       <forks>571</forks>
       <addStars>711</addStars>
       <contributors>
@@ -452,8 +452,8 @@
       <guid>https://github.com/throneproj/Throne</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>9,058</stars>
-      <forks>641</forks>
+      <stars>9,061</stars>
+      <forks>642</forks>
       <addStars>1,155</addStars>
       <contributors>
         <contributor>
@@ -490,8 +490,8 @@
       <guid>https://github.com/openvinotoolkit/openvino</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,893</stars>
-      <forks>3,988</forks>
+      <stars>13,897</stars>
+      <forks>3,990</forks>
       <addStars>2,757</addStars>
       <contributors>
         <contributor>
@@ -523,7 +523,7 @@
       <guid>https://github.com/k2-fsa/sherpa-onnx</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>16,704</stars>
+      <stars>16,705</stars>
       <forks>2,031</forks>
       <addStars>725</addStars>
       <contributors>
@@ -561,8 +561,8 @@
       <guid>https://github.com/Helldez/BigMoeOnEdge</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>1,682</stars>
-      <forks>172</forks>
+      <stars>1,683</stars>
+      <forks>173</forks>
       <addStars>677</addStars>
       <contributors>
         <contributor>
@@ -594,8 +594,8 @@
       <guid>https://github.com/mg-chao/snow-shot</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>8,955</stars>
-      <forks>609</forks>
+      <stars>8,956</stars>
+      <forks>610</forks>
       <addStars>1,786</addStars>
       <contributors>
         <contributor>
@@ -632,8 +632,8 @@
       <guid>https://github.com/godotengine/godot</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>122,437</stars>
-      <forks>28,015</forks>
+      <stars>122,447</stars>
+      <forks>28,018</forks>
       <addStars>2,336</addStars>
       <contributors>
         <contributor>
@@ -670,7 +670,7 @@
       <guid>https://github.com/telegramdesktop/tdesktop</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>33,933</stars>
+      <stars>33,935</stars>
       <forks>7,914</forks>
       <addStars>436</addStars>
       <contributors>
@@ -708,8 +708,8 @@
       <guid>https://github.com/ClickHouse/ClickHouse</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>51,596</stars>
-      <forks>9,480</forks>
+      <stars>51,597</stars>
+      <forks>9,481</forks>
       <addStars>790</addStars>
       <contributors>
         <contributor>

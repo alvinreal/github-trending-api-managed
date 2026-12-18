@@ -2,7 +2,7 @@
   "title": "GitHub Svelte Languages Monthly Trending",
   "description": "Monthly Trending of Svelte Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:18:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
   "items": [
     {
       "title": "imputnet/cobalt",
@@ -10,8 +10,8 @@
       "description": "best way to save what you love",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "48,044",
-      "forks": "4,344",
+      "stars": "48,047",
+      "forks": "4,346",
       "addStars": "1,863",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Open WebUI Desktop 🌐",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "3,424",
+      "stars": "3,426",
       "forks": "316",
       "addStars": "233",
       "contributors": [
@@ -69,8 +69,8 @@
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "161,444",
-      "forks": "23,401",
+      "stars": "161,455",
+      "forks": "23,403",
       "addStars": "2,812",
       "contributors": [
         {

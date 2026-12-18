@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:18:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
   "items": [
     {
       "title": "aquasecurity/trivy",
@@ -10,8 +10,8 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "41,054",
-      "forks": "1,088",
+      "stars": "41,080",
+      "forks": "1,090",
       "addStars": "320",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "41,093",
-      "forks": "2,256",
+      "stars": "41,094",
+      "forks": "2,257",
       "addStars": "246",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "66,016",
-      "forks": "6,383",
+      "stars": "66,021",
+      "forks": "6,384",
       "addStars": "23",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "An open source real-time network topology and protocols analyzer",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,090",
+      "stars": "3,096",
       "forks": "469",
       "addStars": "64",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "Find, verify, and analyze leaked credentials",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "30,187",
+      "stars": "30,194",
       "forks": "2,890",
       "addStars": "68",
       "contributors": [
@@ -180,8 +180,8 @@
       "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,730",
-      "forks": "10,407",
+      "stars": "47,733",
+      "forks": "10,411",
       "addStars": "75",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "The Go programming language",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "138,370",
-      "forks": "19,623",
+      "stars": "138,377",
+      "forks": "19,624",
       "addStars": "55",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,162",
-      "forks": "170",
+      "stars": "1,163",
+      "forks": "172",
       "addStars": "34",
       "contributors": [
         {
@@ -340,7 +340,7 @@
       "description": "An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,355",
+      "stars": "6,356",
       "forks": "789",
       "addStars": "8",
       "contributors": [
@@ -377,7 +377,7 @@
       "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,924",
+      "stars": "6,929",
       "forks": "985",
       "addStars": "68",
       "contributors": [
@@ -409,8 +409,8 @@
       "description": "Ultimate camera streaming application and universal low-latency media gateway",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "14,951",
-      "forks": "1,595",
+      "stars": "14,952",
+      "forks": "1,596",
       "addStars": "19",
       "contributors": [
         {
@@ -447,7 +447,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "5,525",
-      "forks": "939",
+      "forks": "940",
       "addStars": "18",
       "contributors": [
         {
@@ -478,7 +478,7 @@
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "39,687",
+      "stars": "39,686",
       "forks": "5,690",
       "addStars": "49",
       "contributors": [
@@ -515,8 +515,8 @@
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "31,902",
-      "forks": "1,954",
+      "stars": "31,908",
+      "forks": "1,955",
       "addStars": "41",
       "contributors": [
         {
@@ -552,8 +552,8 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "41,098",
-      "forks": "3,685",
+      "stars": "41,104",
+      "forks": "3,690",
       "addStars": "97",
       "contributors": [
         {
@@ -589,8 +589,8 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "50,217",
-      "forks": "4,743",
+      "stars": "50,226",
+      "forks": "4,746",
       "addStars": "341",
       "contributors": [
         {
@@ -626,8 +626,8 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "95,675",
-      "forks": "11,644",
+      "stars": "95,677",
+      "forks": "11,643",
       "addStars": "38",
       "contributors": [
         {

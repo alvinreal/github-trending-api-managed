@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Weekly Trending",
   "description": "Weekly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:18:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
   "items": [
     {
       "title": "Sn3akyy1/lucid",
@@ -48,7 +48,7 @@
       "language": "QML",
       "languageColor": "#44a51c",
       "stars": "13,790",
-      "forks": "1,069",
+      "forks": "1,070",
       "addStars": "104",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "8,074",
+      "stars": "8,075",
       "forks": "405",
       "addStars": "113",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "a material 3 expressive shell for hyprland based on illogical-impulse",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "336",
-      "forks": "49",
+      "stars": "337",
+      "forks": "50",
       "addStars": "47",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Arch Linux + Hyprland desktop: a Quickshell shell with a dynamic island, desktop widgets, notes and tasks, and a one-script installer",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "557",
+      "stars": "556",
       "forks": "53",
       "addStars": "17",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Usability-first dotfiles",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "16,915",
+      "stars": "16,916",
       "forks": "1,455",
       "addStars": "73",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "A good looking terminal emulator which mimics the old cathode display...",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "26,635",
+      "stars": "26,636",
       "forks": "1,056",
       "addStars": "20",
       "contributors": [

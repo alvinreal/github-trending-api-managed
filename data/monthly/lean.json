@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:18:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
   "items": [
     {
       "title": "anthropics/formal-math",
@@ -11,7 +11,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "2,544",
-      "forks": "302",
+      "forks": "301",
       "addStars": "2,080",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,877",
-      "forks": "2,082",
+      "stars": "4,878",
+      "forks": "2,084",
       "addStars": "386",
       "contributors": [
         {
@@ -122,7 +122,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "1,555",
-      "forks": "936",
+      "forks": "937",
       "addStars": "190",
       "contributors": [
         {
@@ -455,7 +455,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "978",
-      "forks": "295",
+      "forks": "296",
       "addStars": "140",
       "contributors": [
         {
@@ -529,7 +529,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "909",
-      "forks": "256",
+      "forks": "257",
       "addStars": "94",
       "contributors": [
         {

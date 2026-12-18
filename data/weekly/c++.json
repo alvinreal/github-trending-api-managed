@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:18:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
   "items": [
     {
       "title": "jesdga95/basalt",
@@ -10,8 +10,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,269",
-      "forks": "1,328",
+      "stars": "8,302",
+      "forks": "1,340",
       "addStars": "2,461",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,268",
+      "stars": "13,272",
       "forks": "1,152",
       "addStars": "263",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "65,861",
-      "forks": "7,319",
+      "stars": "65,915",
+      "forks": "7,327",
       "addStars": "5,827",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,440",
-      "forks": "448",
+      "stars": "4,447",
+      "forks": "451",
       "addStars": "536",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "15,316",
-      "forks": "2,881",
+      "stars": "15,317",
+      "forks": "2,883",
       "addStars": "198",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,776",
+      "stars": "1,777",
       "forks": "140",
       "addStars": "560",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Private, fast, and honest web browser",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "23,990",
+      "stars": "23,998",
       "forks": "777",
       "addStars": "399",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "42,833",
+      "stars": "42,838",
       "forks": "5,095",
       "addStars": "487",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,612",
+      "stars": "3,613",
       "forks": "572",
       "addStars": "104",
       "contributors": [
@@ -371,7 +371,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "4,898",
-      "forks": "646",
+      "forks": "648",
       "addStars": "160",
       "contributors": [
         {
@@ -407,8 +407,8 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,596",
-      "forks": "9,480",
+      "stars": "51,597",
+      "forks": "9,481",
       "addStars": "197",
       "contributors": [
         {
@@ -444,7 +444,7 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,379",
+      "stars": "5,381",
       "forks": "473",
       "addStars": "196",
       "contributors": [
@@ -481,8 +481,8 @@
       "description": "Industry-standard navigation-mesh toolset for games",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,808",
-      "forks": "1,942",
+      "stars": "8,811",
+      "forks": "1,943",
       "addStars": "182",
       "contributors": [
         {
@@ -518,7 +518,7 @@
       "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "24,896",
+      "stars": "24,898",
       "forks": "1,393",
       "addStars": "140",
       "contributors": [
