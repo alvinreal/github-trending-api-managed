@@ -3,7 +3,7 @@
     <title>GitHub Starlark Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Starlark Languages in GitHub</description>
-    <pubDate>Fri, 18 Dec 2026 13:49:41 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 19:18:17 GMT</pubDate>
     <item>
       <title>googleapis/googleapis</title>
       <link>https://github.com/googleapis/googleapis</link>
@@ -290,7 +290,7 @@
       <guid>https://github.com/bazelbuild/rules_rust</guid>
       <language>Starlark</language>
       <languageColor>#76d275</languageColor>
-      <stars>858</stars>
+      <stars>859</stars>
       <forks>707</forks>
       <addStars>0</addStars>
       <contributors>

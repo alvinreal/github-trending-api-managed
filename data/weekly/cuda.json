@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Weekly Trending",
   "description": "Weekly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:49:41 GMT",
+  "pubDate": "Fri, 18 Dec 2026 19:18:17 GMT",
   "items": [
     {
       "title": "flashinfer-ai/flashinfer",
@@ -11,7 +11,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "7,133",
-      "forks": "1,975",
+      "forks": "1,979",
       "addStars": "38",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "cuVS - a library for vector search and clustering on the GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "919",
+      "stars": "920",
       "forks": "284",
       "addStars": "1",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "31,741",
-      "forks": "3,857",
+      "stars": "31,744",
+      "forks": "3,858",
       "addStars": "68",
       "contributors": [
         {
@@ -159,7 +159,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "10,530",
-      "forks": "1,584",
+      "forks": "1,583",
       "addStars": "14",
       "contributors": [
         {
@@ -270,7 +270,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "9,286",
-      "forks": "1,610",
+      "forks": "1,611",
       "addStars": "19",
       "contributors": [
         {
