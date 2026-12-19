@@ -2,7 +2,7 @@
   "title": "GitHub Objective-c Languages Monthly Trending",
   "description": "Monthly Trending of Objective-c Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
+  "pubDate": "Sat, 19 Dec 2026 22:05:28 GMT",
   "items": [
     {
       "title": "objective-see/LuLu",
@@ -10,7 +10,7 @@
       "description": "LuLu is the free open-source macOS firewall",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "13,896",
+      "stars": "13,897",
       "forks": "649",
       "addStars": "292",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications.",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "2,286",
+      "stars": "2,287",
       "forks": "242",
       "addStars": "248",
       "contributors": [
@@ -106,8 +106,8 @@
       "description": "Darwin/macOS emulation layer for Linux",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "14,059",
-      "forks": "599",
+      "stars": "14,060",
+      "forks": "598",
       "addStars": "279",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "A software update framework for macOS",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "10,081",
+      "stars": "10,080",
       "forks": "1,162",
       "addStars": "160",
       "contributors": [
@@ -619,8 +619,8 @@
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "2,935",
-      "forks": "228",
+      "stars": "2,938",
+      "forks": "229",
       "addStars": "744",
       "contributors": [
         {

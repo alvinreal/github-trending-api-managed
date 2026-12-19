@@ -3,7 +3,7 @@
     <title>GitHub Vim-script Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Vim-script Languages in GitHub</description>
-    <pubDate>Sat, 19 Dec 2026 19:18:25 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 22:05:28 GMT</pubDate>
     <item>
       <title>neovim/neovim</title>
       <link>https://github.com/neovim/neovim</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/neovim/neovim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>104,471</stars>
-      <forks>7,380</forks>
+      <stars>104,476</stars>
+      <forks>7,379</forks>
       <addStars>268</addStars>
       <contributors>
         <contributor>
@@ -533,7 +533,7 @@
       <guid>https://github.com/rust-lang/rust.vim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>4,223</stars>
+      <stars>4,222</stars>
       <forks>328</forks>
       <addStars>1</addStars>
       <contributors>

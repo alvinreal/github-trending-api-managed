@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Weekly Trending",
   "description": "Weekly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
+  "pubDate": "Sat, 19 Dec 2026 22:05:28 GMT",
   "items": [
     {
       "title": "leanprover-community/mathlib4",
@@ -10,8 +10,8 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,882",
-      "forks": "2,090",
+      "stars": "4,883",
+      "forks": "2,094",
       "addStars": "57",
       "contributors": [
         {
@@ -159,7 +159,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "916",
-      "forks": "257",
+      "forks": "258",
       "addStars": "11",
       "contributors": [
         {
@@ -232,7 +232,7 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,078",
+      "stars": "11,082",
       "forks": "1,216",
       "addStars": "174",
       "contributors": [
@@ -381,7 +381,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "1,559",
-      "forks": "947",
+      "forks": "948",
       "addStars": "34",
       "contributors": [
         {
@@ -454,7 +454,7 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "981",
+      "stars": "983",
       "forks": "297",
       "addStars": "23",
       "contributors": [

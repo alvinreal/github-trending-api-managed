@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
+  "pubDate": "Sat, 19 Dec 2026 22:05:28 GMT",
   "items": [
     {
       "title": "Genymobile/scrcpy",
@@ -10,8 +10,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,584",
-      "forks": "14,495",
+      "stars": "158,589",
+      "forks": "14,496",
       "addStars": "1,452",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,594",
+      "stars": "2,605",
       "forks": "227",
       "addStars": "553",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,334",
-      "forks": "819",
+      "stars": "3,337",
+      "forks": "820",
       "addStars": "165",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Harmony Hub & Remotes next generation",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "463",
-      "forks": "52",
+      "stars": "467",
+      "forks": "53",
       "addStars": "140",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,933",
-      "forks": "1,344",
+      "stars": "14,935",
+      "forks": "1,343",
       "addStars": "476",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,818",
+      "stars": "24,835",
       "forks": "2,447",
       "addStars": "166",
       "contributors": [
@@ -232,7 +232,7 @@
       "description": "build-once run-anywhere c library",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "22,019",
+      "stars": "22,021",
       "forks": "813",
       "addStars": "383",
       "contributors": [
@@ -269,8 +269,8 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,703",
-      "forks": "383",
+      "stars": "1,705",
+      "forks": "384",
       "addStars": "135",
       "contributors": [
         {
@@ -306,8 +306,8 @@
       "description": "An advanced Kernel based root solution for Android",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "5,265",
-      "forks": "1,376",
+      "stars": "5,267",
+      "forks": "1,377",
       "addStars": "111",
       "contributors": [
         {
@@ -343,8 +343,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,725",
-      "forks": "13,733",
+      "stars": "29,729",
+      "forks": "13,735",
       "addStars": "135",
       "contributors": [
         {
@@ -380,8 +380,8 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,417",
-      "forks": "283",
+      "stars": "3,424",
+      "forks": "286",
       "addStars": "322",
       "contributors": [
         {
@@ -417,8 +417,8 @@
       "description": "FreeRDP is a free remote desktop protocol library and clients",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,192",
-      "forks": "15,638",
+      "stars": "14,194",
+      "forks": "15,639",
       "addStars": "67",
       "contributors": [
         {
@@ -454,8 +454,8 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,743",
-      "forks": "446",
+      "stars": "2,746",
+      "forks": "447",
       "addStars": "203",
       "contributors": [
         {

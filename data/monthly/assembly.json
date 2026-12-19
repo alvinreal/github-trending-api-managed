@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Monthly Trending",
   "description": "Monthly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
+  "pubDate": "Sat, 19 Dec 2026 22:05:28 GMT",
   "items": [
     {
       "title": "ThirteenAG/GTAIV.EFLC.FusionFix",
@@ -10,8 +10,8 @@
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,842",
-      "forks": "139",
+      "stars": "3,843",
+      "forks": "138",
       "addStars": "281",
       "contributors": [
         {
@@ -38,6 +38,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/41953894?s=40&v=4",
           "name": "sTc2201",
           "url": "https://github.com/sTc2201"
+        }
+      ]
+    },
+    {
+      "title": "ZigZagBoi1/V14.00-v14.23-Research",
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "831",
+      "forks": "168",
+      "addStars": "280",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/225966405?s=40&v=4",
+          "name": "ng643",
+          "url": "https://github.com/ng643"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66926735?s=40&v=4",
+          "name": "ZigZagBoi1",
+          "url": "https://github.com/ZigZagBoi1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/268842018?s=40&v=4",
+          "name": "ArjunD717",
+          "url": "https://github.com/ArjunD717"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/62601652?s=40&v=4",
+          "name": "4TheDoctor",
+          "url": "https://github.com/4TheDoctor"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     },
@@ -286,8 +323,8 @@
       "description": "A library for calling C functions from Go without Cgo",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "4,196",
-      "forks": "149",
+      "stars": "4,197",
+      "forks": "150",
       "addStars": "76",
       "contributors": [
         {
@@ -398,7 +435,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "767",
-      "forks": "168",
+      "forks": "169",
       "addStars": "11",
       "contributors": [
         {
@@ -435,7 +472,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "19,017",
-      "forks": "2,102",
+      "forks": "2,101",
       "addStars": "105",
       "contributors": [
         {

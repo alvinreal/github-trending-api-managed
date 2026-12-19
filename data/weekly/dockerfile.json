@@ -2,7 +2,7 @@
   "title": "GitHub Dockerfile Languages Weekly Trending",
   "description": "Weekly Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
+  "pubDate": "Sat, 19 Dec 2026 22:05:28 GMT",
   "items": [
     {
       "title": "docker-library/php",
@@ -47,8 +47,8 @@
       "description": "",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "2,000",
-      "forks": "1,369",
+      "stars": "2,002",
+      "forks": "1,371",
       "addStars": "40",
       "contributors": [
         {
@@ -244,7 +244,7 @@
       "description": "✅ The Node.js best practices list (July 2026)",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "105,815",
+      "stars": "105,816",
       "forks": "10,695",
       "addStars": "36",
       "contributors": [

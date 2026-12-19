@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Daily Trending",
   "description": "Daily Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
+  "pubDate": "Sat, 19 Dec 2026 22:05:28 GMT",
   "items": [
     {
       "title": "beamivalice/sushi",
@@ -10,7 +10,7 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "719",
+      "stars": "720",
       "forks": "77",
       "addStars": "10",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "A CLI tool to switch and manage Codex accounts",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,933",
+      "stars": "2,934",
       "forks": "172",
       "addStars": "3",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,794",
-      "forks": "610",
+      "stars": "2,800",
+      "forks": "611",
       "addStars": "13",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,927",
+      "stars": "2,928",
       "forks": "336",
       "addStars": "12",
       "contributors": [
@@ -180,8 +180,8 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,304",
-      "forks": "4,101",
+      "stars": "65,306",
+      "forks": "4,102",
       "addStars": "24",
       "contributors": [
         {
@@ -207,7 +207,7 @@
       "description": "Gooey is a hybrid immediate/retained mode UI library designed for building fast, GPU-rendered cross-platform applications",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "737",
+      "stars": "738",
       "forks": "11",
       "addStars": "2",
       "contributors": [
@@ -244,7 +244,7 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,522",
+      "stars": "43,525",
       "forks": "2,232",
       "addStars": "45",
       "contributors": [
@@ -281,7 +281,7 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,482",
+      "stars": "43,483",
       "forks": "3,060",
       "addStars": "4",
       "contributors": [

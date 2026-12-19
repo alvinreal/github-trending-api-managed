@@ -3,7 +3,7 @@
     <title>GitHub Lua Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Lua Languages in GitHub</description>
-    <pubDate>Sat, 19 Dec 2026 19:18:25 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 22:05:28 GMT</pubDate>
     <item>
       <title>PathOfBuildingCommunity/PathOfBuilding-PoE2</title>
       <link>https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2</link>
@@ -12,7 +12,7 @@
       <language>Lua</language>
       <languageColor>#000080</languageColor>
       <stars>2,364</stars>
-      <forks>654</forks>
+      <forks>657</forks>
       <addStars>293</addStars>
       <contributors>
         <contributor>
@@ -44,7 +44,7 @@
       <guid>https://github.com/neovim/nvim-lspconfig</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>14,037</stars>
+      <stars>14,038</stars>
       <forks>2,522</forks>
       <addStars>21</addStars>
       <contributors>
@@ -138,7 +138,7 @@
       <guid>https://github.com/folke/snacks.nvim</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>8,279</stars>
+      <stars>8,280</stars>
       <forks>539</forks>
       <addStars>12</addStars>
       <contributors>
@@ -209,8 +209,8 @@
       <guid>https://github.com/nvim-treesitter/nvim-treesitter</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>14,686</stars>
-      <forks>1,456</forks>
+      <stars>14,687</stars>
+      <forks>1,457</forks>
       <addStars>33</addStars>
       <contributors>
         <contributor>
@@ -242,7 +242,7 @@
       <guid>https://github.com/Flowseal/zapret-discord-youtube</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>38,320</stars>
+      <stars>38,329</stars>
       <forks>2,867</forks>
       <addStars>351</addStars>
       <contributors>
@@ -280,7 +280,7 @@
       <guid>https://github.com/Kong/kong</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>44,511</stars>
+      <stars>44,514</stars>
       <forks>5,261</forks>
       <addStars>43</addStars>
       <contributors>
@@ -318,7 +318,7 @@
       <guid>https://github.com/amzxyz/rime-wanxiang</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>5,402</stars>
+      <stars>5,403</stars>
       <forks>186</forks>
       <addStars>69</addStars>
       <contributors>
@@ -384,7 +384,7 @@
       <guid>https://github.com/LazyVim/LazyVim</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>28,023</stars>
+      <stars>28,024</stars>
       <forks>1,840</forks>
       <addStars>52</addStars>
       <contributors>
@@ -559,8 +559,8 @@
       <guid>https://github.com/koreader/koreader</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>31,905</stars>
-      <forks>2,111</forks>
+      <stars>31,907</stars>
+      <forks>2,112</forks>
       <addStars>150</addStars>
       <contributors>
         <contributor>
@@ -701,7 +701,7 @@
       <guid>https://github.com/folke/trouble.nvim</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>7,003</stars>
+      <stars>7,004</stars>
       <forks>222</forks>
       <addStars>26</addStars>
       <contributors>

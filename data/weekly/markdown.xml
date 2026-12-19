@@ -3,7 +3,7 @@
     <title>GitHub Markdown Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Markdown Languages in GitHub</description>
-    <pubDate>Sat, 19 Dec 2026 19:18:25 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 22:05:28 GMT</pubDate>
     <item>
       <title>mdn/content</title>
       <link>https://github.com/mdn/content</link>
@@ -49,7 +49,7 @@
       <guid>https://github.com/MicrosoftDocs/azure-docs</guid>
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
-      <stars>11,033</stars>
+      <stars>11,034</stars>
       <forks>21,694</forks>
       <addStars>6</addStars>
       <contributors>
@@ -82,8 +82,8 @@
       <guid>https://github.com/emilkowalski/skills</guid>
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
-      <stars>66,797</stars>
-      <forks>4,065</forks>
+      <stars>66,825</stars>
+      <forks>4,067</forks>
       <addStars>1,952</addStars>
       <contributors>
         <contributor>
@@ -120,8 +120,8 @@
       <guid>https://github.com/DigitalPlatDev/FreeDomain</guid>
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
-      <stars>211,737</stars>
-      <forks>4,746</forks>
+      <stars>211,748</stars>
+      <forks>4,747</forks>
       <addStars>966</addStars>
       <contributors>
         <contributor>
@@ -181,7 +181,7 @@
       <guid>https://github.com/tldr-pages/tldr</guid>
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
-      <stars>64,448</stars>
+      <stars>64,449</stars>
       <forks>5,662</forks>
       <addStars>68</addStars>
       <contributors>
@@ -219,8 +219,8 @@
       <guid>https://github.com/codecrafters-io/build-your-own-x</guid>
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
-      <stars>570,029</stars>
-      <forks>53,162</forks>
+      <stars>570,050</stars>
+      <forks>53,163</forks>
       <addStars>1,481</addStars>
       <contributors>
         <contributor>
@@ -323,7 +323,7 @@
       <guid>https://github.com/jakubkrehel/skills</guid>
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
-      <stars>14,323</stars>
+      <stars>14,327</stars>
       <forks>573</forks>
       <addStars>317</addStars>
       <contributors>
@@ -352,7 +352,7 @@
       <language>Markdown</language>
       <languageColor>#083fa1</languageColor>
       <stars>2,739</stars>
-      <forks>474</forks>
+      <forks>475</forks>
       <addStars>23</addStars>
       <contributors>
         <contributor>
@@ -412,6 +412,29 @@
           <avatar>https://avatars.githubusercontent.com/u/709807?s=40&amp;v=4</avatar>
           <name>aturon</name>
           <url>https://github.com/aturon</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>HDVinnie/TrackerHub</title>
+      <link>https://github.com/HDVinnie/TrackerHub</link>
+      <description>Monitor tracker uptime</description>
+      <guid>https://github.com/HDVinnie/TrackerHub</guid>
+      <language>Markdown</language>
+      <languageColor>#083fa1</languageColor>
+      <stars>197</stars>
+      <forks>5</forks>
+      <addStars>2</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/73812536?s=40&amp;v=4</avatar>
+          <name>upptime-bot</name>
+          <url>https://github.com/upptime-bot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12850699?s=40&amp;v=4</avatar>
+          <name>HDVinnie</name>
+          <url>https://github.com/HDVinnie</url>
         </contributor>
       </contributors>
     </item>

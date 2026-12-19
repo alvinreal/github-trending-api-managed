@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Monthly Trending",
   "description": "Monthly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
+  "pubDate": "Sat, 19 Dec 2026 22:05:28 GMT",
   "items": [
     {
       "title": "Sn3akyy1/lucid",
@@ -10,7 +10,7 @@
       "description": "A dynamic desktop shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "537",
+      "stars": "540",
       "forks": "37",
       "addStars": "171",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "MacOS Tahoe-like shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "604",
+      "stars": "603",
       "forks": "61",
       "addStars": "180",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "8,084",
+      "stars": "8,086",
       "forks": "405",
       "addStars": "399",
       "contributors": [
@@ -306,7 +306,7 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,807",
+      "stars": "13,809",
       "forks": "1,069",
       "addStars": "391",
       "contributors": [
@@ -471,7 +471,7 @@
       "description": "// A Shell // now with less bloat and more stuff!",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "2,075",
+      "stars": "2,077",
       "forks": "127",
       "addStars": "119",
       "contributors": [
@@ -582,7 +582,7 @@
       "description": "QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "669",
+      "stars": "670",
       "forks": "107",
       "addStars": "93",
       "contributors": [

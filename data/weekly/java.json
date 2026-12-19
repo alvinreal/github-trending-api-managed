@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
+  "pubDate": "Sat, 19 Dec 2026 22:05:28 GMT",
   "items": [
     {
       "title": "hxreborn/morphe-patches",
@@ -10,7 +10,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "789",
+      "stars": "791",
       "forks": "47",
       "addStars": "214",
       "contributors": [
@@ -37,7 +37,7 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,809",
+      "stars": "15,810",
       "forks": "3,476",
       "addStars": "125",
       "contributors": [
@@ -74,8 +74,8 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,477",
-      "forks": "367",
+      "stars": "2,478",
+      "forks": "368",
       "addStars": "185",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,208",
-      "forks": "773",
+      "stars": "4,217",
+      "forks": "774",
       "addStars": "265",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,457",
-      "forks": "9,378",
+      "stars": "38,458",
+      "forks": "9,379",
       "addStars": "124",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,431",
-      "forks": "8,783",
+      "stars": "67,437",
+      "forks": "8,784",
       "addStars": "601",
       "contributors": [
         {
@@ -212,7 +212,7 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,907",
+      "stars": "12,908",
       "forks": "3,582",
       "addStars": "39",
       "contributors": [
@@ -249,8 +249,8 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,748",
-      "forks": "10,312",
+      "stars": "40,751",
+      "forks": "10,313",
       "addStars": "126",
       "contributors": [
         {
@@ -308,8 +308,8 @@
       "description": "Design patterns implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "94,982",
-      "forks": "27,277",
+      "stars": "94,984",
+      "forks": "27,276",
       "addStars": "100",
       "contributors": [
         {
@@ -367,7 +367,7 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "565",
+      "stars": "568",
       "forks": "103",
       "addStars": "117",
       "contributors": [
@@ -405,7 +405,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "6,017",
-      "forks": "1,002",
+      "forks": "1,003",
       "addStars": "21",
       "contributors": [
         {
@@ -441,7 +441,7 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,500",
+      "stars": "41,502",
       "forks": "4,126",
       "addStars": "172",
       "contributors": [
@@ -478,7 +478,7 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,597",
+      "stars": "67,600",
       "forks": "21,591",
       "addStars": "117",
       "contributors": [
@@ -547,7 +547,7 @@
       "description": "Apache Camel is an open source integration framework with 350+ connectors. Write routes in Java, YAML, or XML. Run on Spring Boot, Quarkus, or standalone. Apache License 2.0.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,450",
+      "stars": "6,451",
       "forks": "5,216",
       "addStars": "7",
       "contributors": [
@@ -580,7 +580,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "13,614",
-      "forks": "3,944",
+      "forks": "3,943",
       "addStars": "32",
       "contributors": [
         {

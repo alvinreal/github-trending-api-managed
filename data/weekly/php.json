@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Weekly Trending",
   "description": "Weekly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
+  "pubDate": "Sat, 19 Dec 2026 22:05:28 GMT",
   "items": [
     {
       "title": "monicahq/monica",
@@ -10,7 +10,7 @@
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "26,110",
+      "stars": "26,111",
       "forks": "2,666",
       "addStars": "104",
       "contributors": [
@@ -85,7 +85,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "9,283",
-      "forks": "5,066",
+      "forks": "5,065",
       "addStars": "4",
       "contributors": [
         {
@@ -191,7 +191,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "28,573",
-      "forks": "3,435",
+      "forks": "3,434",
       "addStars": "47",
       "contributors": [
         {
@@ -333,7 +333,7 @@
       "description": "Free and Open Source ERP software",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "12,478",
+      "stars": "12,479",
       "forks": "668",
       "addStars": "54",
       "contributors": [
@@ -471,7 +471,7 @@
       "description": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "7,989",
+      "stars": "7,992",
       "forks": "3,674",
       "addStars": "34",
       "contributors": [
@@ -545,8 +545,8 @@
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "37,896",
-      "forks": "5,498",
+      "stars": "37,899",
+      "forks": "5,500",
       "addStars": "117",
       "contributors": [
         {
@@ -619,7 +619,7 @@
       "description": "A free, self-hostable news aggregator…",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "16,816",
+      "stars": "16,818",
       "forks": "1,413",
       "addStars": "56",
       "contributors": [
@@ -657,7 +657,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "5,178",
-      "forks": "3,915",
+      "forks": "3,916",
       "addStars": "3",
       "contributors": [
         {
@@ -730,7 +730,7 @@
       "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "75,411",
+      "stars": "75,414",
       "forks": "25,206",
       "addStars": "166",
       "contributors": [
@@ -762,8 +762,8 @@
       "description": "The RSS feed for websites missing it",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "9,414",
-      "forks": "1,279",
+      "stars": "9,413",
+      "forks": "1,280",
       "addStars": "12",
       "contributors": [
         {

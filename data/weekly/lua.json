@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Weekly Trending",
   "description": "Weekly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
+  "pubDate": "Sat, 19 Dec 2026 22:05:28 GMT",
   "items": [
     {
       "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
@@ -11,7 +11,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "2,364",
-      "forks": "654",
+      "forks": "657",
       "addStars": "293",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "Quickstart configs for Nvim LSP",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,037",
+      "stars": "14,038",
       "forks": "2,522",
       "addStars": "21",
       "contributors": [
@@ -133,7 +133,7 @@
       "description": "🍿 A collection of QoL plugins for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "8,279",
+      "stars": "8,280",
       "forks": "539",
       "addStars": "12",
       "contributors": [
@@ -202,8 +202,8 @@
       "description": "Nvim Treesitter configurations and abstraction layer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,686",
-      "forks": "1,456",
+      "stars": "14,687",
+      "forks": "1,457",
       "addStars": "33",
       "contributors": [
         {
@@ -234,7 +234,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,320",
+      "stars": "38,329",
       "forks": "2,867",
       "addStars": "351",
       "contributors": [
@@ -271,7 +271,7 @@
       "description": "🦍 The API and AI Gateway",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "44,511",
+      "stars": "44,514",
       "forks": "5,261",
       "addStars": "43",
       "contributors": [
@@ -308,7 +308,7 @@
       "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,402",
+      "stars": "5,403",
       "forks": "186",
       "addStars": "69",
       "contributors": [
@@ -372,7 +372,7 @@
       "description": "Neovim config for the lazy",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "28,023",
+      "stars": "28,024",
       "forks": "1,840",
       "addStars": "52",
       "contributors": [
@@ -542,8 +542,8 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "31,905",
-      "forks": "2,111",
+      "stars": "31,907",
+      "forks": "2,112",
       "addStars": "150",
       "contributors": [
         {
@@ -680,7 +680,7 @@
       "description": "🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble your code is causing.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,003",
+      "stars": "7,004",
       "forks": "222",
       "addStars": "26",
       "contributors": [
