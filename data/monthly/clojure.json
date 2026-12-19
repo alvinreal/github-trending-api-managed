@@ -2,7 +2,7 @@
   "title": "GitHub Clojure Languages Monthly Trending",
   "description": "Monthly Trending of Clojure Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 06:10:16 GMT",
+  "pubDate": "Sat, 19 Dec 2026 07:18:22 GMT",
   "items": [
     {
       "title": "metabase/metabase",
@@ -10,8 +10,8 @@
       "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data 📊",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "51,004",
-      "forks": "7,146",
+      "stars": "51,005",
+      "forks": "7,147",
       "addStars": "695",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Clojure",
       "languageColor": "#db5855",
       "stars": "63,608",
-      "forks": "4,584",
+      "forks": "4,585",
       "addStars": "1,200",
       "contributors": [
         {

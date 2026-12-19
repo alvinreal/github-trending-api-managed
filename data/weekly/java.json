@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 06:10:16 GMT",
+  "pubDate": "Sat, 19 Dec 2026 07:18:22 GMT",
   "items": [
     {
       "title": "microg/GmsCore",
@@ -148,7 +148,7 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,368",
+      "stars": "67,376",
       "forks": "8,775",
       "addStars": "601",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,106",
+      "stars": "4,122",
       "forks": "762",
       "addStars": "265",
       "contributors": [
@@ -276,7 +276,7 @@
       "description": "Design patterns implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "94,979",
+      "stars": "94,978",
       "forks": "27,279",
       "addStars": "100",
       "contributors": [
@@ -304,7 +304,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "38,450",
-      "forks": "9,374",
+      "forks": "9,375",
       "addStars": "124",
       "contributors": [
         {
@@ -336,7 +336,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "561",
-      "forks": "102",
+      "forks": "103",
       "addStars": "117",
       "contributors": [
         {
@@ -478,7 +478,7 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "14,221",
+      "stars": "14,222",
       "forks": "1,926",
       "addStars": "89",
       "contributors": [
@@ -552,7 +552,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,017",
+      "stars": "1,021",
       "forks": "134",
       "addStars": "175",
       "contributors": [
@@ -584,7 +584,7 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,739",
+      "stars": "40,740",
       "forks": "10,310",
       "addStars": "126",
       "contributors": [
@@ -616,7 +616,7 @@
       "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,114",
+      "stars": "16,116",
       "forks": "2,582",
       "addStars": "102",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 06:10:16 GMT",
+  "pubDate": "Sat, 19 Dec 2026 07:18:22 GMT",
   "items": [
     {
       "title": "Genymobile/scrcpy",
@@ -10,8 +10,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,530",
-      "forks": "14,484",
+      "stars": "158,533",
+      "forks": "14,485",
       "addStars": "1,452",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,306",
+      "stars": "24,309",
       "forks": "2,511",
       "addStars": "1,017",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,881",
-      "forks": "1,337",
+      "stars": "14,890",
+      "forks": "1,338",
       "addStars": "476",
       "contributors": [
         {
@@ -232,8 +232,8 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,687",
-      "forks": "374",
+      "stars": "1,688",
+      "forks": "376",
       "addStars": "135",
       "contributors": [
         {
@@ -269,8 +269,8 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,375",
-      "forks": "278",
+      "stars": "3,376",
+      "forks": "279",
       "addStars": "322",
       "contributors": [
         {

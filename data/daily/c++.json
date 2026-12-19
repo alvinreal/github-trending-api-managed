@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 06:10:16 GMT",
+  "pubDate": "Sat, 19 Dec 2026 07:18:22 GMT",
   "items": [
     {
       "title": "protocolbuffers/protobuf",
@@ -48,7 +48,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "2,512",
-      "forks": "315",
+      "forks": "316",
       "addStars": "13",
       "contributors": [
         {
@@ -85,7 +85,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "12,316",
-      "forks": "5,896",
+      "forks": "5,897",
       "addStars": "10",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,975",
-      "forks": "610",
+      "stars": "8,978",
+      "forks": "611",
       "addStars": "48",
       "contributors": [
         {
@@ -154,7 +154,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "13,899",
-      "forks": "3,991",
+      "forks": "3,992",
       "addStars": "9",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large Language Models on edge devices.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "7,157",
+      "stars": "7,158",
       "forks": "835",
       "addStars": "18",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "super repo for rocm systems projects",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "598",
+      "stars": "599",
       "forks": "547",
       "addStars": "2",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "The 7-Zip derivative intended for the modern Windows experience",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "16,931",
+      "stars": "16,934",
       "forks": "455",
       "addStars": "34",
       "contributors": [
@@ -402,7 +402,7 @@
       "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,232",
+      "stars": "4,233",
       "forks": "635",
       "addStars": "55",
       "contributors": [
@@ -439,7 +439,7 @@
       "description": "Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "18,305",
+      "stars": "18,306",
       "forks": "2,698",
       "addStars": "16",
       "contributors": [

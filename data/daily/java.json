@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Daily Trending",
   "description": "Daily Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 06:10:16 GMT",
+  "pubDate": "Sat, 19 Dec 2026 07:18:22 GMT",
   "items": [
     {
       "title": "unitycatalog/unitycatalog",
@@ -10,7 +10,7 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,106",
+      "stars": "4,122",
       "forks": "762",
       "addStars": "68",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,114",
+      "stars": "16,116",
       "forks": "2,582",
       "addStars": "25",
       "contributors": [
@@ -85,7 +85,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "81,994",
-      "forks": "41,989",
+      "forks": "41,990",
       "addStars": "40",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "26,920",
+      "stars": "26,922",
       "forks": "7,818",
       "addStars": "10",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,562",
-      "forks": "21,586",
+      "stars": "67,564",
+      "forks": "21,587",
       "addStars": "13",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,017",
+      "stars": "1,021",
       "forks": "134",
       "addStars": "13",
       "contributors": [
@@ -217,8 +217,8 @@
       "description": "Build distributed, production-grade, long-running agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,694",
-      "forks": "1,737",
+      "stars": "6,695",
+      "forks": "1,738",
       "addStars": "9",
       "contributors": [
         {
@@ -286,7 +286,7 @@
       "description": "Design patterns implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "94,979",
+      "stars": "94,978",
       "forks": "27,279",
       "addStars": "19",
       "contributors": [
@@ -313,7 +313,7 @@
       "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "13,862",
+      "stars": "13,866",
       "forks": "650",
       "addStars": "15",
       "contributors": [
@@ -414,7 +414,7 @@
       "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "48,835",
+      "stars": "48,836",
       "forks": "16,213",
       "addStars": "14",
       "contributors": [
@@ -451,7 +451,7 @@
       "description": "Agentic AI Framework for Java Developers",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "11,269",
+      "stars": "11,268",
       "forks": "2,510",
       "addStars": "7",
       "contributors": [
@@ -525,7 +525,7 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "644",
+      "stars": "646",
       "forks": "66",
       "addStars": "10",
       "contributors": [
@@ -563,7 +563,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "34,508",
-      "forks": "15,775",
+      "forks": "15,776",
       "addStars": "11",
       "contributors": [
         {
@@ -600,7 +600,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "38,450",
-      "forks": "9,374",
+      "forks": "9,375",
       "addStars": "22",
       "contributors": [
         {
@@ -631,8 +631,8 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,476",
-      "forks": "2,905",
+      "stars": "30,479",
+      "forks": "2,906",
       "addStars": "8",
       "contributors": [
         {

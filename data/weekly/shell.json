@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Weekly Trending",
   "description": "Weekly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 06:10:16 GMT",
+  "pubDate": "Sat, 19 Dec 2026 07:18:22 GMT",
   "items": [
     {
       "title": "mattpocock/skills",
@@ -10,8 +10,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "352,274",
-      "forks": "29,872",
+      "stars": "352,333",
+      "forks": "29,881",
       "addStars": "7,192",
       "contributors": [
         {
@@ -37,8 +37,8 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "27,405",
-      "forks": "3,143",
+      "stars": "27,407",
+      "forks": "3,144",
       "addStars": "265",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "176,856",
-      "forks": "28,920",
+      "stars": "176,861",
+      "forks": "28,921",
       "addStars": "2,749",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,590",
+      "stars": "3,591",
       "forks": "357",
       "addStars": "245",
       "contributors": [
@@ -138,7 +138,7 @@
       "description": "Talk to one agent. Ship with a crew.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "9,731",
+      "stars": "9,732",
       "forks": "2,920",
       "addStars": "223",
       "contributors": [
@@ -207,8 +207,8 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "17,624",
-      "forks": "4,646",
+      "stars": "17,625",
+      "forks": "4,647",
       "addStars": "75",
       "contributors": [
         {
@@ -276,7 +276,7 @@
       "description": "Personal VPN using Shadowsocks and v2ray",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "2,590",
+      "stars": "2,591",
       "forks": "1,454",
       "addStars": "60",
       "contributors": [
@@ -298,7 +298,7 @@
       "description": "Proxmox VE Helper-Scripts (Community Edition)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "30,365",
+      "stars": "30,366",
       "forks": "2,989",
       "addStars": "90",
       "contributors": [
@@ -325,7 +325,7 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "28,668",
+      "stars": "28,670",
       "forks": "2,369",
       "addStars": "177",
       "contributors": [
@@ -426,7 +426,7 @@
       "description": "Xray、Tuic、hysteria2、sing-box 八合一一键脚本",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "22,704",
+      "stars": "22,705",
       "forks": "5,565",
       "addStars": "117",
       "contributors": [

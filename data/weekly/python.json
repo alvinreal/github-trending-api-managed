@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 06:10:16 GMT",
+  "pubDate": "Sat, 19 Dec 2026 07:18:22 GMT",
   "items": [
     {
       "title": "BitterSecurity/Decepticon",
@@ -10,8 +10,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,118",
-      "forks": "3,382",
+      "stars": "20,145",
+      "forks": "3,388",
       "addStars": "8,898",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,892",
-      "forks": "2,414",
+      "stars": "25,911",
+      "forks": "2,416",
       "addStars": "3,197",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "274,344",
-      "forks": "62,687",
+      "stars": "274,349",
+      "forks": "62,689",
       "addStars": "3,924",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "50,182",
+      "stars": "50,186",
       "forks": "8,245",
       "addStars": "1,406",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,676",
+      "stars": "6,699",
       "forks": "685",
       "addStars": "1,173",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,119",
+      "stars": "3,125",
       "forks": "767",
       "addStars": "677",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,231",
+      "stars": "24,233",
       "forks": "2,507",
       "addStars": "860",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,493",
+      "stars": "13,498",
       "forks": "1,113",
       "addStars": "2,218",
       "contributors": [
@@ -323,8 +323,8 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "74,877",
-      "forks": "9,248",
+      "stars": "74,894",
+      "forks": "9,251",
       "addStars": "5,110",
       "contributors": [
         {
@@ -360,7 +360,7 @@
       "description": "Skills Catalog for Codex",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,478",
+      "stars": "30,479",
       "forks": "2,186",
       "addStars": "1,046",
       "contributors": [
@@ -397,8 +397,8 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "65,907",
-      "forks": "11,624",
+      "stars": "65,929",
+      "forks": "11,626",
       "addStars": "1,372",
       "contributors": [
         {
@@ -456,8 +456,8 @@
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,931",
-      "forks": "4,644",
+      "stars": "43,934",
+      "forks": "4,642",
       "addStars": "490",
       "contributors": [
         {
@@ -488,8 +488,8 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,265",
-      "forks": "2,868",
+      "stars": "20,266",
+      "forks": "2,867",
       "addStars": "687",
       "contributors": [
         {
@@ -525,8 +525,8 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "84,651",
-      "forks": "7,921",
+      "stars": "84,656",
+      "forks": "7,922",
       "addStars": "1,344",
       "contributors": [
         {
@@ -557,7 +557,7 @@
       "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,552",
+      "stars": "10,556",
       "forks": "1,739",
       "addStars": "578",
       "contributors": [
@@ -579,8 +579,8 @@
       "description": "Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,390",
-      "forks": "383",
+      "stars": "24,400",
+      "forks": "384",
       "addStars": "2,345",
       "contributors": [
         {

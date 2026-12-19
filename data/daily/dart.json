@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Daily Trending",
   "description": "Daily Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 06:10:16 GMT",
+  "pubDate": "Sat, 19 Dec 2026 07:18:22 GMT",
   "items": [
     {
       "title": "KaringX/clashmi",
@@ -10,7 +10,7 @@
       "description": "Clash Mihomo for iOS/MacOS/Android/Windows/Linux",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,249",
+      "stars": "11,251",
       "forks": "693",
       "addStars": "22",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "「什锦铺」免费开源的内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定 | Flutter UI + Rust 核心 | Android / Windows / Linux | 无广告",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,153",
-      "forks": "326",
+      "stars": "2,156",
+      "forks": "327",
       "addStars": "22",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "34,097",
+      "stars": "34,100",
       "forks": "4,688",
       "addStars": "21",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "SkyStream is a modern, cross-platform media streaming client inspired by CloudStream. It uses a custom JavaScript runtime for plugins, allowing users to scrape and stream content from various sources on Android, iOS, Windows, macOS, and Linux from a single codebase.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "780",
+      "stars": "782",
       "forks": "88",
       "addStars": "1",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "🤖 An open-source ebook reader built entirely with AI assistance. Third-party client, frontend interface only.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,673",
+      "stars": "1,675",
       "forks": "62",
       "addStars": "8",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "17,226",
+      "stars": "17,227",
       "forks": "11,035",
       "addStars": "17",
       "contributors": [
@@ -323,8 +323,8 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,189",
-      "forks": "3,355",
+      "stars": "35,192",
+      "forks": "3,356",
       "addStars": "31",
       "contributors": [
         {
@@ -360,7 +360,7 @@
       "description": "A collection of useful packages maintained by the Flutter team",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,358",
+      "stars": "5,359",
       "forks": "4,182",
       "addStars": "2",
       "contributors": [
@@ -456,7 +456,7 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,396",
+      "stars": "1,397",
       "forks": "270",
       "addStars": "11",
       "contributors": [
@@ -599,7 +599,7 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "104,779",
+      "stars": "104,794",
       "forks": "6,115",
       "addStars": "198",
       "contributors": [

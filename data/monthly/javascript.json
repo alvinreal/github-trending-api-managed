@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Monthly Trending",
   "description": "Monthly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 06:10:16 GMT",
+  "pubDate": "Sat, 19 Dec 2026 07:18:22 GMT",
   "items": [
     {
       "title": "openai/plugins",
@@ -10,8 +10,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,090",
-      "forks": "1,418",
+      "stars": "12,114",
+      "forks": "1,421",
       "addStars": "3,939",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "42,599",
-      "forks": "2,805",
+      "stars": "42,623",
+      "forks": "2,809",
       "addStars": "8,378",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "67,122",
-      "forks": "10,046",
+      "stars": "67,126",
+      "forks": "10,047",
       "addStars": "6,037",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "121,644",
-      "forks": "37,361",
+      "stars": "121,649",
+      "forks": "37,363",
       "addStars": "2,949",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "216,164",
-      "forks": "12,709",
+      "stars": "216,191",
+      "forks": "12,712",
       "addStars": "22,879",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "324,781",
-      "forks": "47,485",
+      "stars": "324,802",
+      "forks": "47,487",
       "addStars": "19,648",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "112,201",
-      "forks": "7,692",
+      "stars": "112,210",
+      "forks": "7,694",
       "addStars": "14,824",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "28,605",
-      "forks": "1,608",
+      "stars": "28,617",
+      "forks": "1,609",
       "addStars": "5,137",
       "contributors": [
         {
@@ -291,7 +291,7 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,616",
+      "stars": "33,615",
       "forks": "3,267",
       "addStars": "2,558",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "74,883",
+      "stars": "74,884",
       "forks": "12,211",
       "addStars": "3,396",
       "contributors": [
@@ -402,7 +402,7 @@
       "description": "Vercel's official collection of agent skills",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "36,100",
+      "stars": "36,102",
       "forks": "3,167",
       "addStars": "1,719",
       "contributors": [
@@ -439,8 +439,8 @@
       "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "52,419",
-      "forks": "3,825",
+      "stars": "52,421",
+      "forks": "3,827",
       "addStars": "1,058",
       "contributors": [
         {

@@ -3,7 +3,7 @@
     <title>GitHub Dockerfile Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Dockerfile Languages in GitHub</description>
-    <pubDate>Sat, 19 Dec 2026 06:10:16 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 07:18:22 GMT</pubDate>
     <item>
       <title>docker-library/php</title>
       <link>https://github.com/docker-library/php</link>
@@ -262,7 +262,7 @@
       <guid>https://github.com/nodejs/docker-node</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>8,602</stars>
+      <stars>8,603</stars>
       <forks>1,981</forks>
       <addStars>1</addStars>
       <contributors>
@@ -367,7 +367,7 @@
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
       <stars>29</stars>
-      <forks>4,140</forks>
+      <forks>4,141</forks>
       <addStars>0</addStars>
       <contributors>
         <contributor>
@@ -384,7 +384,7 @@
       <guid>https://github.com/autowarefoundation/autoware</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>12,326</stars>
+      <stars>12,327</stars>
       <forks>3,756</forks>
       <addStars>3</addStars>
       <contributors>

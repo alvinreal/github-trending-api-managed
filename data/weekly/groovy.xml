@@ -3,7 +3,7 @@
     <title>GitHub Groovy Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Groovy Languages in GitHub</description>
-    <pubDate>Sat, 19 Dec 2026 06:10:16 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 07:18:22 GMT</pubDate>
     <item>
       <title>apache/groovy</title>
       <link>https://github.com/apache/groovy</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/apache/groovy</guid>
       <language>Groovy</language>
       <languageColor>#4298b8</languageColor>
-      <stars>5,507</stars>
+      <stars>5,508</stars>
       <forks>1,917</forks>
       <addStars>6</addStars>
       <contributors>
@@ -315,7 +315,7 @@
       <guid>https://github.com/jenkinsci/job-dsl-plugin</guid>
       <language>Groovy</language>
       <languageColor>#4298b8</languageColor>
-      <stars>1,924</stars>
+      <stars>1,925</stars>
       <forks>819</forks>
       <addStars>1</addStars>
       <contributors>
