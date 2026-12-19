@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
+  "pubDate": "Sat, 19 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "LadybirdBrowser/ladybird",
@@ -10,9 +10,9 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "72,219",
+      "stars": "72,229",
       "forks": "3,493",
-      "addStars": "5,219",
+      "addStars": "5,331",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5954907?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "136,229",
-      "forks": "22,493",
-      "addStars": "6,516",
+      "stars": "136,247",
+      "forks": "22,495",
+      "addStars": "6,558",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/71636191?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Local voice dictation for mac, windows and linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,095",
-      "forks": "853",
-      "addStars": "3,782",
+      "stars": "11,105",
+      "forks": "854",
+      "addStars": "3,711",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7587245?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,298",
-      "forks": "1,845",
-      "addStars": "13,825",
+      "stars": "22,368",
+      "forks": "1,854",
+      "addStars": "14,331",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,056",
-      "forks": "886",
-      "addStars": "22,289",
+      "stars": "26,173",
+      "forks": "891",
+      "addStars": "23,631",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,938",
-      "forks": "3,389",
-      "addStars": "4,470",
+      "stars": "23,943",
+      "forks": "3,391",
+      "addStars": "4,559",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
@@ -222,9 +222,9 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,696",
+      "stars": "5,706",
       "forks": "320",
-      "addStars": "4,410",
+      "addStars": "4,691",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/102880056?s=40&v=4",
@@ -259,9 +259,9 @@
       "description": "herdr-core: terminals for coding agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,290",
-      "forks": "392",
-      "addStars": "505",
+      "stars": "1,291",
+      "forks": "393",
+      "addStars": "492",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7064011?s=40&v=4",
@@ -297,8 +297,8 @@
       "language": "Rust",
       "languageColor": "#dea584",
       "stars": "35,743",
-      "forks": "3,715",
-      "addStars": "2,644",
+      "forks": "3,713",
+      "addStars": "2,619",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/22748003?s=40&v=4",
@@ -333,9 +333,9 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,778",
-      "forks": "2,658",
-      "addStars": "1,616",
+      "stars": "26,780",
+      "forks": "2,660",
+      "addStars": "1,603",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/33632126?s=40&v=4",
@@ -370,9 +370,9 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,302",
+      "stars": "7,305",
       "forks": "276",
-      "addStars": "4,415",
+      "addStars": "4,421",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&v=4",
@@ -409,7 +409,7 @@
       "languageColor": "#dea584",
       "stars": "23,138",
       "forks": "2,474",
-      "addStars": "375",
+      "addStars": "376",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/316880?s=40&v=4",
@@ -439,9 +439,9 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,773",
-      "forks": "628",
-      "addStars": "2,247",
+      "stars": "4,787",
+      "forks": "629",
+      "addStars": "2,256",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&v=4",
@@ -476,9 +476,9 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "28,386",
-      "forks": "3,469",
-      "addStars": "9,941",
+      "stars": "28,401",
+      "forks": "3,470",
+      "addStars": "9,931",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/57962439?s=40&v=4",
@@ -513,9 +513,9 @@
       "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,439",
-      "forks": "281",
-      "addStars": "1,081",
+      "stars": "2,444",
+      "forks": "282",
+      "addStars": "1,074",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/67194087?s=40&v=4",
@@ -550,9 +550,9 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,093",
+      "stars": "5,102",
       "forks": "439",
-      "addStars": "1,966",
+      "addStars": "2,032",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",

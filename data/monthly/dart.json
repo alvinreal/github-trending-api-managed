@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
+  "pubDate": "Sat, 19 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,9 +10,9 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "104,722",
-      "forks": "6,110",
-      "addStars": "5,397",
+      "stars": "104,736",
+      "forks": "6,111",
+      "addStars": "5,392",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/38380847?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Flutter 多端独立影视应用",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,950",
+      "stars": "4,949",
       "forks": "634",
-      "addStars": "3,175",
+      "addStars": "3,061",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/52587647?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,183",
+      "stars": "35,184",
       "forks": "3,354",
-      "addStars": "1,230",
+      "addStars": "1,209",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/114227601?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,162",
-      "forks": "2,003",
-      "addStars": "986",
+      "stars": "31,164",
+      "forks": "2,006",
+      "addStars": "980",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/24503581?s=40&v=4",
@@ -155,7 +155,7 @@
       "languageColor": "#00B4AB",
       "stars": "2,026",
       "forks": "451",
-      "addStars": "368",
+      "addStars": "375",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/54399984?s=40&v=4",
@@ -222,9 +222,9 @@
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "80,629",
-      "forks": "6,506",
-      "addStars": "1,676",
+      "stars": "80,633",
+      "forks": "6,507",
+      "addStars": "1,644",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/86001920?s=40&v=4",
@@ -261,7 +261,7 @@
       "languageColor": "#00ADD8",
       "stars": "34,091",
       "forks": "4,687",
-      "addStars": "550",
+      "addStars": "562",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/68148142?s=40&v=4",
@@ -277,6 +277,11 @@
           "avatar": "https://avatars.githubusercontent.com/u/30739658?s=40&v=4",
           "name": "WhitePaper233",
           "url": "https://github.com/WhitePaper233"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33657086?s=40&v=4",
+          "name": "regancz",
+          "url": "https://github.com/regancz"
         }
       ]
     },
@@ -288,7 +293,7 @@
       "languageColor": "#00B4AB",
       "stars": "11,244",
       "forks": "692",
-      "addStars": "736",
+      "addStars": "728",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/167741400?s=40&v=4",
@@ -325,7 +330,7 @@
       "languageColor": "#00B4AB",
       "stars": "2,584",
       "forks": "309",
-      "addStars": "775",
+      "addStars": "767",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/193412982?s=40&v=4",
@@ -360,9 +365,9 @@
       "description": "文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,920",
+      "stars": "2,926",
       "forks": "254",
-      "addStars": "1,193",
+      "addStars": "1,151",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/56110960?s=40&v=4",
@@ -382,9 +387,9 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,299",
+      "stars": "22,303",
       "forks": "1,898",
-      "addStars": "1,411",
+      "addStars": "1,370",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/114972867?s=40&v=4",
@@ -419,9 +424,9 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,393",
+      "stars": "1,394",
       "forks": "270",
-      "addStars": "366",
+      "addStars": "372",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/103554043?s=40&v=4",
@@ -444,9 +449,9 @@
           "url": "https://github.com/Brady3035"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/8642053?s=40&v=4",
+          "name": "Witska",
+          "url": "https://github.com/Witska"
         }
       ]
     },
@@ -458,7 +463,7 @@
       "languageColor": "#00B4AB",
       "stars": "3,251",
       "forks": "475",
-      "addStars": "311",
+      "addStars": "285",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/24407484?s=40&v=4",
@@ -488,8 +493,8 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,771",
-      "forks": "755",
+      "stars": "22,780",
+      "forks": "757",
       "addStars": "1,194",
       "contributors": [
         {
@@ -527,7 +532,7 @@
       "languageColor": "#00B4AB",
       "stars": "5,061",
       "forks": "584",
-      "addStars": "502",
+      "addStars": "440",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/49580479?s=40&v=4",
@@ -564,7 +569,7 @@
       "languageColor": "#00B4AB",
       "stars": "690",
       "forks": "86",
-      "addStars": "140",
+      "addStars": "137",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/88382789?s=40&v=4",

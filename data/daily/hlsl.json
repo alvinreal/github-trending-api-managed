@@ -2,7 +2,7 @@
   "title": "GitHub Hlsl Languages Daily Trending",
   "description": "Daily Trending of Hlsl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
+  "pubDate": "Sat, 19 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "clshortfuse/renodx",
@@ -10,9 +10,9 @@
       "description": "Renovation Engine for DirectX Games",
       "language": "HLSL",
       "languageColor": "#aace60",
-      "stars": "4,990",
+      "stars": "4,991",
       "forks": "240",
-      "addStars": "5",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/9271155?s=40&v=4",
@@ -49,7 +49,7 @@
       "languageColor": "#aace60",
       "stars": "996",
       "forks": "90",
-      "addStars": "3",
+      "addStars": "6",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7011366?s=40&v=4",
@@ -84,7 +84,7 @@
       "description": "A general-purpose window upscaler for Windows 10/11.",
       "language": "HLSL",
       "languageColor": "#aace60",
-      "stars": "16,940",
+      "stars": "16,942",
       "forks": "857",
       "addStars": "17",
       "contributors": [

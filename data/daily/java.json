@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Daily Trending",
   "description": "Daily Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
+  "pubDate": "Sat, 19 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "unitycatalog/unitycatalog",
@@ -10,9 +10,9 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "3,983",
-      "forks": "752",
-      "addStars": "112",
+      "stars": "4,028",
+      "forks": "757",
+      "addStars": "68",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/132314663?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,108",
-      "forks": "2,581",
-      "addStars": "26",
+      "stars": "16,111",
+      "forks": "2,583",
+      "addStars": "25",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -86,7 +86,7 @@
       "languageColor": "#b07219",
       "stars": "81,993",
       "forks": "41,990",
-      "addStars": "39",
+      "addStars": "40",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/914682?s=40&v=4",
@@ -122,7 +122,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "26,919",
-      "forks": "7,817",
+      "forks": "7,818",
       "addStars": "10",
       "contributors": [
         {
@@ -218,8 +218,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "6,693",
-      "forks": "1,734",
-      "addStars": "12",
+      "forks": "1,735",
+      "addStars": "9",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18097545?s=40&v=4",
@@ -249,9 +249,9 @@
       "description": "MCP Server for Ghidra",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,330",
+      "stars": "12,331",
       "forks": "1,362",
-      "addStars": "25",
+      "addStars": "27",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/123765654?s=40&v=4",
@@ -286,9 +286,9 @@
       "description": "Design patterns implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "94,985",
+      "stars": "94,983",
       "forks": "27,279",
-      "addStars": "23",
+      "addStars": "19",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/582346?s=40&v=4",
@@ -313,9 +313,9 @@
       "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "13,859",
+      "stars": "13,860",
       "forks": "650",
-      "addStars": "8",
+      "addStars": "15",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2387841?s=40&v=4",
@@ -351,7 +351,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "13,527",
-      "forks": "2,765",
+      "forks": "2,766",
       "addStars": "7",
       "contributors": [
         {
@@ -384,7 +384,7 @@
       "languageColor": "#b07219",
       "stars": "4,978",
       "forks": "3,751",
-      "addStars": "3",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1366654?s=40&v=4",
@@ -415,8 +415,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "48,832",
-      "forks": "16,215",
-      "addStars": "15",
+      "forks": "16,214",
+      "addStars": "14",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3162115?s=40&v=4",
@@ -453,7 +453,7 @@
       "languageColor": "#b07219",
       "stars": "11,270",
       "forks": "2,509",
-      "addStars": "6",
+      "addStars": "7",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18097545?s=40&v=4",
@@ -490,7 +490,7 @@
       "languageColor": "#b07219",
       "stars": "2,741",
       "forks": "3,127",
-      "addStars": "5",
+      "addStars": "6",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7602740?s=40&v=4",
@@ -525,7 +525,7 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "642",
+      "stars": "643",
       "forks": "66",
       "addStars": "10",
       "contributors": [
@@ -564,7 +564,7 @@
       "languageColor": "#b07219",
       "stars": "34,508",
       "forks": "15,774",
-      "addStars": "10",
+      "addStars": "11",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8959638?s=40&v=4",
@@ -599,7 +599,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,447",
+      "stars": "38,450",
       "forks": "9,373",
       "addStars": "22",
       "contributors": [
@@ -633,7 +633,7 @@
       "languageColor": "#b07219",
       "stars": "30,475",
       "forks": "2,905",
-      "addStars": "10",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",

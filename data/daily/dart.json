@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Daily Trending",
   "description": "Daily Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
+  "pubDate": "Sat, 19 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "KaringX/clashmi",
@@ -12,7 +12,7 @@
       "languageColor": "#00B4AB",
       "stars": "11,244",
       "forks": "692",
-      "addStars": "23",
+      "addStars": "22",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/167741400?s=40&v=4",
@@ -49,7 +49,7 @@
       "languageColor": "#00B4AB",
       "stars": "1,154",
       "forks": "220",
-      "addStars": "15",
+      "addStars": "14",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127765312?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "「什锦铺」免费开源的内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定 | Flutter UI + Rust 核心 | Android / Windows / Linux | 无广告",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,149",
+      "stars": "2,150",
       "forks": "325",
-      "addStars": "21",
+      "addStars": "22",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/111047811?s=40&v=4",
@@ -123,7 +123,7 @@
       "languageColor": "#00ADD8",
       "stars": "34,091",
       "forks": "4,687",
-      "addStars": "25",
+      "addStars": "21",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/68148142?s=40&v=4",
@@ -139,6 +139,11 @@
           "avatar": "https://avatars.githubusercontent.com/u/30739658?s=40&v=4",
           "name": "WhitePaper233",
           "url": "https://github.com/WhitePaper233"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33657086?s=40&v=4",
+          "name": "regancz",
+          "url": "https://github.com/regancz"
         }
       ]
     },
@@ -148,7 +153,7 @@
       "description": "The Dart SDK, including the VM, JS and Wasm compilers, analysis, core libraries, and more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,378",
+      "stars": "11,379",
       "forks": "1,975",
       "addStars": "0",
       "contributors": [
@@ -185,9 +190,9 @@
       "description": "SkyStream is a modern, cross-platform media streaming client inspired by CloudStream. It uses a custom JavaScript runtime for plugins, allowing users to scrape and stream content from various sources on Android, iOS, Windows, macOS, and Linux from a single codebase.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "778",
+      "stars": "779",
       "forks": "88",
-      "addStars": "0",
+      "addStars": "1",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/43889594?s=40&v=4",
@@ -218,8 +223,8 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "1,399",
-      "forks": "90",
-      "addStars": "9",
+      "forks": "91",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/193412982?s=40&v=4",
@@ -256,7 +261,7 @@
       "languageColor": "#00B4AB",
       "stars": "1,673",
       "forks": "62",
-      "addStars": "10",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/179424143?s=40&v=4",
@@ -281,9 +286,9 @@
       "description": "Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "17,222",
+      "stars": "17,223",
       "forks": "11,035",
-      "addStars": "15",
+      "addStars": "17",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6346213?s=40&v=4",
@@ -318,9 +323,9 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,183",
+      "stars": "35,184",
       "forks": "3,354",
-      "addStars": "37",
+      "addStars": "31",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/114227601?s=40&v=4",
@@ -389,7 +394,7 @@
       "languageColor": "#00B4AB",
       "stars": "719",
       "forks": "71",
-      "addStars": "15",
+      "addStars": "16",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/78856933?s=40&v=4",
@@ -421,7 +426,7 @@
       "languageColor": "#00B4AB",
       "stars": "5,189",
       "forks": "467",
-      "addStars": "9",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/21128619?s=40&v=4",
@@ -451,9 +456,9 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,393",
+      "stars": "1,394",
       "forks": "270",
-      "addStars": "12",
+      "addStars": "11",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/103554043?s=40&v=4",
@@ -476,9 +481,9 @@
           "url": "https://github.com/Brady3035"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/8642053?s=40&v=4",
+          "name": "Witska",
+          "url": "https://github.com/Witska"
         }
       ]
     },
@@ -522,7 +527,7 @@
       "languageColor": "#00B4AB",
       "stars": "4,591",
       "forks": "460",
-      "addStars": "6",
+      "addStars": "7",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/79704324?s=40&v=4",
@@ -594,9 +599,9 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "104,722",
-      "forks": "6,110",
-      "addStars": "203",
+      "stars": "104,736",
+      "forks": "6,111",
+      "addStars": "198",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/38380847?s=40&v=4",

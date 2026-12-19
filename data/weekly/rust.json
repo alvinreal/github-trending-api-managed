@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 22:45:43 GMT",
+  "pubDate": "Sat, 19 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "Ray-lea/Argus",
@@ -10,9 +10,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,056",
-      "forks": "886",
-      "addStars": "11,560",
+      "stars": "26,173",
+      "forks": "891",
+      "addStars": "11,510",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,756",
-      "forks": "351",
-      "addStars": "3,244",
+      "stars": "7,772",
+      "forks": "352",
+      "addStars": "2,593",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,298",
-      "forks": "1,845",
-      "addStars": "5,835",
+      "stars": "22,368",
+      "forks": "1,854",
+      "addStars": "4,978",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -116,19 +116,19 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,244",
-      "forks": "2,547",
-      "addStars": "3,221",
+      "stars": "15,253",
+      "forks": "2,549",
+      "addStars": "3,257",
       "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/136255825?s=40&v=4",
-          "name": "ludovic111",
-          "url": "https://github.com/ludovic111"
-        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/136255825?s=40&v=4",
+          "name": "ludovic111",
+          "url": "https://github.com/ludovic111"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/87152661?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "41,550",
-      "forks": "2,734",
-      "addStars": "1,757",
+      "stars": "41,561",
+      "forks": "2,735",
+      "addStars": "1,813",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1235925?s=40&v=4",
@@ -182,7 +182,7 @@
       "languageColor": "#dea584",
       "stars": "5,071",
       "forks": "321",
-      "addStars": "1,178",
+      "addStars": "1,112",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/15818451?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "Coding agent that runs in your terminal",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "139,070",
+      "stars": "139,077",
       "forks": "22,000",
-      "addStars": "1,223",
+      "addStars": "1,253",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/230027070?s=40&v=4",
@@ -254,9 +254,9 @@
       "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,453",
-      "forks": "1,470",
-      "addStars": "1,068",
+      "stars": "23,458",
+      "forks": "1,471",
+      "addStars": "1,175",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
@@ -291,9 +291,9 @@
       "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,498",
-      "forks": "2,242",
-      "addStars": "81",
+      "stars": "21,508",
+      "forks": "2,244",
+      "addStars": "87",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/323320?s=40&v=4",
@@ -328,9 +328,9 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,872",
+      "stars": "1,874",
       "forks": "304",
-      "addStars": "949",
+      "addStars": "915",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65408965?s=40&v=4",
@@ -360,9 +360,9 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,093",
+      "stars": "5,102",
       "forks": "439",
-      "addStars": "563",
+      "addStars": "667",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
@@ -397,9 +397,9 @@
       "description": "一款免费开源的 Windows 系统重装工具",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,844",
-      "forks": "406",
-      "addStars": "890",
+      "stars": "3,853",
+      "forks": "407",
+      "addStars": "904",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/198231480?s=40&v=4",
