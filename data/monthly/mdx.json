@@ -2,7 +2,7 @@
   "title": "GitHub Mdx Languages Monthly Trending",
   "description": "Monthly Trending of Mdx Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 17:37:45 GMT",
+  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
   "items": [
     {
       "title": "huggingface/agents-course",
@@ -10,7 +10,7 @@
       "description": "This repository contains the Hugging Face Agents Course.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "36,756",
+      "stars": "36,761",
       "forks": "2,647",
       "addStars": "1,621",
       "contributors": [
@@ -292,7 +292,7 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": "309",
-      "forks": "326",
+      "forks": "328",
       "addStars": "3",
       "contributors": [
         {

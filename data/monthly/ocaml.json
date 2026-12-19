@@ -2,7 +2,7 @@
   "title": "GitHub Ocaml Languages Monthly Trending",
   "description": "Monthly Trending of Ocaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 17:37:45 GMT",
+  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
   "items": [
     {
       "title": "AeneasVerif/aeneas",
@@ -10,7 +10,7 @@
       "description": "A verification toolchain for Rust programs",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "1,531",
+      "stars": "1,533",
       "forks": "201",
       "addStars": "312",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "magic-trace collects and displays high-resolution traces of what a process is doing",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "6,534",
+      "stars": "6,535",
       "forks": "249",
       "addStars": "119",
       "contributors": [

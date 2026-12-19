@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Weekly Trending",
   "description": "Weekly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 17:37:45 GMT",
+  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
   "items": [
     {
       "title": "mattpocock/skills",
@@ -10,8 +10,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "352,848",
-      "forks": "29,922",
+      "stars": "352,900",
+      "forks": "29,924",
       "addStars": "7,192",
       "contributors": [
         {
@@ -37,8 +37,8 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "27,415",
-      "forks": "3,144",
+      "stars": "27,417",
+      "forks": "3,143",
       "addStars": "265",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "176,916",
+      "stars": "176,924",
       "forks": "28,932",
       "addStars": "2,749",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "Proxmox VE Helper-Scripts (Community Edition)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "30,372",
+      "stars": "30,374",
       "forks": "2,990",
       "addStars": "90",
       "contributors": [
@@ -138,7 +138,7 @@
       "description": "Talk to one agent. Ship with a crew.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "9,732",
+      "stars": "9,733",
       "forks": "2,920",
       "addStars": "223",
       "contributors": [
@@ -175,7 +175,7 @@
       "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,602",
+      "stars": "3,603",
       "forks": "358",
       "addStars": "245",
       "contributors": [
@@ -234,8 +234,8 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "17,626",
-      "forks": "4,649",
+      "stars": "17,627",
+      "forks": "4,648",
       "addStars": "75",
       "contributors": [
         {
@@ -293,7 +293,7 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "28,681",
+      "stars": "28,682",
       "forks": "2,369",
       "addStars": "177",
       "contributors": [
@@ -330,7 +330,7 @@
       "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,332",
+      "stars": "3,333",
       "forks": "284",
       "addStars": "128",
       "contributors": [
@@ -362,7 +362,7 @@
       "description": "Xray、Tuic、hysteria2、sing-box 八合一一键脚本",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "22,705",
+      "stars": "22,706",
       "forks": "5,566",
       "addStars": "117",
       "contributors": [
@@ -473,7 +473,7 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "12,877",
+      "stars": "12,895",
       "forks": "428",
       "addStars": "1,055",
       "contributors": [

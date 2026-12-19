@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 17:37:45 GMT",
+  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
   "items": [
     {
       "title": "seemoo-lab/openhaystack",
@@ -10,8 +10,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "14,847",
-      "forks": "748",
+      "stars": "14,881",
+      "forks": "749",
       "addStars": "189",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,283",
+      "stars": "6,284",
       "forks": "865",
       "addStars": "26",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "10,526",
-      "forks": "455",
+      "stars": "10,528",
+      "forks": "456",
       "addStars": "4",
       "contributors": [
         {

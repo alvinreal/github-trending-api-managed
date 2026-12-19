@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Daily Trending",
   "description": "Daily Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 17:37:45 GMT",
+  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
   "items": [
     {
       "title": "antirez/ds4",
@@ -10,8 +10,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,803",
-      "forks": "2,446",
+      "stars": "24,818",
+      "forks": "2,447",
       "addStars": "95",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,701",
+      "stars": "1,703",
       "forks": "383",
       "addStars": "33",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "The systemd System and Service Manager",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,139",
-      "forks": "4,944",
+      "stars": "17,140",
+      "forks": "4,945",
       "addStars": "5",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,412",
-      "forks": "281",
+      "stars": "3,417",
+      "forks": "283",
       "addStars": "41",
       "contributors": [
         {
@@ -232,7 +232,7 @@
       "description": "General purpose TLS and crypto library",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "31,746",
+      "stars": "31,748",
       "forks": "11,742",
       "addStars": "6",
       "contributors": [
@@ -307,7 +307,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "436",
-      "forks": "48",
+      "forks": "50",
       "addStars": "9",
       "contributors": [
         {
@@ -375,8 +375,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,723",
-      "forks": "13,732",
+      "stars": "29,725",
+      "forks": "13,733",
       "addStars": "15",
       "contributors": [
         {
@@ -449,7 +449,7 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,618",
+      "stars": "1,621",
       "forks": "229",
       "addStars": "78",
       "contributors": [

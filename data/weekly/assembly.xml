@@ -3,7 +3,7 @@
     <title>GitHub Assembly Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Assembly Languages in GitHub</description>
-    <pubDate>Sat, 19 Dec 2026 17:37:45 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 19:18:25 GMT</pubDate>
     <item>
       <title>chrislgarry/Apollo-11</title>
       <link>https://github.com/chrislgarry/Apollo-11</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/chrislgarry/Apollo-11</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>77,587</stars>
+      <stars>77,589</stars>
       <forks>8,358</forks>
       <addStars>205</addStars>
       <contributors>
@@ -50,7 +50,7 @@
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
       <stars>3,257</stars>
-      <forks>1,089</forks>
+      <forks>1,088</forks>
       <addStars>16</addStars>
       <contributors>
         <contributor>
@@ -447,7 +447,7 @@
       <guid>https://github.com/86Box/roms</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>766</stars>
+      <stars>767</stars>
       <forks>168</forks>
       <addStars>5</addStars>
       <contributors>
@@ -485,7 +485,7 @@
       <guid>https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>3,840</stars>
+      <stars>3,842</stars>
       <forks>139</forks>
       <addStars>41</addStars>
       <contributors>
@@ -551,6 +551,39 @@
           <avatar>https://avatars.githubusercontent.com/u/22537733?s=40&amp;v=4</avatar>
           <name>rod-chapman</name>
           <url>https://github.com/rod-chapman</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>minio/minlz</title>
+      <link>https://github.com/minio/minlz</link>
+      <description>MinLZ is a LZ77 compressor, focused on realtime data compression</description>
+      <guid>https://github.com/minio/minlz</guid>
+      <language>Assembly</language>
+      <languageColor>#6E4C13</languageColor>
+      <stars>198</stars>
+      <forks>23</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5663952?s=40&amp;v=4</avatar>
+          <name>klauspost</name>
+          <url>https://github.com/klauspost</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/614704?s=40&amp;v=4</avatar>
+          <name>lizthegrey</name>
+          <url>https://github.com/lizthegrey</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6016937?s=40&amp;v=4</avatar>
+          <name>amstedy</name>
+          <url>https://github.com/amstedy</url>
         </contributor>
       </contributors>
     </item>

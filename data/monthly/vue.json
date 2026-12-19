@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Monthly Trending",
   "description": "Monthly Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 17:37:45 GMT",
+  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
   "items": [
     {
       "title": "RikkaApps/websites",
@@ -11,7 +11,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "490",
-      "forks": "81,800",
+      "forks": "81,818",
       "addStars": "12",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "An Open Source YouTube app for privacy",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "22,752",
+      "stars": "22,756",
       "forks": "1,659",
       "addStars": "328",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "25,548",
+      "stars": "25,549",
       "forks": "3,093",
       "addStars": "476",
       "contributors": [
@@ -149,7 +149,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "27,241",
-      "forks": "1,990",
+      "forks": "1,989",
       "addStars": "264",
       "contributors": [
         {
@@ -377,7 +377,7 @@
       "description": "Mobile application for Audiobookshelf",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "2,885",
+      "stars": "2,886",
       "forks": "535",
       "addStars": "50",
       "contributors": [

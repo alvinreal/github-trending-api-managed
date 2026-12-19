@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Weekly Trending",
   "description": "Weekly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 17:37:45 GMT",
+  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
   "items": [
     {
       "title": "chrislgarry/Apollo-11",
@@ -10,7 +10,7 @@
       "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "77,587",
+      "stars": "77,589",
       "forks": "8,358",
       "addStars": "205",
       "contributors": [
@@ -48,7 +48,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "3,257",
-      "forks": "1,089",
+      "forks": "1,088",
       "addStars": "16",
       "contributors": [
         {
@@ -434,7 +434,7 @@
       "description": "ROMs for the 86Box emulator. For development versions of 86Box, the recommended way to use this repository is to clone it instead of downloading the tagged releases.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "766",
+      "stars": "767",
       "forks": "168",
       "addStars": "5",
       "contributors": [
@@ -471,7 +471,7 @@
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,840",
+      "stars": "3,842",
       "forks": "139",
       "addStars": "41",
       "contributors": [
@@ -536,6 +536,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/22537733?s=40&v=4",
           "name": "rod-chapman",
           "url": "https://github.com/rod-chapman"
+        }
+      ]
+    },
+    {
+      "title": "minio/minlz",
+      "url": "https://github.com/minio/minlz",
+      "description": "MinLZ is a LZ77 compressor, focused on realtime data compression",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "198",
+      "forks": "23",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5663952?s=40&v=4",
+          "name": "klauspost",
+          "url": "https://github.com/klauspost"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/614704?s=40&v=4",
+          "name": "lizthegrey",
+          "url": "https://github.com/lizthegrey"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6016937?s=40&v=4",
+          "name": "amstedy",
+          "url": "https://github.com/amstedy"
         }
       ]
     },

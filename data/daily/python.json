@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 17:37:45 GMT",
+  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
   "items": [
     {
       "title": "google/GNM",
@@ -10,8 +10,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,678",
-      "forks": "271",
+      "stars": "2,752",
+      "forks": "274",
       "addStars": "329",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "51,998",
-      "forks": "7,586",
+      "stars": "52,045",
+      "forks": "7,587",
       "addStars": "83",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "66,105",
-      "forks": "11,633",
+      "stars": "66,135",
+      "forks": "11,635",
       "addStars": "383",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,046",
+      "stars": "4,069",
       "forks": "906",
       "addStars": "305",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,576",
-      "forks": "3,253",
+      "stars": "15,630",
+      "forks": "3,254",
       "addStars": "334",
       "contributors": [
         {
@@ -175,7 +175,7 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,964",
+      "stars": "6,994",
       "forks": "711",
       "addStars": "464",
       "contributors": [
@@ -207,8 +207,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "40,527",
-      "forks": "6,563",
+      "stars": "40,581",
+      "forks": "6,562",
       "addStars": "241",
       "contributors": [
         {
@@ -239,7 +239,7 @@
       "description": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "18,085",
+      "stars": "18,088",
       "forks": "1,793",
       "addStars": "73",
       "contributors": [
@@ -276,7 +276,7 @@
       "description": "Open Data Platform for analysts, quants and AI agents.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "76,578",
+      "stars": "76,586",
       "forks": "8,029",
       "addStars": "86",
       "contributors": [
@@ -313,7 +313,7 @@
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "148,573",
+      "stars": "148,579",
       "forks": "21,931",
       "addStars": "126",
       "contributors": [
@@ -350,8 +350,8 @@
       "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "36,190",
-      "forks": "3,096",
+      "stars": "36,192",
+      "forks": "3,097",
       "addStars": "165",
       "contributors": [
         {
@@ -382,8 +382,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "47,937",
-      "forks": "10,366",
+      "stars": "47,948",
+      "forks": "10,375",
       "addStars": "218",
       "contributors": [
         {
@@ -414,8 +414,8 @@
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "40,064",
-      "forks": "3,768",
+      "stars": "40,075",
+      "forks": "3,770",
       "addStars": "197",
       "contributors": [
         {
@@ -451,8 +451,8 @@
       "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "83,654",
-      "forks": "15,108",
+      "stars": "83,661",
+      "forks": "15,109",
       "addStars": "110",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 17:37:45 GMT",
+  "pubDate": "Sat, 19 Dec 2026 19:18:25 GMT",
   "items": [
     {
       "title": "Genymobile/scrcpy",
@@ -10,7 +10,7 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,581",
+      "stars": "158,584",
       "forks": "14,495",
       "addStars": "3,610",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "34,543",
+      "stars": "34,541",
       "forks": "8,536",
       "addStars": "2,509",
       "contributors": [
@@ -158,7 +158,7 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,086",
+      "stars": "3,088",
       "forks": "216",
       "addStars": "1,814",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,589",
+      "stars": "2,594",
       "forks": "227",
       "addStars": "1,264",
       "contributors": [
@@ -232,8 +232,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,723",
-      "forks": "13,732",
+      "stars": "29,725",
+      "forks": "13,733",
       "addStars": "507",
       "contributors": [
         {
@@ -269,7 +269,7 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,237",
+      "stars": "17,238",
       "forks": "3,247",
       "addStars": "254",
       "contributors": [
@@ -343,7 +343,7 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,436",
+      "stars": "7,437",
       "forks": "2,958",
       "addStars": "206",
       "contributors": [
@@ -417,7 +417,7 @@
       "description": "General purpose TLS and crypto library",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "31,746",
+      "stars": "31,748",
       "forks": "11,742",
       "addStars": "322",
       "contributors": [
@@ -454,7 +454,7 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,930",
+      "stars": "14,933",
       "forks": "1,344",
       "addStars": "1,496",
       "contributors": [
@@ -491,7 +491,7 @@
       "description": "Open-source vector similarity search for Postgres",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,064",
+      "stars": "24,065",
       "forks": "1,444",
       "addStars": "367",
       "contributors": [
@@ -528,7 +528,7 @@
       "description": "Nmap - the Network Mapper. Github mirror of official SVN repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,310",
+      "stars": "14,309",
       "forks": "3,045",
       "addStars": "320",
       "contributors": [
@@ -603,7 +603,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "20,630",
-      "forks": "2,168",
+      "forks": "2,169",
       "addStars": "637",
       "contributors": [
         {
