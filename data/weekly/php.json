@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Weekly Trending",
   "description": "Weekly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 13:13:11 GMT",
+  "pubDate": "Sat, 19 Dec 2026 17:37:45 GMT",
   "items": [
     {
       "title": "monicahq/monica",
@@ -10,8 +10,8 @@
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "26,107",
-      "forks": "2,664",
+      "stars": "26,108",
+      "forks": "2,665",
       "addStars": "104",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "10,750",
-      "forks": "2,868",
+      "stars": "10,752",
+      "forks": "2,871",
       "addStars": "77",
       "contributors": [
         {
@@ -122,7 +122,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "10,641",
-      "forks": "10,672",
+      "forks": "10,673",
       "addStars": "17",
       "contributors": [
         {
@@ -227,7 +227,7 @@
       "description": "Datadog PHP Clients",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "560",
+      "stars": "561",
       "forks": "194",
       "addStars": "1",
       "contributors": [
@@ -265,7 +265,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "1,024",
-      "forks": "688",
+      "forks": "690",
       "addStars": "8",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "An open-source framework for building polished, maintainable business software with Laravel.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "32,755",
+      "stars": "32,756",
       "forks": "4,273",
       "addStars": "67",
       "contributors": [
@@ -407,7 +407,7 @@
       "description": "Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "9,017",
+      "stars": "9,019",
       "forks": "489",
       "addStars": "49",
       "contributors": [
@@ -472,7 +472,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "7,989",
-      "forks": "3,673",
+      "forks": "3,674",
       "addStars": "34",
       "contributors": [
         {
@@ -545,8 +545,8 @@
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "37,897",
-      "forks": "5,497",
+      "stars": "37,898",
+      "forks": "5,498",
       "addStars": "117",
       "contributors": [
         {
@@ -619,7 +619,7 @@
       "description": "A free, self-hostable news aggregator…",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "16,813",
+      "stars": "16,816",
       "forks": "1,413",
       "addStars": "56",
       "contributors": [
@@ -694,7 +694,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "4,921",
-      "forks": "1,054",
+      "forks": "1,056",
       "addStars": "27",
       "contributors": [
         {
@@ -730,7 +730,7 @@
       "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "75,408",
+      "stars": "75,411",
       "forks": "25,206",
       "addStars": "166",
       "contributors": [
@@ -762,7 +762,7 @@
       "description": "The RSS feed for websites missing it",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "9,412",
+      "stars": "9,414",
       "forks": "1,279",
       "addStars": "12",
       "contributors": [
@@ -800,7 +800,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "4,308",
-      "forks": "1,116",
+      "forks": "1,115",
       "addStars": "2",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Weekly Trending",
   "description": "Weekly Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 13:13:11 GMT",
+  "pubDate": "Sat, 19 Dec 2026 17:37:45 GMT",
   "items": [
     {
       "title": "neovim/neovim",
@@ -10,8 +10,8 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "104,463",
-      "forks": "7,379",
+      "stars": "104,469",
+      "forks": "7,380",
       "addStars": "268",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "The official Vim repository",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "41,452",
+      "stars": "41,454",
       "forks": "6,262",
       "addStars": "102",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Simple UI for https://github.com/tpope/vim-dadbod",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "2,063",
+      "stars": "2,064",
       "forks": "142",
       "addStars": "3",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "🌺 Minimalist Vim Plugin Manager",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "35,795",
+      "stars": "35,793",
       "forks": "1,926",
       "addStars": "11",
       "contributors": [
@@ -301,7 +301,7 @@
       "description": "Vundle, the plug-in manager for Vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "23,890",
+      "stars": "23,889",
       "forks": "2,521",
       "addStars": "0",
       "contributors": [
@@ -338,8 +338,8 @@
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "14,029",
-      "forks": "1,489",
+      "stars": "14,027",
+      "forks": "1,490",
       "addStars": "2",
       "contributors": [
         {

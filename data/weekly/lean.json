@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Weekly Trending",
   "description": "Weekly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 13:13:11 GMT",
+  "pubDate": "Sat, 19 Dec 2026 17:37:45 GMT",
   "items": [
     {
       "title": "leanprover-community/mathlib4",
@@ -10,8 +10,8 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,880",
-      "forks": "2,087",
+      "stars": "4,882",
+      "forks": "2,089",
       "addStars": "57",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Formally verify Erlang/Elixir programs through embedded LEAN proofs",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "468",
-      "forks": "36",
+      "stars": "469",
+      "forks": "37",
       "addStars": "63",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "101",
-      "forks": "77",
+      "stars": "102",
+      "forks": "78",
       "addStars": "6",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "The Lean Computer Science Library (CSLib)",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "911",
+      "stars": "916",
       "forks": "257",
       "addStars": "11",
       "contributors": [
@@ -232,7 +232,7 @@
       "description": "Lean 4 library for polynomial functors, interaction trees, and frameworks for modeling interactive and effectful protocols",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "23",
+      "stars": "24",
       "forks": "9",
       "addStars": "0",
       "contributors": [
@@ -269,7 +269,7 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,069",
+      "stars": "11,076",
       "forks": "1,216",
       "addStars": "174",
       "contributors": [
@@ -417,8 +417,8 @@
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,557",
-      "forks": "942",
+      "stars": "1,559",
+      "forks": "945",
       "addStars": "34",
       "contributors": [
         {
@@ -491,8 +491,8 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "980",
-      "forks": "296",
+      "stars": "981",
+      "forks": "297",
       "addStars": "23",
       "contributors": [
         {
