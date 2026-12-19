@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Daily Trending",
   "description": "Daily Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 01:18:16 GMT",
+  "pubDate": "Sat, 19 Dec 2026 06:10:16 GMT",
   "items": [
     {
       "title": "grokability/snipe-it",
@@ -10,7 +10,7 @@
       "description": "A free open source IT asset/license management system",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "15,407",
+      "stars": "15,408",
       "forks": "4,133",
       "addStars": "8",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "28,570",
+      "stars": "28,569",
       "forks": "3,435",
       "addStars": "7",
       "contributors": [
@@ -85,7 +85,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "14,011",
-      "forks": "3,659",
+      "forks": "3,660",
       "addStars": "0",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "mailcow: dockerized - 🐮 + 🐋 = 💕",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "13,942",
+      "stars": "13,943",
       "forks": "1,897",
       "addStars": "6",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket on https://core.trac.wordpress.org/ with every pull request.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "3,534",
+      "stars": "3,535",
       "forks": "3,837",
       "addStars": "2",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "24,377",
+      "stars": "24,376",
       "forks": "1,726",
       "addStars": "8",
       "contributors": [
@@ -477,7 +477,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "388",
-      "forks": "632",
+      "forks": "633",
       "addStars": "0",
       "contributors": [
         {
@@ -587,7 +587,7 @@
       "description": "An open-source framework for building polished, maintainable business software with Laravel.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "32,752",
+      "stars": "32,755",
       "forks": "4,273",
       "addStars": "7",
       "contributors": [
@@ -757,8 +757,8 @@
       "description": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "7,987",
-      "forks": "3,675",
+      "stars": "7,988",
+      "forks": "3,674",
       "addStars": "1",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 01:18:16 GMT",
+  "pubDate": "Sat, 19 Dec 2026 06:10:16 GMT",
   "items": [
     {
       "title": "fastai/fastbook",
@@ -84,7 +84,7 @@
       "description": "Repo for the Complete Agentic AI Engineering Course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "6,799",
+      "stars": "6,802",
       "forks": "5,908",
       "addStars": "6",
       "contributors": [
@@ -232,8 +232,8 @@
       "description": "Reference PyTorch implementation and models for DINOv3",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "11,949",
-      "forks": "1,028",
+      "stars": "11,948",
+      "forks": "1,029",
       "addStars": "6",
       "contributors": [
         {
@@ -398,7 +398,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "29,854",
-      "forks": "86,904",
+      "forks": "86,901",
       "addStars": "3",
       "contributors": [
         {
@@ -424,7 +424,7 @@
       "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,939",
+      "stars": "7,940",
       "forks": "1,470",
       "addStars": "9",
       "contributors": [
@@ -461,8 +461,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,179",
-      "forks": "17,045",
+      "stars": "110,183",
+      "forks": "17,047",
       "addStars": "58",
       "contributors": [
         {
@@ -498,7 +498,7 @@
       "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "45,527",
+      "stars": "45,529",
       "forks": "9,483",
       "addStars": "11",
       "contributors": [
@@ -604,8 +604,8 @@
       "description": "Python - 100天从新手到大师",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "188,217",
-      "forks": "55,593",
+      "stars": "188,219",
+      "forks": "55,592",
       "addStars": "13",
       "contributors": [
         {
@@ -641,8 +641,8 @@
       "description": "Sionna: An Open-Source Library for Research on Communication Systems",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "1,764",
-      "forks": "452",
+      "stars": "1,765",
+      "forks": "453",
       "addStars": "3",
       "contributors": [
         {
@@ -678,8 +678,8 @@
       "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "25,306",
-      "forks": "4,235",
+      "stars": "25,307",
+      "forks": "4,236",
       "addStars": "16",
       "contributors": [
         {

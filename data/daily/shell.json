@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Daily Trending",
   "description": "Daily Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 01:18:16 GMT",
+  "pubDate": "Sat, 19 Dec 2026 06:10:16 GMT",
   "items": [
     {
       "title": "mattpocock/skills",
@@ -10,8 +10,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "352,080",
-      "forks": "29,850",
+      "stars": "352,274",
+      "forks": "29,872",
       "addStars": "1,243",
       "contributors": [
         {
@@ -37,8 +37,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "340,457",
-      "forks": "30,302",
+      "stars": "340,534",
+      "forks": "30,309",
       "addStars": "712",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,738",
-      "forks": "397",
+      "stars": "3,740",
+      "forks": "396",
       "addStars": "12",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "Discover the best mac apps",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "2,821",
+      "stars": "2,826",
       "forks": "352",
       "addStars": "315",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "96,451",
+      "stars": "96,459",
       "forks": "10,699",
       "addStars": "49",
       "contributors": [
@@ -217,7 +217,7 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "12,656",
+      "stars": "12,705",
       "forks": "427",
       "addStars": "184",
       "contributors": [
@@ -244,7 +244,7 @@
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "191,360",
+      "stars": "191,363",
       "forks": "26,495",
       "addStars": "53",
       "contributors": [
@@ -308,7 +308,7 @@
       "description": "Windows inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "54,597",
+      "stars": "54,596",
       "forks": "5,320",
       "addStars": "14",
       "contributors": [
@@ -335,7 +335,7 @@
       "description": "",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "12,185",
+      "stars": "12,184",
       "forks": "1,614",
       "addStars": "8",
       "contributors": [
@@ -404,7 +404,7 @@
       "description": "Multi-user anti-filtering panel, with an effortless installation and supporting more than 20 protocols to circumvent filtering plus the telegram proxy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "9,849",
+      "stars": "9,851",
       "forks": "1,097",
       "addStars": "4",
       "contributors": [
@@ -441,8 +441,8 @@
       "description": "最好用的 sing-box 一键安装脚本 & 管理脚本，自动创建 Hysteria2 协议；支持 TUIC，Trojan，REALITY 等所有常见的协议",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "5,906",
-      "forks": "1,952",
+      "stars": "5,905",
+      "forks": "1,951",
       "addStars": "8",
       "contributors": [
         {
@@ -473,7 +473,7 @@
       "description": "Quickly create and run optimised Windows, macOS and Linux virtual machines",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "16,925",
+      "stars": "16,927",
       "forks": "773",
       "addStars": "11",
       "contributors": [
@@ -538,7 +538,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "4,798",
-      "forks": "851",
+      "forks": "850",
       "addStars": "6",
       "contributors": [
         {
