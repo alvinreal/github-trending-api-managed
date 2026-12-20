@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Weekly Trending",
   "description": "Weekly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "leanprover-community/mathlib4",
@@ -11,7 +11,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "4,888",
-      "forks": "2,097",
+      "forks": "2,098",
       "addStars": "55",
       "contributors": [
         {
@@ -85,7 +85,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "11,107",
-      "forks": "1,219",
+      "forks": "1,220",
       "addStars": "182",
       "contributors": [
         {
@@ -190,13 +190,50 @@
       ]
     },
     {
+      "title": "josevalim/lynx",
+      "url": "https://github.com/josevalim/lynx",
+      "description": "Formally verify Erlang/Elixir programs through embedded LEAN proofs",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "475",
+      "forks": "37",
+      "addStars": "58",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/923630?s=40&v=4",
+          "name": "rparcus",
+          "url": "https://github.com/rparcus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
+          "name": "ericmj",
+          "url": "https://github.com/ericmj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17477730?s=40&v=4",
+          "name": "jeroen11dijk",
+          "url": "https://github.com/jeroen11dijk"
+        }
+      ]
+    },
+    {
       "title": "google-deepmind/formal-conjectures",
       "url": "https://github.com/google-deepmind/formal-conjectures",
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,562",
-      "forks": "955",
+      "stars": "1,563",
+      "forks": "957",
       "addStars": "35",
       "contributors": [
         {
@@ -343,7 +380,7 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "989",
+      "stars": "991",
       "forks": "297",
       "addStars": "23",
       "contributors": [
@@ -380,7 +417,7 @@
       "description": "Mapping and formalizing mathematics to accelerate scientific discovery",
       "language": "",
       "languageColor": "",
-      "stars": "403",
+      "stars": "404",
       "forks": "90",
       "addStars": "27",
       "contributors": [
@@ -449,7 +486,7 @@
       "description": "Formally Verified Arguments of Knowledge in Lean",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "367",
+      "stars": "368",
       "forks": "146",
       "addStars": "3",
       "contributors": [

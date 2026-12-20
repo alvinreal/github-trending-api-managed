@@ -3,7 +3,7 @@
     <title>GitHub Mdx Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Mdx Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 19:18:18 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 22:20:28 GMT</pubDate>
     <item>
       <title>huggingface/agents-course</title>
       <link>https://github.com/huggingface/agents-course</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/huggingface/agents-course</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>36,817</stars>
+      <stars>36,822</stars>
       <forks>2,647</forks>
       <addStars>1,640</addStars>
       <contributors>
@@ -43,47 +43,14 @@
       </contributors>
     </item>
     <item>
-      <title>magicuidesign/magicui</title>
-      <link>https://github.com/magicuidesign/magicui</link>
-      <description>UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.</description>
-      <guid>https://github.com/magicuidesign/magicui</guid>
-      <language>MDX</language>
-      <languageColor>#fcb32c</languageColor>
-      <stars>24,361</stars>
-      <forks>1,380</forks>
-      <addStars>1,000</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16860528?s=40&amp;v=4</avatar>
-          <name>dillionverma</name>
-          <url>https://github.com/dillionverma</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/89768406?s=40&amp;v=4</avatar>
-          <name>itsarghyadas</name>
-          <url>https://github.com/itsarghyadas</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81306489?s=40&amp;v=4</avatar>
-          <name>jinho-yeom</name>
-          <url>https://github.com/jinho-yeom</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>cloudflare/cloudflare-docs</title>
       <link>https://github.com/cloudflare/cloudflare-docs</link>
       <description>Cloudflare’s documentation</description>
       <guid>https://github.com/cloudflare/cloudflare-docs</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>5,608</stars>
-      <forks>17,858</forks>
+      <stars>5,610</stars>
+      <forks>17,859</forks>
       <addStars>138</addStars>
       <contributors>
         <contributor>
@@ -191,7 +158,7 @@
       <guid>https://github.com/dair-ai/Prompt-Engineering-Guide</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>80,940</stars>
+      <stars>80,943</stars>
       <forks>8,842</forks>
       <addStars>878</addStars>
       <contributors>
@@ -268,7 +235,7 @@
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
       <stars>473</stars>
-      <forks>2,905</forks>
+      <forks>2,907</forks>
       <addStars>18</addStars>
       <contributors>
         <contributor>
@@ -301,7 +268,7 @@
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
       <stars>756</stars>
-      <forks>4,351</forks>
+      <forks>4,353</forks>
       <addStars>19</addStars>
       <contributors>
         <contributor>
@@ -433,7 +400,7 @@
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
       <stars>268</stars>
-      <forks>393</forks>
+      <forks>394</forks>
       <addStars>14</addStars>
       <contributors>
         <contributor>
@@ -673,7 +640,7 @@
       <guid>https://github.com/thedaviddias/Front-End-Checklist</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>75,062</stars>
+      <stars>75,064</stars>
       <forks>6,774</forks>
       <addStars>358</addStars>
       <contributors>

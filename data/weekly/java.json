@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "hxreborn/morphe-patches",
@@ -10,7 +10,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "802",
+      "stars": "803",
       "forks": "48",
       "addStars": "233",
       "contributors": [
@@ -37,7 +37,7 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,501",
+      "stars": "2,502",
       "forks": "368",
       "addStars": "184",
       "contributors": [
@@ -74,7 +74,7 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,517",
+      "stars": "67,522",
       "forks": "8,793",
       "addStars": "610",
       "contributors": [
@@ -106,7 +106,7 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,309",
+      "stars": "4,317",
       "forks": "786",
       "addStars": "611",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,615",
+      "stars": "67,617",
       "forks": "21,596",
       "addStars": "135",
       "contributors": [
@@ -212,8 +212,8 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,696",
-      "forks": "2,928",
+      "stars": "30,698",
+      "forks": "2,929",
       "addStars": "242",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,824",
-      "forks": "3,480",
+      "stars": "15,826",
+      "forks": "3,481",
       "addStars": "118",
       "contributors": [
         {
@@ -323,8 +323,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,470",
-      "forks": "9,381",
+      "stars": "38,472",
+      "forks": "9,382",
       "addStars": "123",
       "contributors": [
         {
@@ -387,7 +387,7 @@
       "description": "Design patterns implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "94,989",
+      "stars": "94,990",
       "forks": "27,275",
       "addStars": "106",
       "contributors": [
@@ -451,7 +451,7 @@
       "description": "OpenRefine is a free, open source power tool for working with messy data and improving it",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,245",
+      "stars": "12,246",
       "forks": "2,245",
       "addStars": "59",
       "contributors": [
@@ -483,7 +483,7 @@
       "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,127",
+      "stars": "16,129",
       "forks": "2,585",
       "addStars": "107",
       "contributors": [
@@ -520,7 +520,7 @@
       "description": "TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "3,472",
+      "stars": "3,475",
       "forks": "312",
       "addStars": "67",
       "contributors": [
@@ -558,7 +558,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "4,389",
-      "forks": "872",
+      "forks": "873",
       "addStars": "13",
       "contributors": [
         {
@@ -584,8 +584,8 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "82,022",
-      "forks": "41,984",
+      "stars": "82,024",
+      "forks": "41,983",
       "addStars": "153",
       "contributors": [
         {

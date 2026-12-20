@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "google-gemini/cookbook",
@@ -10,8 +10,8 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,287",
-      "forks": "2,870",
+      "stars": "18,289",
+      "forks": "2,871",
       "addStars": "7",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "50,472",
+      "stars": "50,473",
       "forks": "7,860",
       "addStars": "12",
       "contributors": [
@@ -106,7 +106,7 @@
       "description": "This repo is for code that supports talks, blogs, and other activities the Google Cloud Developer Relations team engages in.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "486",
+      "stars": "487",
       "forks": "212",
       "addStars": "10",
       "contributors": [
@@ -165,8 +165,8 @@
       "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "24,069",
-      "forks": "2,738",
+      "stars": "24,070",
+      "forks": "2,739",
       "addStars": "10",
       "contributors": [
         {
@@ -240,7 +240,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "6,253",
-      "forks": "1,047",
+      "forks": "1,048",
       "addStars": "7",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "Python Data Science Handbook: full text in Jupyter Notebooks",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "50,606",
-      "forks": "19,161",
+      "stars": "50,605",
+      "forks": "19,160",
       "addStars": "8",
       "contributors": [
         {
@@ -382,7 +382,7 @@
       "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "25,324",
+      "stars": "25,325",
       "forks": "4,236",
       "addStars": "15",
       "contributors": [
@@ -525,8 +525,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,264",
-      "forks": "17,062",
+      "stars": "110,268",
+      "forks": "17,063",
       "addStars": "64",
       "contributors": [
         {

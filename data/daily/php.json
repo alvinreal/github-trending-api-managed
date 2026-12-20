@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Daily Trending",
   "description": "Daily Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "kanboard/kanboard",
@@ -10,7 +10,7 @@
       "description": "Kanban project management software",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "10,024",
+      "stars": "10,025",
       "forks": "2,046",
       "addStars": "4",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "A free, self-hostable news aggregator…",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "16,824",
-      "forks": "1,413",
+      "stars": "16,826",
+      "forks": "1,415",
       "addStars": "9",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "37,918",
-      "forks": "5,502",
+      "stars": "37,919",
+      "forks": "5,501",
       "addStars": "11",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Daily Trending",
   "description": "Daily Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "vim/vim",
@@ -10,7 +10,7 @@
       "description": "The official Vim repository",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "41,459",
+      "stars": "41,460",
       "forks": "6,263",
       "addStars": "19",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "104,497",
-      "forks": "7,387",
+      "stars": "104,502",
+      "forks": "7,389",
       "addStars": "49",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "Retro groove color scheme for Vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "15,881",
+      "stars": "15,880",
       "forks": "1,119",
       "addStars": "5",
       "contributors": [

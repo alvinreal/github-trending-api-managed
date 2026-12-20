@@ -2,7 +2,7 @@
   "title": "GitHub Emacs-lisp Languages Monthly Trending",
   "description": "Monthly Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "google/styleguide",
@@ -10,8 +10,8 @@
       "description": "Style guides for Google-originated open-source projects",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "39,962",
-      "forks": "12,899",
+      "stars": "39,966",
+      "forks": "12,900",
       "addStars": "158",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Mirror of GNU Emacs",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "5,271",
+      "stars": "5,273",
       "forks": "1,432",
       "addStars": "29",
       "contributors": [

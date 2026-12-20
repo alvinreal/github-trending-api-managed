@@ -3,16 +3,16 @@
     <title>GitHub Python Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Python Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 19:18:18 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 22:20:28 GMT</pubDate>
     <item>
       <title>elementalsouls/Claude-BugHunter</title>
       <link>https://github.com/elementalsouls/Claude-BugHunter</link>
-      <description>A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</description>
+      <description>A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</description>
       <guid>https://github.com/elementalsouls/Claude-BugHunter</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>39,891</stars>
-      <forks>3,666</forks>
+      <stars>39,917</stars>
+      <forks>3,669</forks>
       <addStars>28,307</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>86,130</stars>
-      <forks>7,813</forks>
+      <stars>86,160</stars>
+      <forks>7,818</forks>
       <addStars>15,712</addStars>
       <contributors>
         <contributor>
@@ -77,8 +77,8 @@
       <guid>https://github.com/p-e-w/heretic</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>48,720</stars>
-      <forks>10,714</forks>
+      <stars>48,788</stars>
+      <forks>10,742</forks>
       <addStars>6,031</addStars>
       <contributors>
         <contributor>
@@ -110,7 +110,7 @@
       <guid>https://github.com/HKUDS/CLI-Anything</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>74,955</stars>
+      <stars>74,966</stars>
       <forks>6,882</forks>
       <addStars>14,808</addStars>
       <contributors>
@@ -148,8 +148,8 @@
       <guid>https://github.com/anthropics/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>210,174</stars>
-      <forks>24,592</forks>
+      <stars>210,219</stars>
+      <forks>24,598</forks>
       <addStars>12,795</addStars>
       <contributors>
         <contributor>
@@ -186,8 +186,8 @@
       <guid>https://github.com/kajisho5/ffmpeg-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>18,097</stars>
-      <forks>1,376</forks>
+      <stars>18,116</stars>
+      <forks>1,377</forks>
       <addStars>9,770</addStars>
       <contributors>
         <contributor>
@@ -214,7 +214,7 @@
       <guid>https://github.com/jingyaogong/minimind</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>77,596</stars>
+      <stars>77,602</stars>
       <forks>10,086</forks>
       <addStars>11,171</addStars>
       <contributors>
@@ -252,8 +252,8 @@
       <guid>https://github.com/jundot/omlx</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>26,034</stars>
-      <forks>2,501</forks>
+      <stars>26,039</stars>
+      <forks>2,502</forks>
       <addStars>2,332</addStars>
       <contributors>
         <contributor>
@@ -285,8 +285,8 @@
       <guid>https://github.com/unslothai/unsloth</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>84,777</stars>
-      <forks>7,943</forks>
+      <stars>84,790</stars>
+      <forks>7,944</forks>
       <addStars>5,152</addStars>
       <contributors>
         <contributor>
@@ -318,7 +318,7 @@
       <guid>https://github.com/openai/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>30,554</stars>
+      <stars>30,564</stars>
       <forks>2,193</forks>
       <addStars>1,779</addStars>
       <contributors>
@@ -356,8 +356,8 @@
       <guid>https://github.com/ethanplusai/sellbird</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>12,010</stars>
-      <forks>2,373</forks>
+      <stars>12,019</stars>
+      <forks>2,377</forks>
       <addStars>5,327</addStars>
       <contributors>
         <contributor>
@@ -394,7 +394,7 @@
       <guid>https://github.com/forcedotcom/sf-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>1,782</stars>
+      <stars>1,784</stars>
       <forks>482</forks>
       <addStars>620</addStars>
       <contributors>
@@ -432,8 +432,8 @@
       <guid>https://github.com/NousResearch/hermes-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>274,817</stars>
-      <forks>62,814</forks>
+      <stars>274,859</stars>
+      <forks>62,830</forks>
       <addStars>11,107</addStars>
       <contributors>
         <contributor>
@@ -470,8 +470,8 @@
       <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>166,010</stars>
-      <forks>17,393</forks>
+      <stars>166,043</stars>
+      <forks>17,399</forks>
       <addStars>14,542</addStars>
       <contributors>
         <contributor>
@@ -508,7 +508,7 @@
       <guid>https://github.com/bradautomates/claude-video</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>24,012</stars>
+      <stars>24,025</stars>
       <forks>2,665</forks>
       <addStars>2,720</addStars>
       <contributors>
@@ -531,8 +531,8 @@
       <guid>https://github.com/ahujasid/mcp-for-blender</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>40,283</stars>
-      <forks>3,791</forks>
+      <stars>40,301</stars>
+      <forks>3,792</forks>
       <addStars>5,165</addStars>
       <contributors>
         <contributor>
@@ -569,8 +569,8 @@
       <guid>https://github.com/blader/humanizer</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>82,828</stars>
-      <forks>6,611</forks>
+      <stars>82,870</stars>
+      <forks>6,614</forks>
       <addStars>11,605</addStars>
       <contributors>
         <contributor>
@@ -607,7 +607,7 @@
       <guid>https://github.com/ayghri/i-have-adhd</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>67,228</stars>
+      <stars>67,243</stars>
       <forks>3,974</forks>
       <addStars>5,678</addStars>
       <contributors>
@@ -645,8 +645,8 @@
       <guid>https://github.com/yt-dlp/yt-dlp</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>217,036</stars>
-      <forks>19,263</forks>
+      <stars>217,060</stars>
+      <forks>19,265</forks>
       <addStars>8,195</addStars>
       <contributors>
         <contributor>

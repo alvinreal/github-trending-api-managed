@@ -3,7 +3,7 @@
     <title>GitHub Dockerfile Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Dockerfile Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 19:18:18 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 22:20:28 GMT</pubDate>
     <item>
       <title>anthropics/oss-scanner</title>
       <link>https://github.com/anthropics/oss-scanner</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/anthropics/oss-scanner</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>2,016</stars>
+      <stars>2,017</stars>
       <forks>1,379</forks>
       <addStars>55</addStars>
       <contributors>
@@ -192,7 +192,7 @@
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
       <stars>300</stars>
-      <forks>2,214</forks>
+      <forks>2,215</forks>
       <addStars>0</addStars>
       <contributors>
         <contributor>
@@ -224,7 +224,7 @@
       <guid>https://github.com/goldbergyoni/nodebestpractices</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>105,820</stars>
+      <stars>105,818</stars>
       <forks>10,694</forks>
       <addStars>37</addStars>
       <contributors>
@@ -313,7 +313,7 @@
       <guid>https://github.com/laradock/laradock</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>12,670</stars>
+      <stars>12,671</stars>
       <forks>4,283</forks>
       <addStars>1</addStars>
       <contributors>

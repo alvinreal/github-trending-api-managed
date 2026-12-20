@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Weekly Trending",
   "description": "Weekly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "ImranR98/Obtainium",
@@ -10,7 +10,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,876",
+      "stars": "22,877",
       "forks": "767",
       "addStars": "290",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,272",
+      "stars": "9,275",
       "forks": "617",
       "addStars": "58",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "105,121",
+      "stars": "105,135",
       "forks": "6,141",
       "addStars": "1,473",
       "contributors": [
@@ -212,7 +212,7 @@
       "description": "App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,168",
+      "stars": "1,169",
       "forks": "223",
       "addStars": "92",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "Free, open-source app for anime, movies, series, manga and light novels — on Android, Android TV and iOS.. AppleTv(beta) Windows(beta) .",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "695",
+      "stars": "696",
       "forks": "87",
       "addStars": "41",
       "contributors": [
@@ -345,8 +345,8 @@
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "181,738",
-      "forks": "31,526",
+      "stars": "181,739",
+      "forks": "31,528",
       "addStars": "199",
       "contributors": [
         {

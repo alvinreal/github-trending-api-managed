@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "google/GNM",
@@ -10,8 +10,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,950",
-      "forks": "372",
+      "stars": "4,109",
+      "forks": "381",
       "addStars": "1,241",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "52,652",
-      "forks": "7,639",
+      "stars": "52,718",
+      "forks": "7,644",
       "addStars": "613",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,775",
-      "forks": "3,068",
+      "stars": "30,854",
+      "forks": "3,074",
       "addStars": "357",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,856",
-      "forks": "1,838",
+      "stars": "12,919",
+      "forks": "1,840",
       "addStars": "191",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "131,176",
-      "forks": "14,793",
+      "stars": "131,376",
+      "forks": "14,805",
       "addStars": "656",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,289",
-      "forks": "917",
+      "stars": "4,311",
+      "forks": "918",
       "addStars": "326",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,366",
-      "forks": "649",
+      "stars": "6,415",
+      "forks": "658",
       "addStars": "256",
       "contributors": [
         {
@@ -264,8 +264,8 @@
       "description": "A framework for building realtime voice AI agents 🤖🎙️📹",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,884",
-      "forks": "4,390",
+      "stars": "15,890",
+      "forks": "4,392",
       "addStars": "85",
       "contributors": [
         {
@@ -301,8 +301,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "41,016",
-      "forks": "6,613",
+      "stars": "41,028",
+      "forks": "6,616",
       "addStars": "660",
       "contributors": [
         {
@@ -333,8 +333,8 @@
       "description": "The pytest framework makes it easy to write small tests, yet scales to support complex functional testing",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,950",
-      "forks": "3,912",
+      "stars": "14,955",
+      "forks": "3,911",
       "addStars": "23",
       "contributors": [
         {
@@ -370,8 +370,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,418",
-      "forks": "736",
+      "stars": "7,429",
+      "forks": "737",
       "addStars": "564",
       "contributors": [
         {
@@ -402,8 +402,8 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,129",
-      "forks": "3,304",
+      "stars": "16,144",
+      "forks": "3,305",
       "addStars": "632",
       "contributors": [
         {
@@ -424,7 +424,7 @@
       "description": "Minimal CLI coding agent by Mistral",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "5,682",
+      "stars": "5,684",
       "forks": "857",
       "addStars": "8",
       "contributors": [
@@ -461,9 +461,9 @@
       "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,445",
-      "forks": "723",
-      "addStars": "128",
+      "stars": "4,459",
+      "forks": "724",
+      "addStars": "213",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4326215?s=40&v=4",
@@ -493,7 +493,7 @@
       "description": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,231",
+      "stars": "9,232",
       "forks": "2,268",
       "addStars": "66",
       "contributors": [

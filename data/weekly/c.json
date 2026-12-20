@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "antirez/ds4",
@@ -10,7 +10,7 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,005",
+      "stars": "25,034",
       "forks": "2,458",
       "addStars": "255",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,966",
+      "stars": "14,970",
       "forks": "1,345",
       "addStars": "543",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,669",
-      "forks": "14,504",
+      "stars": "158,679",
+      "forks": "14,505",
       "addStars": "1,468",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,695",
-      "forks": "233",
+      "stars": "2,711",
+      "forks": "236",
       "addStars": "555",
       "contributors": [
         {
@@ -158,7 +158,7 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,350",
+      "stars": "3,353",
       "forks": "824",
       "addStars": "156",
       "contributors": [
@@ -232,8 +232,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,707",
-      "forks": "242",
+      "stars": "1,728",
+      "forks": "245",
       "addStars": "216",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "The PHP Interpreter",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "42,019",
+      "stars": "42,020",
       "forks": "8,574",
       "addStars": "136",
       "contributors": [
@@ -301,7 +301,7 @@
       "description": "An advanced Kernel based root solution for Android",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "5,279",
+      "stars": "5,282",
       "forks": "1,381",
       "addStars": "116",
       "contributors": [
@@ -338,8 +338,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,750",
-      "forks": "13,743",
+      "stars": "29,756",
+      "forks": "13,745",
       "addStars": "128",
       "contributors": [
         {
@@ -375,7 +375,7 @@
       "description": "Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,665",
+      "stars": "2,666",
       "forks": "594",
       "addStars": "190",
       "contributors": [
@@ -412,7 +412,7 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,244",
+      "stars": "17,245",
       "forks": "3,250",
       "addStars": "53",
       "contributors": [
@@ -449,7 +449,7 @@
       "description": "build-once run-anywhere c library",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "22,042",
+      "stars": "22,045",
       "forks": "816",
       "addStars": "314",
       "contributors": [
@@ -486,8 +486,8 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,468",
-      "forks": "289",
+      "stars": "3,472",
+      "forks": "290",
       "addStars": "396",
       "contributors": [
         {

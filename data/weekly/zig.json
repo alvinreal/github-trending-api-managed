@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,7 +10,7 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,564",
+      "stars": "43,567",
       "forks": "2,232",
       "addStars": "417",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,334",
+      "stars": "65,339",
       "forks": "4,104",
       "addStars": "278",
       "contributors": [
@@ -74,7 +74,7 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "731",
+      "stars": "732",
       "forks": "83",
       "addStars": "46",
       "contributors": [
@@ -148,8 +148,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,817",
-      "forks": "617",
+      "stars": "2,819",
+      "forks": "616",
       "addStars": "69",
       "contributors": [
         {
@@ -180,7 +180,7 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,936",
+      "stars": "2,937",
       "forks": "338",
       "addStars": "89",
       "contributors": [
@@ -281,8 +281,8 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,645",
-      "forks": "962",
+      "stars": "17,646",
+      "forks": "963",
       "addStars": "44",
       "contributors": [
         {
@@ -319,7 +319,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "4,543",
-      "forks": "226",
+      "forks": "225",
       "addStars": "11",
       "contributors": [
         {
@@ -355,7 +355,7 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,477",
+      "stars": "43,478",
       "forks": "3,060",
       "addStars": "36",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "Desktop apps in Zig, with native UI drawn on the GPU or a web frontend",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,093",
+      "stars": "1,094",
       "forks": "65",
       "addStars": "13",
       "contributors": [

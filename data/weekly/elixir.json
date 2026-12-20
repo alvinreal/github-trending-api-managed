@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Weekly Trending",
   "description": "Weekly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "elixir-lang/elixir",
@@ -47,7 +47,7 @@
       "description": "Blazing-fast remote access",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,225",
+      "stars": "9,226",
       "forks": "472",
       "addStars": "10",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "30,181",
+      "stars": "30,182",
       "forks": "1,977",
       "addStars": "91",
       "contributors": [
@@ -271,7 +271,7 @@
       "description": "Automate code & data workflows with interactive Elixir notebooks",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "6,031",
+      "stars": "6,032",
       "forks": "544",
       "addStars": "14",
       "contributors": [

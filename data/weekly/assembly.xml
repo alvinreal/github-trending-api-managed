@@ -3,7 +3,45 @@
     <title>GitHub Assembly Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Assembly Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 19:18:18 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 22:20:28 GMT</pubDate>
+    <item>
+      <title>ZigZagBoi1/V14.00-v14.23-Research</title>
+      <link>https://github.com/ZigZagBoi1/V14.00-v14.23-Research</link>
+      <description>Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.</description>
+      <guid>https://github.com/ZigZagBoi1/V14.00-v14.23-Research</guid>
+      <language>Assembly</language>
+      <languageColor>#6E4C13</languageColor>
+      <stars>915</stars>
+      <forks>177</forks>
+      <addStars>85</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/225966405?s=40&amp;v=4</avatar>
+          <name>ng643</name>
+          <url>https://github.com/ng643</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/66926735?s=40&amp;v=4</avatar>
+          <name>ZigZagBoi1</name>
+          <url>https://github.com/ZigZagBoi1</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/268842018?s=40&amp;v=4</avatar>
+          <name>ArjunD717</name>
+          <url>https://github.com/ArjunD717</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/62601652?s=40&amp;v=4</avatar>
+          <name>4TheDoctor</name>
+          <url>https://github.com/4TheDoctor</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>openhwfoundation/cva6</title>
       <link>https://github.com/openhwfoundation/cva6</link>
@@ -49,7 +87,7 @@
       <guid>https://github.com/chrislgarry/Apollo-11</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>77,616</stars>
+      <stars>77,619</stars>
       <forks>8,360</forks>
       <addStars>197</addStars>
       <contributors>
@@ -294,39 +332,6 @@
       </contributors>
     </item>
     <item>
-      <title>minio/minlz</title>
-      <link>https://github.com/minio/minlz</link>
-      <description>MinLZ is a LZ77 compressor, focused on realtime data compression</description>
-      <guid>https://github.com/minio/minlz</guid>
-      <language>Assembly</language>
-      <languageColor>#6E4C13</languageColor>
-      <stars>198</stars>
-      <forks>23</forks>
-      <addStars>1</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5663952?s=40&amp;v=4</avatar>
-          <name>klauspost</name>
-          <url>https://github.com/klauspost</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/614704?s=40&amp;v=4</avatar>
-          <name>lizthegrey</name>
-          <url>https://github.com/lizthegrey</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6016937?s=40&amp;v=4</avatar>
-          <name>amstedy</name>
-          <url>https://github.com/amstedy</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>pret/pokecrystal</title>
       <link>https://github.com/pret/pokecrystal</link>
       <description>Disassembly of Pokémon Crystal</description>
@@ -371,7 +376,7 @@
       <guid>https://github.com/ebitengine/purego</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>4,199</stars>
+      <stars>4,200</stars>
       <forks>149</forks>
       <addStars>27</addStars>
       <contributors>
@@ -594,7 +599,7 @@
       <guid>https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>3,850</stars>
+      <stars>3,853</stars>
       <forks>139</forks>
       <addStars>46</addStars>
       <contributors>

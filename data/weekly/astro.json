@@ -2,7 +2,7 @@
   "title": "GitHub Astro Languages Weekly Trending",
   "description": "Weekly Trending of Astro Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "elie222/botdirectory.ai",
@@ -107,6 +107,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/1595061?s=40&v=4",
           "name": "IgorShadurin",
           "url": "https://github.com/IgorShadurin"
+        }
+      ]
+    },
+    {
+      "title": "planetabhi/riseofmachine",
+      "url": "https://github.com/planetabhi/riseofmachine",
+      "description": "AI tools curated by autonomous AI agents for makers and SMBs",
+      "language": "Astro",
+      "languageColor": "#ff5a03",
+      "stars": "124",
+      "forks": "138",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1704622?s=40&v=4",
+          "name": "planetabhi",
+          "url": "https://github.com/planetabhi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10821980?s=40&v=4",
+          "name": "steveebenezer",
+          "url": "https://github.com/steveebenezer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     },
@@ -341,7 +368,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "1,984",
-      "forks": "1,420",
+      "forks": "1,421",
       "addStars": "2",
       "contributors": [
         {

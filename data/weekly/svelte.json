@@ -2,7 +2,7 @@
   "title": "GitHub Svelte Languages Weekly Trending",
   "description": "Weekly Trending of Svelte Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "open-webui/open-webui",
@@ -10,8 +10,8 @@
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "161,588",
-      "forks": "23,434",
+      "stars": "161,596",
+      "forks": "23,433",
       "addStars": "737",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Svelte",
       "languageColor": "#ff3e00",
       "stars": "3,434",
-      "forks": "318",
+      "forks": "319",
       "addStars": "68",
       "contributors": [
         {
@@ -340,7 +340,7 @@
       "description": "🖨 NIIMBOT custom web client/app. Design and print labels with NIIMBOT printers directly from your PC or mobile web browser!",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "905",
+      "stars": "906",
       "forks": "152",
       "addStars": "13",
       "contributors": [

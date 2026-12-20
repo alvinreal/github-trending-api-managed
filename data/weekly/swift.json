@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "xtool-org/xtool",
@@ -10,8 +10,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "19,103",
-      "forks": "1,334",
+      "stars": "19,124",
+      "forks": "1,338",
       "addStars": "1,295",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Agent S: the state-of-the-art open source computer use agents",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "13,260",
+      "stars": "13,262",
       "forks": "1,556",
       "addStars": "90",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,229",
+      "stars": "15,235",
       "forks": "787",
       "addStars": "469",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "7,095",
+      "stars": "7,098",
       "forks": "555",
       "addStars": "207",
       "contributors": [
@@ -158,7 +158,7 @@
       "description": "The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "7,425",
+      "stars": "7,426",
       "forks": "1,061",
       "addStars": "71",
       "contributors": [
@@ -232,8 +232,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,376",
-      "forks": "11,550",
+      "stars": "121,381",
+      "forks": "11,558",
       "addStars": "554",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "29,262",
+      "stars": "29,261",
       "forks": "2,770",
       "addStars": "123",
       "contributors": [
@@ -301,7 +301,7 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,439",
+      "stars": "3,440",
       "forks": "578",
       "addStars": "30",
       "contributors": [
@@ -339,7 +339,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "9,670",
-      "forks": "3,587",
+      "forks": "3,590",
       "addStars": "42",
       "contributors": [
         {
@@ -375,7 +375,7 @@
       "description": "Native iPhone app for your Hermes agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "2,308",
+      "stars": "2,309",
       "forks": "303",
       "addStars": "109",
       "contributors": [

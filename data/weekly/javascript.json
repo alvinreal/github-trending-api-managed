@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
   "items": [
     {
       "title": "openai/plugins",
@@ -10,8 +10,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,417",
-      "forks": "1,457",
+      "stars": "12,431",
+      "forks": "1,458",
       "addStars": "3,634",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "43,162",
+      "stars": "43,205",
       "forks": "2,843",
       "addStars": "5,515",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "217,110",
-      "forks": "12,787",
+      "stars": "217,162",
+      "forks": "12,793",
       "addStars": "6,668",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "112,685",
-      "forks": "7,747",
+      "stars": "112,710",
+      "forks": "7,753",
       "addStars": "3,866",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "JavaScript animation engine",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "76,208",
-      "forks": "5,202",
+      "stars": "76,215",
+      "forks": "5,203",
       "addStars": "520",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "714",
-      "forks": "304",
+      "stars": "764",
+      "forks": "311",
       "addStars": "155",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "2,910",
+      "stars": "2,909",
       "forks": "239",
       "addStars": "157",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,673",
+      "stars": "41,676",
       "forks": "2,273",
       "addStars": "1,052",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "4,793",
+      "stars": "4,797",
       "forks": "456",
       "addStars": "439",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180 days before expiry. Available suffixes: us.ci, cc.cd, de5.net, ccwu.cc.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "26,252",
+      "stars": "26,258",
       "forks": "596",
       "addStars": "1,147",
       "contributors": [
@@ -345,7 +345,7 @@
       "description": "⭐️ Companies that don't have a broken hiring process",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "54,445",
+      "stars": "54,449",
       "forks": "4,037",
       "addStars": "347",
       "contributors": [
