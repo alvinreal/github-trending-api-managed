@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Monthly Trending",
   "description": "Monthly Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
+  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
   "items": [
     {
       "title": "neovim/neovim",
@@ -10,8 +10,8 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "104,496",
-      "forks": "7,386",
+      "stars": "104,497",
+      "forks": "7,387",
       "addStars": "1,740",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Neovim plugin for GitHub Copilot",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "11,734",
+      "stars": "11,733",
       "forks": "854",
       "addStars": "26",
       "contributors": [
@@ -143,7 +143,7 @@
       "description": "fugitive.vim: A Git wrapper so awesome, it should be illegal",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "21,829",
+      "stars": "21,830",
       "forks": "1,091",
       "addStars": "20",
       "contributors": [
@@ -217,7 +217,7 @@
       "description": "fzf ❤️ vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "10,287",
+      "stars": "10,288",
       "forks": "606",
       "addStars": "14",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "Retro groove color scheme for Vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "15,880",
+      "stars": "15,881",
       "forks": "1,119",
       "addStars": "63",
       "contributors": [

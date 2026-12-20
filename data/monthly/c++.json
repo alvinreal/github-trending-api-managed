@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Monthly Trending",
   "description": "Monthly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
+  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
   "items": [
     {
       "title": "bitcoin/bitcoin",
@@ -10,8 +10,8 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "92,505",
-      "forks": "39,653",
+      "stars": "92,507",
+      "forks": "39,652",
       "addStars": "1,989",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,580",
-      "forks": "806",
+      "stars": "9,581",
+      "forks": "807",
       "addStars": "701",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Port of OpenAI's Whisper model in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "56,291",
-      "forks": "6,432",
+      "stars": "56,293",
+      "forks": "6,433",
       "addStars": "1,178",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,345",
-      "forks": "1,165",
+      "stars": "13,349",
+      "forks": "1,166",
       "addStars": "1,014",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,586",
-      "forks": "475",
+      "stars": "4,590",
+      "forks": "477",
       "addStars": "2,065",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,836",
-      "forks": "1,471",
+      "stars": "8,848",
+      "forks": "1,476",
       "addStars": "7,098",
       "contributors": [
         {
@@ -228,7 +228,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "14,514",
-      "forks": "1,574",
+      "forks": "1,573",
       "addStars": "9,451",
       "contributors": [
         {
@@ -264,8 +264,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "66,752",
-      "forks": "7,452",
+      "stars": "66,782",
+      "forks": "7,455",
       "addStars": "20,779",
       "contributors": [
         {
@@ -301,8 +301,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "139,979",
-      "forks": "27,496",
+      "stars": "139,986",
+      "forks": "27,499",
       "addStars": "5,216",
       "contributors": [
         {
@@ -375,7 +375,7 @@
       "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,114",
+      "stars": "9,117",
       "forks": "655",
       "addStars": "1,175",
       "contributors": [
@@ -412,8 +412,8 @@
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,902",
-      "forks": "4,004",
+      "stars": "13,903",
+      "forks": "4,005",
       "addStars": "2,284",
       "contributors": [
         {
@@ -444,7 +444,7 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,628",
+      "stars": "51,631",
       "forks": "9,491",
       "addStars": "782",
       "contributors": [
@@ -481,7 +481,7 @@
       "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,695",
+      "stars": "1,697",
       "forks": "176",
       "addStars": "659",
       "contributors": [
@@ -514,7 +514,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "7,295",
-      "forks": "559",
+      "forks": "560",
       "addStars": "3,432",
       "contributors": [
         {
@@ -550,7 +550,7 @@
       "description": "Self-hosted game stream host for Moonlight.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "45,168",
+      "stars": "45,174",
       "forks": "2,597",
       "addStars": "1,667",
       "contributors": [
@@ -577,8 +577,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "122,543",
-      "forks": "28,057",
+      "stars": "122,548",
+      "forks": "28,056",
       "addStars": "2,384",
       "contributors": [
         {
@@ -614,8 +614,8 @@
       "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,047",
-      "forks": "616",
+      "stars": "9,049",
+      "forks": "615",
       "addStars": "1,821",
       "contributors": [
         {
@@ -688,8 +688,8 @@
       "description": "Telegram Desktop messaging app",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "33,953",
-      "forks": "7,930",
+      "stars": "33,954",
+      "forks": "7,928",
       "addStars": "434",
       "contributors": [
         {
@@ -725,7 +725,7 @@
       "description": "Open-source image editor focused on PSD compatibility and workflows familiar to Adobe Photoshop users.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,322",
+      "stars": "1,324",
       "forks": "80",
       "addStars": "607",
       "contributors": [

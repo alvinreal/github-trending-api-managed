@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Rust Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 17:48:09 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 19:18:18 GMT</pubDate>
     <item>
       <title>1jehuang/jcode</title>
       <link>https://github.com/1jehuang/jcode</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/1jehuang/jcode</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>22,958</stars>
-      <forks>2,718</forks>
+      <stars>22,980</stars>
+      <forks>2,722</forks>
       <addStars>180</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>11,527</stars>
-      <forks>922</forks>
+      <stars>11,588</stars>
+      <forks>925</forks>
       <addStars>532</addStars>
       <contributors>
         <contributor>
@@ -77,8 +77,8 @@
       <guid>https://github.com/ardia-browser/ardia</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,062</stars>
-      <forks>661</forks>
+      <stars>5,078</stars>
+      <forks>662</forks>
       <addStars>177</addStars>
       <contributors>
         <contributor>
@@ -115,7 +115,7 @@
       <guid>https://github.com/oven-sh/bun</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>97,460</stars>
+      <stars>97,464</stars>
       <forks>5,257</forks>
       <addStars>62</addStars>
       <contributors>
@@ -148,7 +148,7 @@
       <guid>https://github.com/cube-js/cube</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>21,658</stars>
+      <stars>21,667</stars>
       <forks>2,262</forks>
       <addStars>61</addStars>
       <contributors>
@@ -186,7 +186,7 @@
       <guid>https://github.com/PrimeIntellect-ai/prime-agent</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>23,235</stars>
+      <stars>23,238</stars>
       <forks>2,547</forks>
       <addStars>44</addStars>
       <contributors>
@@ -224,8 +224,8 @@
       <guid>https://github.com/shadijhade/glint</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>361</stars>
-      <forks>28</forks>
+      <stars>371</stars>
+      <forks>31</forks>
       <addStars>73</addStars>
       <contributors>
         <contributor>
@@ -262,7 +262,7 @@
       <guid>https://github.com/DayuanJiang/PecoFence</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>1,633</stars>
+      <stars>1,639</stars>
       <forks>111</forks>
       <addStars>36</addStars>
       <contributors>
@@ -300,7 +300,7 @@
       <guid>https://github.com/degenview/degenview</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>597</stars>
+      <stars>600</stars>
       <forks>145</forks>
       <addStars>38</addStars>
       <contributors>

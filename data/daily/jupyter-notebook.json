@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
+  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
   "items": [
     {
       "title": "google-gemini/cookbook",
@@ -12,7 +12,7 @@
       "languageColor": "#DA5B0B",
       "stars": "18,287",
       "forks": "2,870",
-      "addStars": "24",
+      "addStars": "7",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3638972?s=40&v=4",
@@ -47,7 +47,7 @@
       "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "50,468",
+      "stars": "50,472",
       "forks": "7,860",
       "addStars": "12",
       "contributors": [
@@ -108,7 +108,7 @@
       "languageColor": "#DA5B0B",
       "stars": "486",
       "forks": "212",
-      "addStars": "15",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3271352?s=40&v=4",
@@ -167,7 +167,7 @@
       "languageColor": "#DA5B0B",
       "stars": "24,069",
       "forks": "2,738",
-      "addStars": "9",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1990078?s=40&v=4",
@@ -382,9 +382,9 @@
       "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "25,322",
+      "stars": "25,324",
       "forks": "4,236",
-      "addStars": "9",
+      "addStars": "15",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28316913?s=40&v=4",
@@ -451,7 +451,7 @@
       "description": "A latent text-to-image diffusion model",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "73,625",
+      "stars": "73,626",
       "forks": "10,592",
       "addStars": "7",
       "contributors": [
@@ -525,8 +525,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,260",
-      "forks": "17,061",
+      "stars": "110,264",
+      "forks": "17,062",
       "addStars": "64",
       "contributors": [
         {

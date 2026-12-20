@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Monthly Trending",
   "description": "Monthly Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
+  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
   "items": [
     {
       "title": "RikkaApps/websites",
@@ -11,7 +11,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "490",
-      "forks": "82,018",
+      "forks": "82,035",
       "addStars": "12",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "雅思词汇真经、雅思语法、听力 179、阅读 538 同义替换等。Everything during preparing for my IELTS exam.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "4,646",
+      "stars": "4,648",
       "forks": "511",
       "addStars": "394",
       "contributors": [
@@ -180,8 +180,8 @@
       "description": "Open public JSON dataset of 800+ exercises, schema validated, linted, and structured for easy integration, complete with a demo explorable web frontend",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "2,273",
-      "forks": "551",
+      "stars": "2,276",
+      "forks": "552",
       "addStars": "119",
       "contributors": [
         {
@@ -309,7 +309,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "14,512",
-      "forks": "2,218",
+      "forks": "2,217",
       "addStars": "39",
       "contributors": [
         {
@@ -340,7 +340,7 @@
       "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "27,246",
+      "stars": "27,248",
       "forks": "1,988",
       "addStars": "263",
       "contributors": [
@@ -446,7 +446,7 @@
       "description": "📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 backups. Deploy in one command.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "4,033",
+      "stars": "4,032",
       "forks": "307",
       "addStars": "111",
       "contributors": [

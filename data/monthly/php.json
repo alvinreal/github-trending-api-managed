@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Monthly Trending",
   "description": "Monthly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
+  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
   "items": [
     {
       "title": "nextcloud/server",
@@ -48,7 +48,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "35,426",
-      "forks": "12,204",
+      "forks": "12,205",
       "addStars": "481",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "A free open source IT asset/license management system",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "15,417",
+      "stars": "15,418",
       "forks": "4,133",
       "addStars": "238",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "1,499",
+      "stars": "1,500",
       "forks": "180",
       "addStars": "1,095",
       "contributors": [
@@ -439,7 +439,7 @@
       "description": "An open-source framework for building polished, maintainable business software with Laravel.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "32,759",
+      "stars": "32,760",
       "forks": "4,274",
       "addStars": "283",
       "contributors": [
@@ -476,7 +476,7 @@
       "description": "A free, self-hostable news aggregator…",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "16,823",
+      "stars": "16,824",
       "forks": "1,413",
       "addStars": "242",
       "contributors": [
@@ -514,7 +514,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "1,025",
-      "forks": "691",
+      "forks": "692",
       "addStars": "27",
       "contributors": [
         {
@@ -582,7 +582,7 @@
       "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "75,428",
+      "stars": "75,430",
       "forks": "25,207",
       "addStars": "662",
       "contributors": [
@@ -752,7 +752,7 @@
       "description": "OPNsense GUI, API and systems backend",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "4,923",
+      "stars": "4,924",
       "forks": "1,058",
       "addStars": "124",
       "contributors": [

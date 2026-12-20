@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
+  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -47,8 +47,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,372",
-      "forks": "11,547",
+      "stars": "121,376",
+      "forks": "11,550",
       "addStars": "2,681",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,067",
+      "stars": "3,069",
       "forks": "243",
       "addStars": "1,551",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,700",
-      "forks": "1,479",
+      "stars": "15,703",
+      "forks": "1,478",
       "addStars": "1,312",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "44,147",
+      "stars": "44,149",
       "forks": "1,712",
       "addStars": "702",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,669",
+      "stars": "9,670",
       "forks": "3,587",
       "addStars": "234",
       "contributors": [
@@ -296,8 +296,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,225",
-      "forks": "786",
+      "stars": "15,229",
+      "forks": "787",
       "addStars": "682",
       "contributors": [
         {
@@ -366,7 +366,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "837",
-      "forks": "223",
+      "forks": "222",
       "addStars": "286",
       "contributors": [
         {
@@ -476,7 +476,7 @@
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "25,144",
+      "stars": "25,146",
       "forks": "2,180",
       "addStars": "510",
       "contributors": [

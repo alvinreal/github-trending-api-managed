@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Go Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 17:48:09 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 19:18:18 GMT</pubDate>
     <item>
       <title>google-gemini/gemini-api-cli</title>
       <link>https://github.com/google-gemini/gemini-api-cli</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/google-gemini/gemini-api-cli</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,510</stars>
+      <stars>5,516</stars>
       <forks>398</forks>
       <addStars>129</addStars>
       <contributors>
@@ -49,8 +49,8 @@
       <guid>https://github.com/MHSanaei/3x-ui</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>51,949</stars>
-      <forks>13,127</forks>
+      <stars>51,954</stars>
+      <forks>13,128</forks>
       <addStars>68</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/meshery/meshery</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>12,580</stars>
-      <forks>4,573</forks>
+      <stars>12,585</stars>
+      <forks>4,578</forks>
       <addStars>20</addStars>
       <contributors>
         <contributor>
@@ -120,7 +120,7 @@
       <guid>https://github.com/Armur-Ai/Pentest-Swarm-AI</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,763</stars>
+      <stars>3,764</stars>
       <forks>743</forks>
       <addStars>23</addStars>
       <contributors>
@@ -154,11 +154,11 @@
     <item>
       <title>zzet/gortex</title>
       <link>https://github.com/zzet/gortex</link>
-      <description>High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d</description>
+      <description>Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, Codex, Cursor and 18 more agents at once, across every repo and worktree: exact source, callers and blast radius in one call, 27–94× fewer tokens than grep + read. 258 languages. MCP + CLI. 100% local.</description>
       <guid>https://github.com/zzet/gortex</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,988</stars>
+      <stars>2,989</stars>
       <forks>357</forks>
       <addStars>12</addStars>
       <contributors>
@@ -196,7 +196,7 @@
       <guid>https://github.com/aldinokemal/go-whatsapp-web-multidevice</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,295</stars>
+      <stars>5,296</stars>
       <forks>1,296</forks>
       <addStars>19</addStars>
       <contributors>
@@ -234,7 +234,7 @@
       <guid>https://github.com/betterleaks/betterleaks</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,607</stars>
+      <stars>3,608</stars>
       <forks>275</forks>
       <addStars>41</addStars>
       <contributors>
@@ -328,8 +328,8 @@
       <guid>https://github.com/cockroachdb/cockroach</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>32,692</stars>
-      <forks>4,201</forks>
+      <stars>32,693</stars>
+      <forks>4,202</forks>
       <addStars>8</addStars>
       <contributors>
         <contributor>
@@ -399,8 +399,8 @@
       <guid>https://github.com/Silo-Server/silo-server</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>1,472</stars>
-      <forks>148</forks>
+      <stars>1,474</stars>
+      <forks>149</forks>
       <addStars>19</addStars>
       <contributors>
         <contributor>
@@ -437,8 +437,8 @@
       <guid>https://github.com/ollama/ollama</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>190,852</stars>
-      <forks>19,742</forks>
+      <stars>190,856</stars>
+      <forks>19,744</forks>
       <addStars>147</addStars>
       <contributors>
         <contributor>
@@ -513,8 +513,8 @@
       <guid>https://github.com/SagerNet/sing-box</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>41,125</stars>
-      <forks>5,126</forks>
+      <stars>41,127</stars>
+      <forks>5,125</forks>
       <addStars>51</addStars>
       <contributors>
         <contributor>
@@ -551,7 +551,7 @@
       <guid>https://github.com/micro-editor/micro</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>30,134</stars>
+      <stars>30,135</stars>
       <forks>1,426</forks>
       <addStars>3</addStars>
       <contributors>
@@ -589,8 +589,8 @@
       <guid>https://github.com/qier222/YesPlayMusic</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>34,119</stars>
-      <forks>4,687</forks>
+      <stars>34,120</stars>
+      <forks>4,686</forks>
       <addStars>17</addStars>
       <contributors>
         <contributor>
@@ -711,7 +711,7 @@
       <guid>https://github.com/gohugoio/hugo</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>90,786</stars>
+      <stars>90,787</stars>
       <forks>8,537</forks>
       <addStars>11</addStars>
       <contributors>

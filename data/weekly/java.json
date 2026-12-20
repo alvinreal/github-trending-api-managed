@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
+  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
   "items": [
     {
       "title": "hxreborn/morphe-patches",
@@ -10,7 +10,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "801",
+      "stars": "802",
       "forks": "48",
       "addStars": "233",
       "contributors": [
@@ -37,7 +37,7 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,500",
+      "stars": "2,501",
       "forks": "368",
       "addStars": "184",
       "contributors": [
@@ -74,7 +74,7 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,513",
+      "stars": "67,517",
       "forks": "8,793",
       "addStars": "610",
       "contributors": [
@@ -106,8 +106,8 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,304",
-      "forks": "785",
+      "stars": "4,309",
+      "forks": "786",
       "addStars": "611",
       "contributors": [
         {
@@ -212,7 +212,7 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,693",
+      "stars": "30,696",
       "forks": "2,928",
       "addStars": "242",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,822",
+      "stars": "15,824",
       "forks": "3,480",
       "addStars": "118",
       "contributors": [
@@ -324,7 +324,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "38,470",
-      "forks": "9,382",
+      "forks": "9,381",
       "addStars": "123",
       "contributors": [
         {
@@ -355,7 +355,7 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,772",
+      "stars": "40,776",
       "forks": "10,312",
       "addStars": "116",
       "contributors": [
@@ -387,8 +387,8 @@
       "description": "Design patterns implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "94,987",
-      "forks": "27,276",
+      "stars": "94,989",
+      "forks": "27,275",
       "addStars": "106",
       "contributors": [
         {
@@ -415,7 +415,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "23,685",
-      "forks": "2,064",
+      "forks": "2,065",
       "addStars": "82",
       "contributors": [
         {
@@ -452,7 +452,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "12,245",
-      "forks": "2,243",
+      "forks": "2,245",
       "addStars": "59",
       "contributors": [
         {
@@ -584,8 +584,8 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "82,021",
-      "forks": "41,985",
+      "stars": "82,022",
+      "forks": "41,984",
       "addStars": "153",
       "contributors": [
         {

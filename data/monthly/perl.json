@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Monthly Trending",
   "description": "Monthly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
+  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
   "items": [
     {
       "title": "exiftool/exiftool",
@@ -10,7 +10,7 @@
       "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "5,450",
+      "stars": "5,451",
       "forks": "522",
       "addStars": "179",
       "contributors": [
@@ -33,7 +33,7 @@
       "language": "Perl",
       "languageColor": "#0298c3",
       "stars": "4,098",
-      "forks": "242",
+      "forks": "243",
       "addStars": "73",
       "contributors": [
         {

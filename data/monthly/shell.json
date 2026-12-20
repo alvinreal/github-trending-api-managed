@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Monthly Trending",
   "description": "Monthly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
+  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
   "items": [
     {
       "title": "obra/superpowers",
@@ -10,8 +10,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "341,237",
-      "forks": "30,358",
+      "stars": "341,257",
+      "forks": "30,362",
       "addStars": "21,910",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "177,036",
+      "stars": "177,047",
       "forks": "28,951",
       "addStars": "8,068",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "12,160",
-      "forks": "888",
+      "stars": "12,162",
+      "forks": "889",
       "addStars": "10,465",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "353,685",
-      "forks": "29,974",
+      "stars": "353,728",
+      "forks": "29,978",
       "addStars": "25,911",
       "contributors": [
         {
@@ -207,7 +207,7 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "28,698",
+      "stars": "28,699",
       "forks": "2,369",
       "addStars": "627",
       "contributors": [
@@ -281,7 +281,7 @@
       "description": "gbOS86: Googlebook OS on ordinary Intel laptops (6th gen+): CPU-instruction emulation, patched libs, boot-time hardware detection, live/installer USB.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "359",
+      "stars": "360",
       "forks": "84",
       "addStars": "170",
       "contributors": [
@@ -346,7 +346,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "3,520",
-      "forks": "228",
+      "forks": "230",
       "addStars": "306",
       "contributors": [
         {
@@ -409,7 +409,7 @@
       "description": "fancyss is a project providing tools to across the GFW on asuswrt/merlin based router.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "13,887",
+      "stars": "13,888",
       "forks": "3,236",
       "addStars": "90",
       "contributors": [
@@ -463,7 +463,7 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "27,431",
+      "stars": "27,432",
       "forks": "3,144",
       "addStars": "811",
       "contributors": [

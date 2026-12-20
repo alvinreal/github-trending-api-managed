@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Monthly Trending",
   "description": "Monthly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
+  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
   "items": [
     {
       "title": "realidkroo/Mochy-Music",
@@ -10,8 +10,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "9,404",
-      "forks": "333",
+      "stars": "9,422",
+      "forks": "334",
       "addStars": "7,084",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,539",
+      "stars": "1,542",
       "forks": "137",
       "addStars": "1,183",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "37,332",
-      "forks": "4,076",
+      "stars": "37,342",
+      "forks": "4,078",
       "addStars": "3,288",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "安卓 TV 红果短剧客户端",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,843",
-      "forks": "407",
+      "stars": "2,842",
+      "forks": "406",
       "addStars": "1,498",
       "contributors": [
         {
@@ -233,7 +233,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "5,225",
-      "forks": "437",
+      "forks": "436",
       "addStars": "524",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,808",
+      "stars": "11,810",
       "forks": "343",
       "addStars": "1,211",
       "contributors": [
@@ -296,8 +296,8 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "14,982",
-      "forks": "904",
+      "stars": "14,984",
+      "forks": "905",
       "addStars": "1,406",
       "contributors": [
         {
@@ -333,7 +333,7 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "53,819",
+      "stars": "53,820",
       "forks": "6,517",
       "addStars": "389",
       "contributors": [
@@ -370,8 +370,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,185",
-      "forks": "128",
+      "stars": "1,193",
+      "forks": "129",
       "addStars": "624",
       "contributors": [
         {
@@ -402,39 +402,12 @@
       ]
     },
     {
-      "title": "LUC4N3X/Levyra-deepsound",
-      "url": "https://github.com/LUC4N3X/Levyra-deepsound",
-      "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "4,159",
-      "forks": "162",
-      "addStars": "3,456",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/241364318?s=40&v=4",
-          "name": "LUC4N3X",
-          "url": "https://github.com/LUC4N3X"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/193658509?s=40&v=4",
-          "name": "Boy-Offi9",
-          "url": "https://github.com/Boy-Offi9"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
-          "name": "mvanhorn",
-          "url": "https://github.com/mvanhorn"
-        }
-      ]
-    },
-    {
       "title": "breezy-weather/breezy-weather",
       "url": "https://github.com/breezy-weather/breezy-weather",
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,475",
+      "stars": "12,476",
       "forks": "469",
       "addStars": "448",
       "contributors": [
@@ -466,8 +439,8 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,219",
-      "forks": "125",
+      "stars": "2,221",
+      "forks": "126",
       "addStars": "402",
       "contributors": [
         {
@@ -540,7 +513,7 @@
       "description": "Modern Xposed Framework",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "13,651",
+      "stars": "13,652",
       "forks": "944",
       "addStars": "487",
       "contributors": [
@@ -614,8 +587,8 @@
       "description": "The Magic Mask for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "64,961",
-      "forks": "19,903",
+      "stars": "64,963",
+      "forks": "19,904",
       "addStars": "945",
       "contributors": [
         {
@@ -651,7 +624,7 @@
       "description": "CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,431",
+      "stars": "3,432",
       "forks": "189",
       "addStars": "1,889",
       "contributors": [

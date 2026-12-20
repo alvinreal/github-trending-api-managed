@@ -2,7 +2,7 @@
   "title": "GitHub C# Languages Monthly Trending",
   "description": "Monthly Trending of C# Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
+  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
   "items": [
     {
       "title": "antirez/ds4",
@@ -10,8 +10,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,994",
-      "forks": "2,457",
+      "stars": "25,005",
+      "forks": "2,458",
       "addStars": "202",
       "contributors": [
         {
@@ -47,9 +47,9 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,702",
-      "forks": "238",
-      "addStars": "53",
+      "stars": "1,707",
+      "forks": "242",
+      "addStars": "85",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1311964?s=40&v=4",
@@ -116,7 +116,7 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,965",
+      "stars": "14,966",
       "forks": "1,345",
       "addStars": "46",
       "contributors": [
@@ -191,8 +191,8 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "42,019",
-      "forks": "8,573",
-      "addStars": "57",
+      "forks": "8,574",
+      "addStars": "7",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2510034?s=40&v=4",
@@ -227,8 +227,8 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "81,331",
-      "forks": "11,651",
+      "stars": "81,335",
+      "forks": "11,653",
       "addStars": "87",
       "contributors": [
         {
@@ -264,9 +264,9 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,466",
+      "stars": "3,468",
       "forks": "289",
-      "addStars": "64",
+      "addStars": "56",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/78507032?s=40&v=4",
@@ -340,7 +340,7 @@
       "languageColor": "#555555",
       "stars": "1,715",
       "forks": "392",
-      "addStars": "32",
+      "addStars": "16",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/15661096?s=40&v=4",

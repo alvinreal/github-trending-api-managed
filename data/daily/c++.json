@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
+  "pubDate": "Sun, 20 Dec 2026 19:18:18 GMT",
   "items": [
     {
       "title": "deepseek-ai/3FS",
@@ -10,8 +10,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "10,968",
-      "forks": "1,225",
+      "stars": "11,015",
+      "forks": "1,227",
       "addStars": "87",
       "contributors": [
         {
@@ -32,8 +32,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,836",
-      "forks": "1,471",
+      "stars": "8,848",
+      "forks": "1,476",
       "addStars": "326",
       "contributors": [
         {
@@ -69,7 +69,7 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "17,870",
+      "stars": "17,871",
       "forks": "3,281",
       "addStars": "23",
       "contributors": [
@@ -106,7 +106,7 @@
       "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "124,431",
+      "stars": "124,432",
       "forks": "17,993",
       "addStars": "20",
       "contributors": [
@@ -180,8 +180,8 @@
       "description": "Android port of RPCS3 for ARM64 devices. From one of the founders of ARMSX2: jpolo1224",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,262",
-      "forks": "87",
+      "stars": "1,261",
+      "forks": "88",
       "addStars": "8",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, with non-planar slicing. Docker (amd64/arm64) + desktop.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,230",
+      "stars": "1,232",
       "forks": "91",
       "addStars": "20",
       "contributors": [
