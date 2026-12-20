@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Monthly Trending",
   "description": "Monthly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "chatwoot/chatwoot",
@@ -10,7 +10,7 @@
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "41,686",
+      "stars": "41,687",
       "forks": "10,190",
       "addStars": "1,569",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,457",
+      "stars": "18,459",
       "forks": "3,975",
       "addStars": "918",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "15,731",
+      "stars": "15,732",
       "forks": "14,017",
       "addStars": "75",
       "contributors": [
@@ -269,7 +269,7 @@
       "description": "API Documentation Browser",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "39,735",
+      "stars": "39,736",
       "forks": "2,665",
       "addStars": "123",
       "contributors": [
@@ -301,7 +301,7 @@
       "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "19,375",
+      "stars": "19,377",
       "forks": "2,024",
       "addStars": "302",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "🤖 Dependabot's core logic for creating update PRs.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "5,910",
+      "stars": "5,911",
       "forks": "1,642",
       "addStars": "68",
       "contributors": [
@@ -488,7 +488,7 @@
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "19,600",
+      "stars": "19,601",
       "forks": "1,775",
       "addStars": "2,979",
       "contributors": [

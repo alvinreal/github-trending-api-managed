@@ -3,7 +3,7 @@
     <title>GitHub Dockerfile Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Dockerfile Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 06:15:51 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 07:18:15 GMT</pubDate>
     <item>
       <title>docker-library/php</title>
       <link>https://github.com/docker-library/php</link>
@@ -49,7 +49,7 @@
       <guid>https://github.com/anthropics/oss-scanner</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>2,006</stars>
+      <stars>2,007</stars>
       <forks>1,374</forks>
       <addStars>55</addStars>
       <contributors>
@@ -116,7 +116,7 @@
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
       <stars>21,624</stars>
-      <forks>4,827</forks>
+      <forks>4,828</forks>
       <addStars>54</addStars>
       <contributors>
         <contributor>

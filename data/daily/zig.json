@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Daily Trending",
   "description": "Daily Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "beamivalice/sushi",
@@ -11,7 +11,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "724",
-      "forks": "78",
+      "forks": "79",
       "addStars": "10",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,808",
+      "stars": "2,809",
       "forks": "615",
       "addStars": "13",
       "contributors": [
@@ -207,7 +207,7 @@
       "description": "A declarative UI framework for Zig with GPU-accelerated rendering, static memory allocation, and deterministic simulation testing",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "738",
+      "stars": "739",
       "forks": "11",
       "addStars": "2",
       "contributors": [
@@ -244,7 +244,7 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,535",
+      "stars": "43,536",
       "forks": "2,232",
       "addStars": "47",
       "contributors": [
@@ -281,7 +281,7 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,481",
+      "stars": "43,480",
       "forks": "3,060",
       "addStars": "4",
       "contributors": [

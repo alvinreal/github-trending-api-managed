@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Weekly Trending",
   "description": "Weekly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "NVIDIA/cuvs",
@@ -47,8 +47,8 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "7,145",
-      "forks": "1,987",
+      "stars": "7,146",
+      "forks": "1,988",
       "addStars": "42",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "31,750",
+      "stars": "31,749",
       "forks": "3,861",
       "addStars": "65",
       "contributors": [

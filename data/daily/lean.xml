@@ -3,14 +3,14 @@
     <title>GitHub Lean Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Lean Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 06:15:51 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 07:18:15 GMT</pubDate>
     <item>
       <title>facebookresearch/atlas-lean</title>
       <link>https://github.com/facebookresearch/atlas-lean</link>
       <description>Mapping and formalizing mathematics to accelerate scientific discovery</description>
       <guid>https://github.com/facebookresearch/atlas-lean</guid>
-      <language>Lean</language>
-      <languageColor>#3d6ac9</languageColor>
+      <language/>
+      <languageColor/>
       <stars>400</stars>
       <forks>90</forks>
       <addStars>0</addStars>

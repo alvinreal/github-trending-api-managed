@@ -3,7 +3,7 @@
     <title>GitHub Cuda Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Cuda Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 06:15:51 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 07:18:15 GMT</pubDate>
     <item>
       <title>NVIDIA/cuvs</title>
       <link>https://github.com/NVIDIA/cuvs</link>
@@ -49,8 +49,8 @@
       <guid>https://github.com/flashinfer-ai/flashinfer</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>7,145</stars>
-      <forks>1,987</forks>
+      <stars>7,146</stars>
+      <forks>1,988</forks>
       <addStars>42</addStars>
       <contributors>
         <contributor>
@@ -125,7 +125,7 @@
       <guid>https://github.com/karpathy/llm.c</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>31,750</stars>
+      <stars>31,749</stars>
       <forks>3,861</forks>
       <addStars>65</addStars>
       <contributors>

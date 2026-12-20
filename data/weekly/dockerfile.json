@@ -2,7 +2,7 @@
   "title": "GitHub Dockerfile Languages Weekly Trending",
   "description": "Weekly Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "docker-library/php",
@@ -47,7 +47,7 @@
       "description": "",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "2,006",
+      "stars": "2,007",
       "forks": "1,374",
       "addStars": "55",
       "contributors": [
@@ -112,7 +112,7 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "21,624",
-      "forks": "4,827",
+      "forks": "4,828",
       "addStars": "54",
       "contributors": [
         {

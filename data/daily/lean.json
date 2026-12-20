@@ -2,14 +2,14 @@
   "title": "GitHub Lean Languages Daily Trending",
   "description": "Daily Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "facebookresearch/atlas-lean",
       "url": "https://github.com/facebookresearch/atlas-lean",
       "description": "Mapping and formalizing mathematics to accelerate scientific discovery",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
+      "language": "",
+      "languageColor": "",
       "stars": "400",
       "forks": "90",
       "addStars": "0",

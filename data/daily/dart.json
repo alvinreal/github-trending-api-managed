@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Daily Trending",
   "description": "Daily Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "getlantern/lantern",
@@ -10,7 +10,7 @@
       "description": "Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "17,244",
+      "stars": "17,245",
       "forks": "11,036",
       "addStars": "20",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,251",
+      "stars": "9,252",
       "forks": "615",
       "addStars": "16",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,846",
+      "stars": "22,851",
       "forks": "762",
       "addStars": "45",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "「什锦铺」免费开源的内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定 | Flutter UI + Rust 核心 | Android / Windows / Linux | 无广告",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,171",
+      "stars": "2,173",
       "forks": "329",
       "addStars": "18",
       "contributors": [
@@ -424,7 +424,7 @@
       "description": "Open source free capture HTTP(S) traffic software ProxyPin, supporting full platform systems",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "14,686",
+      "stars": "14,687",
       "forks": "1,325",
       "addStars": "13",
       "contributors": [

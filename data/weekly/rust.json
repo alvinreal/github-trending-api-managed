@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "Ray-lea/Argus",
@@ -10,8 +10,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "27,965",
-      "forks": "935",
+      "stars": "28,042",
+      "forks": "937",
       "addStars": "11,610",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,048",
-      "forks": "1,922",
+      "stars": "23,060",
+      "forks": "1,923",
       "addStars": "4,755",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,041",
-      "forks": "391",
+      "stars": "8,049",
+      "forks": "392",
       "addStars": "2,226",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,380",
-      "forks": "2,587",
+      "stars": "15,382",
+      "forks": "2,588",
       "addStars": "3,315",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "41,682",
+      "stars": "41,684",
       "forks": "2,740",
       "addStars": "1,896",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,129",
+      "stars": "5,130",
       "forks": "325",
       "addStars": "1,072",
       "contributors": [
@@ -217,8 +217,8 @@
       "description": "Coding agent that runs in your terminal",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "139,240",
-      "forks": "22,032",
+      "stars": "139,249",
+      "forks": "22,033",
       "addStars": "1,258",
       "contributors": [
         {
@@ -254,7 +254,7 @@
       "description": "reims-vgpu is an experimental virtual GPU for macOS guests",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,335",
+      "stars": "1,337",
       "forks": "189",
       "addStars": "168",
       "contributors": [
@@ -328,8 +328,8 @@
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "166,032",
-      "forks": "11,881",
+      "stars": "166,046",
+      "forks": "11,882",
       "addStars": "2,148",
       "contributors": [
         {
@@ -360,7 +360,7 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,208",
+      "stars": "11,228",
       "forks": "912",
       "addStars": "809",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,231",
+      "stars": "5,235",
       "forks": "446",
       "addStars": "752",
       "contributors": [
@@ -429,8 +429,8 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,908",
-      "forks": "310",
+      "stars": "1,912",
+      "forks": "311",
       "addStars": "815",
       "contributors": [
         {
@@ -461,7 +461,7 @@
       "description": "一款免费开源的 Windows 系统重装工具",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,004",
+      "stars": "4,009",
       "forks": "419",
       "addStars": "936",
       "contributors": [

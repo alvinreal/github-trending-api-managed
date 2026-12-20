@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Monthly Trending",
   "description": "Monthly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "bitcoin/bitcoin",
@@ -47,7 +47,7 @@
       "description": "Port of OpenAI's Whisper model in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "56,277",
+      "stars": "56,278",
       "forks": "6,430",
       "addStars": "1,178",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,574",
+      "stars": "9,575",
       "forks": "806",
       "addStars": "701",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,326",
+      "stars": "13,328",
       "forks": "1,162",
       "addStars": "1,014",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,529",
+      "stars": "4,536",
       "forks": "466",
       "addStars": "2,065",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,682",
+      "stars": "8,691",
       "forks": "1,436",
       "addStars": "7,098",
       "contributors": [
@@ -227,8 +227,8 @@
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "14,469",
-      "forks": "1,569",
+      "stars": "14,474",
+      "forks": "1,571",
       "addStars": "9,451",
       "contributors": [
         {
@@ -264,8 +264,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "139,918",
-      "forks": "27,460",
+      "stars": "139,921",
+      "forks": "27,465",
       "addStars": "5,216",
       "contributors": [
         {
@@ -301,8 +301,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "66,487",
-      "forks": "7,410",
+      "stars": "66,503",
+      "forks": "7,412",
       "addStars": "20,779",
       "contributors": [
         {
@@ -338,7 +338,7 @@
       "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "2,000",
+      "stars": "2,001",
       "forks": "574",
       "addStars": "706",
       "contributors": [
@@ -375,7 +375,7 @@
       "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,097",
+      "stars": "9,100",
       "forks": "653",
       "addStars": "1,175",
       "contributors": [
@@ -450,7 +450,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "16,727",
-      "forks": "2,038",
+      "forks": "2,039",
       "addStars": "709",
       "contributors": [
         {
@@ -486,7 +486,7 @@
       "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,690",
+      "stars": "1,691",
       "forks": "175",
       "addStars": "659",
       "contributors": [
@@ -545,7 +545,7 @@
       "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,009",
+      "stars": "9,015",
       "forks": "614",
       "addStars": "1,821",
       "contributors": [
@@ -582,8 +582,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "122,514",
-      "forks": "28,047",
+      "stars": "122,518",
+      "forks": "28,049",
       "addStars": "2,384",
       "contributors": [
         {
@@ -620,7 +620,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "33,951",
-      "forks": "7,926",
+      "forks": "7,927",
       "addStars": "434",
       "contributors": [
         {

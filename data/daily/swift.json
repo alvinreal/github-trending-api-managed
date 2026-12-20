@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "seemoo-lab/openhaystack",
@@ -10,7 +10,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,054",
+      "stars": "15,072",
       "forks": "758",
       "addStars": "128",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,291",
+      "stars": "6,292",
       "forks": "866",
       "addStars": "30",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "10,612",
+      "stars": "10,613",
       "forks": "698",
       "addStars": "22",
       "contributors": [

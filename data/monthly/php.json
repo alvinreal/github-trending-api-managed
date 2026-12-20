@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Monthly Trending",
   "description": "Monthly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "nextcloud/server",
@@ -222,7 +222,7 @@
       "description": "MISP (core software) - Open Source Threat Intelligence and Sharing Platform",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "6,807",
+      "stars": "6,808",
       "forks": "1,714",
       "addStars": "126",
       "contributors": [
@@ -407,7 +407,7 @@
       "description": "An open-source framework for building polished, maintainable business software with Laravel.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "32,758",
+      "stars": "32,757",
       "forks": "4,272",
       "addStars": "283",
       "contributors": [
@@ -477,7 +477,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "3,577",
-      "forks": "954",
+      "forks": "953",
       "addStars": "29",
       "contributors": [
         {
@@ -710,7 +710,7 @@
       "description": "wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "13,107",
+      "stars": "13,109",
       "forks": "939",
       "addStars": "74",
       "contributors": [

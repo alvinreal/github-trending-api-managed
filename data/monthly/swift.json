@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -10,7 +10,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,726",
+      "stars": "70,727",
       "forks": "11,054",
       "addStars": "252",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,043",
+      "stars": "3,047",
       "forks": "243",
       "addStars": "1,551",
       "contributors": [
@@ -80,7 +80,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "121,347",
-      "forks": "11,530",
+      "forks": "11,531",
       "addStars": "2,681",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,674",
+      "stars": "15,677",
       "forks": "1,477",
       "addStars": "1,312",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,054",
+      "stars": "15,072",
       "forks": "758",
       "addStars": "682",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "54,368",
+      "stars": "54,369",
       "forks": "7,031",
       "addStars": "379",
       "contributors": [
@@ -439,8 +439,8 @@
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "25,134",
-      "forks": "2,180",
+      "stars": "25,135",
+      "forks": "2,181",
       "addStars": "510",
       "contributors": [
         {

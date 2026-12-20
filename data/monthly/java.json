@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -79,8 +79,8 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,721",
-      "forks": "525",
+      "stars": "5,722",
+      "forks": "526",
       "addStars": "770",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,464",
-      "forks": "8,787",
+      "stars": "67,465",
+      "forks": "8,788",
       "addStars": "2,380",
       "contributors": [
         {
@@ -149,7 +149,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "30,740",
-      "forks": "11,113",
+      "forks": "11,114",
       "addStars": "457",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,758",
+      "stars": "40,759",
       "forks": "10,313",
       "addStars": "482",
       "contributors": [
@@ -471,7 +471,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "795",
+      "stars": "796",
       "forks": "48",
       "addStars": "392",
       "contributors": [

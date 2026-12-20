@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "fastrepl/anarlog",
@@ -10,7 +10,7 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,208",
+      "stars": "11,228",
       "forks": "912",
       "addStars": "595",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "The open source coding agent.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "234,588",
-      "forks": "32,275",
+      "stars": "234,600",
+      "forks": "32,280",
       "addStars": "345",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,628",
-      "forks": "2,259",
+      "stars": "21,634",
+      "forks": "2,260",
       "addStars": "144",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,956",
-      "forks": "645",
+      "stars": "4,963",
+      "forks": "646",
       "addStars": "130",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,231",
+      "stars": "5,235",
       "forks": "446",
       "addStars": "117",
       "contributors": [
@@ -217,7 +217,7 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,918",
+      "stars": "5,924",
       "forks": "330",
       "addStars": "199",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "Comfortably monitor your network traffic 🕵️‍♂️",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "44,067",
+      "stars": "44,070",
       "forks": "2,018",
       "addStars": "49",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Weekly Trending",
   "description": "Weekly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "aquasecurity/trivy",
@@ -10,7 +10,7 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "41,221",
+      "stars": "41,222",
       "forks": "1,102",
       "addStars": "1,063",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "41,113",
+      "stars": "41,114",
       "forks": "2,259",
       "addStars": "744",
       "contributors": [
@@ -143,7 +143,7 @@
       "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,522",
+      "stars": "6,523",
       "forks": "337",
       "addStars": "340",
       "contributors": [
@@ -207,8 +207,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,012",
-      "forks": "16,929",
+      "stars": "47,047",
+      "forks": "16,938",
       "addStars": "7,935",
       "contributors": [
         {
@@ -318,7 +318,7 @@
       "description": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,280",
+      "stars": "5,283",
       "forks": "1,297",
       "addStars": "87",
       "contributors": [
@@ -355,7 +355,7 @@
       "description": "Find leaked secrets everywhere.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,597",
+      "stars": "3,598",
       "forks": "272",
       "addStars": "265",
       "contributors": [
@@ -387,7 +387,7 @@
       "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "11,088",
+      "stars": "11,089",
       "forks": "388",
       "addStars": "238",
       "contributors": [
@@ -414,7 +414,7 @@
       "description": "Open Source workflow engine for building your own software factory.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "10,601",
+      "stars": "10,603",
       "forks": "760",
       "addStars": "197",
       "contributors": [
@@ -451,8 +451,8 @@
       "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,748",
-      "forks": "740",
+      "stars": "3,750",
+      "forks": "741",
       "addStars": "213",
       "contributors": [
         {
@@ -525,7 +525,7 @@
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "31,938",
+      "stars": "31,939",
       "forks": "1,957",
       "addStars": "215",
       "contributors": [
@@ -562,7 +562,7 @@
       "description": "An open, programmable decision layer for models and compute.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,794",
+      "stars": "6,797",
       "forks": "1,250",
       "addStars": "93",
       "contributors": [
@@ -654,7 +654,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "23,538",
-      "forks": "3,375",
+      "forks": "3,376",
       "addStars": "39",
       "contributors": [
         {

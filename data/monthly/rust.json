@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "LadybirdBrowser/ladybird",
@@ -10,8 +10,8 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "72,383",
-      "forks": "3,495",
+      "stars": "72,389",
+      "forks": "3,496",
       "addStars": "5,425",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "136,464",
-      "forks": "22,529",
+      "stars": "136,470",
+      "forks": "22,532",
       "addStars": "6,523",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,231",
+      "stars": "5,235",
       "forks": "446",
       "addStars": "2,125",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "Local voice dictation for mac, windows and linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,223",
-      "forks": "872",
+      "stars": "11,226",
+      "forks": "873",
       "addStars": "3,696",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,048",
-      "forks": "1,922",
+      "stars": "23,060",
+      "forks": "1,923",
       "addStars": "14,947",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "27,965",
-      "forks": "935",
+      "stars": "28,042",
+      "forks": "937",
       "addStars": "25,144",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,918",
+      "stars": "5,924",
       "forks": "330",
       "addStars": "4,906",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,995",
+      "stars": "23,998",
       "forks": "3,396",
       "addStars": "4,608",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,847",
+      "stars": "26,849",
       "forks": "2,677",
       "addStars": "1,585",
       "contributors": [
@@ -407,7 +407,7 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,346",
+      "stars": "7,349",
       "forks": "284",
       "addStars": "4,439",
       "contributors": [
@@ -481,7 +481,7 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "28,603",
+      "stars": "28,613",
       "forks": "3,494",
       "addStars": "9,838",
       "contributors": [

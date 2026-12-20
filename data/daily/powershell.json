@@ -2,7 +2,7 @@
   "title": "GitHub Powershell Languages Daily Trending",
   "description": "Daily Trending of Powershell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "ChrisTitusTech/winutil",
@@ -10,7 +10,7 @@
       "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "68,314",
+      "stars": "68,319",
       "forks": "3,986",
       "addStars": "112",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "66,272",
+      "stars": "66,271",
       "forks": "2,973",
       "addStars": "206",
       "contributors": [
@@ -212,7 +212,7 @@
       "description": "A command-line installer for Windows.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "24,914",
+      "stars": "24,913",
       "forks": "1,557",
       "addStars": "5",
       "contributors": [

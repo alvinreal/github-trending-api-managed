@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:18:15 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,7 +10,7 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "104,974",
+      "stars": "104,983",
       "forks": "6,132",
       "addStars": "5,419",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,036",
+      "stars": "2,038",
       "forks": "451",
       "addStars": "374",
       "contributors": [
@@ -222,8 +222,8 @@
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "80,676",
-      "forks": "6,515",
+      "stars": "80,682",
+      "forks": "6,516",
       "addStars": "1,618",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,598",
+      "stars": "2,600",
       "forks": "312",
       "addStars": "746",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,846",
+      "stars": "22,851",
       "forks": "762",
       "addStars": "1,222",
       "contributors": [
@@ -493,7 +493,7 @@
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,090",
+      "stars": "5,093",
       "forks": "589",
       "addStars": "439",
       "contributors": [
