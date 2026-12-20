@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 22:05:28 GMT",
+  "pubDate": "Sun, 20 Dec 2026 01:18:18 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -10,9 +10,9 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,458",
-      "forks": "9,379",
-      "addStars": "579",
+      "stars": "38,461",
+      "forks": "9,380",
+      "addStars": "561",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2271511?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,511",
+      "stars": "34,513",
       "forks": "15,777",
-      "addStars": "451",
+      "addStars": "441",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8959638?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,715",
+      "stars": "5,718",
       "forks": "525",
-      "addStars": "777",
+      "addStars": "770",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/118716522?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,437",
+      "stars": "67,446",
       "forks": "8,784",
-      "addStars": "2,357",
+      "addStars": "2,380",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31106828?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,734",
+      "stars": "30,737",
       "forks": "11,109",
-      "addStars": "462",
+      "addStars": "457",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/56611696?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "The launcher for Minecraft: Bedrock Edition on Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "819",
-      "forks": "254",
-      "addStars": "99",
+      "stars": "820",
+      "forks": "255",
+      "addStars": "101",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/198057285?s=40&v=4",
@@ -224,7 +224,7 @@
       "languageColor": "#b07219",
       "stars": "4,889",
       "forks": "1,080",
-      "addStars": "227",
+      "addStars": "229",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/277251?s=40&v=4",
@@ -259,9 +259,9 @@
       "description": "The API and the developer guide for Shizuku and Sui.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,965",
-      "forks": "1,422",
-      "addStars": "175",
+      "stars": "2,966",
+      "forks": "1,423",
+      "addStars": "177",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/12999176?s=40&v=4",
@@ -296,9 +296,9 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,751",
+      "stars": "40,752",
       "forks": "10,313",
-      "addStars": "488",
+      "addStars": "482",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/21301288?s=40&v=4",
@@ -329,7 +329,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "6,006",
-      "forks": "515",
+      "forks": "516",
       "addStars": "256",
       "contributors": [
         {
@@ -365,9 +365,9 @@
       "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,355",
+      "stars": "6,356",
       "forks": "1,270",
-      "addStars": "160",
+      "addStars": "159",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6242627?s=40&v=4",
@@ -404,7 +404,7 @@
       "languageColor": "#b07219",
       "stars": "14,233",
       "forks": "1,928",
-      "addStars": "315",
+      "addStars": "320",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/672456?s=40&v=4",
@@ -440,8 +440,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "16,042",
-      "forks": "3,437",
-      "addStars": "92",
+      "forks": "3,438",
+      "addStars": "80",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1279749?s=40&v=4",
@@ -471,9 +471,9 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "791",
+      "stars": "793",
       "forks": "47",
-      "addStars": "372",
+      "addStars": "392",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32096750?s=40&v=4",
@@ -498,9 +498,9 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,478",
+      "stars": "2,481",
       "forks": "368",
-      "addStars": "388",
+      "addStars": "391",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/73614708?s=40&v=4",
@@ -537,7 +537,7 @@
       "languageColor": "#b07219",
       "stars": "643",
       "forks": "51",
-      "addStars": "214",
+      "addStars": "213",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/54586742?s=40&v=4",
@@ -568,8 +568,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "8,367",
-      "forks": "3,568",
-      "addStars": "231",
+      "forks": "3,567",
+      "addStars": "228",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1161863?s=40&v=4",
