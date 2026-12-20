@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Weekly Trending",
   "description": "Weekly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 01:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
   "items": [
     {
       "title": "ImranR98/Obtainium",
@@ -10,7 +10,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,836",
+      "stars": "22,846",
       "forks": "762",
       "addStars": "290",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,035",
-      "forks": "450",
+      "stars": "2,036",
+      "forks": "451",
       "addStars": "136",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "学习通/雨课堂课程管理，支持签到、随堂练习等功能",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "721",
+      "stars": "722",
       "forks": "72",
       "addStars": "101",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "104,934",
-      "forks": "6,130",
+      "stars": "104,974",
+      "forks": "6,132",
       "addStars": "1,473",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "17,240",
+      "stars": "17,244",
       "forks": "11,036",
       "addStars": "122",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,245",
+      "stars": "9,251",
       "forks": "615",
       "addStars": "58",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "JM漫画全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,777",
+      "stars": "5,779",
       "forks": "377",
       "addStars": "74",
       "contributors": [
@@ -314,7 +314,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "5,360",
-      "forks": "4,182",
+      "forks": "4,183",
       "addStars": "9",
       "contributors": [
         {
@@ -377,8 +377,8 @@
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "181,733",
-      "forks": "31,524",
+      "stars": "181,739",
+      "forks": "31,527",
       "addStars": "199",
       "contributors": [
         {
@@ -510,7 +510,7 @@
       "description": "SkyStream is a modern, cross-platform media streaming client inspired by CloudStream. It uses a custom JavaScript runtime for plugins, allowing users to scrape and stream content from various sources on Android, iOS, Windows, macOS, and Linux from a single codebase.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "785",
+      "stars": "787",
       "forks": "88",
       "addStars": "36",
       "contributors": [

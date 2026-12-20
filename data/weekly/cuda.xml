@@ -3,7 +3,7 @@
     <title>GitHub Cuda Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Cuda Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 01:18:18 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 06:15:51 GMT</pubDate>
     <item>
       <title>NVIDIA/cuvs</title>
       <link>https://github.com/NVIDIA/cuvs</link>
@@ -49,8 +49,8 @@
       <guid>https://github.com/flashinfer-ai/flashinfer</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>7,143</stars>
-      <forks>1,986</forks>
+      <stars>7,145</stars>
+      <forks>1,987</forks>
       <addStars>42</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/karpathy/llm.c</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>31,749</stars>
-      <forks>3,860</forks>
+      <stars>31,750</stars>
+      <forks>3,861</forks>
       <addStars>65</addStars>
       <contributors>
         <contributor>
@@ -239,8 +239,8 @@
       <guid>https://github.com/NVIDIA/nccl-tests</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>1,721</stars>
-      <forks>417</forks>
+      <stars>1,722</stars>
+      <forks>416</forks>
       <addStars>4</addStars>
       <contributors>
         <contributor>
@@ -315,7 +315,7 @@
       <guid>https://github.com/deepseek-ai/DeepGEMM</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>9,290</stars>
+      <stars>9,291</stars>
       <forks>1,611</forks>
       <addStars>19</addStars>
       <contributors>

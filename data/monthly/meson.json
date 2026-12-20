@@ -2,7 +2,7 @@
   "title": "GitHub Meson Languages Monthly Trending",
   "description": "Monthly Trending of Meson Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 01:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
   "items": [
     {
       "title": "frida/frida",
@@ -10,7 +10,7 @@
       "description": "Main repo for hosting release binaries",
       "language": "Meson",
       "languageColor": "#007800",
-      "stars": "23,285",
+      "stars": "23,287",
       "forks": "2,421",
       "addStars": "474",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Monthly Trending",
   "description": "Monthly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 01:18:18 GMT",
+  "pubDate": "Sun, 20 Dec 2026 06:15:51 GMT",
   "items": [
     {
       "title": "Sn3akyy1/lucid",
@@ -10,7 +10,7 @@
       "description": "A dynamic desktop shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "541",
+      "stars": "542",
       "forks": "37",
       "addStars": "172",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "a material 3 expressive shell for hyprland based on illogical-impulse",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "341",
+      "stars": "342",
       "forks": "50",
       "addStars": "170",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "MacOS Tahoe-like shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "605",
+      "stars": "607",
       "forks": "61",
       "addStars": "181",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "8,087",
+      "stars": "8,088",
       "forks": "405",
       "addStars": "401",
       "contributors": [
@@ -232,7 +232,7 @@
       "description": "Usability-first dotfiles",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "16,923",
+      "stars": "16,924",
       "forks": "1,457",
       "addStars": "327",
       "contributors": [
@@ -269,7 +269,7 @@
       "description": "a project sekai inspired quickshell rice",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "801",
+      "stars": "802",
       "forks": "58",
       "addStars": "100",
       "contributors": [
@@ -306,7 +306,7 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,810",
+      "stars": "13,813",
       "forks": "1,070",
       "addStars": "402",
       "contributors": [
@@ -366,43 +366,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/45244201?s=40&v=4",
           "name": "louis-vinchon",
           "url": "https://github.com/louis-vinchon"
-        }
-      ]
-    },
-    {
-      "title": "ech678/Nyxuri",
-      "url": "https://github.com/ech678/Nyxuri",
-      "description": "✿ A plugin-based desktop setup system for Arch-based distros",
-      "language": "QML",
-      "languageColor": "#44a51c",
-      "stars": "727",
-      "forks": "61",
-      "addStars": "82",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/101497799?s=40&v=4",
-          "name": "ech678",
-          "url": "https://github.com/ech678"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/119822522?s=40&v=4",
-          "name": "muwenyan521",
-          "url": "https://github.com/muwenyan521"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/135683413?s=40&v=4",
-          "name": "ylh440104",
-          "url": "https://github.com/ylh440104"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/160737596?s=40&v=4",
-          "name": "sijin-xb",
-          "url": "https://github.com/sijin-xb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/257538681?s=40&v=4",
-          "name": "Accel-White",
-          "url": "https://github.com/Accel-White"
         }
       ]
     },
@@ -545,7 +508,7 @@
       "description": "The ML4W OS - Dotfiles for Hyprland - An advanced and full-featured configuration for the dynamic tiling window manager Hyprland. Ready to install for Arch Linux, Fedora and openSuse.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "5,151",
+      "stars": "5,152",
       "forks": "393",
       "addStars": "52",
       "contributors": [
