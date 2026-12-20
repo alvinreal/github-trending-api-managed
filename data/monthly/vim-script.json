@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Monthly Trending",
   "description": "Monthly Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 13:16:33 GMT",
+  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
   "items": [
     {
       "title": "neovim/neovim",
@@ -10,8 +10,8 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "104,489",
-      "forks": "7,385",
+      "stars": "104,496",
+      "forks": "7,386",
       "addStars": "1,740",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Vim Script",
       "languageColor": "#199f4b",
       "stars": "41,459",
-      "forks": "6,264",
+      "forks": "6,263",
       "addStars": "581",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Neovim plugin for GitHub Copilot",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "11,735",
+      "stars": "11,734",
       "forks": "854",
       "addStars": "26",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "A tree explorer plugin for vim.",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "20,087",
+      "stars": "20,088",
       "forks": "1,432",
       "addStars": "11",
       "contributors": [
@@ -461,7 +461,7 @@
       "description": "📝 Today I Learned",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "14,184",
+      "stars": "14,185",
       "forks": "746",
       "addStars": "28",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Fortran Languages Weekly Trending",
   "description": "Weekly Trending of Fortran Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 13:16:33 GMT",
+  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
   "items": [
     {
       "title": "E3SM-Project/E3SM",
@@ -48,7 +48,7 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": "1,263",
-      "forks": "536",
+      "forks": "535",
       "addStars": "8",
       "contributors": [
         {
@@ -486,7 +486,7 @@
       "description": "Fire Dynamics Simulator",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": "931",
+      "stars": "932",
       "forks": "703",
       "addStars": "1",
       "contributors": [

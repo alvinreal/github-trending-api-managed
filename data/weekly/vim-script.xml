@@ -3,7 +3,7 @@
     <title>GitHub Vim-script Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Vim-script Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 13:16:33 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 17:48:09 GMT</pubDate>
     <item>
       <title>neovim/neovim</title>
       <link>https://github.com/neovim/neovim</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/neovim/neovim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>104,489</stars>
-      <forks>7,385</forks>
+      <stars>104,496</stars>
+      <forks>7,386</forks>
       <addStars>292</addStars>
       <contributors>
         <contributor>
@@ -50,7 +50,7 @@
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
       <stars>41,459</stars>
-      <forks>6,264</forks>
+      <forks>6,263</forks>
       <addStars>117</addStars>
       <contributors>
         <contributor>
@@ -272,7 +272,7 @@
       <guid>https://github.com/dense-analysis/ale</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>14,028</stars>
+      <stars>14,029</stars>
       <forks>1,490</forks>
       <addStars>3</addStars>
       <contributors>
@@ -642,7 +642,7 @@
       <guid>https://github.com/jbranchaud/til</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>14,184</stars>
+      <stars>14,185</stars>
       <forks>746</forks>
       <addStars>8</addStars>
       <contributors>
@@ -675,7 +675,7 @@
       <guid>https://github.com/github/copilot.vim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>11,735</stars>
+      <stars>11,734</stars>
       <forks>854</forks>
       <addStars>8</addStars>
       <contributors>

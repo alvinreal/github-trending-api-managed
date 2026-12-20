@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 13:16:33 GMT",
+  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,8 +10,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "105,060",
-      "forks": "6,136",
+      "stars": "105,114",
+      "forks": "6,142",
       "addStars": "5,419",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Flutter 多端独立影视应用",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,994",
-      "forks": "633",
+      "stars": "4,999",
+      "forks": "634",
       "addStars": "3,028",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,249",
-      "forks": "3,358",
+      "stars": "35,253",
+      "forks": "3,359",
       "addStars": "1,215",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,198",
-      "forks": "2,008",
+      "stars": "31,204",
+      "forks": "2,007",
       "addStars": "973",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "A comic app",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,688",
+      "stars": "11,691",
       "forks": "729",
       "addStars": "327",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,044",
-      "forks": "451",
+      "stars": "2,046",
+      "forks": "452",
       "addStars": "374",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "80,692",
-      "forks": "6,517",
+      "stars": "80,706",
+      "forks": "6,518",
       "addStars": "1,618",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "Clash Mihomo for iOS/MacOS/Android/Windows/Linux",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,275",
+      "stars": "11,280",
       "forks": "696",
       "addStars": "729",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,605",
+      "stars": "2,611",
       "forks": "314",
       "addStars": "746",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,408",
+      "stars": "1,411",
       "forks": "274",
       "addStars": "377",
       "contributors": [
@@ -407,8 +407,8 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,356",
-      "forks": "1,917",
+      "stars": "22,372",
+      "forks": "1,919",
       "addStars": "1,352",
       "contributors": [
         {
@@ -444,8 +444,8 @@
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,100",
-      "forks": "592",
+      "stars": "5,108",
+      "forks": "595",
       "addStars": "439",
       "contributors": [
         {
@@ -481,8 +481,8 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,864",
-      "forks": "765",
+      "stars": "22,874",
+      "forks": "767",
       "addStars": "1,222",
       "contributors": [
         {
@@ -519,7 +519,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "3,264",
-      "forks": "475",
+      "forks": "476",
       "addStars": "274",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 13:16:33 GMT",
+  "pubDate": "Sun, 20 Dec 2026 17:48:09 GMT",
   "items": [
     {
       "title": "jesdga95/basalt",
@@ -10,8 +10,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,782",
-      "forks": "1,450",
+      "stars": "8,836",
+      "forks": "1,471",
       "addStars": "2,194",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "10,947",
-      "forks": "1,226",
+      "stars": "10,968",
+      "forks": "1,225",
       "addStars": "332",
       "contributors": [
         {
@@ -69,8 +69,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,338",
-      "forks": "1,163",
+      "stars": "13,345",
+      "forks": "1,165",
       "addStars": "243",
       "contributors": [
         {
@@ -101,8 +101,8 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,927",
-      "forks": "653",
+      "stars": "4,931",
+      "forks": "654",
       "addStars": "159",
       "contributors": [
         {
@@ -138,8 +138,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "66,640",
-      "forks": "7,431",
+      "stars": "66,752",
+      "forks": "7,452",
       "addStars": "5,100",
       "contributors": [
         {
@@ -175,7 +175,7 @@
       "description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,885",
+      "stars": "1,901",
       "forks": "141",
       "addStars": "496",
       "contributors": [
@@ -207,8 +207,8 @@
       "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,298",
-      "forks": "649",
+      "stars": "4,306",
+      "forks": "651",
       "addStars": "388",
       "contributors": [
         {
@@ -244,8 +244,8 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,623",
-      "forks": "9,490",
+      "stars": "51,628",
+      "forks": "9,491",
       "addStars": "187",
       "contributors": [
         {
@@ -318,7 +318,7 @@
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "42,888",
+      "stars": "42,899",
       "forks": "5,099",
       "addStars": "495",
       "contributors": [
@@ -355,8 +355,8 @@
       "description": "Industry-standard navigation-mesh toolset for games",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,841",
-      "forks": "1,950",
+      "stars": "8,846",
+      "forks": "1,951",
       "addStars": "166",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,622",
+      "stars": "3,624",
       "forks": "579",
       "addStars": "79",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "15,340",
+      "stars": "15,341",
       "forks": "2,886",
       "addStars": "144",
       "contributors": [
@@ -466,8 +466,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "122,529",
-      "forks": "28,056",
+      "stars": "122,543",
+      "forks": "28,057",
       "addStars": "547",
       "contributors": [
         {
@@ -503,7 +503,7 @@
       "description": "LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,754",
+      "stars": "3,756",
       "forks": "540",
       "addStars": "74",
       "contributors": [

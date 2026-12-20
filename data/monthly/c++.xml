@@ -3,7 +3,7 @@
     <title>GitHub C++ Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of C++ Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 13:16:33 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 17:48:09 GMT</pubDate>
     <item>
       <title>bitcoin/bitcoin</title>
       <link>https://github.com/bitcoin/bitcoin</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/bitcoin/bitcoin</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>92,503</stars>
+      <stars>92,505</stars>
       <forks>39,653</forks>
       <addStars>1,989</addStars>
       <contributors>
@@ -49,7 +49,7 @@
       <guid>https://github.com/zeux/meshoptimizer</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>9,579</stars>
+      <stars>9,580</stars>
       <forks>806</forks>
       <addStars>701</addStars>
       <contributors>
@@ -87,7 +87,7 @@
       <guid>https://github.com/ggml-org/whisper.cpp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>56,283</stars>
+      <stars>56,291</stars>
       <forks>6,432</forks>
       <addStars>1,178</addStars>
       <contributors>
@@ -125,8 +125,8 @@
       <guid>https://github.com/jrouwe/JoltPhysics</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,338</stars>
-      <forks>1,163</forks>
+      <stars>13,345</stars>
+      <forks>1,165</forks>
       <addStars>1,014</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/incoai/splash</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>4,561</stars>
-      <forks>470</forks>
+      <stars>4,586</stars>
+      <forks>475</forks>
       <addStars>2,065</addStars>
       <contributors>
         <contributor>
@@ -196,8 +196,8 @@
       <guid>https://github.com/jesdga95/basalt</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>8,782</stars>
-      <forks>1,450</forks>
+      <stars>8,836</stars>
+      <forks>1,471</forks>
       <addStars>7,098</addStars>
       <contributors>
         <contributor>
@@ -234,8 +234,8 @@
       <guid>https://github.com/kunkundi/crossdesk</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>14,497</stars>
-      <forks>1,572</forks>
+      <stars>14,514</stars>
+      <forks>1,574</forks>
       <addStars>9,451</addStars>
       <contributors>
         <contributor>
@@ -272,8 +272,8 @@
       <guid>https://github.com/Niko1221/Strata</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>66,640</stars>
-      <forks>7,431</forks>
+      <stars>66,752</stars>
+      <forks>7,452</forks>
       <addStars>20,779</addStars>
       <contributors>
         <contributor>
@@ -310,8 +310,8 @@
       <guid>https://github.com/ggml-org/llama.cpp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>139,942</stars>
-      <forks>27,476</forks>
+      <stars>139,979</stars>
+      <forks>27,496</forks>
       <addStars>5,216</addStars>
       <contributors>
         <contributor>
@@ -348,7 +348,7 @@
       <guid>https://github.com/hypery11/flipper-tesla-fsd</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>2,002</stars>
+      <stars>2,004</stars>
       <forks>574</forks>
       <addStars>706</addStars>
       <contributors>
@@ -386,8 +386,8 @@
       <guid>https://github.com/throneproj/Throne</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>9,112</stars>
-      <forks>654</forks>
+      <stars>9,114</stars>
+      <forks>655</forks>
       <addStars>1,175</addStars>
       <contributors>
         <contributor>
@@ -457,8 +457,8 @@
       <guid>https://github.com/ClickHouse/ClickHouse</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>51,623</stars>
-      <forks>9,490</forks>
+      <stars>51,628</stars>
+      <forks>9,491</forks>
       <addStars>782</addStars>
       <contributors>
         <contributor>
@@ -528,8 +528,8 @@
       <guid>https://github.com/Likely7/Veyra-NRVideo</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>7,293</stars>
-      <forks>558</forks>
+      <stars>7,295</stars>
+      <forks>559</forks>
       <addStars>3,432</addStars>
       <contributors>
         <contributor>
@@ -566,8 +566,8 @@
       <guid>https://github.com/SunshineStream/Sunshine</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>45,157</stars>
-      <forks>2,595</forks>
+      <stars>45,168</stars>
+      <forks>2,597</forks>
       <addStars>1,667</addStars>
       <contributors>
         <contributor>
@@ -594,8 +594,8 @@
       <guid>https://github.com/godotengine/godot</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>122,529</stars>
-      <forks>28,056</forks>
+      <stars>122,543</stars>
+      <forks>28,057</forks>
       <addStars>2,384</addStars>
       <contributors>
         <contributor>
@@ -632,8 +632,8 @@
       <guid>https://github.com/mg-chao/snow-shot</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>9,033</stars>
-      <forks>615</forks>
+      <stars>9,047</stars>
+      <forks>616</forks>
       <addStars>1,821</addStars>
       <contributors>
         <contributor>
@@ -670,7 +670,7 @@
       <guid>https://github.com/k2-fsa/sherpa-onnx</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>16,731</stars>
+      <stars>16,732</stars>
       <forks>2,041</forks>
       <addStars>709</addStars>
       <contributors>
@@ -708,8 +708,8 @@
       <guid>https://github.com/telegramdesktop/tdesktop</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>33,954</stars>
-      <forks>7,928</forks>
+      <stars>33,953</stars>
+      <forks>7,930</forks>
       <addStars>434</addStars>
       <contributors>
         <contributor>
@@ -746,7 +746,7 @@
       <guid>https://github.com/SethRobinson/Patchy</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>1,321</stars>
+      <stars>1,322</stars>
       <forks>80</forks>
       <addStars>607</addStars>
       <contributors>
