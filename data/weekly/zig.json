@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
+  "pubDate": "Mon, 21 Dec 2026 02:02:41 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,9 +10,9 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,567",
+      "stars": "43,572",
       "forks": "2,232",
-      "addStars": "417",
+      "addStars": "433",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/206480?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,339",
+      "stars": "65,348",
       "forks": "4,104",
-      "addStars": "278",
+      "addStars": "272",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1299?s=40&v=4",
@@ -76,7 +76,7 @@
       "languageColor": "#ec915c",
       "stars": "732",
       "forks": "83",
-      "addStars": "46",
+      "addStars": "58",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/197176783?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,395",
+      "stars": "4,396",
       "forks": "515",
-      "addStars": "78",
+      "addStars": "74",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/221089582?s=40&v=4",
@@ -149,8 +149,8 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "2,819",
-      "forks": "616",
-      "addStars": "69",
+      "forks": "618",
+      "addStars": "79",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/71890694?s=40&v=4",
@@ -168,9 +168,9 @@
           "url": "https://github.com/laudney"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/15323295?s=40&v=4",
-          "name": "BlivionIaG",
-          "url": "https://github.com/BlivionIaG"
+          "avatar": "https://avatars.githubusercontent.com/u/30091157?s=40&v=4",
+          "name": "Bizuayeu",
+          "url": "https://github.com/Bizuayeu"
         }
       ]
     },
@@ -182,7 +182,7 @@
       "languageColor": "#ec915c",
       "stars": "2,937",
       "forks": "338",
-      "addStars": "89",
+      "addStars": "69",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/869085?s=40&v=4",
@@ -200,9 +200,9 @@
           "url": "https://github.com/beamivalice"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8346495?s=40&v=4",
-          "name": "davidtai",
-          "url": "https://github.com/davidtai"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     },
@@ -214,7 +214,7 @@
       "languageColor": "#ec915c",
       "stars": "7,894",
       "forks": "337",
-      "addStars": "14",
+      "addStars": "15",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/366502?s=40&v=4",
@@ -283,7 +283,7 @@
       "languageColor": "#ec915c",
       "stars": "17,646",
       "forks": "963",
-      "addStars": "44",
+      "addStars": "36",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/461112?s=40&v=4",
@@ -318,9 +318,9 @@
       "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,543",
+      "stars": "4,544",
       "forks": "225",
-      "addStars": "11",
+      "addStars": "12",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1839807?s=40&v=4",
@@ -357,7 +357,7 @@
       "languageColor": "#ec915c",
       "stars": "43,478",
       "forks": "3,060",
-      "addStars": "36",
+      "addStars": "31",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/106511?s=40&v=4",
@@ -392,9 +392,9 @@
       "description": "Desktop apps in Zig, with native UI drawn on the GPU or a web frontend",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,094",
+      "stars": "1,096",
       "forks": "65",
-      "addStars": "13",
+      "addStars": "15",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/54503978?s=40&v=4",
@@ -429,9 +429,9 @@
       "description": "graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "445",
+      "stars": "446",
       "forks": "38",
-      "addStars": "6",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/54503978?s=40&v=4",
@@ -468,7 +468,7 @@
       "languageColor": "#ec915c",
       "stars": "542",
       "forks": "44",
-      "addStars": "2",
+      "addStars": "1",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3198124?s=40&v=4",

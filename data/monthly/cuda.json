@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Monthly Trending",
   "description": "Monthly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
+  "pubDate": "Mon, 21 Dec 2026 02:02:41 GMT",
   "items": [
     {
       "title": "flashinfer-ai/flashinfer",
@@ -11,8 +11,8 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "7,146",
-      "forks": "1,993",
-      "addStars": "186",
+      "forks": "1,995",
+      "addStars": "177",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/52445717?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "31,755",
+      "stars": "31,756",
       "forks": "3,861",
-      "addStars": "270",
+      "addStars": "271",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/241138?s=40&v=4",
@@ -86,7 +86,7 @@
       "languageColor": "#3A4E3A",
       "stars": "7,878",
       "forks": "983",
-      "addStars": "170",
+      "addStars": "167",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/26547576?s=40&v=4",
@@ -160,7 +160,7 @@
       "languageColor": "#3A4E3A",
       "stars": "921",
       "forks": "285",
-      "addStars": "19",
+      "addStars": "20",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/38199262?s=40&v=4",
@@ -197,7 +197,7 @@
       "languageColor": "#3A4E3A",
       "stars": "1,169",
       "forks": "281",
-      "addStars": "50",
+      "addStars": "49",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42624703?s=40&v=4",
@@ -234,7 +234,7 @@
       "languageColor": "#3A4E3A",
       "stars": "1,722",
       "forks": "416",
-      "addStars": "15",
+      "addStars": "14",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2538330?s=40&v=4",
@@ -306,9 +306,9 @@
       "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "9,290",
+      "stars": "9,289",
       "forks": "1,613",
-      "addStars": "102",
+      "addStars": "100",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/35299455?s=40&v=4",

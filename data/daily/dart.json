@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Daily Trending",
   "description": "Daily Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 22:20:28 GMT",
+  "pubDate": "Mon, 21 Dec 2026 02:02:41 GMT",
   "items": [
     {
       "title": "hiddify/hiddify-app",
@@ -11,8 +11,8 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "35,256",
-      "forks": "3,358",
-      "addStars": "47",
+      "forks": "3,357",
+      "addStars": "35",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/114227601?s=40&v=4",
@@ -47,7 +47,7 @@
       "description": "简简单单的看直播",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "16,307",
+      "stars": "16,308",
       "forks": "3,281",
       "addStars": "6",
       "contributors": [
@@ -84,9 +84,9 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,877",
+      "stars": "22,884",
       "forks": "767",
-      "addStars": "62",
+      "addStars": "60",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/30463115?s=40&v=4",
@@ -121,7 +121,7 @@
       "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,275",
+      "stars": "9,281",
       "forks": "617",
       "addStars": "31",
       "contributors": [
@@ -154,8 +154,8 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "5,110",
-      "forks": "595",
-      "addStars": "38",
+      "forks": "597",
+      "addStars": "36",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/49580479?s=40&v=4",
@@ -191,7 +191,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "2,178",
-      "forks": "332",
+      "forks": "333",
       "addStars": "13",
       "contributors": [
         {
@@ -227,9 +227,9 @@
       "description": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "46,607",
+      "stars": "46,611",
       "forks": "1,631",
-      "addStars": "101",
+      "addStars": "98",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/34627277?s=40&v=4",
@@ -264,9 +264,9 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,374",
-      "forks": "1,918",
-      "addStars": "32",
+      "stars": "22,376",
+      "forks": "1,917",
+      "addStars": "39",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/114972867?s=40&v=4",
@@ -303,7 +303,7 @@
       "languageColor": "#00B4AB",
       "stars": "2,959",
       "forks": "257",
-      "addStars": "24",
+      "addStars": "19",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/56110960?s=40&v=4",
@@ -323,9 +323,9 @@
       "description": "An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "62,281",
+      "stars": "62,283",
       "forks": "6,962",
-      "addStars": "20",
+      "addStars": "15",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1295961?s=40&v=4",
@@ -362,7 +362,7 @@
       "languageColor": "#00B4AB",
       "stars": "31,205",
       "forks": "2,007",
-      "addStars": "24",
+      "addStars": "25",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/24503581?s=40&v=4",
@@ -397,7 +397,7 @@
       "description": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,656",
+      "stars": "2,657",
       "forks": "307",
       "addStars": "6",
       "contributors": [
@@ -434,9 +434,9 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "105,135",
-      "forks": "6,141",
-      "addStars": "215",
+      "stars": "105,153",
+      "forks": "6,144",
+      "addStars": "228",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/38380847?s=40&v=4",
@@ -473,7 +473,7 @@
       "languageColor": "#00B4AB",
       "stars": "1,007",
       "forks": "93",
-      "addStars": "5",
+      "addStars": "6",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/206609342?s=40&v=4",
@@ -510,7 +510,7 @@
       "languageColor": "#00B4AB",
       "stars": "3,097",
       "forks": "437",
-      "addStars": "7",
+      "addStars": "9",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/9278923?s=40&v=4",
@@ -572,7 +572,7 @@
       "description": "Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "17,256",
+      "stars": "17,257",
       "forks": "11,034",
       "addStars": "19",
       "contributors": [
