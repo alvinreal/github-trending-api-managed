@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Monthly Trending",
   "description": "Monthly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
+  "pubDate": "Mon, 21 Dec 2026 19:18:19 GMT",
   "items": [
     {
       "title": "exiftool/exiftool",
@@ -10,8 +10,8 @@
       "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "5,453",
-      "forks": "522",
+      "stars": "5,456",
+      "forks": "523",
       "addStars": "180",
       "contributors": [
         {
@@ -143,7 +143,7 @@
       "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence c…",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "1,753",
+      "stars": "1,755",
       "forks": "349",
       "addStars": "26",
       "contributors": [
@@ -217,7 +217,7 @@
       "description": "Stack trace visualizer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "19,884",
+      "stars": "19,885",
       "forks": "2,107",
       "addStars": "52",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "Web application for archival and reading of manga/doujinshi. Lightweight and Docker-ready for NAS/servers.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "3,176",
+      "stars": "3,177",
       "forks": "240",
       "addStars": "32",
       "contributors": [
@@ -329,7 +329,7 @@
       "language": "Perl",
       "languageColor": "#0298c3",
       "stars": "2,378",
-      "forks": "674",
+      "forks": "675",
       "addStars": "13",
       "contributors": [
         {

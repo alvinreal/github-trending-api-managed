@@ -3,7 +3,7 @@
     <title>GitHub Haskell Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Haskell Languages in GitHub</description>
-    <pubDate>Mon, 21 Dec 2026 16:52:25 GMT</pubDate>
+    <pubDate>Mon, 21 Dec 2026 19:18:19 GMT</pubDate>
     <item>
       <title>hadolint/hadolint</title>
       <link>https://github.com/hadolint/hadolint</link>
@@ -12,7 +12,7 @@
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
       <stars>12,595</stars>
-      <forks>523</forks>
+      <forks>521</forks>
       <addStars>24</addStars>
       <contributors>
         <contributor>
@@ -105,7 +105,7 @@
       <guid>https://github.com/simplex-chat/simplex-chat</guid>
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
-      <stars>19,931</stars>
+      <stars>19,933</stars>
       <forks>1,296</forks>
       <addStars>48</addStars>
       <contributors>
@@ -143,8 +143,8 @@
       <guid>https://github.com/koalaman/shellcheck</guid>
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
-      <stars>40,521</stars>
-      <forks>1,998</forks>
+      <stars>40,522</stars>
+      <forks>1,999</forks>
       <addStars>62</addStars>
       <contributors>
         <contributor>
@@ -219,7 +219,7 @@
       <guid>https://github.com/jgm/pandoc</guid>
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
-      <stars>47,335</stars>
+      <stars>47,337</stars>
       <forks>4,099</forks>
       <addStars>81</addStars>
       <contributors>
@@ -404,8 +404,8 @@
       <guid>https://github.com/hledgerorg/hledger</guid>
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
-      <stars>4,871</stars>
-      <forks>437</forks>
+      <stars>4,872</stars>
+      <forks>436</forks>
       <addStars>11</addStars>
       <contributors>
         <contributor>
@@ -508,7 +508,7 @@
       <guid>https://github.com/reanimate/reanimate</guid>
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
-      <stars>1,531</stars>
+      <stars>1,533</stars>
       <forks>105</forks>
       <addStars>27</addStars>
       <contributors>

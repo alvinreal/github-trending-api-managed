@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
+  "pubDate": "Mon, 21 Dec 2026 19:18:19 GMT",
   "items": [
     {
       "title": "HuskerMinion/techo5",
@@ -10,8 +10,8 @@
       "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,613",
-      "forks": "220",
+      "stars": "1,650",
+      "forks": "223",
       "addStars": "158",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Meshery, the cloud native manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,608",
-      "forks": "4,587",
+      "stars": "12,612",
+      "forks": "4,588",
       "addStars": "40",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "190,949",
-      "forks": "19,774",
+      "stars": "190,959",
+      "forks": "19,777",
       "addStars": "114",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,168",
+      "stars": "2,170",
       "forks": "523",
       "addStars": "60",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,575",
+      "stars": "5,581",
       "forks": "403",
       "addStars": "74",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "51,998",
+      "stars": "52,006",
       "forks": "13,136",
       "addStars": "58",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,855",
+      "stars": "2,857",
       "forks": "736",
       "addStars": "72",
       "contributors": [
@@ -259,8 +259,8 @@
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "51,044",
-      "forks": "4,720",
+      "stars": "51,046",
+      "forks": "4,721",
       "addStars": "50",
       "contributors": [
         {
@@ -287,7 +287,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "68,480",
-      "forks": "11,166",
+      "forks": "11,163",
       "addStars": "24",
       "contributors": [
         {
@@ -318,8 +318,8 @@
       "description": "GitHub's official MCP Server",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "35,449",
-      "forks": "5,597",
+      "stars": "35,452",
+      "forks": "5,600",
       "addStars": "30",
       "contributors": [
         {
@@ -340,7 +340,7 @@
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "52,791",
+      "stars": "52,793",
       "forks": "10,681",
       "addStars": "17",
       "contributors": [
@@ -377,8 +377,8 @@
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "11,185",
-      "forks": "537",
+      "stars": "11,188",
+      "forks": "510",
       "addStars": "31",
       "contributors": [
         {
@@ -409,7 +409,7 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "128,022",
+      "stars": "128,039",
       "forks": "7,507",
       "addStars": "233",
       "contributors": [
@@ -441,7 +441,7 @@
       "description": "Open Source Continuous File Synchronization",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "91,949",
+      "stars": "91,956",
       "forks": "5,705",
       "addStars": "57",
       "contributors": [

@@ -3,7 +3,7 @@
     <title>GitHub Jsonnet Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Jsonnet Languages in GitHub</description>
-    <pubDate>Mon, 21 Dec 2026 16:52:25 GMT</pubDate>
+    <pubDate>Mon, 21 Dec 2026 19:18:19 GMT</pubDate>
     <item>
       <title>kubernetes-sigs/kubernetes-mixin</title>
       <link>https://github.com/kubernetes-sigs/kubernetes-mixin</link>
@@ -12,7 +12,7 @@
       <language>Jsonnet</language>
       <languageColor>#0064bd</languageColor>
       <stars>2,504</stars>
-      <forks>680</forks>
+      <forks>679</forks>
       <addStars>2</addStars>
       <contributors>
         <contributor>
@@ -148,7 +148,7 @@
       <guid>https://github.com/grafana/jsonnet-libs</guid>
       <language>Jsonnet</language>
       <languageColor>#0064bd</languageColor>
-      <stars>736</stars>
+      <stars>735</stars>
       <forks>192</forks>
       <addStars>1</addStars>
       <contributors>

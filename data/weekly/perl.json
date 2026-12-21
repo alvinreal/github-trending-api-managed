@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Weekly Trending",
   "description": "Weekly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
+  "pubDate": "Mon, 21 Dec 2026 19:18:19 GMT",
   "items": [
     {
       "title": "Perl/perl5",
@@ -11,7 +11,7 @@
       "language": "Perl",
       "languageColor": "#0298c3",
       "stars": "2,378",
-      "forks": "674",
+      "forks": "675",
       "addStars": "5",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "5,453",
-      "forks": "522",
+      "stars": "5,456",
+      "forks": "523",
       "addStars": "53",
       "contributors": [
         {
@@ -106,7 +106,7 @@
       "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence c…",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "1,753",
+      "stars": "1,755",
       "forks": "349",
       "addStars": "12",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
+  "pubDate": "Mon, 21 Dec 2026 19:18:19 GMT",
   "items": [
     {
       "title": "google/GNM",
@@ -10,8 +10,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,133",
-      "forks": "545",
+      "stars": "6,328",
+      "forks": "563",
       "addStars": "1,826",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "132,760",
-      "forks": "14,934",
+      "stars": "132,895",
+      "forks": "14,944",
       "addStars": "1,738",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "41,487",
-      "forks": "6,681",
+      "stars": "41,572",
+      "forks": "6,693",
       "addStars": "302",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,568",
-      "forks": "1,798",
+      "stars": "11,709",
+      "forks": "1,806",
       "addStars": "647",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "5,511",
+      "stars": "5,566",
       "forks": "539",
       "addStars": "102",
       "contributors": [
@@ -180,8 +180,8 @@
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "78,002",
-      "forks": "60,292",
+      "stars": "78,056",
+      "forks": "60,269",
       "addStars": "110",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,645",
-      "forks": "681",
+      "stars": "6,666",
+      "forks": "689",
       "addStars": "337",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "31,653",
-      "forks": "3,138",
+      "stars": "31,704",
+      "forks": "3,143",
       "addStars": "935",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,236",
-      "forks": "418",
+      "stars": "1,243",
+      "forks": "420",
       "addStars": "75",
       "contributors": [
         {
@@ -328,8 +328,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "49,373",
-      "forks": "11,051",
+      "stars": "49,434",
+      "forks": "11,066",
       "addStars": "912",
       "contributors": [
         {
@@ -360,8 +360,8 @@
       "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "31,584",
-      "forks": "4,622",
+      "stars": "31,595",
+      "forks": "4,624",
       "addStars": "165",
       "contributors": [
         {
@@ -397,8 +397,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "5,510",
-      "forks": "527",
+      "stars": "5,814",
+      "forks": "561",
       "addStars": "3,053",
       "contributors": [
         {
@@ -434,8 +434,8 @@
       "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,814",
-      "forks": "1,111",
+      "stars": "6,817",
+      "forks": "1,112",
       "addStars": "128",
       "contributors": [
         {
@@ -461,8 +461,8 @@
       "description": "The open-source AI voice studio. Clone, dictate, create.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "63,379",
-      "forks": "8,064",
+      "stars": "63,386",
+      "forks": "8,066",
       "addStars": "116",
       "contributors": [
         {
@@ -493,8 +493,8 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,453",
-      "forks": "1,193",
+      "stars": "14,477",
+      "forks": "1,195",
       "addStars": "438",
       "contributors": [
         {
@@ -520,7 +520,7 @@
       "description": "all of the workflows of n8n i could find (also from the site itself)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "57,665",
+      "stars": "57,669",
       "forks": "7,766",
       "addStars": "31",
       "contributors": [

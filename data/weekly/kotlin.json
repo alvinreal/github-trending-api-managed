@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
+  "pubDate": "Mon, 21 Dec 2026 19:18:19 GMT",
   "items": [
     {
       "title": "realidkroo/Mochy-Music",
@@ -10,8 +10,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "9,693",
-      "forks": "342",
+      "stars": "9,734",
+      "forks": "345",
       "addStars": "2,246",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,396",
-      "forks": "416",
+      "stars": "4,412",
+      "forks": "419",
       "addStars": "1,019",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "37,437",
-      "forks": "4,102",
+      "stars": "37,446",
+      "forks": "4,103",
       "addStars": "902",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,572",
+      "stars": "1,575",
       "forks": "140",
       "addStars": "433",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,249",
+      "stars": "1,252",
       "forks": "133",
       "addStars": "363",
       "contributors": [
@@ -259,8 +259,8 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "15,020",
-      "forks": "908",
+      "stars": "15,024",
+      "forks": "910",
       "addStars": "352",
       "contributors": [
         {
@@ -296,8 +296,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "22,398",
-      "forks": "5,702",
+      "stars": "22,404",
+      "forks": "5,706",
       "addStars": "461",
       "contributors": [
         {
@@ -333,7 +333,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,234",
+      "stars": "2,235",
       "forks": "126",
       "addStars": "120",
       "contributors": [
@@ -370,8 +370,8 @@
       "description": "A Minecraft: Java Edition Launcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,480",
-      "forks": "785",
+      "stars": "2,481",
+      "forks": "784",
       "addStars": "53",
       "contributors": [
         {
@@ -398,6 +398,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/89151134?s=40&v=4",
           "name": "aaaapai",
           "url": "https://github.com/aaaapai"
+        }
+      ]
+    },
+    {
+      "title": "iamr0s/Dhizuku",
+      "url": "https://github.com/iamr0s/Dhizuku",
+      "description": "A tool that can share DeviceOwner permissions to other application.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "5,230",
+      "forks": "165",
+      "addStars": "302",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52069677?s=40&v=4",
+          "name": "s1204IT",
+          "url": "https://github.com/s1204IT"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
+          "name": "weblate",
+          "url": "https://github.com/weblate"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41138521?s=40&v=4",
+          "name": "iamr0s",
+          "url": "https://github.com/iamr0s"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25982450?s=40&v=4",
+          "name": "VisionR1",
+          "url": "https://github.com/VisionR1"
         }
       ]
     },
@@ -444,7 +476,7 @@
       "description": "An implementation of the OpenTelemetry specification as a Kotlin Multiplatform Library",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "168",
+      "stars": "167",
       "forks": "140",
       "addStars": "6",
       "contributors": [

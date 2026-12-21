@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Daily Trending",
   "description": "Daily Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
+  "pubDate": "Mon, 21 Dec 2026 19:18:19 GMT",
   "items": [
     {
       "title": "Leonxlnx/cinetic",
@@ -10,8 +10,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,377",
-      "forks": "538",
+      "stars": "8,552",
+      "forks": "553",
       "addStars": "1,919",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,789",
-      "forks": "635",
+      "stars": "3,883",
+      "forks": "641",
       "addStars": "1,189",
       "contributors": [
         {
@@ -69,8 +69,8 @@
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "26,604",
-      "forks": "3,330",
+      "stars": "26,616",
+      "forks": "3,332",
       "addStars": "178",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "BookOrbit: Your Reading Space",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,718",
-      "forks": "663",
+      "stars": "8,726",
+      "forks": "664",
       "addStars": "126",
       "contributors": [
         {
@@ -133,8 +133,8 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "123,381",
-      "forks": "8,010",
+      "stars": "123,399",
+      "forks": "8,012",
       "addStars": "762",
       "contributors": [
         {
@@ -165,8 +165,8 @@
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "67,778",
-      "forks": "10,310",
+      "stars": "67,823",
+      "forks": "10,317",
       "addStars": "358",
       "contributors": [
         {
@@ -202,8 +202,8 @@
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "23,651",
-      "forks": "2,079",
+      "stars": "23,666",
+      "forks": "2,004",
       "addStars": "478",
       "contributors": [
         {
@@ -239,8 +239,8 @@
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "126,958",
-      "forks": "24,230",
+      "stars": "126,968",
+      "forks": "24,216",
       "addStars": "110",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,010",
-      "forks": "1,649",
+      "stars": "15,014",
+      "forks": "1,648",
       "addStars": "66",
       "contributors": [
         {
@@ -308,8 +308,8 @@
       "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "29,421",
-      "forks": "3,185",
+      "stars": "29,428",
+      "forks": "3,187",
       "addStars": "11",
       "contributors": [
         {
@@ -345,7 +345,7 @@
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "160,004",
+      "stars": "160,017",
       "forks": "24,826",
       "addStars": "165",
       "contributors": [
@@ -382,7 +382,7 @@
       "description": "All-in-one New-API/Sub2API account hub: balance/usage dashboard, auto check-in, one-click keys, price comparison, health checks, plus advanced channel management | 一站式 New-API/Sub2API 等中转站账号管理：余额/用量看板、自动签到、密钥一键使用、价格对比、可用性测试，另提供高级渠道管理",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "5,350",
+      "stars": "5,354",
       "forks": "374",
       "addStars": "105",
       "contributors": [
@@ -409,8 +409,8 @@
       "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "123,698",
-      "forks": "10,900",
+      "stars": "123,711",
+      "forks": "10,901",
       "addStars": "161",
       "contributors": [
         {
@@ -446,8 +446,8 @@
       "description": "📺 Cross-platform IPTV player application with multiple features, such as support of m3u and m3u8 playlists, favorites, TV guide, TV archive/catchup and more.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,145",
-      "forks": "1,145",
+      "stars": "8,146",
+      "forks": "1,144",
       "addStars": "20",
       "contributors": [
         {
@@ -478,7 +478,7 @@
       "description": "",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "28,600",
+      "stars": "28,601",
       "forks": "3,091",
       "addStars": "56",
       "contributors": [
@@ -515,8 +515,8 @@
       "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "2,077",
-      "forks": "521",
+      "stars": "2,080",
+      "forks": "524",
       "addStars": "43",
       "contributors": [
         {
@@ -552,8 +552,8 @@
       "description": "Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "5,998",
-      "forks": "279",
+      "stars": "6,000",
+      "forks": "281",
       "addStars": "100",
       "contributors": [
         {
@@ -589,8 +589,8 @@
       "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "41,669",
-      "forks": "4,986",
+      "stars": "41,680",
+      "forks": "4,989",
       "addStars": "111",
       "contributors": [
         {
@@ -626,7 +626,7 @@
       "description": "Self-hosted iOS & Android simulator streaming for the whole team",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "2,579",
+      "stars": "2,581",
       "forks": "280",
       "addStars": "25",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
+  "pubDate": "Mon, 21 Dec 2026 19:18:19 GMT",
   "items": [
     {
       "title": "Genymobile/scrcpy",
@@ -10,7 +10,7 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,754",
+      "stars": "158,767",
       "forks": "14,514",
       "addStars": "3,640",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "34,565",
-      "forks": "8,534",
+      "stars": "34,567",
+      "forks": "8,455",
       "addStars": "2,209",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,784",
-      "forks": "13,751",
+      "stars": "29,787",
+      "forks": "13,746",
       "addStars": "516",
       "contributors": [
         {
@@ -159,7 +159,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "1,731",
-      "forks": "400",
+      "forks": "401",
       "addStars": "219",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "142,655",
+      "stars": "142,663",
       "forks": "8,789",
       "addStars": "1,740",
       "contributors": [
@@ -233,7 +233,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "17,246",
-      "forks": "3,253",
+      "forks": "3,254",
       "addStars": "249",
       "contributors": [
         {
@@ -269,7 +269,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,746",
+      "stars": "2,754",
       "forks": "242",
       "addStars": "1,357",
       "contributors": [
@@ -306,7 +306,7 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,127",
+      "stars": "3,130",
       "forks": "223",
       "addStars": "1,635",
       "contributors": [
@@ -343,8 +343,8 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,986",
-      "forks": "1,351",
+      "stars": "14,989",
+      "forks": "1,352",
       "addStars": "1,526",
       "contributors": [
         {
@@ -380,7 +380,7 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,538",
+      "stars": "28,539",
       "forks": "2,783",
       "addStars": "388",
       "contributors": [
@@ -455,7 +455,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "28,104",
-      "forks": "1,582",
+      "forks": "1,583",
       "addStars": "453",
       "contributors": [
         {
@@ -491,7 +491,7 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,644",
+      "stars": "11,648",
       "forks": "652",
       "addStars": "547",
       "contributors": [
@@ -550,8 +550,8 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,473",
-      "forks": "1,798",
+      "stars": "25,474",
+      "forks": "1,799",
       "addStars": "436",
       "contributors": [
         {
@@ -588,7 +588,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "17,228",
-      "forks": "3,600",
+      "forks": "3,601",
       "addStars": "308",
       "contributors": [
         {
@@ -624,7 +624,7 @@
       "description": "Open-source vector similarity search for Postgres",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,081",
+      "stars": "24,084",
       "forks": "1,444",
       "addStars": "351",
       "contributors": [

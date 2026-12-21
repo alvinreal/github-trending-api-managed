@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Weekly Trending",
   "description": "Weekly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
+  "pubDate": "Mon, 21 Dec 2026 19:18:19 GMT",
   "items": [
     {
       "title": "status-im/status-app",
@@ -84,7 +84,7 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,838",
+      "stars": "13,841",
       "forks": "1,073",
       "addStars": "101",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "8,105",
+      "stars": "8,108",
       "forks": "406",
       "addStars": "111",
       "contributors": [
@@ -191,7 +191,7 @@
       "language": "QML",
       "languageColor": "#44a51c",
       "stars": "3,455",
-      "forks": "215",
+      "forks": "214",
       "addStars": "20",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "Usability-first dotfiles",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "16,933",
+      "stars": "16,934",
       "forks": "1,461",
       "addStars": "67",
       "contributors": [
@@ -334,7 +334,7 @@
       "language": "QML",
       "languageColor": "#44a51c",
       "stars": "802",
-      "forks": "60",
+      "forks": "61",
       "addStars": "27",
       "contributors": [
         {
@@ -370,7 +370,7 @@
       "description": "// A Shell // now with less bloat and more stuff!",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "2,082",
+      "stars": "2,080",
       "forks": "129",
       "addStars": "25",
       "contributors": [
@@ -407,7 +407,7 @@
       "description": "A good looking terminal emulator which mimics the old cathode display...",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "26,639",
+      "stars": "26,638",
       "forks": "1,056",
       "addStars": "18",
       "contributors": [

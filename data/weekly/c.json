@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
+  "pubDate": "Mon, 21 Dec 2026 19:18:19 GMT",
   "items": [
     {
       "title": "antirez/ds4",
@@ -10,7 +10,7 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,182",
+      "stars": "25,184",
       "forks": "2,463",
       "addStars": "385",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,754",
+      "stars": "158,767",
       "forks": "14,514",
       "addStars": "1,421",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,986",
-      "forks": "1,351",
+      "stars": "14,989",
+      "forks": "1,352",
       "addStars": "554",
       "contributors": [
         {
@@ -158,7 +158,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,746",
+      "stars": "2,754",
       "forks": "242",
       "addStars": "534",
       "contributors": [
@@ -195,8 +195,8 @@
       "description": "The PHP Interpreter",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "42,022",
-      "forks": "8,573",
+      "stars": "42,021",
+      "forks": "8,563",
       "addStars": "137",
       "contributors": [
         {
@@ -232,8 +232,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,371",
-      "forks": "826",
+      "stars": "3,374",
+      "forks": "829",
       "addStars": "152",
       "contributors": [
         {
@@ -269,8 +269,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,813",
-      "forks": "258",
+      "stars": "1,824",
+      "forks": "259",
       "addStars": "216",
       "contributors": [
         {
@@ -338,7 +338,7 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,809",
+      "stars": "11,810",
       "forks": "663",
       "addStars": "197",
       "contributors": [
@@ -375,8 +375,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,784",
-      "forks": "13,751",
+      "stars": "29,787",
+      "forks": "13,746",
       "addStars": "130",
       "contributors": [
         {
@@ -412,7 +412,7 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,497",
+      "stars": "3,498",
       "forks": "294",
       "addStars": "424",
       "contributors": [
@@ -449,7 +449,7 @@
       "description": "WiFi security auditing tools suite",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "8,096",
+      "stars": "8,097",
       "forks": "1,438",
       "addStars": "47",
       "contributors": [
