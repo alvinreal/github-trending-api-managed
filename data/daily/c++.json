@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 13:18:44 GMT",
+  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
   "items": [
     {
       "title": "deepseek-ai/3FS",
@@ -10,9 +10,9 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "11,381",
-      "forks": "1,252",
-      "addStars": "86",
+      "stars": "11,464",
+      "forks": "1,258",
+      "addStars": "482",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
@@ -32,8 +32,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,646",
-      "forks": "489",
+      "stars": "4,662",
+      "forks": "491",
       "addStars": "97",
       "contributors": [
         {
@@ -69,8 +69,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,375",
-      "forks": "1,171",
+      "stars": "13,380",
+      "forks": "1,175",
       "addStars": "42",
       "contributors": [
         {
@@ -134,7 +134,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "78,021",
-      "forks": "10,968",
+      "forks": "10,971",
       "addStars": "30",
       "contributors": [
         {
@@ -170,9 +170,9 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,025",
-      "forks": "1,518",
-      "addStars": "308",
+      "stars": "9,083",
+      "forks": "1,524",
+      "addStars": "260",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
@@ -207,8 +207,8 @@
       "description": "MobiInfer runs 35B-A3B-class MoE models fully on-device on the Qualcomm Hexagon NPU, streaming experts from flash with prefetch scheduling and speculative speculation.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "681",
-      "forks": "75",
+      "stars": "723",
+      "forks": "79",
       "addStars": "269",
       "contributors": [
         {
@@ -244,8 +244,8 @@
       "description": "Self-hosted game stream host for Moonlight.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "45,202",
-      "forks": "2,606",
+      "stars": "45,205",
+      "forks": "2,607",
       "addStars": "50",
       "contributors": [
         {
@@ -271,7 +271,7 @@
       "description": "Tool for automatic PS5 executables porting to Linux and Windows",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "63,991",
+      "stars": "63,994",
       "forks": "6,213",
       "addStars": "32",
       "contributors": [
@@ -308,8 +308,8 @@
       "description": "Vulkan-based implementation of D3D8, 9, 10 and 11 for Linux / Wine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "18,778",
-      "forks": "1,403",
+      "stars": "18,781",
+      "forks": "1,404",
       "addStars": "9",
       "contributors": [
         {
@@ -345,8 +345,8 @@
       "description": "Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H3,...) inference in pure C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,410",
-      "forks": "1,072",
+      "stars": "8,412",
+      "forks": "1,074",
       "addStars": "19",
       "contributors": [
         {

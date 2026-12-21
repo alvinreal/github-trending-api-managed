@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Weekly Trending",
   "description": "Weekly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 13:18:44 GMT",
+  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
   "items": [
     {
       "title": "lichess-org/lila",
@@ -10,8 +10,8 @@
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "19,176",
-      "forks": "2,874",
+      "stars": "19,177",
+      "forks": "2,873",
       "addStars": "60",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "44,824",
-      "forks": "29,574",
+      "stars": "44,825",
+      "forks": "29,575",
       "addStars": "55",
       "contributors": [
         {
@@ -720,8 +720,8 @@
       "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "3,723",
-      "forks": "481",
+      "stars": "3,725",
+      "forks": "482",
       "addStars": "18",
       "contributors": [
         {
@@ -831,8 +831,8 @@
       "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "74,143",
-      "forks": "13,204",
+      "stars": "74,144",
+      "forks": "13,205",
       "addStars": "28",
       "contributors": [
         {

@@ -3,7 +3,7 @@
     <title>GitHub C++ Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of C++ Languages in GitHub</description>
-    <pubDate>Mon, 21 Dec 2026 13:18:44 GMT</pubDate>
+    <pubDate>Mon, 21 Dec 2026 16:52:25 GMT</pubDate>
     <item>
       <title>bitcoin/bitcoin</title>
       <link>https://github.com/bitcoin/bitcoin</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/bitcoin/bitcoin</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>92,511</stars>
+      <stars>92,514</stars>
       <forks>39,656</forks>
       <addStars>1,993</addStars>
       <contributors>
@@ -49,8 +49,8 @@
       <guid>https://github.com/zeux/meshoptimizer</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>9,591</stars>
-      <forks>806</forks>
+      <stars>9,594</stars>
+      <forks>808</forks>
       <addStars>713</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/jrouwe/JoltPhysics</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,375</stars>
-      <forks>1,171</forks>
+      <stars>13,380</stars>
+      <forks>1,175</forks>
       <addStars>1,045</addStars>
       <contributors>
         <contributor>
@@ -120,8 +120,8 @@
       <guid>https://github.com/ggml-org/whisper.cpp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>56,314</stars>
-      <forks>6,433</forks>
+      <stars>56,317</stars>
+      <forks>6,434</forks>
       <addStars>1,164</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/incoai/splash</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>4,646</stars>
-      <forks>489</forks>
+      <stars>4,662</stars>
+      <forks>491</forks>
       <addStars>2,027</addStars>
       <contributors>
         <contributor>
@@ -196,8 +196,8 @@
       <guid>https://github.com/jesdga95/basalt</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>9,025</stars>
-      <forks>1,518</forks>
+      <stars>9,083</stars>
+      <forks>1,524</forks>
       <addStars>7,284</addStars>
       <contributors>
         <contributor>
@@ -234,8 +234,8 @@
       <guid>https://github.com/ClickHouse/ClickHouse</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>51,643</stars>
-      <forks>9,499</forks>
+      <stars>51,642</stars>
+      <forks>9,501</forks>
       <addStars>777</addStars>
       <contributors>
         <contributor>
@@ -272,7 +272,7 @@
       <guid>https://github.com/kunkundi/crossdesk</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>14,579</stars>
+      <stars>14,594</stars>
       <forks>1,581</forks>
       <addStars>9,258</addStars>
       <contributors>
@@ -310,8 +310,8 @@
       <guid>https://github.com/ggml-org/llama.cpp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>140,068</stars>
-      <forks>27,545</forks>
+      <stars>140,086</stars>
+      <forks>27,563</forks>
       <addStars>5,164</addStars>
       <contributors>
         <contributor>
@@ -348,8 +348,8 @@
       <guid>https://github.com/Niko1221/Strata</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>67,153</stars>
-      <forks>7,516</forks>
+      <stars>67,235</stars>
+      <forks>7,529</forks>
       <addStars>20,891</addStars>
       <contributors>
         <contributor>
@@ -424,7 +424,7 @@
       <guid>https://github.com/throneproj/Throne</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>9,139</stars>
+      <stars>9,144</stars>
       <forks>659</forks>
       <addStars>1,193</addStars>
       <contributors>
@@ -462,8 +462,8 @@
       <guid>https://github.com/openvinotoolkit/openvino</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,907</stars>
-      <forks>4,003</forks>
+      <stars>13,910</stars>
+      <forks>4,008</forks>
       <addStars>2,283</addStars>
       <contributors>
         <contributor>
@@ -528,8 +528,8 @@
       <guid>https://github.com/SunshineStream/Sunshine</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>45,202</stars>
-      <forks>2,606</forks>
+      <stars>45,205</stars>
+      <forks>2,607</forks>
       <addStars>1,658</addStars>
       <contributors>
         <contributor>
@@ -556,8 +556,8 @@
       <guid>https://github.com/godotengine/godot</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>122,607</stars>
-      <forks>28,073</forks>
+      <stars>122,619</stars>
+      <forks>28,077</forks>
       <addStars>2,385</addStars>
       <contributors>
         <contributor>
@@ -594,7 +594,7 @@
       <guid>https://github.com/mg-chao/snow-shot</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>9,089</stars>
+      <stars>9,094</stars>
       <forks>618</forks>
       <addStars>1,844</addStars>
       <contributors>
@@ -632,8 +632,8 @@
       <guid>https://github.com/TokisanGames/Terrain3D</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>5,446</stars>
-      <forks>483</forks>
+      <stars>5,450</stars>
+      <forks>486</forks>
       <addStars>675</addStars>
       <contributors>
         <contributor>
@@ -670,8 +670,8 @@
       <guid>https://github.com/k2-fsa/sherpa-onnx</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>16,753</stars>
-      <forks>2,042</forks>
+      <stars>16,755</stars>
+      <forks>2,043</forks>
       <addStars>701</addStars>
       <contributors>
         <contributor>
@@ -708,8 +708,8 @@
       <guid>https://github.com/leejet/stable-diffusion.cpp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>8,410</stars>
-      <forks>1,072</forks>
+      <stars>8,412</stars>
+      <forks>1,074</forks>
       <addStars>335</addStars>
       <contributors>
         <contributor>
@@ -784,7 +784,7 @@
       <guid>https://github.com/official-stockfish/Stockfish</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>17,886</stars>
+      <stars>17,889</stars>
       <forks>3,282</forks>
       <addStars>474</addStars>
       <contributors>

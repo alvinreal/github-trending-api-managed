@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Weekly Trending",
   "description": "Weekly Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 13:18:44 GMT",
+  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
   "items": [
     {
       "title": "docmirror/dev-sidecar",
@@ -10,8 +10,8 @@
       "description": "开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "25,575",
-      "forks": "3,093",
+      "stars": "25,576",
+      "forks": "3,094",
       "addStars": "125",
       "contributors": [
         {
@@ -43,7 +43,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "490",
-      "forks": "82,186",
+      "forks": "82,220",
       "addStars": "2",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "A Vue 3 admin dashboard template using Vite + TypeScript + Element Plus | vue3 admin | vue-admin — focused on user experience and visual design.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "6,080",
+      "stars": "6,082",
       "forks": "1,136",
       "addStars": "31",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "An Open Source YouTube app for privacy",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "22,773",
+      "stars": "22,775",
       "forks": "1,661",
       "addStars": "79",
       "contributors": [
@@ -255,7 +255,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "1,867",
-      "forks": "634",
+      "forks": "635",
       "addStars": "6",
       "contributors": [
         {
@@ -328,7 +328,7 @@
       "description": "PanHub 网盘聚合搜索 · Netdisk Search Aggregator。一个搜索框聚合夸克/阿里云盘/百度/115/迅雷等网盘资源，多源聚合去重、智能排序、插件熔断隔离。零数据库轻量部署，支持 Docker / Vercel / Cloudflare。Aggregate netdisk links into one search.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "1,967",
+      "stars": "1,968",
       "forks": "774",
       "addStars": "35",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "A browser extension for automating your browser by connecting blocks",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "21,740",
+      "stars": "21,739",
       "forks": "2,333",
       "addStars": "13",
       "contributors": [
@@ -557,7 +557,7 @@
       "description": "Mobile application for Audiobookshelf",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "2,887",
+      "stars": "2,888",
       "forks": "538",
       "addStars": "18",
       "contributors": [
@@ -594,7 +594,7 @@
       "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "27,255",
+      "stars": "27,256",
       "forks": "1,988",
       "addStars": "55",
       "contributors": [
@@ -626,7 +626,7 @@
       "description": "Collection of handy online tools for developers, with great UX.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "41,538",
+      "stars": "41,539",
       "forks": "5,652",
       "addStars": "68",
       "contributors": [

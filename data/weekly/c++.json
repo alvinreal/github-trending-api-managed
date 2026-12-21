@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 13:18:44 GMT",
+  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
   "items": [
     {
       "title": "deepseek-ai/3FS",
@@ -10,8 +10,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "11,381",
-      "forks": "1,252",
+      "stars": "11,464",
+      "forks": "1,258",
       "addStars": "419",
       "contributors": [
         {
@@ -32,8 +32,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,025",
-      "forks": "1,518",
+      "stars": "9,083",
+      "forks": "1,524",
       "addStars": "2,155",
       "contributors": [
         {
@@ -69,8 +69,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,375",
-      "forks": "1,171",
+      "stars": "13,380",
+      "forks": "1,175",
       "addStars": "258",
       "contributors": [
         {
@@ -96,13 +96,45 @@
       ]
     },
     {
+      "title": "microsoft/onnxruntime",
+      "url": "https://github.com/microsoft/onnxruntime",
+      "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "240",
+      "forks": "152",
+      "addStars": "69",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30328909?s=40&v=4",
+          "name": "tianleiwu",
+          "url": "https://github.com/tianleiwu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18449977?s=40&v=4",
+          "name": "edgchen1",
+          "url": "https://github.com/edgchen1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7679871?s=40&v=4",
+          "name": "fs-eire",
+          "url": "https://github.com/fs-eire"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/979079?s=40&v=4",
+          "name": "skottmckay",
+          "url": "https://github.com/skottmckay"
+        }
+      ]
+    },
+    {
       "title": "mw00/project-maya",
       "url": "https://github.com/mw00/project-maya",
       "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,341",
-      "forks": "658",
+      "stars": "4,349",
+      "forks": "660",
       "addStars": "400",
       "contributors": [
         {
@@ -138,8 +170,8 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,943",
-      "forks": "655",
+      "stars": "4,944",
+      "forks": "657",
       "addStars": "160",
       "contributors": [
         {
@@ -175,8 +207,8 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,446",
-      "forks": "483",
+      "stars": "5,450",
+      "forks": "486",
       "addStars": "174",
       "contributors": [
         {
@@ -212,8 +244,8 @@
       "description": "Industry-standard navigation-mesh toolset for games",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,859",
-      "forks": "1,955",
+      "stars": "8,862",
+      "forks": "1,958",
       "addStars": "169",
       "contributors": [
         {
@@ -249,7 +281,7 @@
       "description": "Geometry library for topological robustness",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "2,521",
+      "stars": "2,522",
       "forks": "316",
       "addStars": "32",
       "contributors": [
@@ -286,7 +318,7 @@
       "description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,943",
+      "stars": "1,951",
       "forks": "144",
       "addStars": "469",
       "contributors": [
@@ -318,8 +350,8 @@
       "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "15,347",
-      "forks": "2,889",
+      "stars": "15,350",
+      "forks": "2,890",
       "addStars": "122",
       "contributors": [
         {
@@ -355,8 +387,8 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,643",
-      "forks": "9,499",
+      "stars": "51,642",
+      "forks": "9,501",
       "addStars": "178",
       "contributors": [
         {
@@ -392,8 +424,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "67,153",
-      "forks": "7,516",
+      "stars": "67,235",
+      "forks": "7,529",
       "addStars": "4,537",
       "contributors": [
         {
@@ -430,7 +462,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "3,762",
-      "forks": "541",
+      "forks": "542",
       "addStars": "72",
       "contributors": [
         {
@@ -503,8 +535,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "122,607",
-      "forks": "28,073",
+      "stars": "122,619",
+      "forks": "28,077",
       "addStars": "546",
       "contributors": [
         {
@@ -540,7 +572,7 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,627",
+      "stars": "3,628",
       "forks": "582",
       "addStars": "68",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 13:18:44 GMT",
+  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
   "items": [
     {
       "title": "LadybirdBrowser/ladybird",
@@ -10,7 +10,7 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "72,541",
+      "stars": "72,562",
       "forks": "3,498",
       "addStars": "5,531",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "136,710",
-      "forks": "22,588",
+      "stars": "136,742",
+      "forks": "22,596",
       "addStars": "6,462",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,340",
+      "stars": "5,356",
       "forks": "460",
       "addStars": "2,164",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,638",
-      "forks": "1,990",
+      "stars": "23,718",
+      "forks": "1,996",
       "addStars": "15,408",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "30,419",
-      "forks": "1,013",
+      "stars": "30,687",
+      "forks": "1,020",
       "addStars": "26,573",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,194",
+      "stars": "6,229",
       "forks": "344",
       "addStars": "5,086",
       "contributors": [
@@ -227,8 +227,8 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,082",
-      "forks": "3,407",
+      "stars": "24,088",
+      "forks": "3,408",
       "addStars": "4,635",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,925",
+      "stars": "26,931",
       "forks": "2,690",
       "addStars": "1,596",
       "contributors": [
@@ -301,8 +301,8 @@
       "description": "herdr-core: terminals for coding agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,353",
-      "forks": "401",
+      "stars": "1,357",
+      "forks": "402",
       "addStars": "501",
       "contributors": [
         {
@@ -338,7 +338,7 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "50,664",
+      "stars": "50,669",
       "forks": "5,221",
       "addStars": "864",
       "contributors": [
@@ -375,7 +375,7 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,790",
+      "stars": "35,793",
       "forks": "3,715",
       "addStars": "2,494",
       "contributors": [
@@ -412,8 +412,8 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "28,869",
-      "forks": "3,523",
+      "stars": "28,927",
+      "forks": "3,525",
       "addStars": "9,754",
       "contributors": [
         {
@@ -449,7 +449,7 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,401",
+      "stars": "7,409",
       "forks": "285",
       "addStars": "4,474",
       "contributors": [
@@ -486,8 +486,8 @@
       "description": "Local voice dictation for mac, windows and linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,346",
-      "forks": "890",
+      "stars": "11,371",
+      "forks": "892",
       "addStars": "3,659",
       "contributors": [
         {
@@ -518,7 +518,7 @@
       "description": "Nintendo 3DS games recompiled for the R36S and other Linux handhelds. A fork of Zakuro.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "461",
+      "stars": "464",
       "forks": "67",
       "addStars": "329",
       "contributors": [
@@ -555,7 +555,7 @@
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "166,439",
+      "stars": "166,486",
       "forks": "11,898",
       "addStars": "7,217",
       "contributors": [

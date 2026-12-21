@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Monthly Trending",
   "description": "Monthly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 13:18:44 GMT",
+  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
   "items": [
     {
       "title": "plausible/analytics",
@@ -10,7 +10,7 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "30,189",
+      "stars": "30,190",
       "forks": "1,975",
       "addStars": "352",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,428",
+      "stars": "9,430",
       "forks": "1,060",
       "addStars": "149",
       "contributors": [
@@ -255,7 +255,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "5,884",
-      "forks": "784",
+      "forks": "785",
       "addStars": "32",
       "contributors": [
         {

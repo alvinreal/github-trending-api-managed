@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 13:18:44 GMT",
+  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -10,7 +10,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,479",
+      "stars": "38,483",
       "forks": "9,386",
       "addStars": "557",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,526",
-      "forks": "15,777",
+      "stars": "34,527",
+      "forks": "15,780",
       "addStars": "447",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,752",
+      "stars": "5,754",
       "forks": "534",
       "addStars": "760",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,765",
-      "forks": "11,136",
+      "stars": "30,766",
+      "forks": "11,138",
       "addStars": "461",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,573",
-      "forks": "8,800",
+      "stars": "67,588",
+      "forks": "8,802",
       "addStars": "2,395",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "The launcher for Minecraft: Bedrock Edition on Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "822",
+      "stars": "824",
       "forks": "256",
       "addStars": "102",
       "contributors": [
@@ -222,8 +222,8 @@
       "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,366",
-      "forks": "1,271",
+      "stars": "6,367",
+      "forks": "1,272",
       "addStars": "161",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "Termux add-on app which exposes device functionality as API to command line programs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,902",
+      "stars": "4,903",
       "forks": "1,082",
       "addStars": "226",
       "contributors": [
@@ -296,8 +296,8 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "732",
-      "forks": "73",
+      "stars": "735",
+      "forks": "74",
       "addStars": "464",
       "contributors": [
         {
@@ -370,8 +370,8 @@
       "description": "HyperOS enhancement module - Make HyperOS Great Again!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,017",
-      "forks": "518",
+      "stars": "6,018",
+      "forks": "519",
       "addStars": "259",
       "contributors": [
         {
@@ -407,8 +407,8 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,541",
-      "forks": "4,133",
+      "stars": "41,540",
+      "forks": "4,132",
       "addStars": "781",
       "contributors": [
         {
@@ -444,7 +444,7 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,506",
+      "stars": "2,510",
       "forks": "371",
       "addStars": "401",
       "contributors": [
@@ -481,8 +481,8 @@
       "description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "10,802",
-      "forks": "1,564",
+      "stars": "10,803",
+      "forks": "1,565",
       "addStars": "153",
       "contributors": [
         {
@@ -508,8 +508,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "14,237",
-      "forks": "1,936",
+      "stars": "14,239",
+      "forks": "1,938",
       "addStars": "315",
       "contributors": [
         {
@@ -545,7 +545,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "810",
+      "stars": "813",
       "forks": "48",
       "addStars": "394",
       "contributors": [
@@ -572,8 +572,8 @@
       "description": "Quarkus: Supersonic Subatomic Java.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,043",
-      "forks": "3,439",
+      "stars": "16,042",
+      "forks": "3,440",
       "addStars": "82",
       "contributors": [
         {
@@ -604,7 +604,7 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,839",
+      "stars": "15,841",
       "forks": "3,480",
       "addStars": "488",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Jsonnet Languages Weekly Trending",
   "description": "Weekly Trending of Jsonnet Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 13:18:44 GMT",
+  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
   "items": [
     {
       "title": "kubernetes-sigs/kubernetes-mixin",
@@ -107,7 +107,7 @@
       "language": "Jsonnet",
       "languageColor": "#0064bd",
       "stars": "2,222",
-      "forks": "10,715",
+      "forks": "10,727",
       "addStars": "3",
       "contributors": [
         {

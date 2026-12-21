@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Monthly Trending",
   "description": "Monthly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 13:18:44 GMT",
+  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
   "items": [
     {
       "title": "opf/openproject",
@@ -10,8 +10,8 @@
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,505",
-      "forks": "3,983",
+      "stars": "18,510",
+      "forks": "3,984",
       "addStars": "927",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "41,736",
-      "forks": "10,202",
+      "stars": "41,749",
+      "forks": "10,201",
       "addStars": "1,542",
       "contributors": [
         {
@@ -122,7 +122,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "22,352",
-      "forks": "12,300",
+      "forks": "12,299",
       "addStars": "66",
       "contributors": [
         {
@@ -196,7 +196,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "19,386",
-      "forks": "2,024",
+      "forks": "2,025",
       "addStars": "309",
       "contributors": [
         {
@@ -228,7 +228,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "13,857",
-      "forks": "5,578",
+      "forks": "5,579",
       "addStars": "80",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,683",
+      "stars": "42,685",
       "forks": "6,079",
       "addStars": "306",
       "contributors": [
@@ -333,8 +333,8 @@
       "description": "📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "17,045",
-      "forks": "1,350",
+      "stars": "17,046",
+      "forks": "1,351",
       "addStars": "97",
       "contributors": [
         {
@@ -360,7 +360,7 @@
       "description": "🤖 Dependabot's core logic for creating update PRs.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "5,911",
+      "stars": "5,912",
       "forks": "1,642",
       "addStars": "63",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "GitLab CE Mirror | Please open new issues in our issue tracker on GitLab.com",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "24,538",
+      "stars": "24,537",
       "forks": "5,870",
       "addStars": "50",
       "contributors": [
@@ -461,7 +461,7 @@
       "description": "🍺 The Package Manager for Everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,638",
+      "stars": "50,637",
       "forks": "11,482",
       "addStars": "343",
       "contributors": [
@@ -493,7 +493,7 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,761",
+      "stars": "50,762",
       "forks": "7,576",
       "addStars": "625",
       "contributors": [
@@ -626,7 +626,7 @@
       "description": "Zammad is a web based open source helpdesk/customer support system.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "6,221",
+      "stars": "6,222",
       "forks": "1,133",
       "addStars": "102",
       "contributors": [
@@ -663,8 +663,8 @@
       "description": "🌐 Jekyll is a blog-aware static site generator in Ruby",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "51,845",
-      "forks": "10,313",
+      "stars": "51,847",
+      "forks": "10,314",
       "addStars": "99",
       "contributors": [
         {
@@ -700,7 +700,7 @@
       "description": "Deploy web apps anywhere.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "14,822",
+      "stars": "14,823",
       "forks": "781",
       "addStars": "92",
       "contributors": [

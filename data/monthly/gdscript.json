@@ -2,7 +2,7 @@
   "title": "GitHub Gdscript Languages Monthly Trending",
   "description": "Monthly Trending of Gdscript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 13:18:44 GMT",
+  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
   "items": [
     {
       "title": "RodZill4/material-maker",
@@ -10,8 +10,8 @@
       "description": "A procedural textures authoring and 3D model painting tool based on the Godot game engine",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "6,621",
-      "forks": "469",
+      "stars": "6,626",
+      "forks": "470",
       "addStars": "351",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "4,232",
+      "stars": "4,236",
       "forks": "232",
       "addStars": "619",
       "contributors": [
@@ -117,7 +117,7 @@
       "language": "GDScript",
       "languageColor": "#355570",
       "stars": "11,512",
-      "forks": "647",
+      "forks": "648",
       "addStars": "367",
       "contributors": [
         {
@@ -286,7 +286,7 @@
       "description": "RPG game action-adventure MMO built with Godot and Rust.",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "1,033",
+      "stars": "1,035",
       "forks": "73",
       "addStars": "32",
       "contributors": [

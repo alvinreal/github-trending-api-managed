@@ -3,7 +3,7 @@
     <title>GitHub C++ Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of C++ Languages in GitHub</description>
-    <pubDate>Mon, 21 Dec 2026 13:18:44 GMT</pubDate>
+    <pubDate>Mon, 21 Dec 2026 16:52:25 GMT</pubDate>
     <item>
       <title>deepseek-ai/3FS</title>
       <link>https://github.com/deepseek-ai/3FS</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/deepseek-ai/3FS</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>11,381</stars>
-      <forks>1,252</forks>
+      <stars>11,464</stars>
+      <forks>1,258</forks>
       <addStars>419</addStars>
       <contributors>
         <contributor>
@@ -34,8 +34,8 @@
       <guid>https://github.com/jesdga95/basalt</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>9,025</stars>
-      <forks>1,518</forks>
+      <stars>9,083</stars>
+      <forks>1,524</forks>
       <addStars>2,155</addStars>
       <contributors>
         <contributor>
@@ -72,8 +72,8 @@
       <guid>https://github.com/jrouwe/JoltPhysics</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,375</stars>
-      <forks>1,171</forks>
+      <stars>13,380</stars>
+      <forks>1,175</forks>
       <addStars>258</addStars>
       <contributors>
         <contributor>
@@ -99,14 +99,47 @@
       </contributors>
     </item>
     <item>
+      <title>microsoft/onnxruntime</title>
+      <link>https://github.com/microsoft/onnxruntime</link>
+      <description>ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator</description>
+      <guid>https://github.com/microsoft/onnxruntime</guid>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>240</stars>
+      <forks>152</forks>
+      <addStars>69</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/30328909?s=40&amp;v=4</avatar>
+          <name>tianleiwu</name>
+          <url>https://github.com/tianleiwu</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/18449977?s=40&amp;v=4</avatar>
+          <name>edgchen1</name>
+          <url>https://github.com/edgchen1</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7679871?s=40&amp;v=4</avatar>
+          <name>fs-eire</name>
+          <url>https://github.com/fs-eire</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/979079?s=40&amp;v=4</avatar>
+          <name>skottmckay</name>
+          <url>https://github.com/skottmckay</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>mw00/project-maya</title>
       <link>https://github.com/mw00/project-maya</link>
       <description>Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.</description>
       <guid>https://github.com/mw00/project-maya</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>4,341</stars>
-      <forks>658</forks>
+      <stars>4,349</stars>
+      <forks>660</forks>
       <addStars>400</addStars>
       <contributors>
         <contributor>
@@ -143,8 +176,8 @@
       <guid>https://github.com/0xShug0/audio.cpp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>4,943</stars>
-      <forks>655</forks>
+      <stars>4,944</stars>
+      <forks>657</forks>
       <addStars>160</addStars>
       <contributors>
         <contributor>
@@ -181,8 +214,8 @@
       <guid>https://github.com/TokisanGames/Terrain3D</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>5,446</stars>
-      <forks>483</forks>
+      <stars>5,450</stars>
+      <forks>486</forks>
       <addStars>174</addStars>
       <contributors>
         <contributor>
@@ -219,8 +252,8 @@
       <guid>https://github.com/recastnavigation/recastnavigation</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>8,859</stars>
-      <forks>1,955</forks>
+      <stars>8,862</stars>
+      <forks>1,958</forks>
       <addStars>169</addStars>
       <contributors>
         <contributor>
@@ -257,7 +290,7 @@
       <guid>https://github.com/elalish/manifold</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>2,521</stars>
+      <stars>2,522</stars>
       <forks>316</forks>
       <addStars>32</addStars>
       <contributors>
@@ -295,7 +328,7 @@
       <guid>https://github.com/yuan278501381/Tools3000</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>1,943</stars>
+      <stars>1,951</stars>
       <forks>144</forks>
       <addStars>469</addStars>
       <contributors>
@@ -328,8 +361,8 @@
       <guid>https://github.com/hrydgard/ppsspp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>15,347</stars>
-      <forks>2,889</forks>
+      <stars>15,350</stars>
+      <forks>2,890</forks>
       <addStars>122</addStars>
       <contributors>
         <contributor>
@@ -366,8 +399,8 @@
       <guid>https://github.com/ClickHouse/ClickHouse</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>51,643</stars>
-      <forks>9,499</forks>
+      <stars>51,642</stars>
+      <forks>9,501</forks>
       <addStars>178</addStars>
       <contributors>
         <contributor>
@@ -404,8 +437,8 @@
       <guid>https://github.com/Niko1221/Strata</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>67,153</stars>
-      <forks>7,516</forks>
+      <stars>67,235</stars>
+      <forks>7,529</forks>
       <addStars>4,537</addStars>
       <contributors>
         <contributor>
@@ -443,7 +476,7 @@
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
       <stars>3,762</stars>
-      <forks>541</forks>
+      <forks>542</forks>
       <addStars>72</addStars>
       <contributors>
         <contributor>
@@ -518,8 +551,8 @@
       <guid>https://github.com/godotengine/godot</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>122,607</stars>
-      <forks>28,073</forks>
+      <stars>122,619</stars>
+      <forks>28,077</forks>
       <addStars>546</addStars>
       <contributors>
         <contributor>
@@ -556,7 +589,7 @@
       <guid>https://github.com/ikawrakow/ik_llama.cpp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>3,627</stars>
+      <stars>3,628</stars>
       <forks>582</forks>
       <addStars>68</addStars>
       <contributors>

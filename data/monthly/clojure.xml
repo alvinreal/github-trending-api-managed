@@ -3,7 +3,7 @@
     <title>GitHub Clojure Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Clojure Languages in GitHub</description>
-    <pubDate>Mon, 21 Dec 2026 13:18:44 GMT</pubDate>
+    <pubDate>Mon, 21 Dec 2026 16:52:25 GMT</pubDate>
     <item>
       <title>metabase/metabase</title>
       <link>https://github.com/metabase/metabase</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/metabase/metabase</guid>
       <language>Clojure</language>
       <languageColor>#db5855</languageColor>
-      <stars>51,039</stars>
-      <forks>7,152</forks>
+      <stars>51,041</stars>
+      <forks>7,153</forks>
       <addStars>669</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/penpot/penpot</guid>
       <language>Clojure</language>
       <languageColor>#db5855</languageColor>
-      <stars>63,664</stars>
-      <forks>4,586</forks>
+      <stars>63,671</stars>
+      <forks>4,589</forks>
       <addStars>1,189</addStars>
       <contributors>
         <contributor>
@@ -88,7 +88,7 @@
       <language>Clojure</language>
       <languageColor>#db5855</languageColor>
       <stars>45,967</stars>
-      <forks>2,918</forks>
+      <forks>2,919</forks>
       <addStars>401</addStars>
       <contributors>
         <contributor>

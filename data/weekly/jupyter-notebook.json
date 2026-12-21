@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 13:18:44 GMT",
+  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
   "items": [
     {
       "title": "openai/openai-cookbook",
@@ -10,8 +10,8 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "78,612",
-      "forks": "13,211",
+      "stars": "78,614",
+      "forks": "13,216",
       "addStars": "715",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,727",
+      "stars": "2,733",
       "forks": "578",
       "addStars": "93",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "The fastai book, published as Jupyter Notebooks",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "25,617",
+      "stars": "25,616",
       "forks": "9,486",
       "addStars": "65",
       "contributors": [
@@ -148,8 +148,8 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,309",
-      "forks": "7,973",
+      "stars": "8,312",
+      "forks": "7,975",
       "addStars": "65",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,551",
-      "forks": "9,154",
+      "stars": "47,553",
+      "forks": "9,155",
       "addStars": "150",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,961",
+      "stars": "7,963",
       "forks": "1,476",
       "addStars": "66",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "19,594",
+      "stars": "19,595",
       "forks": "5,259",
       "addStars": "43",
       "contributors": [
@@ -328,7 +328,7 @@
       "description": "A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python using Scikit-Learn, PyTorch, and Hugging Face libraries.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,359",
+      "stars": "2,361",
       "forks": "727",
       "addStars": "20",
       "contributors": [
@@ -366,7 +366,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "8,733",
-      "forks": "59,624",
+      "forks": "59,622",
       "addStars": "4",
       "contributors": [
         {
@@ -397,7 +397,7 @@
       "description": "FinRL®: Financial Reinforcement Learning. 🔥",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "17,368",
+      "stars": "17,369",
       "forks": "3,698",
       "addStars": "63",
       "contributors": [
@@ -466,8 +466,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,318",
-      "forks": "17,076",
+      "stars": "110,329",
+      "forks": "17,079",
       "addStars": "397",
       "contributors": [
         {
@@ -503,7 +503,7 @@
       "description": "Flax is a neural network library for JAX that is designed for flexibility.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,392",
+      "stars": "7,393",
       "forks": "870",
       "addStars": "9",
       "contributors": [

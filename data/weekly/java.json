@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 13:18:44 GMT",
+  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
   "items": [
     {
       "title": "hxreborn/morphe-patches",
@@ -10,7 +10,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "810",
+      "stars": "813",
       "forks": "48",
       "addStars": "229",
       "contributors": [
@@ -37,7 +37,7 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,506",
+      "stars": "2,510",
       "forks": "371",
       "addStars": "199",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,352",
-      "forks": "790",
+      "stars": "4,354",
+      "forks": "791",
       "addStars": "719",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,479",
+      "stars": "38,483",
       "forks": "9,386",
       "addStars": "134",
       "contributors": [
@@ -180,8 +180,8 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,081",
-      "forks": "147",
+      "stars": "1,099",
+      "forks": "150",
       "addStars": "209",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,616",
-      "forks": "21,593",
+      "stars": "67,620",
+      "forks": "21,594",
       "addStars": "158",
       "contributors": [
         {
@@ -244,7 +244,7 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,733",
+      "stars": "30,738",
       "forks": "2,935",
       "addStars": "268",
       "contributors": [
@@ -281,7 +281,7 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,788",
+      "stars": "40,793",
       "forks": "10,311",
       "addStars": "120",
       "contributors": [
@@ -313,7 +313,7 @@
       "description": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,020",
+      "stars": "6,021",
       "forks": "1,005",
       "addStars": "14",
       "contributors": [
@@ -350,7 +350,7 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,839",
+      "stars": "15,841",
       "forks": "3,480",
       "addStars": "115",
       "contributors": [
@@ -387,7 +387,7 @@
       "description": "TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "3,487",
+      "stars": "3,490",
       "forks": "312",
       "addStars": "72",
       "contributors": [
@@ -424,8 +424,8 @@
       "description": "Design patterns implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "94,989",
-      "forks": "27,273",
+      "stars": "94,991",
+      "forks": "27,274",
       "addStars": "116",
       "contributors": [
         {
@@ -451,8 +451,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,573",
-      "forks": "8,800",
+      "stars": "67,588",
+      "forks": "8,802",
       "addStars": "596",
       "contributors": [
         {
@@ -483,7 +483,7 @@
       "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "26,924",
+      "stars": "26,925",
       "forks": "7,819",
       "addStars": "33",
       "contributors": [
@@ -552,7 +552,7 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,912",
+      "stars": "12,911",
       "forks": "3,581",
       "addStars": "32",
       "contributors": [
@@ -627,7 +627,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "82,024",
-      "forks": "41,984",
+      "forks": "41,981",
       "addStars": "154",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 13:18:44 GMT",
+  "pubDate": "Mon, 21 Dec 2026 16:52:25 GMT",
   "items": [
     {
       "title": "jekyll/jekyll",
@@ -10,8 +10,8 @@
       "description": "🌐 Jekyll is a blog-aware static site generator in Ruby",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "51,845",
-      "forks": "10,313",
+      "stars": "51,847",
+      "forks": "10,314",
       "addStars": "29",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "17,045",
-      "forks": "1,350",
+      "stars": "17,046",
+      "forks": "1,351",
       "addStars": "24",
       "contributors": [
         {
@@ -144,7 +144,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "22,352",
-      "forks": "12,300",
+      "forks": "12,299",
       "addStars": "13",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "11,188",
+      "stars": "11,190",
       "forks": "444",
       "addStars": "55",
       "contributors": [
@@ -434,7 +434,7 @@
       "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,683",
+      "stars": "42,685",
       "forks": "6,079",
       "addStars": "40",
       "contributors": [
@@ -508,8 +508,8 @@
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,505",
-      "forks": "3,983",
+      "stars": "18,510",
+      "forks": "3,984",
       "addStars": "240",
       "contributors": [
         {
@@ -641,8 +641,8 @@
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "41,736",
-      "forks": "10,202",
+      "stars": "41,749",
+      "forks": "10,201",
       "addStars": "328",
       "contributors": [
         {
@@ -710,7 +710,7 @@
       "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,848",
+      "stars": "50,850",
       "forks": "4,389",
       "addStars": "82",
       "contributors": [
@@ -769,7 +769,7 @@
       "description": "Informative site with EoL dates of everything",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "3,486",
+      "stars": "3,487",
       "forks": "1,388",
       "addStars": "8",
       "contributors": [
@@ -796,7 +796,7 @@
       "description": "🍺 The Package Manager for Everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,638",
+      "stars": "50,637",
       "forks": "11,482",
       "addStars": "85",
       "contributors": [
