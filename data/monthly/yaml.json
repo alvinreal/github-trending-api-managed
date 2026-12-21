@@ -2,7 +2,7 @@
   "title": "GitHub Yaml Languages Monthly Trending",
   "description": "Monthly Trending of Yaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 07:14:52 GMT",
+  "pubDate": "Mon, 21 Dec 2026 13:18:44 GMT",
   "items": [
     {
       "title": "aquaproj/aqua-registry",
@@ -101,8 +101,8 @@
       "description": "GTFOBins is a curated list of Unix-like executables that can be used to bypass local security restrictions in misconfigured systems.",
       "language": "YAML",
       "languageColor": "#cb171e",
-      "stars": "13,992",
-      "forks": "1,748",
+      "stars": "13,994",
+      "forks": "1,747",
       "addStars": "113",
       "contributors": [
         {
@@ -166,38 +166,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/2109967?s=40&v=4",
           "name": "politas",
           "url": "https://github.com/politas"
-        }
-      ]
-    },
-    {
-      "title": "usnistgov/macos_security",
-      "url": "https://github.com/usnistgov/macos_security",
-      "description": "macOS Security Compliance Project",
-      "language": "YAML",
-      "languageColor": "#cb171e",
-      "stars": "2,567",
-      "forks": "311",
-      "addStars": "37",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/54149976?s=40&v=4",
-          "name": "robertgendler",
-          "url": "https://github.com/robertgendler"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7014883?s=40&v=4",
-          "name": "brodjieski",
-          "url": "https://github.com/brodjieski"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/786537?s=40&v=4",
-          "name": "golbiga",
-          "url": "https://github.com/golbiga"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/71492720?s=40&v=4",
-          "name": "jordywitteman",
-          "url": "https://github.com/jordywitteman"
         }
       ]
     }
