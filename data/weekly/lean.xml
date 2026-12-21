@@ -3,7 +3,7 @@
     <title>GitHub Lean Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Lean Languages in GitHub</description>
-    <pubDate>Mon, 21 Dec 2026 02:02:41 GMT</pubDate>
+    <pubDate>Mon, 21 Dec 2026 07:14:52 GMT</pubDate>
     <item>
       <title>leanprover-community/mathlib4</title>
       <link>https://github.com/leanprover-community/mathlib4</link>
@@ -12,7 +12,7 @@
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
       <stars>4,890</stars>
-      <forks>2,100</forks>
+      <forks>2,101</forks>
       <addStars>56</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/leanprover/lean4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>11,109</stars>
-      <forks>1,221</forks>
+      <stars>11,121</stars>
+      <forks>1,222</forks>
       <addStars>180</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/leanprover/cslib</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>921</stars>
-      <forks>259</forks>
+      <stars>922</stars>
+      <forks>260</forks>
       <addStars>20</addStars>
       <contributors>
         <contributor>
@@ -315,7 +315,7 @@
       <guid>https://github.com/leanprover/lean4export</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>54</stars>
+      <stars>55</stars>
       <forks>31</forks>
       <addStars>0</addStars>
       <contributors>
@@ -391,7 +391,7 @@
       <guid>https://github.com/facebookresearch/atlas-lean</guid>
       <language/>
       <languageColor/>
-      <stars>404</stars>
+      <stars>405</stars>
       <forks>90</forks>
       <addStars>29</addStars>
       <contributors>
@@ -463,7 +463,7 @@
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
       <stars>370</stars>
-      <forks>146</forks>
+      <forks>147</forks>
       <addStars>6</addStars>
       <contributors>
         <contributor>

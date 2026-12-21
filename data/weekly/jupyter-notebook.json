@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 02:02:41 GMT",
+  "pubDate": "Mon, 21 Dec 2026 07:14:52 GMT",
   "items": [
     {
       "title": "openai/openai-cookbook",
@@ -10,8 +10,8 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "78,570",
-      "forks": "13,201",
+      "stars": "78,592",
+      "forks": "13,204",
       "addStars": "715",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,721",
+      "stars": "2,722",
       "forks": "576",
       "addStars": "93",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,891",
-      "forks": "4,595",
+      "stars": "40,897",
+      "forks": "4,596",
       "addStars": "284",
       "contributors": [
         {
@@ -134,7 +134,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "18,153",
-      "forks": "4,562",
+      "forks": "4,561",
       "addStars": "53",
       "contributors": [
         {
@@ -166,7 +166,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "25,617",
-      "forks": "9,486",
+      "forks": "9,487",
       "addStars": "65",
       "contributors": [
         {
@@ -202,7 +202,7 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,303",
+      "stars": "8,306",
       "forks": "7,971",
       "addStars": "65",
       "contributors": [
@@ -234,7 +234,7 @@
       "description": "Sionna: An Open-Source Library for Research on Communication Systems",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "1,768",
+      "stars": "1,769",
       "forks": "452",
       "addStars": "18",
       "contributors": [
@@ -271,7 +271,7 @@
       "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,542",
+      "stars": "47,545",
       "forks": "9,154",
       "addStars": "150",
       "contributors": [
@@ -308,7 +308,7 @@
       "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,955",
+      "stars": "7,956",
       "forks": "1,476",
       "addStars": "66",
       "contributors": [
@@ -345,7 +345,7 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,628",
+      "stars": "26,629",
       "forks": "3,854",
       "addStars": "180",
       "contributors": [
@@ -405,7 +405,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "8,733",
-      "forks": "59,628",
+      "forks": "59,627",
       "addStars": "4",
       "contributors": [
         {
@@ -436,7 +436,7 @@
       "description": "A library of Jupyter notebooks and corresponding YouTube lectures by Roman Paolucci",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "1,671",
+      "stars": "1,673",
       "forks": "386",
       "addStars": "19",
       "contributors": [
@@ -485,8 +485,8 @@
       "description": "Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "19,588",
-      "forks": "5,260",
+      "stars": "19,591",
+      "forks": "5,259",
       "addStars": "43",
       "contributors": [
         {
