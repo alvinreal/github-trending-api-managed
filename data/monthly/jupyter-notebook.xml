@@ -3,7 +3,7 @@
     <title>GitHub Jupyter-notebook Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Jupyter-notebook Languages in GitHub</description>
-    <pubDate>Tue, 22 Dec 2026 14:58:14 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 19:18:19 GMT</pubDate>
     <item>
       <title>openai/openai-cookbook</title>
       <link>https://github.com/openai/openai-cookbook</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/openai/openai-cookbook</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>78,636</stars>
-      <forks>13,224</forks>
+      <stars>78,641</stars>
+      <forks>13,228</forks>
       <addStars>1,490</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/anthropics/claude-cookbooks</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>56,625</stars>
-      <forks>6,971</forks>
+      <stars>56,630</stars>
+      <forks>6,970</forks>
       <addStars>1,757</addStars>
       <contributors>
         <contributor>
@@ -125,7 +125,7 @@
       <guid>https://github.com/anthropics/prompt-eng-interactive-tutorial</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>40,927</stars>
+      <stars>40,934</stars>
       <forks>4,600</forks>
       <addStars>1,362</addStars>
       <contributors>
@@ -148,8 +148,8 @@
       <guid>https://github.com/microsoft/ai-agents-for-beginners</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>83,887</stars>
-      <forks>27,454</forks>
+      <stars>83,910</stars>
+      <forks>27,460</forks>
       <addStars>3,284</addStars>
       <contributors>
         <contributor>
@@ -181,8 +181,8 @@
       <guid>https://github.com/NVIDIA-NeMo/Nemotron</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>2,746</stars>
-      <forks>579</forks>
+      <stars>2,748</stars>
+      <forks>581</forks>
       <addStars>369</addStars>
       <contributors>
         <contributor>
@@ -214,8 +214,8 @@
       <guid>https://github.com/google-research/google-research</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>39,870</stars>
-      <forks>8,562</forks>
+      <stars>39,871</stars>
+      <forks>8,563</forks>
       <addStars>660</addStars>
       <contributors>
         <contributor>
@@ -285,8 +285,8 @@
       <guid>https://github.com/ed-donner/llm_engineering</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>8,323</stars>
-      <forks>7,986</forks>
+      <stars>8,326</stars>
+      <forks>7,991</forks>
       <addStars>294</addStars>
       <contributors>
         <contributor>
@@ -318,8 +318,8 @@
       <guid>https://github.com/DataTalksClub/llm-zoomcamp</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>7,969</stars>
-      <forks>1,478</forks>
+      <stars>7,970</stars>
+      <forks>1,479</forks>
       <addStars>255</addStars>
       <contributors>
         <contributor>
@@ -356,7 +356,7 @@
       <guid>https://github.com/rasbt/reasoning-from-scratch</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>6,262</stars>
+      <stars>6,263</stars>
       <forks>1,048</forks>
       <addStars>389</addStars>
       <contributors>
@@ -432,8 +432,8 @@
       <guid>https://github.com/microsoft/generative-ai-for-beginners</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>125,827</stars>
-      <forks>67,999</forks>
+      <stars>125,841</stars>
+      <forks>68,005</forks>
       <addStars>2,050</addStars>
       <contributors>
         <contributor>
@@ -465,8 +465,8 @@
       <guid>https://github.com/GoogleCloudPlatform/generative-ai</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>18,157</stars>
-      <forks>4,563</forks>
+      <stars>18,158</stars>
+      <forks>4,564</forks>
       <addStars>206</addStars>
       <contributors>
         <contributor>
@@ -498,8 +498,8 @@
       <guid>https://github.com/rasbt/LLMs-from-scratch</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>110,378</stars>
-      <forks>17,082</forks>
+      <stars>110,390</stars>
+      <forks>17,081</forks>
       <addStars>1,774</addStars>
       <contributors>
         <contributor>
@@ -536,8 +536,8 @@
       <guid>https://github.com/facebookresearch/sam2</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>20,405</stars>
-      <forks>2,633</forks>
+      <stars>20,408</stars>
+      <forks>2,634</forks>
       <addStars>218</addStars>
       <contributors>
         <contributor>
@@ -574,7 +574,7 @@
       <guid>https://github.com/karpathy/nn-zero-to-hero</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>26,653</stars>
+      <stars>26,659</stars>
       <forks>3,857</forks>
       <addStars>786</addStars>
       <contributors>
@@ -630,8 +630,8 @@
       <guid>https://github.com/DataTalksClub/data-engineering-zoomcamp</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>47,565</stars>
-      <forks>9,158</forks>
+      <stars>47,568</stars>
+      <forks>9,159</forks>
       <addStars>654</addStars>
       <contributors>
         <contributor>
@@ -668,8 +668,8 @@
       <guid>https://github.com/GokuMohandas/Made-With-ML</guid>
       <language>Jupyter Notebook</language>
       <languageColor>#DA5B0B</languageColor>
-      <stars>50,480</stars>
-      <forks>7,863</forks>
+      <stars>50,483</stars>
+      <forks>7,864</forks>
       <addStars>417</addStars>
       <contributors>
         <contributor>

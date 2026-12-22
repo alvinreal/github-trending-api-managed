@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Weekly Trending",
   "description": "Weekly Trending of Nix Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
+  "pubDate": "Tue, 22 Dec 2026 19:18:19 GMT",
   "items": [
     {
       "title": "NixOS/nixpkgs",
@@ -10,7 +10,7 @@
       "description": "Nix Packages collection & NixOS",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "27,291",
+      "stars": "27,297",
       "forks": "21,165",
       "addStars": "118",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "Manage your macOS using Nix",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "6,161",
-      "forks": "689",
+      "stars": "6,163",
+      "forks": "690",
       "addStars": "20",
       "contributors": [
         {
@@ -134,7 +134,7 @@
       "language": "Nix",
       "languageColor": "#7e7eff",
       "stars": "10,636",
-      "forks": "2,546",
+      "forks": "2,547",
       "addStars": "25",
       "contributors": [
         {
@@ -171,7 +171,7 @@
       "language": "Nix",
       "languageColor": "#7e7eff",
       "stars": "3,394",
-      "forks": "1,019",
+      "forks": "1,020",
       "addStars": "9",
       "contributors": [
         {

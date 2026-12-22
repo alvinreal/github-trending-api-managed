@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
+  "pubDate": "Tue, 22 Dec 2026 19:18:19 GMT",
   "items": [
     {
       "title": "realidkroo/Mochy-Music",
@@ -10,8 +10,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "9,950",
-      "forks": "355",
+      "stars": "10,015",
+      "forks": "356",
       "addStars": "2,199",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,523",
-      "forks": "433",
+      "stars": "4,559",
+      "forks": "437",
       "addStars": "909",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "37,522",
-      "forks": "4,112",
+      "stars": "37,531",
+      "forks": "4,113",
       "addStars": "879",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,597",
+      "stars": "1,600",
       "forks": "140",
       "addStars": "454",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "321",
+      "stars": "322",
       "forks": "32",
       "addStars": "99",
       "contributors": [
@@ -191,7 +191,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "30,526",
-      "forks": "1,205",
+      "forks": "1,206",
       "addStars": "124",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,293",
-      "forks": "138",
+      "stars": "1,301",
+      "forks": "139",
       "addStars": "427",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "15,062",
+      "stars": "15,070",
       "forks": "912",
       "addStars": "348",
       "contributors": [
@@ -301,8 +301,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "22,435",
-      "forks": "5,723",
+      "stars": "22,451",
+      "forks": "5,727",
       "addStars": "452",
       "contributors": [
         {
@@ -338,8 +338,8 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,704",
-      "forks": "1,310",
+      "stars": "11,709",
+      "forks": "1,311",
       "addStars": "83",
       "contributors": [
         {
@@ -407,7 +407,7 @@
       "description": "SD Maid 2/SE is Android's most thorough cleaning tool.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,773",
+      "stars": "8,776",
       "forks": "871",
       "addStars": "190",
       "contributors": [
@@ -439,7 +439,7 @@
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,502",
+      "stars": "12,506",
       "forks": "469",
       "addStars": "165",
       "contributors": [
@@ -471,7 +471,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,247",
+      "stars": "2,248",
       "forks": "127",
       "addStars": "125",
       "contributors": [
