@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Daily Trending",
   "description": "Daily Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "ESPARGOS/esp-sdr",
@@ -10,7 +10,7 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,889",
+      "stars": "1,894",
       "forks": "272",
       "addStars": "121",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "64,915",
-      "forks": "28,805",
+      "stars": "64,914",
+      "forks": "28,806",
       "addStars": "47",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "SVT-AV2 is an open-source software encoder for AV2, the video coding format of the Alliance for Open Media (AOMedia). It consists of the encoder library and the command-line application, both named svtav2.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "191",
+      "stars": "193",
       "forks": "15",
       "addStars": "21",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,595",
-      "forks": "2,541",
+      "stars": "24,599",
+      "forks": "2,544",
       "addStars": "136",
       "contributors": [
         {
@@ -175,7 +175,7 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "13,744",
+      "stars": "13,745",
       "forks": "1,559",
       "addStars": "37",
       "contributors": [
@@ -212,8 +212,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,221",
-      "forks": "2,471",
+      "stars": "25,225",
+      "forks": "2,472",
       "addStars": "213",
       "contributors": [
         {
@@ -249,7 +249,7 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,678",
+      "stars": "11,683",
       "forks": "651",
       "addStars": "76",
       "contributors": [
@@ -271,7 +271,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,489",
+      "stars": "25,494",
       "forks": "1,801",
       "addStars": "24",
       "contributors": [
@@ -377,7 +377,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,847",
+      "stars": "2,854",
       "forks": "251",
       "addStars": "66",
       "contributors": [
@@ -451,8 +451,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,810",
-      "forks": "13,746",
+      "stars": "29,815",
+      "forks": "13,748",
       "addStars": "36",
       "contributors": [
         {
@@ -525,8 +525,8 @@
       "description": "Disk encryption with strong security based on TrueCrypt",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "12,430",
-      "forks": "1,439",
+      "stars": "12,432",
+      "forks": "1,440",
       "addStars": "22",
       "contributors": [
         {

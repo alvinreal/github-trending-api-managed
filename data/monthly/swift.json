@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -10,7 +10,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,759",
+      "stars": "70,762",
       "forks": "10,976",
       "addStars": "245",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,498",
-      "forks": "11,643",
+      "stars": "121,501",
+      "forks": "11,647",
       "addStars": "2,650",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,295",
+      "stars": "15,299",
       "forks": "793",
       "addStars": "1,068",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,103",
-      "forks": "245",
+      "stars": "3,104",
+      "forks": "246",
       "addStars": "1,598",
       "contributors": [
         {
@@ -149,7 +149,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "242",
-      "forks": "186",
+      "forks": "188",
       "addStars": "125",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,770",
+      "stars": "15,772",
       "forks": "1,489",
       "addStars": "1,332",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "44,180",
+      "stars": "44,179",
       "forks": "1,717",
       "addStars": "703",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,868",
+      "stars": "4,870",
       "forks": "617",
       "addStars": "1,206",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "47,638",
+      "stars": "47,640",
       "forks": "3,049",
       "addStars": "486",
       "contributors": [
@@ -407,7 +407,7 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,333",
+      "stars": "8,332",
       "forks": "509",
       "addStars": "178",
       "contributors": [
@@ -439,8 +439,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "19,313",
-      "forks": "1,363",
+      "stars": "19,331",
+      "forks": "1,364",
       "addStars": "3,502",
       "contributors": [
         {

@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Go Languages in GitHub</description>
-    <pubDate>Tue, 22 Dec 2026 13:18:17 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 14:58:14 GMT</pubDate>
     <item>
       <title>aquasecurity/trivy</title>
       <link>https://github.com/aquasecurity/trivy</link>
@@ -12,7 +12,7 @@
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
       <stars>41,284</stars>
-      <forks>1,110</forks>
+      <forks>1,111</forks>
       <addStars>1,086</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/t8y2/motty</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,235</stars>
-      <forks>483</forks>
+      <stars>5,242</stars>
+      <forks>484</forks>
       <addStars>973</addStars>
       <contributors>
         <contributor>
@@ -82,7 +82,7 @@
       <guid>https://github.com/aldinokemal/go-whatsapp-web-multidevice</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,319</stars>
+      <stars>5,320</stars>
       <forks>1,302</forks>
       <addStars>116</addStars>
       <contributors>
@@ -120,7 +120,7 @@
       <guid>https://github.com/sundowndev/phoneinfoga</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>19,069</stars>
+      <stars>19,071</stars>
       <forks>6,653</forks>
       <addStars>183</addStars>
       <contributors>
@@ -153,8 +153,8 @@
       <guid>https://github.com/ollama/ollama</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>191,045</stars>
-      <forks>19,807</forks>
+      <stars>191,051</stars>
+      <forks>19,813</forks>
       <addStars>950</addStars>
       <contributors>
         <contributor>
@@ -187,11 +187,11 @@
     <item>
       <title>HuskerMinion/techo5</title>
       <link>https://github.com/HuskerMinion/techo5</link>
-      <description>Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.</description>
+      <description>Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.</description>
       <guid>https://github.com/HuskerMinion/techo5</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>1,882</stars>
+      <stars>1,886</stars>
       <forks>232</forks>
       <addStars>454</addStars>
       <contributors>
@@ -229,8 +229,8 @@
       <guid>https://github.com/betterleaks/betterleaks</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,650</stars>
-      <forks>281</forks>
+      <stars>3,654</stars>
+      <forks>282</forks>
       <addStars>306</addStars>
       <contributors>
         <contributor>
@@ -262,7 +262,7 @@
       <guid>https://github.com/mudler/LocalAI</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>51,075</stars>
+      <stars>51,078</stars>
       <forks>4,726</forks>
       <addStars>196</addStars>
       <contributors>
@@ -290,8 +290,8 @@
       <guid>https://github.com/dagucloud/dagu</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>4,894</stars>
-      <forks>495</forks>
+      <stars>4,893</stars>
+      <forks>496</forks>
       <addStars>66</addStars>
       <contributors>
         <contributor>
@@ -356,7 +356,7 @@
       <guid>https://github.com/HelixDB/helix-foundry</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,799</stars>
+      <stars>2,801</stars>
       <forks>382</forks>
       <addStars>182</addStars>
       <contributors>
@@ -394,8 +394,8 @@
       <guid>https://github.com/misakano7545/workbuddy2api-panel</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,195</stars>
-      <forks>527</forks>
+      <stars>2,203</stars>
+      <forks>528</forks>
       <addStars>276</addStars>
       <contributors>
         <contributor>
@@ -427,7 +427,7 @@
       <guid>https://github.com/Armur-Ai/Pentest-Swarm-AI</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,794</stars>
+      <stars>3,797</stars>
       <forks>750</forks>
       <addStars>243</addStars>
       <contributors>
@@ -503,7 +503,7 @@
       <guid>https://github.com/pocket-id/pocket-id</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>11,131</stars>
+      <stars>11,137</stars>
       <forks>387</forks>
       <addStars>183</addStars>
       <contributors>
@@ -532,7 +532,7 @@
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
       <stars>46,930</stars>
-      <forks>4,379</forks>
+      <forks>4,381</forks>
       <addStars>66</addStars>
       <contributors>
         <contributor>
@@ -569,8 +569,8 @@
       <guid>https://github.com/traefik/traefik</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>66,113</stars>
-      <forks>6,407</forks>
+      <stars>66,116</stars>
+      <forks>6,406</forks>
       <addStars>141</addStars>
       <contributors>
         <contributor>
@@ -607,7 +607,7 @@
       <guid>https://github.com/vllm-project/semantic-router</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>6,854</stars>
+      <stars>6,855</stars>
       <forks>1,265</forks>
       <addStars>142</addStars>
       <contributors>
@@ -641,7 +641,7 @@
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
       <stars>7,016</stars>
-      <forks>1,529</forks>
+      <forks>1,530</forks>
       <addStars>17</addStars>
       <contributors>
         <contributor>
@@ -668,7 +668,7 @@
       <guid>https://github.com/abhinavxd/libredesk</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,693</stars>
+      <stars>5,696</stars>
       <forks>531</forks>
       <addStars>1,010</addStars>
       <contributors>

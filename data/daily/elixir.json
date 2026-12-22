@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Daily Trending",
   "description": "Daily Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "livebook-dev/livebook",
@@ -10,7 +10,7 @@
       "description": "Automate code & data workflows with interactive Elixir notebooks",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "6,064",
+      "stars": "6,067",
       "forks": "546",
       "addStars": "17",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "30,215",
+      "stars": "30,217",
       "forks": "1,986",
       "addStars": "17",
       "contributors": [

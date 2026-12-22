@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Weekly Trending",
   "description": "Weekly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "exiftool/exiftool",
@@ -254,7 +254,7 @@
       "description": "GLPI Agent",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "538",
+      "stars": "539",
       "forks": "130",
       "addStars": "5",
       "contributors": [
@@ -397,7 +397,7 @@
       "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "23,730",
+      "stars": "23,731",
       "forks": "1,131",
       "addStars": "16",
       "contributors": [

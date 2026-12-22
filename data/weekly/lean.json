@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Weekly Trending",
   "description": "Weekly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "leanprover-community/mathlib4",
@@ -10,8 +10,8 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,895",
-      "forks": "2,106",
+      "stars": "4,897",
+      "forks": "2,107",
       "addStars": "49",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "11,147",
-      "forks": "1,226",
+      "forks": "1,227",
       "addStars": "172",
       "contributors": [
         {

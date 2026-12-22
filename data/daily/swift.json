@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "vorssaint/vorssaint-utils",
@@ -10,9 +10,9 @@
       "description": "Free and open-source macOS menu bar toolkit.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "39,669",
-      "forks": "2,211",
-      "addStars": "213",
+      "stars": "39,674",
+      "forks": "2,212",
+      "addStars": "157",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/259901989?s=40&v=4",
@@ -48,7 +48,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "242",
-      "forks": "186",
+      "forks": "188",
       "addStars": "4",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "47,638",
+      "stars": "47,640",
       "forks": "3,049",
       "addStars": "14",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "Run a virtual iPhone on an Apple Silicon Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "17,601",
+      "stars": "17,606",
       "forks": "2,067",
       "addStars": "44",
       "contributors": [
@@ -232,7 +232,7 @@
       "description": "The Photoshop alternative for Mac",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "19,364",
+      "stars": "19,367",
       "forks": "1,930",
       "addStars": "27",
       "contributors": [
@@ -269,8 +269,8 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "52,718",
-      "forks": "1,821",
+      "stars": "52,731",
+      "forks": "1,823",
       "addStars": "230",
       "contributors": [
         {
@@ -306,8 +306,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,498",
-      "forks": "11,643",
+      "stars": "121,501",
+      "forks": "11,647",
       "addStars": "82",
       "contributors": [
         {

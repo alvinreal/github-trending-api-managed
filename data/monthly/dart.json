@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,8 +10,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "105,554",
-      "forks": "6,179",
+      "stars": "105,574",
+      "forks": "6,182",
       "addStars": "5,538",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Flutter 多端独立影视应用",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,040",
+      "stars": "5,042",
       "forks": "639",
       "addStars": "2,958",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,242",
+      "stars": "31,246",
       "forks": "2,012",
       "addStars": "957",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,301",
+      "stars": "35,303",
       "forks": "3,362",
       "addStars": "1,176",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "A comic app",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,703",
+      "stars": "11,704",
       "forks": "727",
       "addStars": "332",
       "contributors": [
@@ -191,7 +191,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "2,066",
-      "forks": "455",
+      "forks": "456",
       "addStars": "380",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,146",
+      "stars": "5,147",
       "forks": "603",
       "addStars": "467",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Clash Mihomo for iOS/MacOS/Android/Windows/Linux",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,317",
+      "stars": "11,321",
       "forks": "701",
       "addStars": "738",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,635",
+      "stars": "2,636",
       "forks": "317",
       "addStars": "718",
       "contributors": [
@@ -333,8 +333,8 @@
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "80,775",
-      "forks": "6,534",
+      "stars": "80,780",
+      "forks": "6,533",
       "addStars": "1,608",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,949",
+      "stars": "22,951",
       "forks": "773",
       "addStars": "1,253",
       "contributors": [
@@ -472,7 +472,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "22,437",
-      "forks": "1,930",
+      "forks": "1,931",
       "addStars": "1,348",
       "contributors": [
         {
@@ -540,7 +540,7 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,438",
+      "stars": "1,440",
       "forks": "279",
       "addStars": "383",
       "contributors": [
@@ -577,7 +577,7 @@
       "description": "App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,185",
+      "stars": "1,186",
       "forks": "229",
       "addStars": "227",
       "contributors": [

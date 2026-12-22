@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "NVIDIA/NOCA",
@@ -10,9 +10,9 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,368",
-      "forks": "688",
-      "addStars": "3,282",
+      "stars": "7,651",
+      "forks": "707",
+      "addStars": "2,494",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/75244191?s=40&v=4",
@@ -47,8 +47,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,746",
-      "forks": "688",
+      "stars": "7,855",
+      "forks": "701",
       "addStars": "2,300",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "11,936",
-      "forks": "1,282",
+      "stars": "11,980",
+      "forks": "1,285",
       "addStars": "568",
       "contributors": [
         {
@@ -111,9 +111,9 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,047",
-      "forks": "739",
-      "addStars": "341",
+      "stars": "7,172",
+      "forks": "744",
+      "addStars": "457",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
@@ -148,8 +148,8 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "26,543",
-      "forks": "2,228",
+      "stars": "26,574",
+      "forks": "2,229",
       "addStars": "109",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "54,023",
-      "forks": "7,753",
+      "stars": "54,073",
+      "forks": "7,760",
       "addStars": "826",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "42,141",
-      "forks": "6,735",
+      "stars": "42,191",
+      "forks": "6,738",
       "addStars": "829",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,280",
-      "forks": "1,857",
+      "stars": "12,330",
+      "forks": "1,860",
       "addStars": "1,024",
       "contributors": [
         {
@@ -281,9 +281,9 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "32,015",
-      "forks": "3,174",
-      "addStars": "941",
+      "stars": "32,070",
+      "forks": "3,179",
+      "addStars": "516",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/63894509?s=40&v=4",
@@ -318,8 +318,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "59,831",
-      "forks": "4,639",
+      "stars": "59,861",
+      "forks": "4,643",
       "addStars": "55",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "4,627",
-      "forks": "716",
+      "stars": "4,682",
+      "forks": "723",
       "addStars": "1,088",
       "contributors": [
         {
@@ -382,8 +382,8 @@
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "12,899",
-      "forks": "1,380",
+      "stars": "12,939",
+      "forks": "1,382",
       "addStars": "918",
       "contributors": [
         {
@@ -409,8 +409,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,622",
-      "forks": "2,771",
+      "stars": "23,641",
+      "forks": "2,774",
       "addStars": "336",
       "contributors": [
         {
@@ -441,8 +441,8 @@
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "175,260",
-      "forks": "78,668",
+      "stars": "175,276",
+      "forks": "78,666",
       "addStars": "16",
       "contributors": [
         {
@@ -473,8 +473,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "166,773",
-      "forks": "17,475",
+      "stars": "166,857",
+      "forks": "17,479",
       "addStars": "415",
       "contributors": [
         {
@@ -510,8 +510,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "12,949",
-      "forks": "991",
+      "stars": "13,002",
+      "forks": "995",
       "addStars": "803",
       "contributors": [
         {
@@ -542,7 +542,7 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "128,314",
+      "stars": "128,353",
       "forks": "16,695",
       "addStars": "310",
       "contributors": [
@@ -579,7 +579,7 @@
       "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "7,248",
+      "stars": "7,282",
       "forks": "351",
       "addStars": "110",
       "contributors": [
@@ -606,8 +606,8 @@
       "description": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "84,664",
-      "forks": "9,467",
+      "stars": "84,685",
+      "forks": "9,469",
       "addStars": "32",
       "contributors": [
         {
@@ -638,8 +638,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,885",
-      "forks": "617",
+      "stars": "10,004",
+      "forks": "622",
       "addStars": "1,932",
       "contributors": [
         {
@@ -670,8 +670,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "100,365",
-      "forks": "14,727",
+      "stars": "100,426",
+      "forks": "14,733",
       "addStars": "412",
       "contributors": [
         {

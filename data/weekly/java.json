@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "hxreborn/morphe-patches",
@@ -10,7 +10,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "838",
+      "stars": "845",
       "forks": "48",
       "addStars": "230",
       "contributors": [
@@ -37,8 +37,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,528",
-      "forks": "9,398",
+      "stars": "38,532",
+      "forks": "9,400",
       "addStars": "135",
       "contributors": [
         {
@@ -69,8 +69,8 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,517",
-      "forks": "372",
+      "stars": "2,518",
+      "forks": "374",
       "addStars": "195",
       "contributors": [
         {
@@ -143,7 +143,7 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,816",
+      "stars": "40,820",
       "forks": "10,309",
       "addStars": "131",
       "contributors": [
@@ -175,7 +175,7 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,375",
+      "stars": "4,379",
       "forks": "803",
       "addStars": "755",
       "contributors": [
@@ -212,7 +212,7 @@
       "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,147",
+      "stars": "16,149",
       "forks": "2,592",
       "addStars": "118",
       "contributors": [
@@ -249,8 +249,8 @@
       "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "23,692",
-      "forks": "2,075",
+      "stars": "23,693",
+      "forks": "2,076",
       "addStars": "75",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,633",
-      "forks": "21,592",
+      "stars": "67,634",
+      "forks": "21,593",
       "addStars": "163",
       "contributors": [
         {
@@ -319,7 +319,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "11,275",
-      "forks": "1,312",
+      "forks": "1,315",
       "addStars": "77",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "Design patterns implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "94,998",
+      "stars": "94,999",
       "forks": "27,275",
       "addStars": "118",
       "contributors": [
@@ -419,8 +419,8 @@
       "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "26,925",
-      "forks": "7,814",
+      "stars": "26,924",
+      "forks": "7,815",
       "addStars": "33",
       "contributors": [
         {
@@ -451,8 +451,8 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,148",
-      "forks": "155",
+      "stars": "1,149",
+      "forks": "156",
       "addStars": "228",
       "contributors": [
         {
@@ -488,8 +488,8 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "82,044",
-      "forks": "41,979",
+      "stars": "82,045",
+      "forks": "41,982",
       "addStars": "151",
       "contributors": [
         {
@@ -525,7 +525,7 @@
       "description": "Free universal database tool and SQL client",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "52,784",
+      "stars": "52,783",
       "forks": "4,521",
       "addStars": "109",
       "contributors": [
@@ -562,8 +562,8 @@
       "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,864",
-      "forks": "5,201",
+      "stars": "5,865",
+      "forks": "5,203",
       "addStars": "111",
       "contributors": [
         {
@@ -621,8 +621,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,864",
-      "forks": "3,482",
+      "stars": "15,868",
+      "forks": "3,483",
       "addStars": "116",
       "contributors": [
         {
@@ -658,8 +658,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,635",
-      "forks": "8,813",
+      "stars": "67,636",
+      "forks": "8,814",
       "addStars": "595",
       "contributors": [
         {
@@ -690,7 +690,7 @@
       "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "12,914",
+      "stars": "12,915",
       "forks": "3,579",
       "addStars": "27",
       "contributors": [

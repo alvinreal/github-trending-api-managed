@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Monthly Trending",
   "description": "Monthly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "elementalsouls/Claude-BugHunter",
@@ -10,7 +10,7 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "40,298",
+      "stars": "40,318",
       "forks": "3,508",
       "addStars": "25,257",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "49,576",
-      "forks": "11,175",
+      "stars": "49,584",
+      "forks": "11,181",
       "addStars": "7,051",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "86,660",
-      "forks": "7,718",
+      "stars": "86,685",
+      "forks": "7,723",
       "addStars": "15,040",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "75,291",
-      "forks": "6,800",
+      "stars": "75,302",
+      "forks": "6,802",
       "addStars": "13,616",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "210,767",
-      "forks": "24,604",
+      "stars": "210,796",
+      "forks": "24,608",
       "addStars": "12,731",
       "contributors": [
         {
@@ -180,7 +180,7 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "26,126",
+      "stars": "26,128",
       "forks": "2,512",
       "addStars": "2,386",
       "contributors": [
@@ -212,8 +212,8 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "18,487",
-      "forks": "1,393",
+      "stars": "18,496",
+      "forks": "1,395",
       "addStars": "9,265",
       "contributors": [
         {
@@ -239,8 +239,8 @@
       "description": "Skills Catalog for Codex",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,700",
-      "forks": "2,208",
+      "stars": "30,706",
+      "forks": "2,210",
       "addStars": "1,900",
       "contributors": [
         {
@@ -276,7 +276,7 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "77,694",
+      "stars": "77,696",
       "forks": "10,001",
       "addStars": "9,911",
       "contributors": [
@@ -313,8 +313,8 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "84,927",
-      "forks": "7,960",
+      "stars": "84,934",
+      "forks": "7,962",
       "addStars": "5,220",
       "contributors": [
         {
@@ -345,7 +345,7 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,790",
+      "stars": "1,791",
       "forks": "482",
       "addStars": "618",
       "contributors": [
@@ -382,8 +382,8 @@
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "40,654",
-      "forks": "3,832",
+      "stars": "40,683",
+      "forks": "3,834",
       "addStars": "5,378",
       "contributors": [
         {
@@ -419,8 +419,8 @@
       "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "54,030",
-      "forks": "7,753",
+      "stars": "54,078",
+      "forks": "7,762",
       "addStars": "3,445",
       "contributors": [
         {
@@ -451,8 +451,8 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,147",
-      "forks": "2,411",
+      "stars": "12,165",
+      "forks": "2,415",
       "addStars": "5,297",
       "contributors": [
         {
@@ -488,8 +488,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "275,381",
-      "forks": "63,001",
+      "stars": "275,400",
+      "forks": "63,013",
       "addStars": "11,315",
       "contributors": [
         {
@@ -525,8 +525,8 @@
       "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,139",
-      "forks": "2,687",
+      "stars": "24,144",
+      "forks": "2,688",
       "addStars": "2,714",
       "contributors": [
         {
@@ -547,8 +547,8 @@
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "83,444",
-      "forks": "6,658",
+      "stars": "83,469",
+      "forks": "6,659",
       "addStars": "11,626",
       "contributors": [
         {
@@ -584,8 +584,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "166,788",
-      "forks": "17,476",
+      "stars": "166,878",
+      "forks": "17,479",
       "addStars": "14,549",
       "contributors": [
         {
@@ -621,7 +621,7 @@
       "description": "A CLI for interacting with Google Colab runtimes",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,914",
+      "stars": "4,918",
       "forks": "565",
       "addStars": "2,153",
       "contributors": [
@@ -653,8 +653,8 @@
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "67,412",
-      "forks": "3,978",
+      "stars": "67,425",
+      "forks": "3,979",
       "addStars": "5,693",
       "contributors": [
         {

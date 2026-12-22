@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "openai/openai-cookbook",
@@ -10,7 +10,7 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "78,635",
+      "stars": "78,636",
       "forks": "13,224",
       "addStars": "1,490",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,624",
-      "forks": "6,969",
+      "stars": "56,625",
+      "forks": "6,971",
       "addStars": "1,757",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,925",
+      "stars": "40,927",
       "forks": "4,600",
       "addStars": "1,362",
       "contributors": [
@@ -143,8 +143,8 @@
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "83,886",
-      "forks": "27,449",
+      "stars": "83,887",
+      "forks": "27,454",
       "addStars": "3,284",
       "contributors": [
         {
@@ -175,7 +175,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,744",
+      "stars": "2,746",
       "forks": "579",
       "addStars": "369",
       "contributors": [
@@ -207,8 +207,8 @@
       "description": "Google Research",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "39,867",
-      "forks": "8,561",
+      "stars": "39,870",
+      "forks": "8,562",
       "addStars": "660",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,322",
-      "forks": "7,985",
+      "stars": "8,323",
+      "forks": "7,986",
       "addStars": "294",
       "contributors": [
         {
@@ -309,7 +309,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "7,969",
-      "forks": "1,477",
+      "forks": "1,478",
       "addStars": "255",
       "contributors": [
         {
@@ -345,7 +345,7 @@
       "description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "6,261",
+      "stars": "6,262",
       "forks": "1,048",
       "addStars": "389",
       "contributors": [
@@ -383,7 +383,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "18,301",
-      "forks": "2,876",
+      "forks": "2,877",
       "addStars": "353",
       "contributors": [
         {
@@ -419,8 +419,8 @@
       "description": "21 Lessons, Get Started Building with Generative AI",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "125,824",
-      "forks": "67,997",
+      "stars": "125,827",
+      "forks": "67,999",
       "addStars": "2,050",
       "contributors": [
         {
@@ -451,8 +451,8 @@
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,156",
-      "forks": "4,562",
+      "stars": "18,157",
+      "forks": "4,563",
       "addStars": "206",
       "contributors": [
         {
@@ -483,8 +483,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,374",
-      "forks": "17,084",
+      "stars": "110,378",
+      "forks": "17,082",
       "addStars": "1,774",
       "contributors": [
         {
@@ -520,7 +520,7 @@
       "description": "The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "20,406",
+      "stars": "20,405",
       "forks": "2,633",
       "addStars": "218",
       "contributors": [
@@ -557,7 +557,7 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,652",
+      "stars": "26,653",
       "forks": "3,857",
       "addStars": "786",
       "contributors": [
@@ -612,7 +612,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "47,565",
-      "forks": "9,157",
+      "forks": "9,158",
       "addStars": "654",
       "contributors": [
         {
@@ -648,7 +648,7 @@
       "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "50,482",
+      "stars": "50,480",
       "forks": "7,863",
       "addStars": "417",
       "contributors": [

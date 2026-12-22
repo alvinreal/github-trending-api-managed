@@ -3,7 +3,7 @@
     <title>GitHub Dart Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Dart Languages in GitHub</description>
-    <pubDate>Tue, 22 Dec 2026 13:18:17 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 14:58:14 GMT</pubDate>
     <item>
       <title>lollipopkit/ServerBox</title>
       <link>https://github.com/lollipopkit/ServerBox</link>
@@ -44,8 +44,8 @@
       <guid>https://github.com/localsend/localsend</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>105,554</stars>
-      <forks>6,179</forks>
+      <stars>105,574</stars>
+      <forks>6,182</forks>
       <addStars>252</addStars>
       <contributors>
         <contributor>
@@ -105,7 +105,7 @@
       <guid>https://github.com/Moonfin-Client/Moonfin-Core</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>1,438</stars>
+      <stars>1,440</stars>
       <forks>279</forks>
       <addStars>17</addStars>
       <contributors>
@@ -143,7 +143,7 @@
       <guid>https://github.com/hiddify/hiddify-app</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>35,301</stars>
+      <stars>35,303</stars>
       <forks>3,362</forks>
       <addStars>36</addStars>
       <contributors>
@@ -181,7 +181,7 @@
       <guid>https://github.com/flutter/packages</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>5,361</stars>
+      <stars>5,362</stars>
       <forks>4,189</forks>
       <addStars>0</addStars>
       <contributors>
@@ -214,7 +214,7 @@
       <guid>https://github.com/ch6vip/novel-sound</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>2,191</stars>
+      <stars>2,195</stars>
       <forks>339</forks>
       <addStars>8</addStars>
       <contributors>
@@ -252,7 +252,7 @@
       <guid>https://github.com/ente/ente</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>31,242</stars>
+      <stars>31,246</stars>
       <forks>2,012</forks>
       <addStars>27</addStars>
       <contributors>
@@ -290,7 +290,7 @@
       <guid>https://github.com/Xanerix/guoapp</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>5,040</stars>
+      <stars>5,042</stars>
       <forks>639</forks>
       <addStars>29</addStars>
       <contributors>
@@ -323,7 +323,7 @@
       <guid>https://github.com/wanghongenpin/proxypin</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>14,710</stars>
+      <stars>14,712</stars>
       <forks>1,330</forks>
       <addStars>12</addStars>
       <contributors>
@@ -361,8 +361,8 @@
       <guid>https://github.com/AppFlowy-IO/AppFlowy</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>80,775</stars>
-      <forks>6,534</forks>
+      <stars>80,780</stars>
+      <forks>6,533</forks>
       <addStars>49</addStars>
       <contributors>
         <contributor>
@@ -399,7 +399,7 @@
       <guid>https://github.com/TNT-Likely/BeeCount</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>3,109</stars>
+      <stars>3,111</stars>
       <forks>435</forks>
       <addStars>7</addStars>
       <contributors>
@@ -437,8 +437,8 @@
       <guid>https://github.com/z7786/wenxi</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>2,996</stars>
-      <forks>259</forks>
+      <stars>2,999</stars>
+      <forks>260</forks>
       <addStars>23</addStars>
       <contributors>
         <contributor>
@@ -498,7 +498,7 @@
       <guid>https://github.com/foss42/apidash</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>3,037</stars>
+      <stars>3,038</stars>
       <forks>1,169</forks>
       <addStars>5</addStars>
       <contributors>
@@ -530,31 +530,13 @@
       </contributors>
     </item>
     <item>
-      <title>CKopoer/BiliSail</title>
-      <link>https://github.com/CKopoer/BiliSail</link>
-      <description>A cross-platform Bilibili third-party client focused on viewing experience | 跨平台B站第三方客户端 - 专注观看体验</description>
-      <guid>https://github.com/CKopoer/BiliSail</guid>
-      <language>Dart</language>
-      <languageColor>#00B4AB</languageColor>
-      <stars>1,325</stars>
-      <forks>65</forks>
-      <addStars>28</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/52709412?s=40&amp;v=4</avatar>
-          <name>CKopoer</name>
-          <url>https://github.com/CKopoer</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>qfw66/xiugou-tv</title>
       <link>https://github.com/qfw66/xiugou-tv</link>
       <description>修狗TV · Tvbox电脑版 Windows 桌面端影视聚合播放器</description>
       <guid>https://github.com/qfw66/xiugou-tv</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>706</stars>
+      <stars>708</stars>
       <forks>88</forks>
       <addStars>18</addStars>
       <contributors>

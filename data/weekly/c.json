@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "antirez/ds4",
@@ -10,8 +10,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,221",
-      "forks": "2,471",
+      "stars": "25,225",
+      "forks": "2,472",
       "addStars": "607",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,889",
+      "stars": "1,894",
       "forks": "272",
       "addStars": "354",
       "contributors": [
@@ -80,7 +80,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "3,526",
-      "forks": "296",
+      "forks": "297",
       "addStars": "373",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,834",
+      "stars": "11,837",
       "forks": "667",
       "addStars": "219",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "The PHP Interpreter",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "42,048",
-      "forks": "8,577",
+      "stars": "42,050",
+      "forks": "8,578",
       "addStars": "136",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,386",
+      "stars": "3,388",
       "forks": "832",
       "addStars": "161",
       "contributors": [
@@ -227,8 +227,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,841",
-      "forks": "14,519",
+      "stars": "158,848",
+      "forks": "14,520",
       "addStars": "1,204",
       "contributors": [
         {
@@ -264,8 +264,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,810",
-      "forks": "13,746",
+      "stars": "29,815",
+      "forks": "13,749",
       "addStars": "144",
       "contributors": [
         {
@@ -338,7 +338,7 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "13,744",
+      "stars": "13,745",
       "forks": "1,559",
       "addStars": "99",
       "contributors": [
@@ -375,7 +375,7 @@
       "description": "OpenVPN is an open source VPN daemon",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "15,019",
+      "stars": "15,022",
       "forks": "3,469",
       "addStars": "69",
       "contributors": [
@@ -412,7 +412,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,847",
+      "stars": "2,854",
       "forks": "251",
       "addStars": "413",
       "contributors": [
@@ -449,7 +449,7 @@
       "description": "WiFi security auditing tools suite",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "8,100",
+      "stars": "8,101",
       "forks": "1,437",
       "addStars": "46",
       "contributors": [

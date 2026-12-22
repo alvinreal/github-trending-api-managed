@@ -2,7 +2,7 @@
   "title": "GitHub Powershell Languages Monthly Trending",
   "description": "Monthly Trending of Powershell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "Atlas-OS/Atlas",
@@ -47,7 +47,7 @@
       "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "66,459",
+      "stars": "66,463",
       "forks": "2,985",
       "addStars": "3,215",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "68,670",
-      "forks": "4,012",
+      "stars": "68,709",
+      "forks": "4,014",
       "addStars": "2,197",
       "contributors": [
         {
@@ -309,7 +309,7 @@
       "language": "PowerShell",
       "languageColor": "#012456",
       "stars": "1,704",
-      "forks": "379",
+      "forks": "380",
       "addStars": "81",
       "contributors": [
         {

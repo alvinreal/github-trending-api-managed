@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Daily Trending",
   "description": "Daily Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "beamivalice/sushi",
@@ -47,8 +47,8 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,482",
-      "forks": "3,067",
+      "stars": "43,487",
+      "forks": "3,068",
       "addStars": "23",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,831",
+      "stars": "2,832",
       "forks": "600",
       "addStars": "10",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,388",
+      "stars": "65,389",
       "forks": "4,112",
       "addStars": "34",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "A CLI tool to switch and manage Codex accounts",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,941",
+      "stars": "2,942",
       "forks": "172",
       "addStars": "5",
       "contributors": [
@@ -249,8 +249,8 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,645",
-      "forks": "2,236",
+      "stars": "43,653",
+      "forks": "2,238",
       "addStars": "40",
       "contributors": [
         {

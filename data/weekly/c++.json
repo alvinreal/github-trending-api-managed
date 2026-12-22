@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "deepseek-ai/3FS",
@@ -10,8 +10,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "11,939",
-      "forks": "1,282",
+      "stars": "11,980",
+      "forks": "1,285",
       "addStars": "830",
       "contributors": [
         {
@@ -37,8 +37,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,318",
-      "forks": "1,579",
+      "stars": "9,334",
+      "forks": "1,586",
       "addStars": "2,086",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,411",
-      "forks": "1,175",
+      "stars": "13,412",
+      "forks": "1,176",
       "addStars": "268",
       "contributors": [
         {
@@ -106,7 +106,7 @@
       "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "256",
+      "stars": "259",
       "forks": "161",
       "addStars": "69",
       "contributors": [
@@ -176,7 +176,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "5,464",
-      "forks": "489",
+      "forks": "490",
       "addStars": "172",
       "contributors": [
         {
@@ -212,7 +212,7 @@
       "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,383",
+      "stars": "4,388",
       "forks": "668",
       "addStars": "382",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,693",
+      "stars": "51,695",
       "forks": "9,514",
       "addStars": "169",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "Industry-standard navigation-mesh toolset for games",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,872",
+      "stars": "8,873",
       "forks": "1,961",
       "addStars": "159",
       "contributors": [
@@ -434,7 +434,7 @@
       "description": "Open source IFC library and geometry engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,097",
+      "stars": "3,098",
       "forks": "1,057",
       "addStars": "30",
       "contributors": [
@@ -471,8 +471,8 @@
       "description": "Private, fast, and honest web browser",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "24,151",
-      "forks": "788",
+      "stars": "24,157",
+      "forks": "787",
       "addStars": "349",
       "contributors": [
         {
@@ -508,7 +508,7 @@
       "description": "Tesseract Open Source OCR Engine (main repository)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "78,037",
+      "stars": "78,040",
       "forks": "10,975",
       "addStars": "128",
       "contributors": [
@@ -545,8 +545,8 @@
       "description": "Android port of RPCS3 for ARM64 devices. From one of the founders of ARMSX2: jpolo1224",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,276",
-      "forks": "90",
+      "stars": "1,278",
+      "forks": "91",
       "addStars": "72",
       "contributors": [
         {
@@ -582,8 +582,8 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "17,896",
-      "forks": "3,281",
+      "stars": "17,898",
+      "forks": "3,279",
       "addStars": "126",
       "contributors": [
         {

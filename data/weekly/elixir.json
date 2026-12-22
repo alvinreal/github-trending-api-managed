@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Weekly Trending",
   "description": "Weekly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "elixir-lang/elixir",
@@ -10,8 +10,8 @@
       "description": "Simple from zero to scale",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "26,828",
-      "forks": "3,591",
+      "stars": "26,831",
+      "forks": "3,592",
       "addStars": "23",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Automate code & data workflows with interactive Elixir notebooks",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "6,064",
+      "stars": "6,067",
       "forks": "546",
       "addStars": "35",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Blazing-fast remote access",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,226",
+      "stars": "9,227",
       "forks": "473",
       "addStars": "11",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "30,215",
+      "stars": "30,217",
       "forks": "1,986",
       "addStars": "102",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "danieldaeschle/rusty-teams",
@@ -10,8 +10,8 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,708",
-      "forks": "402",
+      "stars": "3,718",
+      "forks": "404",
       "addStars": "2,750",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,331",
-      "forks": "1,072",
+      "stars": "32,478",
+      "forks": "1,078",
       "addStars": "11,237",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "12,958",
-      "forks": "992",
+      "stars": "13,022",
+      "forks": "996",
       "addStars": "2,079",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,670",
+      "stars": "15,684",
       "forks": "2,628",
       "addStars": "3,261",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,891",
-      "forks": "618",
+      "stars": "13,914",
+      "forks": "619",
       "addStars": "3,009",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,158",
-      "forks": "2,026",
+      "stars": "24,193",
+      "forks": "2,031",
       "addStars": "4,335",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,626",
-      "forks": "2,772",
+      "stars": "23,649",
+      "forks": "2,773",
       "addStars": "760",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,848",
-      "forks": "679",
+      "stars": "7,854",
+      "forks": "678",
       "addStars": "245",
       "contributors": [
         {
@@ -286,7 +286,7 @@
       "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,754",
+      "stars": "21,756",
       "forks": "2,268",
       "addStars": "354",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,519",
+      "stars": "3,526",
       "forks": "397",
       "addStars": "269",
       "contributors": [
@@ -355,8 +355,8 @@
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "166,710",
-      "forks": "11,916",
+      "stars": "166,735",
+      "forks": "11,918",
       "addStars": "2,193",
       "contributors": [
         {
@@ -387,7 +387,7 @@
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "36,779",
+      "stars": "36,787",
       "forks": "2,793",
       "addStars": "970",
       "contributors": [
@@ -419,8 +419,8 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,422",
-      "forks": "465",
+      "stars": "5,430",
+      "forks": "466",
       "addStars": "836",
       "contributors": [
         {
@@ -456,8 +456,8 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,500",
-      "forks": "680",
+      "stars": "5,542",
+      "forks": "682",
       "addStars": "1,115",
       "contributors": [
         {

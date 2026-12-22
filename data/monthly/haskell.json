@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Monthly Trending",
   "description": "Monthly Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "simplex-chat/simplex-chat",
@@ -10,7 +10,7 @@
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "19,943",
+      "stars": "19,944",
       "forks": "1,296",
       "addStars": "256",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Dockerfile linter, validate inline bash, written in Haskell",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "12,597",
+      "stars": "12,598",
       "forks": "522",
       "addStars": "73",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "REST API for any Postgres database",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "27,798",
+      "stars": "27,799",
       "forks": "1,252",
       "addStars": "57",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "Universal markup converter",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "47,343",
-      "forks": "4,093",
+      "stars": "47,345",
+      "forks": "4,094",
       "addStars": "511",
       "contributors": [
         {

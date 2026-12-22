@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "BitterSecurity/Decepticon",
@@ -10,8 +10,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "22,306",
-      "forks": "3,769",
+      "stars": "22,357",
+      "forks": "3,775",
       "addStars": "8,514",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,697",
-      "forks": "765",
+      "stars": "7,706",
+      "forks": "766",
       "addStars": "2,247",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "66,515",
+      "stars": "66,522",
       "forks": "11,686",
       "addStars": "2,104",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "54,030",
-      "forks": "7,753",
+      "stars": "54,078",
+      "forks": "7,762",
       "addStars": "1,921",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,343",
-      "forks": "3,350",
+      "stars": "16,361",
+      "forks": "3,352",
       "addStars": "1,794",
       "contributors": [
         {
@@ -165,8 +165,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "42,154",
-      "forks": "6,735",
+      "stars": "42,200",
+      "forks": "6,737",
       "addStars": "1,452",
       "contributors": [
         {
@@ -197,8 +197,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "275,381",
-      "forks": "63,001",
+      "stars": "275,400",
+      "forks": "63,013",
       "addStars": "3,412",
       "contributors": [
         {
@@ -234,8 +234,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,066",
-      "forks": "740",
+      "stars": "7,191",
+      "forks": "744",
       "addStars": "1,089",
       "contributors": [
         {
@@ -271,8 +271,8 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,514",
-      "forks": "2,923",
+      "stars": "20,523",
+      "forks": "2,924",
       "addStars": "573",
       "contributors": [
         {
@@ -308,8 +308,8 @@
       "description": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,990",
-      "forks": "218",
+      "stars": "1,991",
+      "forks": "219",
       "addStars": "295",
       "contributors": [
         {
@@ -345,8 +345,8 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,292",
-      "forks": "1,858",
+      "stars": "12,337",
+      "forks": "1,864",
       "addStars": "1,771",
       "contributors": [
         {
@@ -377,7 +377,7 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,797",
+      "stars": "3,805",
       "forks": "771",
       "addStars": "1,070",
       "contributors": [
@@ -414,7 +414,7 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "50,489",
+      "stars": "50,493",
       "forks": "8,288",
       "addStars": "1,265",
       "contributors": [
@@ -451,7 +451,7 @@
       "description": "Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,402",
+      "stars": "25,421",
       "forks": "400",
       "addStars": "2,154",
       "contributors": [
@@ -483,8 +483,8 @@
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "44,024",
-      "forks": "4,652",
+      "stars": "44,026",
+      "forks": "4,653",
       "addStars": "460",
       "contributors": [
         {
@@ -515,8 +515,8 @@
       "description": "A framework for building realtime voice AI agents 🤖🎙️📹",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,978",
-      "forks": "4,417",
+      "stars": "15,980",
+      "forks": "4,419",
       "addStars": "384",
       "contributors": [
         {
@@ -552,8 +552,8 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "133,931",
-      "forks": "15,026",
+      "stars": "133,990",
+      "forks": "15,032",
       "addStars": "5,818",
       "contributors": [
         {
@@ -589,8 +589,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "32,029",
-      "forks": "3,175",
+      "stars": "32,083",
+      "forks": "3,181",
       "addStars": "2,940",
       "contributors": [
         {

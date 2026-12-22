@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Monthly Trending",
   "description": "Monthly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "stablyai/orca",
@@ -10,8 +10,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "204,062",
-      "forks": "13,244",
+      "stars": "204,292",
+      "forks": "13,255",
       "addStars": "70,792",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "108,350",
-      "forks": "18,006",
+      "stars": "108,453",
+      "forks": "18,021",
       "addStars": "39,454",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "27,080",
+      "stars": "27,104",
       "forks": "2,953",
       "addStars": "9,011",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "18,701",
+      "stars": "18,712",
       "forks": "1,658",
       "addStars": "7,539",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "111,890",
-      "forks": "10,509",
+      "stars": "111,955",
+      "forks": "10,516",
       "addStars": "24,240",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "24,799",
+      "stars": "24,804",
       "forks": "1,631",
       "addStars": "9,464",
       "contributors": [
@@ -232,7 +232,7 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "83,198",
+      "stars": "83,201",
       "forks": "6,029",
       "addStars": "7,029",
       "contributors": [
@@ -264,8 +264,8 @@
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,028",
-      "forks": "755",
+      "stars": "9,047",
+      "forks": "756",
       "addStars": "4,414",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "222,925",
-      "forks": "11,622",
+      "stars": "222,962",
+      "forks": "11,624",
       "addStars": "17,562",
       "contributors": [
         {
@@ -318,8 +318,8 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "48,660",
-      "forks": "7,445",
+      "stars": "48,679",
+      "forks": "7,447",
       "addStars": "4,538",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "96,001",
-      "forks": "14,698",
+      "stars": "96,009",
+      "forks": "14,700",
       "addStars": "5,198",
       "contributors": [
         {
@@ -387,8 +387,8 @@
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "103,130",
-      "forks": "7,281",
+      "stars": "103,139",
+      "forks": "7,280",
       "addStars": "2,547",
       "contributors": [
         {
@@ -424,8 +424,8 @@
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "28,632",
-      "forks": "3,587",
+      "stars": "28,641",
+      "forks": "3,588",
       "addStars": "4,176",
       "contributors": [
         {
@@ -451,7 +451,7 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "44,647",
+      "stars": "44,662",
       "forks": "4,042",
       "addStars": "4,364",
       "contributors": [
@@ -483,8 +483,8 @@
       "description": "A modern animation library for React and JavaScript",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "37,163",
-      "forks": "1,802",
+      "stars": "37,167",
+      "forks": "1,804",
       "addStars": "1,759",
       "contributors": [
         {
@@ -515,8 +515,8 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "55,080",
-      "forks": "6,480",
+      "stars": "55,089",
+      "forks": "6,481",
       "addStars": "3,028",
       "contributors": [
         {
@@ -552,8 +552,8 @@
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,353",
-      "forks": "1,619",
+      "stars": "16,369",
+      "forks": "1,620",
       "addStars": "6,508",
       "contributors": [
         {
@@ -589,8 +589,8 @@
       "description": "Web framework built on Web Standards",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,561",
-      "forks": "1,649",
+      "stars": "33,567",
+      "forks": "1,650",
       "addStars": "805",
       "contributors": [
         {
@@ -621,7 +621,7 @@
       "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,694",
+      "stars": "16,695",
       "forks": "2,070",
       "addStars": "979",
       "contributors": [
@@ -690,7 +690,7 @@
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "66,807",
+      "stars": "66,810",
       "forks": "3,428",
       "addStars": "1,704",
       "contributors": [
@@ -717,7 +717,7 @@
       "description": "Your AI workspace for models, agents, and productivity.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "54,707",
+      "stars": "54,706",
       "forks": "5,429",
       "addStars": "1,194",
       "contributors": [

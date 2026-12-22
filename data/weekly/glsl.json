@@ -2,7 +2,7 @@
   "title": "GitHub Glsl Languages Weekly Trending",
   "description": "Weekly Trending of Glsl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 13:18:17 GMT",
+  "pubDate": "Tue, 22 Dec 2026 14:58:14 GMT",
   "items": [
     {
       "title": "KhronosGroup/SPIRV-Cross",
@@ -47,7 +47,7 @@
       "description": "LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal, WGSL, WEGL and CUDA) shader library designed for performance and flexibility",
       "language": "GLSL",
       "languageColor": "#5686a5",
-      "stars": "3,618",
+      "stars": "3,619",
       "forks": "236",
       "addStars": "38",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "A gameplay-focused shader pack for Minecraft",
       "language": "GLSL",
       "languageColor": "#5686a5",
-      "stars": "1,969",
+      "stars": "1,970",
       "forks": "359",
       "addStars": "5",
       "contributors": [
