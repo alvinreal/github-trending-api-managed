@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 13:18:21 GMT",
+  "pubDate": "Wed, 23 Dec 2026 14:52:03 GMT",
   "items": [
     {
       "title": "openai/openai-cookbook",
@@ -10,8 +10,8 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "78,654",
-      "forks": "13,227",
+      "stars": "78,658",
+      "forks": "13,228",
       "addStars": "364",
       "contributors": [
         {
@@ -80,7 +80,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "8,332",
-      "forks": "7,995",
+      "forks": "7,996",
       "addStars": "68",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,423",
+      "stars": "110,424",
       "forks": "17,083",
       "addStars": "412",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,752",
+      "stars": "2,753",
       "forks": "583",
       "addStars": "83",
       "contributors": [
@@ -281,7 +281,7 @@
       "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,975",
+      "stars": "7,976",
       "forks": "1,480",
       "addStars": "59",
       "contributors": [
@@ -392,8 +392,8 @@
       "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "92,970",
-      "forks": "23,126",
+      "stars": "92,969",
+      "forks": "23,128",
       "addStars": "161",
       "contributors": [
         {
@@ -425,7 +425,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "25,700",
-      "forks": "2,245",
+      "forks": "2,246",
       "addStars": "23",
       "contributors": [
         {
@@ -461,7 +461,7 @@
       "description": "Sionna: An Open-Source Library for Research on Communication Systems",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "1,771",
+      "stars": "1,772",
       "forks": "455",
       "addStars": "16",
       "contributors": [
@@ -530,8 +530,8 @@
       "description": "A High-Quality Real Time Upscaler for Anime Video",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "21,913",
-      "forks": "1,416",
+      "stars": "21,915",
+      "forks": "1,417",
       "addStars": "151",
       "contributors": [
         {

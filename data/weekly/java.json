@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 13:18:21 GMT",
+  "pubDate": "Wed, 23 Dec 2026 14:52:03 GMT",
   "items": [
     {
       "title": "hxreborn/morphe-patches",
@@ -10,7 +10,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "866",
+      "stars": "868",
       "forks": "48",
       "addStars": "241",
       "contributors": [
@@ -37,7 +37,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,552",
+      "stars": "38,554",
       "forks": "9,408",
       "addStars": "163",
       "contributors": [
@@ -70,7 +70,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "2,528",
-      "forks": "378",
+      "forks": "377",
       "addStars": "162",
       "contributors": [
         {
@@ -106,7 +106,7 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,758",
+      "stars": "30,760",
       "forks": "2,935",
       "addStars": "311",
       "contributors": [
@@ -143,8 +143,8 @@
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "40,834",
-      "forks": "10,309",
+      "stars": "40,835",
+      "forks": "10,308",
       "addStars": "144",
       "contributors": [
         {
@@ -175,7 +175,7 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,402",
+      "stars": "4,403",
       "forks": "807",
       "addStars": "780",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "23,698",
+      "stars": "23,697",
       "forks": "2,082",
       "addStars": "77",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "All Algorithms implemented in Java",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,638",
+      "stars": "67,637",
       "forks": "21,591",
       "addStars": "171",
       "contributors": [
@@ -393,7 +393,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "94,998",
-      "forks": "27,274",
+      "forks": "27,273",
       "addStars": "127",
       "contributors": [
         {
@@ -420,7 +420,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "26,927",
-      "forks": "7,822",
+      "forks": "7,823",
       "addStars": "31",
       "contributors": [
         {
@@ -451,7 +451,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,164",
+      "stars": "1,166",
       "forks": "158",
       "addStars": "274",
       "contributors": [
@@ -562,8 +562,8 @@
       "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,874",
-      "forks": "5,208",
+      "stars": "5,875",
+      "forks": "5,209",
       "addStars": "121",
       "contributors": [
         {
@@ -584,7 +584,7 @@
       "description": "TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "3,508",
+      "stars": "3,509",
       "forks": "312",
       "addStars": "90",
       "contributors": [
@@ -621,8 +621,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,904",
-      "forks": "3,487",
+      "stars": "15,907",
+      "forks": "3,488",
       "addStars": "132",
       "contributors": [
         {
@@ -658,8 +658,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,702",
-      "forks": "8,826",
+      "stars": "67,708",
+      "forks": "8,827",
       "addStars": "574",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Gdscript Languages Daily Trending",
   "description": "Daily Trending of Gdscript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 13:18:21 GMT",
+  "pubDate": "Wed, 23 Dec 2026 14:52:03 GMT",
   "items": [
     {
       "title": "Orama-Interactive/Pixelorama",
@@ -10,7 +10,7 @@
       "description": "Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize your pixel-perfect dreams with a vast toolbox of features. Available on Windows, Linux, macOS and the Web!",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "11,534",
+      "stars": "11,537",
       "forks": "650",
       "addStars": "10",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "A procedural textures authoring and 3D model painting tool based on the Godot game engine",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "6,656",
-      "forks": "478",
+      "stars": "6,658",
+      "forks": "479",
       "addStars": "21",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "4,293",
+      "stars": "4,298",
       "forks": "236",
       "addStars": "33",
       "contributors": [

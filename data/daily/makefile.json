@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Daily Trending",
   "description": "Daily Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 13:18:21 GMT",
+  "pubDate": "Wed, 23 Dec 2026 14:52:03 GMT",
   "items": [
     {
       "title": "ROCKNIX/distribution",
@@ -296,8 +296,8 @@
       "description": "Awesome observability page",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "756",
-      "forks": "310",
+      "stars": "757",
+      "forks": "311",
       "addStars": "0",
       "contributors": [
         {
@@ -407,7 +407,7 @@
       "description": "Standard Go Project Layout",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "56,767",
+      "stars": "56,768",
       "forks": "5,398",
       "addStars": "0",
       "contributors": [

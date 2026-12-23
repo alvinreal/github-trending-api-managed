@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 13:18:21 GMT",
+  "pubDate": "Wed, 23 Dec 2026 14:52:03 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,8 +10,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "105,758",
-      "forks": "6,200",
+      "stars": "105,773",
+      "forks": "6,201",
       "addStars": "5,623",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Flutter 多端独立影视应用",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,055",
+      "stars": "5,056",
       "forks": "639",
       "addStars": "2,930",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,283",
+      "stars": "31,286",
       "forks": "2,018",
       "addStars": "942",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,337",
+      "stars": "35,340",
       "forks": "3,370",
       "addStars": "1,152",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "A comic app",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,702",
+      "stars": "11,703",
       "forks": "727",
       "addStars": "316",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Clash Mihomo for iOS/MacOS/Android/Windows/Linux",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,337",
+      "stars": "11,342",
       "forks": "702",
       "addStars": "745",
       "contributors": [
@@ -297,7 +297,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "2,643",
-      "forks": "317",
+      "forks": "318",
       "addStars": "714",
       "contributors": [
         {
@@ -333,7 +333,7 @@
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "80,821",
+      "stars": "80,824",
       "forks": "6,531",
       "addStars": "1,586",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,363",
+      "stars": "9,366",
       "forks": "620",
       "addStars": "336",
       "contributors": [
@@ -402,8 +402,8 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,982",
-      "forks": "777",
+      "stars": "22,984",
+      "forks": "778",
       "addStars": "1,248",
       "contributors": [
         {
@@ -471,8 +471,8 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,485",
-      "forks": "1,942",
+      "stars": "22,491",
+      "forks": "1,943",
       "addStars": "1,313",
       "contributors": [
         {
@@ -541,7 +541,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "1,444",
-      "forks": "281",
+      "forks": "282",
       "addStars": "342",
       "contributors": [
         {

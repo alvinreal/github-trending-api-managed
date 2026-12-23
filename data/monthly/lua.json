@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 13:18:21 GMT",
+  "pubDate": "Wed, 23 Dec 2026 14:52:03 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,497",
-      "forks": "2,882",
+      "stars": "38,504",
+      "forks": "2,881",
       "addStars": "2,019",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "20,865",
+      "stars": "20,870",
       "forks": "1,229",
       "addStars": "604",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "31,984",
-      "forks": "2,126",
+      "stars": "31,992",
+      "forks": "2,127",
       "addStars": "756",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Quickstart configs for Nvim LSP",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,044",
+      "stars": "14,042",
       "forks": "2,520",
       "addStars": "64",
       "contributors": [
@@ -143,7 +143,7 @@
       "description": "🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "8,362",
+      "stars": "8,363",
       "forks": "559",
       "addStars": "189",
       "contributors": [
@@ -175,7 +175,7 @@
       "description": "💤 A modern plugin manager for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "21,900",
+      "stars": "21,901",
       "forks": "682",
       "addStars": "290",
       "contributors": [
@@ -202,8 +202,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,404",
-      "forks": "683",
+      "stars": "2,403",
+      "forks": "684",
       "addStars": "470",
       "contributors": [
         {
@@ -239,7 +239,7 @@
       "description": "🍿 A collection of QoL plugins for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "8,288",
+      "stars": "8,287",
       "forks": "544",
       "addStars": "75",
       "contributors": [
@@ -340,7 +340,7 @@
       "description": "Nvim Treesitter configurations and abstraction layer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,705",
+      "stars": "14,703",
       "forks": "1,458",
       "addStars": "240",
       "contributors": [
@@ -372,7 +372,7 @@
       "description": "Neovim file explorer: edit your filesystem like a buffer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,105",
+      "stars": "7,106",
       "forks": "281",
       "addStars": "201",
       "contributors": [
@@ -404,7 +404,7 @@
       "description": "Find, Filter, Preview, Pick. All lua, all the time.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "19,989",
+      "stars": "19,991",
       "forks": "986",
       "addStars": "260",
       "contributors": [
@@ -478,8 +478,8 @@
       "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,441",
-      "forks": "187",
+      "stars": "5,443",
+      "forks": "188",
       "addStars": "303",
       "contributors": [
         {
@@ -685,7 +685,7 @@
       "description": "Lightweight yet powerful formatter plugin for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,517",
+      "stars": "5,516",
       "forks": "338",
       "addStars": "209",
       "contributors": [

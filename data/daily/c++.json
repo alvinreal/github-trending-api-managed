@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 13:18:21 GMT",
+  "pubDate": "Wed, 23 Dec 2026 14:52:03 GMT",
   "items": [
     {
       "title": "deepseek-ai/3FS",
@@ -10,7 +10,7 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "12,401",
+      "stars": "12,424",
       "forks": "1,305",
       "addStars": "494",
       "contributors": [
@@ -37,8 +37,8 @@
       "description": "An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "963",
-      "forks": "109",
+      "stars": "971",
+      "forks": "111",
       "addStars": "171",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "140,349",
-      "forks": "27,686",
+      "stars": "140,363",
+      "forks": "27,691",
       "addStars": "172",
       "contributors": [
         {
@@ -150,7 +150,7 @@
       "languageColor": "#f34b7d",
       "stars": "10,871",
       "forks": "2,239",
-      "addStars": "12",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/57973641?s=40&v=4",
@@ -185,8 +185,8 @@
       "description": "Protocol Buffers - Google's data interchange format",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "72,260",
-      "forks": "16,403",
+      "stars": "72,261",
+      "forks": "16,405",
       "addStars": "5",
       "contributors": [
         {
@@ -224,7 +224,7 @@
       "languageColor": "#f34b7d",
       "stars": "17,473",
       "forks": "4,579",
-      "addStars": "6",
+      "addStars": "7",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/27350?s=40&v=4",
@@ -291,8 +291,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,802",
-      "forks": "516",
+      "stars": "4,814",
+      "forks": "518",
       "addStars": "75",
       "contributors": [
         {
@@ -328,7 +328,7 @@
       "description": "Production-grade client-side tracing, profiling, and analysis for complex software systems.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "6,987",
+      "stars": "6,988",
       "forks": "989",
       "addStars": "5",
       "contributors": [
@@ -367,7 +367,7 @@
       "languageColor": "#f34b7d",
       "stars": "51,725",
       "forks": "9,524",
-      "addStars": "51",
+      "addStars": "32",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18581488?s=40&v=4",
@@ -402,7 +402,7 @@
       "description": "MLX: An array framework for Apple silicon",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "29,599",
+      "stars": "29,600",
       "forks": "2,571",
       "addStars": "13",
       "contributors": [

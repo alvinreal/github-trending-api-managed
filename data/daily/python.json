@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 13:18:21 GMT",
+  "pubDate": "Wed, 23 Dec 2026 14:52:03 GMT",
   "items": [
     {
       "title": "NVIDIA/NOCA",
@@ -10,8 +10,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,253",
-      "forks": "858",
+      "stars": "10,442",
+      "forks": "871",
       "addStars": "2,976",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,732",
-      "forks": "787",
+      "stars": "8,793",
+      "forks": "792",
       "addStars": "1,059",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "26,986",
-      "forks": "2,249",
+      "stars": "27,029",
+      "forks": "2,250",
       "addStars": "430",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "54,550",
-      "forks": "7,799",
+      "stars": "54,594",
+      "forks": "7,803",
       "addStars": "539",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "42,859",
-      "forks": "6,778",
+      "stars": "42,909",
+      "forks": "6,781",
       "addStars": "744",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,763",
-      "forks": "1,892",
+      "stars": "12,796",
+      "forks": "1,895",
       "addStars": "508",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "32,819",
-      "forks": "3,227",
+      "stars": "32,868",
+      "forks": "3,231",
       "addStars": "839",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "168,020",
-      "forks": "17,562",
+      "stars": "168,104",
+      "forks": "17,566",
       "addStars": "1,255",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "101,216",
-      "forks": "14,790",
+      "stars": "101,282",
+      "forks": "14,797",
       "addStars": "858",
       "contributors": [
         {
@@ -328,7 +328,7 @@
       "description": "MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,471",
+      "stars": "1,475",
       "forks": "201",
       "addStars": "62",
       "contributors": [
@@ -355,8 +355,8 @@
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "78,608",
-      "forks": "60,366",
+      "stars": "78,619",
+      "forks": "60,369",
       "addStars": "568",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,352",
+      "stars": "15,353",
       "forks": "3,071",
       "addStars": "14",
       "contributors": [
@@ -424,50 +424,13 @@
       ]
     },
     {
-      "title": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "134,503",
-      "forks": "15,089",
-      "addStars": "1,362",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4178343?s=40&v=4",
-          "name": "debpalash",
-          "url": "https://github.com/debpalash"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/270455167?s=40&v=4",
-          "name": "velixio",
-          "url": "https://github.com/velixio"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/114888155?s=40&v=4",
-          "name": "DeryFerd",
-          "url": "https://github.com/DeryFerd"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5299031?s=40&v=4",
-          "name": "kevin9327",
-          "url": "https://github.com/kevin9327"
-        }
-      ]
-    },
-    {
       "title": "QwenLM/Qwen3-TTS",
       "url": "https://github.com/QwenLM/Qwen3-TTS",
       "description": "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,413",
-      "forks": "1,964",
+      "stars": "15,418",
+      "forks": "1,965",
       "addStars": "72",
       "contributors": [
         {
@@ -488,8 +451,8 @@
       "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,343",
-      "forks": "446",
+      "stars": "1,347",
+      "forks": "447",
       "addStars": "75",
       "contributors": [
         {
@@ -525,8 +488,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "86,985",
-      "forks": "7,747",
+      "stars": "86,998",
+      "forks": "7,751",
       "addStars": "315",
       "contributors": [
         {
@@ -557,8 +520,8 @@
       "description": "A Codex jailbreak prompt and test pack for gpt. 针对 gpt 系列的 Codex 破甲提示词与测试包。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,102",
-      "forks": "1,658",
+      "stars": "13,109",
+      "forks": "1,659",
       "addStars": "93",
       "contributors": [
         {
@@ -589,8 +552,8 @@
       "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "81,833",
-      "forks": "9,607",
+      "stars": "81,843",
+      "forks": "9,608",
       "addStars": "215",
       "contributors": [
         {
@@ -621,7 +584,7 @@
       "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "61,493",
+      "stars": "61,500",
       "forks": "5,356",
       "addStars": "155",
       "contributors": [

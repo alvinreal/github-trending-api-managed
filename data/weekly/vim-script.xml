@@ -3,7 +3,7 @@
     <title>GitHub Vim-script Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Vim-script Languages in GitHub</description>
-    <pubDate>Wed, 23 Dec 2026 13:18:21 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 14:52:03 GMT</pubDate>
     <item>
       <title>vim/vim</title>
       <link>https://github.com/vim/vim</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/vim/vim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>41,490</stars>
+      <stars>41,494</stars>
       <forks>6,276</forks>
       <addStars>123</addStars>
       <contributors>
@@ -49,7 +49,7 @@
       <guid>https://github.com/neovim/neovim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>104,558</stars>
+      <stars>104,566</stars>
       <forks>7,422</forks>
       <addStars>277</addStars>
       <contributors>
@@ -277,7 +277,7 @@
       <guid>https://github.com/fatih/vim-go</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>16,221</stars>
+      <stars>16,219</stars>
       <forks>1,420</forks>
       <addStars>5</addStars>
       <contributors>
@@ -546,7 +546,7 @@
       <guid>https://github.com/tpope/vim-fugitive</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>21,826</stars>
+      <stars>21,827</stars>
       <forks>1,090</forks>
       <addStars>4</addStars>
       <contributors>

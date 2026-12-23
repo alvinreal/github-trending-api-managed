@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 13:18:21 GMT",
+  "pubDate": "Wed, 23 Dec 2026 14:52:03 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,8 +10,8 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,765",
-      "forks": "2,245",
+      "stars": "43,773",
+      "forks": "2,246",
       "addStars": "459",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,845",
+      "stars": "2,847",
       "forks": "605",
       "addStars": "81",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "A Ruby implementation in Zig",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "406",
+      "stars": "407",
       "forks": "18",
       "addStars": "135",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,420",
+      "stars": "65,422",
       "forks": "4,115",
       "addStars": "239",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,654",
+      "stars": "17,653",
       "forks": "964",
       "addStars": "36",
       "contributors": [

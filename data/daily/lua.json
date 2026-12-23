@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Daily Trending",
   "description": "Daily Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 13:18:21 GMT",
+  "pubDate": "Wed, 23 Dec 2026 14:52:03 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,497",
-      "forks": "2,882",
+      "stars": "38,504",
+      "forks": "2,881",
       "addStars": "41",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "💤 A modern plugin manager for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "21,900",
+      "stars": "21,901",
       "forks": "682",
       "addStars": "6",
       "contributors": [
@@ -74,7 +74,7 @@
       "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "20,865",
+      "stars": "20,870",
       "forks": "1,229",
       "addStars": "33",
       "contributors": [
@@ -143,7 +143,7 @@
       "description": "Find, Filter, Preview, Pick. All lua, all the time.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "19,989",
+      "stars": "19,991",
       "forks": "986",
       "addStars": "5",
       "contributors": [
@@ -402,7 +402,7 @@
       "description": "针对GPT 6.0,workbuddyV4.1flash的破甲实验项目",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "1,505",
+      "stars": "1,507",
       "forks": "335",
       "addStars": "12",
       "contributors": [
@@ -424,8 +424,8 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "31,984",
-      "forks": "2,126",
+      "stars": "31,992",
+      "forks": "2,127",
       "addStars": "16",
       "contributors": [
         {

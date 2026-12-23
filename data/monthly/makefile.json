@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Monthly Trending",
   "description": "Monthly Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 13:18:21 GMT",
+  "pubDate": "Wed, 23 Dec 2026 14:52:03 GMT",
   "items": [
     {
       "title": "LibreELEC/LibreELEC.tv",
@@ -79,8 +79,8 @@
       "description": "Awesome observability page",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "756",
-      "forks": "310",
+      "stars": "757",
+      "forks": "311",
       "addStars": "5",
       "contributors": [
         {
@@ -191,7 +191,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "1,246",
-      "forks": "917",
+      "forks": "918",
       "addStars": "16",
       "contributors": [
         {
@@ -329,7 +329,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "621",
-      "forks": "33",
+      "forks": "34",
       "addStars": "20",
       "contributors": [
         {
@@ -572,7 +572,7 @@
       "description": "Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "817",
+      "stars": "818",
       "forks": "88",
       "addStars": "29",
       "contributors": [

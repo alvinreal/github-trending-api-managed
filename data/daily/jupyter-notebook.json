@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 13:18:21 GMT",
+  "pubDate": "Wed, 23 Dec 2026 14:52:03 GMT",
   "items": [
     {
       "title": "rasbt/LLMs-from-scratch",
@@ -10,7 +10,7 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,423",
+      "stars": "110,424",
       "forks": "17,083",
       "addStars": "58",
       "contributors": [
@@ -74,8 +74,8 @@
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "83,972",
-      "forks": "27,488",
+      "stars": "83,979",
+      "forks": "27,495",
       "addStars": "126",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "21 Lessons, Get Started Building with Generative AI",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "125,866",
-      "forks": "68,022",
+      "stars": "125,872",
+      "forks": "68,023",
       "addStars": "65",
       "contributors": [
         {
@@ -139,7 +139,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "45,595",
-      "forks": "9,505",
+      "forks": "9,506",
       "addStars": "22",
       "contributors": [
         {
@@ -175,8 +175,8 @@
       "description": "A High-Quality Real Time Upscaler for Anime Video",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "21,913",
-      "forks": "1,416",
+      "stars": "21,915",
+      "forks": "1,417",
       "addStars": "68",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "《动手学大模型Dive into LLMs》系列编程实践教程",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "62,574",
-      "forks": "7,524",
+      "stars": "62,576",
+      "forks": "7,525",
       "addStars": "35",
       "contributors": [
         {
@@ -250,7 +250,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "8,332",
-      "forks": "7,995",
+      "forks": "7,996",
       "addStars": "14",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "44,582",
-      "forks": "4,623",
+      "stars": "44,585",
+      "forks": "4,624",
       "addStars": "28",
       "contributors": [
         {
@@ -318,7 +318,7 @@
       "description": "[WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,766",
+      "stars": "18,768",
       "forks": "2,761",
       "addStars": "18",
       "contributors": [
@@ -355,7 +355,7 @@
       "description": "Repo for the Complete Agentic AI Engineering Course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "6,817",
+      "stars": "6,818",
       "forks": "5,931",
       "addStars": "7",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,826",
+      "stars": "30,828",
       "forks": "3,752",
       "addStars": "11",
       "contributors": [
@@ -466,8 +466,8 @@
       "description": "📚 从零开始构建大模型",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "35,433",
-      "forks": "3,376",
+      "stars": "35,434",
+      "forks": "3,377",
       "addStars": "14",
       "contributors": [
         {
@@ -503,8 +503,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,661",
-      "forks": "6,976",
+      "stars": "56,665",
+      "forks": "6,977",
       "addStars": "34",
       "contributors": [
         {
@@ -540,7 +540,7 @@
       "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "25,369",
+      "stars": "25,370",
       "forks": "4,238",
       "addStars": "14",
       "contributors": [
@@ -577,8 +577,8 @@
       "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "92,970",
-      "forks": "23,126",
+      "stars": "92,969",
+      "forks": "23,128",
       "addStars": "21",
       "contributors": [
         {
@@ -609,7 +609,7 @@
       "description": "Understanding Deep Learning - Simon J.D. Prince",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "10,251",
+      "stars": "10,252",
       "forks": "2,433",
       "addStars": "8",
       "contributors": [
@@ -647,7 +647,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "25,944",
-      "forks": "3,841",
+      "forks": "3,842",
       "addStars": "2",
       "contributors": [
         {
@@ -678,8 +678,8 @@
       "description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "6,267",
-      "forks": "1,051",
+      "stars": "6,269",
+      "forks": "1,052",
       "addStars": "7",
       "contributors": [
         {

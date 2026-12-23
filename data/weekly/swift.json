@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 13:18:21 GMT",
+  "pubDate": "Wed, 23 Dec 2026 14:52:03 GMT",
   "items": [
     {
       "title": "xtool-org/xtool",
@@ -10,8 +10,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "19,507",
-      "forks": "1,385",
+      "stars": "19,524",
+      "forks": "1,387",
       "addStars": "992",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Agent S: the state-of-the-art open source computer use agents",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "13,307",
+      "stars": "13,309",
       "forks": "1,564",
       "addStars": "89",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,317",
+      "stars": "15,316",
       "forks": "797",
       "addStars": "938",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "7,142",
+      "stars": "7,144",
       "forks": "559",
       "addStars": "175",
       "contributors": [
@@ -158,7 +158,7 @@
       "description": "Free Weather Forecast API for non-commercial use",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,869",
+      "stars": "6,870",
       "forks": "520",
       "addStars": "45",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,560",
-      "forks": "11,690",
+      "stars": "121,566",
+      "forks": "11,697",
       "addStars": "527",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "5,662",
+      "stars": "5,661",
       "forks": "435",
       "addStars": "36",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "7,439",
+      "stars": "7,441",
       "forks": "1,068",
       "addStars": "64",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "The Photoshop alternative for Mac",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "19,384",
+      "stars": "19,389",
       "forks": "1,931",
       "addStars": "204",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,919",
+      "stars": "6,921",
       "forks": "198",
       "addStars": "306",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "924",
+      "stars": "925",
       "forks": "145",
       "addStars": "68",
       "contributors": [

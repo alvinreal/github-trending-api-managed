@@ -2,7 +2,7 @@
   "title": "GitHub Cmake Languages Monthly Trending",
   "description": "Monthly Trending of Cmake Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 13:18:21 GMT",
+  "pubDate": "Wed, 23 Dec 2026 14:52:03 GMT",
   "items": [
     {
       "title": "microsoft/vcpkg",
@@ -47,7 +47,7 @@
       "description": "CMake-based MinGW-w64 Cross Toolchain",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": "1,960",
+      "stars": "1,961",
       "forks": "296",
       "addStars": "69",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "VST 3 Plug-In SDK",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": "2,428",
+      "stars": "2,429",
       "forks": "241",
       "addStars": "27",
       "contributors": [
