@@ -3,7 +3,7 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Wed, 23 Dec 2026 01:18:16 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 07:12:48 GMT</pubDate>
     <item>
       <title>NVIDIA/NOCA</title>
       <link>https://github.com/NVIDIA/NOCA</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/NVIDIA/NOCA</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>8,819</stars>
-      <forks>779</forks>
+      <stars>9,565</stars>
+      <forks>814</forks>
       <addStars>2,518</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/google/GNM</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>8,231</stars>
-      <forks>738</forks>
+      <stars>8,504</stars>
+      <forks>767</forks>
       <addStars>2,312</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/deepseek-ai/3FS</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>12,140</stars>
-      <forks>1,292</forks>
+      <stars>12,295</stars>
+      <forks>1,297</forks>
       <addStars>568</addStars>
       <contributors>
         <contributor>
@@ -109,52 +109,14 @@
       </contributors>
     </item>
     <item>
-      <title>kalil0321/reverse-api-engineer</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <description>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-      <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>7,867</stars>
-      <forks>792</forks>
-      <addStars>324</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/92564081?s=40&amp;v=4</avatar>
-          <name>kalil0321</name>
-          <url>https://github.com/kalil0321</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
-          <name>cursoragent</name>
-          <url>https://github.com/cursoragent</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/101206178?s=40&amp;v=4</avatar>
-          <name>itzzdev09</name>
-          <url>https://github.com/itzzdev09</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/168132204?s=40&amp;v=4</avatar>
-          <name>jarsh921</name>
-          <url>https://github.com/jarsh921</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>google/skills</title>
       <link>https://github.com/google/skills</link>
       <description>Agent Skills for Google products and technologies</description>
       <guid>https://github.com/google/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>26,744</stars>
-      <forks>2,231</forks>
+      <stars>26,858</stars>
+      <forks>2,235</forks>
       <addStars>117</addStars>
       <contributors>
         <contributor>
@@ -191,8 +153,8 @@
       <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>54,200</stars>
-      <forks>7,774</forks>
+      <stars>54,361</stars>
+      <forks>7,789</forks>
       <addStars>828</addStars>
       <contributors>
         <contributor>
@@ -224,8 +186,8 @@
       <guid>https://github.com/HKUDS/Vibe-Trading</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>42,428</stars>
-      <forks>6,751</forks>
+      <stars>42,669</stars>
+      <forks>6,763</forks>
       <addStars>838</addStars>
       <contributors>
         <contributor>
@@ -257,8 +219,8 @@
       <guid>https://github.com/NVIDIA/garak</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>12,531</stars>
-      <forks>1,877</forks>
+      <stars>12,651</stars>
+      <forks>1,883</forks>
       <addStars>1,025</addStars>
       <contributors>
         <contributor>
@@ -290,8 +252,8 @@
       <guid>https://github.com/google-research/harness2</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>32,460</stars>
-      <forks>3,204</forks>
+      <stars>32,658</stars>
+      <forks>3,219</forks>
       <addStars>510</addStars>
       <contributors>
         <contributor>
@@ -328,8 +290,8 @@
       <guid>https://github.com/alibaba/open-code-review</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>60,004</stars>
-      <forks>4,654</forks>
+      <stars>60,129</stars>
+      <forks>4,658</forks>
       <addStars>63</addStars>
       <contributors>
         <contributor>
@@ -366,8 +328,8 @@
       <guid>https://github.com/openhackai/OpenHack</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>5,017</stars>
-      <forks>783</forks>
+      <stars>5,229</stars>
+      <forks>804</forks>
       <addStars>1,089</addStars>
       <contributors>
         <contributor>
@@ -394,8 +356,8 @@
       <guid>https://github.com/MengTo/Skills</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>13,169</stars>
-      <forks>1,398</forks>
+      <stars>13,308</stars>
+      <forks>1,400</forks>
       <addStars>920</addStars>
       <contributors>
         <contributor>
@@ -422,8 +384,8 @@
       <guid>https://github.com/1jehuang/jcode</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>23,749</stars>
-      <forks>2,779</forks>
+      <stars>23,811</stars>
+      <forks>2,782</forks>
       <addStars>338</addStars>
       <contributors>
         <contributor>
@@ -455,8 +417,8 @@
       <guid>https://github.com/twbs/bootstrap</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>175,400</stars>
-      <forks>78,582</forks>
+      <stars>175,487</stars>
+      <forks>78,585</forks>
       <addStars>22</addStars>
       <contributors>
         <contributor>
@@ -488,8 +450,8 @@
       <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>167,355</stars>
-      <forks>17,505</forks>
+      <stars>167,683</stars>
+      <forks>17,533</forks>
       <addStars>432</addStars>
       <contributors>
         <contributor>
@@ -526,8 +488,8 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>13,270</stars>
-      <forks>1,006</forks>
+      <stars>13,431</stars>
+      <forks>1,013</forks>
       <addStars>802</addStars>
       <contributors>
         <contributor>
@@ -559,8 +521,8 @@
       <guid>https://github.com/earendil-works/pi</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>128,549</stars>
-      <forks>16,715</forks>
+      <stars>128,683</stars>
+      <forks>16,732</forks>
       <addStars>321</addStars>
       <contributors>
         <contributor>
@@ -597,8 +559,8 @@
       <guid>https://github.com/Jakubantalik/transitions.dev</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>7,472</stars>
-      <forks>355</forks>
+      <stars>7,617</stars>
+      <forks>359</forks>
       <addStars>127</addStars>
       <contributors>
         <contributor>
@@ -625,8 +587,8 @@
       <guid>https://github.com/vitejs/vite</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>84,789</stars>
-      <forks>9,338</forks>
+      <stars>84,871</stars>
+      <forks>9,339</forks>
       <addStars>42</addStars>
       <contributors>
         <contributor>
@@ -658,8 +620,8 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>10,464</stars>
-      <forks>647</forks>
+      <stars>10,816</stars>
+      <forks>670</forks>
       <addStars>1,949</addStars>
       <contributors>
         <contributor>
@@ -691,8 +653,8 @@
       <guid>https://github.com/hacksider/Deep-Live-Cam</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>100,673</stars>
-      <forks>14,734</forks>
+      <stars>100,940</stars>
+      <forks>14,765</forks>
       <addStars>417</addStars>
       <contributors>
         <contributor>
