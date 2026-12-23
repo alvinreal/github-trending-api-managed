@@ -3,7 +3,7 @@
     <title>GitHub All Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of All Languages in GitHub</description>
-    <pubDate>Wed, 23 Dec 2026 14:52:03 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 19:18:24 GMT</pubDate>
     <item>
       <title>Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>11,197</stars>
-      <forks>690</forks>
+      <stars>11,405</stars>
+      <forks>708</forks>
       <addStars>8,028</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/openai/plugins</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>12,891</stars>
-      <forks>1,503</forks>
+      <stars>12,918</stars>
+      <forks>1,506</forks>
       <addStars>3,920</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/shanraisshan/claude-code-best-practice</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>75,345</stars>
-      <forks>7,294</forks>
+      <stars>75,395</stars>
+      <forks>7,297</forks>
       <addStars>5,211</addStars>
       <contributors>
         <contributor>
@@ -115,8 +115,8 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>22,941</stars>
-      <forks>3,901</forks>
+      <stars>23,078</stars>
+      <forks>3,921</forks>
       <addStars>7,614</addStars>
       <contributors>
         <contributor>
@@ -148,8 +148,8 @@
       <guid>https://github.com/deepseek-ai/3FS</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>12,423</stars>
-      <forks>1,305</forks>
+      <stars>12,491</stars>
+      <forks>1,311</forks>
       <addStars>1,383</addStars>
       <contributors>
         <contributor>
@@ -176,8 +176,8 @@
       <guid>https://github.com/danieldaeschle/rusty-teams</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>3,820</stars>
-      <forks>416</forks>
+      <stars>3,841</stars>
+      <forks>418</forks>
       <addStars>2,253</addStars>
       <contributors>
         <contributor>
@@ -214,8 +214,8 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>34,074</stars>
-      <forks>1,116</forks>
+      <stars>34,410</stars>
+      <forks>1,121</forks>
       <addStars>11,708</addStars>
       <contributors>
         <contributor>
@@ -252,7 +252,7 @@
       <guid>https://github.com/google-gemini/gemini-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>7,845</stars>
+      <stars>7,869</stars>
       <forks>777</forks>
       <addStars>2,379</addStars>
       <contributors>
@@ -285,8 +285,8 @@
       <guid>https://github.com/twobirdsfly/Hentai-Park</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>24,795</stars>
-      <forks>2,409</forks>
+      <stars>24,862</stars>
+      <forks>2,413</forks>
       <addStars>7,768</addStars>
       <contributors>
         <contributor>
@@ -323,8 +323,8 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>13,626</stars>
-      <forks>1,022</forks>
+      <stars>13,726</stars>
+      <forks>1,030</forks>
       <addStars>2,823</addStars>
       <contributors>
         <contributor>
@@ -356,8 +356,8 @@
       <guid>https://github.com/mattpocock/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>355,951</stars>
-      <forks>30,150</forks>
+      <stars>356,111</stars>
+      <forks>30,155</forks>
       <addStars>7,707</addStars>
       <contributors>
         <contributor>
@@ -389,7 +389,7 @@
       <guid>https://github.com/commaai/openpilot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>66,627</stars>
+      <stars>66,640</stars>
       <forks>11,696</forks>
       <addStars>2,160</addStars>
       <contributors>
@@ -421,47 +421,14 @@
       </contributors>
     </item>
     <item>
-      <title>sickn33/agentic-awesome-skills</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <description>3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
-      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>54,583</stars>
-      <forks>7,802</forks>
-      <addStars>2,515</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/184072420?s=40&amp;v=4</avatar>
-          <name>sickn33</name>
-          <url>https://github.com/sickn33</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/188885273?s=40&amp;v=4</avatar>
-          <name>sck000</name>
-          <url>https://github.com/sck000</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/84014263?s=40&amp;v=4</avatar>
-          <name>WHOISABHISHEKADHIKARI</name>
-          <url>https://github.com/WHOISABHISHEKADHIKARI</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>horizon-rust/horizon</title>
       <link>https://github.com/horizon-rust/horizon</link>
       <description>Minecraft 26.3 rewritten in Rust.</description>
       <guid>https://github.com/horizon-rust/horizon</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,901</stars>
-      <forks>2,641</forks>
+      <stars>15,938</stars>
+      <forks>2,649</forks>
       <addStars>2,217</addStars>
       <contributors>
         <contributor>
@@ -498,8 +465,8 @@
       <guid>https://github.com/0x4m4/hexstrike-ai</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>16,508</stars>
-      <forks>3,369</forks>
+      <stars>16,533</stars>
+      <forks>3,372</forks>
       <addStars>1,867</addStars>
       <contributors>
         <contributor>
@@ -521,8 +488,8 @@
       <guid>https://github.com/HKUDS/Vibe-Trading</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>42,896</stars>
-      <forks>6,781</forks>
+      <stars>43,058</stars>
+      <forks>6,790</forks>
       <addStars>2,103</addStars>
       <contributors>
         <contributor>
