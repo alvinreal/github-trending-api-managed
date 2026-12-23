@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 23:48:45 GMT",
+  "pubDate": "Wed, 23 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "NVIDIA/NOCA",
@@ -10,8 +10,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,677",
-      "forks": "775",
+      "stars": "8,854",
+      "forks": "781",
       "addStars": "2,518",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,187",
-      "forks": "736",
+      "stars": "8,250",
+      "forks": "739",
       "addStars": "2,312",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,768",
-      "forks": "784",
+      "stars": "7,897",
+      "forks": "793",
       "addStars": "324",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "26,712",
+      "stars": "26,751",
       "forks": "2,231",
       "addStars": "117",
       "contributors": [
@@ -153,13 +153,45 @@
       ]
     },
     {
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "54,214",
+      "forks": "7,774",
+      "addStars": "828",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
+          "name": "sickn33",
+          "url": "https://github.com/sickn33"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/188885273?s=40&v=4",
+          "name": "sck000",
+          "url": "https://github.com/sck000"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84014263?s=40&v=4",
+          "name": "WHOISABHISHEKADHIKARI",
+          "url": "https://github.com/WHOISABHISHEKADHIKARI"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "42,397",
-      "forks": "6,749",
+      "stars": "42,441",
+      "forks": "6,751",
       "addStars": "838",
       "contributors": [
         {
@@ -190,7 +222,7 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,506",
+      "stars": "12,536",
       "forks": "1,877",
       "addStars": "1,025",
       "contributors": [
@@ -222,8 +254,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "32,406",
-      "forks": "3,200",
+      "stars": "32,475",
+      "forks": "3,207",
       "addStars": "510",
       "contributors": [
         {
@@ -259,8 +291,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "167,298",
-      "forks": "17,500",
+      "stars": "167,375",
+      "forks": "17,506",
       "addStars": "432",
       "contributors": [
         {
@@ -296,8 +328,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "100,630",
-      "forks": "14,733",
+      "stars": "100,692",
+      "forks": "14,737",
       "addStars": "417",
       "contributors": [
         {
@@ -333,7 +365,7 @@
       "description": "MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,456",
+      "stars": "1,458",
       "forks": "199",
       "addStars": "62",
       "contributors": [
@@ -360,8 +392,8 @@
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "78,544",
-      "forks": "60,338",
+      "stars": "78,549",
+      "forks": "60,340",
       "addStars": "568",
       "contributors": [
         {
@@ -398,7 +430,7 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": "15,343",
-      "forks": "3,065",
+      "forks": "3,067",
       "addStars": "14",
       "contributors": [
         {
@@ -434,8 +466,8 @@
       "description": "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,382",
-      "forks": "1,957",
+      "stars": "15,383",
+      "forks": "1,958",
       "addStars": "72",
       "contributors": [
         {
@@ -456,7 +488,7 @@
       "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,317",
+      "stars": "1,318",
       "forks": "437",
       "addStars": "75",
       "contributors": [
@@ -493,8 +525,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "86,812",
-      "forks": "7,734",
+      "stars": "86,825",
+      "forks": "7,735",
       "addStars": "315",
       "contributors": [
         {
@@ -525,8 +557,8 @@
       "description": "A Codex jailbreak prompt and test pack for gpt. 针对 gpt 系列的 Codex 破甲提示词与测试包。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,058",
-      "forks": "1,653",
+      "stars": "13,059",
+      "forks": "1,652",
       "addStars": "93",
       "contributors": [
         {
@@ -557,8 +589,8 @@
       "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "81,737",
-      "forks": "9,590",
+      "stars": "81,740",
+      "forks": "9,593",
       "addStars": "215",
       "contributors": [
         {
@@ -589,8 +621,8 @@
       "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "61,389",
-      "forks": "5,347",
+      "stars": "61,397",
+      "forks": "5,348",
       "addStars": "155",
       "contributors": [
         {

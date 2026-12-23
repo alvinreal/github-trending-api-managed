@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Python Languages in GitHub</description>
-    <pubDate>Tue, 22 Dec 2026 23:48:45 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 01:18:16 GMT</pubDate>
     <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>22,634</stars>
-      <forks>3,832</forks>
+      <stars>22,672</stars>
+      <forks>3,838</forks>
       <addStars>7,614</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/google-gemini/gemini-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>7,760</stars>
-      <forks>769</forks>
+      <stars>7,767</stars>
+      <forks>772</forks>
       <addStars>2,379</addStars>
       <contributors>
         <contributor>
@@ -77,7 +77,7 @@
       <guid>https://github.com/commaai/openpilot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>66,564</stars>
+      <stars>66,570</stars>
       <forks>11,688</forks>
       <addStars>2,160</addStars>
       <contributors>
@@ -109,14 +109,47 @@
       </contributors>
     </item>
     <item>
+      <title>sickn33/agentic-awesome-skills</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <description>3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
+      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>54,213</stars>
+      <forks>7,774</forks>
+      <addStars>2,515</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/184072420?s=40&amp;v=4</avatar>
+          <name>sickn33</name>
+          <url>https://github.com/sickn33</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/188885273?s=40&amp;v=4</avatar>
+          <name>sck000</name>
+          <url>https://github.com/sck000</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/84014263?s=40&amp;v=4</avatar>
+          <name>WHOISABHISHEKADHIKARI</name>
+          <url>https://github.com/WHOISABHISHEKADHIKARI</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>0x4m4/hexstrike-ai</title>
       <link>https://github.com/0x4m4/hexstrike-ai</link>
       <description>HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.</description>
       <guid>https://github.com/0x4m4/hexstrike-ai</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>16,427</stars>
-      <forks>3,360</forks>
+      <stars>16,442</stars>
+      <forks>3,362</forks>
       <addStars>1,867</addStars>
       <contributors>
         <contributor>
@@ -138,8 +171,8 @@
       <guid>https://github.com/HKUDS/Vibe-Trading</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>42,398</stars>
-      <forks>6,749</forks>
+      <stars>42,441</stars>
+      <forks>6,751</forks>
       <addStars>2,103</addStars>
       <contributors>
         <contributor>
@@ -171,8 +204,8 @@
       <guid>https://github.com/NousResearch/hermes-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>275,500</stars>
-      <forks>63,048</forks>
+      <stars>275,515</stars>
+      <forks>63,050</forks>
       <addStars>2,988</addStars>
       <contributors>
         <contributor>
@@ -209,8 +242,8 @@
       <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>7,769</stars>
-      <forks>784</forks>
+      <stars>7,895</stars>
+      <forks>793</forks>
       <addStars>1,718</addStars>
       <contributors>
         <contributor>
@@ -247,8 +280,8 @@
       <guid>https://github.com/Wan-Video/Wan2.2</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>20,556</stars>
-      <forks>2,931</forks>
+      <stars>20,562</stars>
+      <forks>2,932</forks>
       <addStars>547</addStars>
       <contributors>
         <contributor>
@@ -323,7 +356,7 @@
       <guid>https://github.com/NVIDIA/garak</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>12,506</stars>
+      <stars>12,535</stars>
       <forks>1,877</forks>
       <addStars>1,924</addStars>
       <contributors>
@@ -357,7 +390,7 @@
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
       <stars>3,830</stars>
-      <forks>771</forks>
+      <forks>772</forks>
       <addStars>1,001</addStars>
       <contributors>
         <contributor>
@@ -394,8 +427,8 @@
       <guid>https://github.com/shiyu-coder/Kronos</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>50,502</stars>
-      <forks>8,290</forks>
+      <stars>50,506</stars>
+      <forks>8,291</forks>
       <addStars>1,188</addStars>
       <contributors>
         <contributor>
@@ -432,7 +465,7 @@
       <guid>https://github.com/experientiallabs/experiential</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>25,520</stars>
+      <stars>25,527</stars>
       <forks>400</forks>
       <addStars>2,075</addStars>
       <contributors>
@@ -498,7 +531,7 @@
       <guid>https://github.com/livekit/agents</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>15,990</stars>
+      <stars>15,991</stars>
       <forks>4,424</forks>
       <addStars>388</addStars>
       <contributors>
@@ -536,8 +569,8 @@
       <guid>https://github.com/google-research/harness2</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>32,406</stars>
-      <forks>3,200</forks>
+      <stars>32,474</stars>
+      <forks>3,207</forks>
       <addStars>3,192</addStars>
       <contributors>
         <contributor>

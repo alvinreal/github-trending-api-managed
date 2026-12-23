@@ -2,7 +2,7 @@
   "title": "GitHub Bicep Languages Daily Trending",
   "description": "Daily Trending of Bicep Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 23:48:45 GMT",
+  "pubDate": "Wed, 23 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "Azure/data-landing-zone",
@@ -81,7 +81,7 @@
       "languageColor": "#519aba",
       "stars": "14,933",
       "forks": "16,157",
-      "addStars": "0",
+      "addStars": "1",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/21195014?s=40&v=4",

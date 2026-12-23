@@ -2,7 +2,7 @@
   "title": "GitHub Astro Languages Daily Trending",
   "description": "Daily Trending of Astro Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 23:48:45 GMT",
+  "pubDate": "Wed, 23 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "flick9000/winscript",
@@ -12,7 +12,7 @@
       "languageColor": "#ff5a03",
       "stars": "3,164",
       "forks": "194",
-      "addStars": "13",
+      "addStars": "7",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/137506210?s=40&v=4",
@@ -69,43 +69,6 @@
       ]
     },
     {
-      "title": "Rvelamen/Awesome-AI-Tools",
-      "url": "https://github.com/Rvelamen/Awesome-AI-Tools",
-      "description": "🚀 AI Tools Universe: 1000+ AI tools, 24 categories ✨ For developers | ✅ Standardized | 🔍 Searchable",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": "26",
-      "forks": "198",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33155477?s=40&v=4",
-          "name": "Rvelamen",
-          "url": "https://github.com/Rvelamen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3115249?s=40&v=4",
-          "name": "ShawnHacks",
-          "url": "https://github.com/ShawnHacks"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/119054?s=40&v=4",
-          "name": "jakemarsh",
-          "url": "https://github.com/jakemarsh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18343771?s=40&v=4",
-          "name": "kevinwowo",
-          "url": "https://github.com/kevinwowo"
-        }
-      ]
-    },
-    {
       "title": "aliammari1/awesome-ai-tools",
       "url": "https://github.com/aliammari1/awesome-ai-tools",
       "description": "Find 500+ AI tools by task across 19 categories. Compare pricing and open-source status, or download the CC0 catalog as JSON or CSV.",
@@ -144,7 +107,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "125",
-      "forks": "96",
+      "forks": "97",
       "addStars": "0",
       "contributors": [
         {
@@ -204,7 +167,7 @@
       "languageColor": "#ff5a03",
       "stars": "503",
       "forks": "160",
-      "addStars": "0",
+      "addStars": "1",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65150720?s=40&v=4",
@@ -263,7 +226,7 @@
       "languageColor": "#ff5a03",
       "stars": "5,424",
       "forks": "935",
-      "addStars": "0",
+      "addStars": "1",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7756611?s=40&v=4",

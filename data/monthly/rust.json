@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 23:48:45 GMT",
+  "pubDate": "Wed, 23 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "LadybirdBrowser/ladybird",
@@ -10,7 +10,7 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "72,664",
+      "stars": "72,666",
       "forks": "3,500",
       "addStars": "5,753",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,020",
-      "forks": "623",
+      "stars": "14,041",
+      "forks": "626",
       "addStars": "6,230",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "136,998",
-      "forks": "22,660",
+      "stars": "137,013",
+      "forks": "22,661",
       "addStars": "6,591",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,440",
+      "stars": "5,444",
       "forks": "467",
       "addStars": "2,223",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,374",
+      "stars": "24,396",
       "forks": "2,058",
       "addStars": "16,189",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,848",
-      "forks": "1,089",
+      "stars": "32,962",
+      "forks": "1,090",
       "addStars": "30,310",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,419",
+      "stars": "6,430",
       "forks": "355",
       "addStars": "5,382",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,140",
+      "stars": "24,141",
       "forks": "3,407",
       "addStars": "4,687",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,993",
+      "stars": "26,995",
       "forks": "2,700",
       "addStars": "1,628",
       "contributors": [
@@ -333,8 +333,8 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "50,752",
-      "forks": "5,238",
+      "stars": "50,755",
+      "forks": "5,240",
       "addStars": "914",
       "contributors": [
         {
@@ -370,7 +370,7 @@
       "description": "herdr-core: terminals for coding agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,377",
+      "stars": "1,379",
       "forks": "405",
       "addStars": "519",
       "contributors": [
@@ -407,8 +407,8 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,626",
-      "forks": "694",
+      "stars": "5,645",
+      "forks": "699",
       "addStars": "2,827",
       "contributors": [
         {
@@ -444,8 +444,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,735",
-      "forks": "2,778",
+      "stars": "23,755",
+      "forks": "2,780",
       "addStars": "1,818",
       "contributors": [
         {
@@ -476,7 +476,7 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,461",
+      "stars": "7,464",
       "forks": "290",
       "addStars": "4,532",
       "contributors": [
@@ -513,7 +513,7 @@
       "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "19,208",
+      "stars": "19,210",
       "forks": "1,213",
       "addStars": "557",
       "contributors": [
@@ -582,8 +582,8 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "29,222",
-      "forks": "3,553",
+      "stars": "29,229",
+      "forks": "3,555",
       "addStars": "9,789",
       "contributors": [
         {
@@ -619,8 +619,8 @@
       "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "73,115",
-      "forks": "3,678",
+      "stars": "73,116",
+      "forks": "3,679",
       "addStars": "2,080",
       "contributors": [
         {

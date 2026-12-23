@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 23:48:45 GMT",
+  "pubDate": "Wed, 23 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "vorssaint/vorssaint-utils",
@@ -10,8 +10,8 @@
       "description": "Free and open-source macOS menu bar toolkit.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "39,716",
-      "forks": "2,220",
+      "stars": "39,721",
+      "forks": "2,221",
       "addStars": "133",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "256",
-      "forks": "275",
+      "forks": "278",
       "addStars": "14",
       "contributors": [
         {
@@ -85,7 +85,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "47,642",
-      "forks": "3,050",
+      "forks": "3,051",
       "addStars": "18",
       "contributors": [
         {
@@ -122,7 +122,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "443",
-      "forks": "50",
+      "forks": "51",
       "addStars": "8",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "Run a virtual iPhone on an Apple Silicon Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "17,628",
+      "stars": "17,633",
       "forks": "2,068",
       "addStars": "70",
       "contributors": [
@@ -269,7 +269,7 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "52,753",
+      "stars": "52,754",
       "forks": "1,823",
       "addStars": "285",
       "contributors": [
@@ -306,8 +306,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,517",
-      "forks": "11,661",
+      "stars": "121,521",
+      "forks": "11,666",
       "addStars": "81",
       "contributors": [
         {
@@ -375,7 +375,7 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "30,551",
+      "stars": "30,552",
       "forks": "1,077",
       "addStars": "9",
       "contributors": [

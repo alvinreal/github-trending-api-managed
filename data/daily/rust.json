@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 23:48:45 GMT",
+  "pubDate": "Wed, 23 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "1jehuang/jcode",
@@ -10,8 +10,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,735",
-      "forks": "2,778",
+      "stars": "23,755",
+      "forks": "2,780",
       "addStars": "338",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,250",
-      "forks": "1,005",
+      "stars": "13,282",
+      "forks": "1,007",
       "addStars": "802",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "109,683",
-      "forks": "14,147",
+      "stars": "109,725",
+      "forks": "14,149",
       "addStars": "1,367",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "73,115",
-      "forks": "3,678",
+      "stars": "73,116",
+      "forks": "3,679",
       "addStars": "91",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "129,740",
-      "forks": "7,932",
+      "stars": "129,762",
+      "forks": "7,935",
       "addStars": "468",
       "contributors": [
         {
@@ -212,7 +212,7 @@
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "36,812",
+      "stars": "36,822",
       "forks": "2,793",
       "addStars": "132",
       "contributors": [
@@ -244,8 +244,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,842",
-      "forks": "1,089",
+      "stars": "32,962",
+      "forks": "1,090",
       "addStars": "1,934",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,626",
-      "forks": "694",
+      "stars": "5,645",
+      "forks": "699",
       "addStars": "273",
       "contributors": [
         {
@@ -318,7 +318,7 @@
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,084",
+      "stars": "6,093",
       "forks": "535",
       "addStars": "321",
       "contributors": [
@@ -355,7 +355,7 @@
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,875",
+      "stars": "1,883",
       "forks": "127",
       "addStars": "87",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "97,577",
+      "stars": "97,581",
       "forks": "5,288",
       "addStars": "64",
       "contributors": [
@@ -424,7 +424,7 @@
       "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "540",
+      "stars": "545",
       "forks": "40",
       "addStars": "65",
       "contributors": [
@@ -498,8 +498,8 @@
       "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,095",
-      "forks": "4,894",
+      "stars": "10,098",
+      "forks": "4,896",
       "addStars": "44",
       "contributors": [
         {
@@ -535,8 +535,8 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,072",
-      "forks": "211",
+      "stars": "1,076",
+      "forks": "212",
       "addStars": "16",
       "contributors": [
         {
@@ -572,7 +572,7 @@
       "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,541",
+      "stars": "3,545",
       "forks": "400",
       "addStars": "136",
       "contributors": [
