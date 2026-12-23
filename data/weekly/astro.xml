@@ -3,7 +3,7 @@
     <title>GitHub Astro Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Astro Languages in GitHub</description>
-    <pubDate>Tue, 22 Dec 2026 19:18:19 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 23:48:45 GMT</pubDate>
     <item>
       <title>flick9000/winscript</title>
       <link>https://github.com/flick9000/winscript</link>
@@ -45,7 +45,7 @@
       <language>Astro</language>
       <languageColor>#ff5a03</languageColor>
       <stars>4,527</stars>
-      <forks>911</forks>
+      <forks>912</forks>
       <addStars>7</addStars>
       <contributors>
         <contributor>
@@ -71,34 +71,6 @@
       </contributors>
     </item>
     <item>
-      <title>planetabhi/riseofmachine</title>
-      <link>https://github.com/planetabhi/riseofmachine</link>
-      <description>AI tools curated by autonomous AI agents for makers and SMBs</description>
-      <guid>https://github.com/planetabhi/riseofmachine</guid>
-      <language>Astro</language>
-      <languageColor>#ff5a03</languageColor>
-      <stars>124</stars>
-      <forks>144</forks>
-      <addStars>2</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1704622?s=40&amp;v=4</avatar>
-          <name>planetabhi</name>
-          <url>https://github.com/planetabhi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10821980?s=40&amp;v=4</avatar>
-          <name>steveebenezer</name>
-          <url>https://github.com/steveebenezer</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>aliammari1/awesome-ai-tools</title>
       <link>https://github.com/aliammari1/awesome-ai-tools</link>
       <description>Find 500+ AI tools by task across 19 categories. Compare pricing and open-source status, or download the CC0 catalog as JSON or CSV.</description>
@@ -106,7 +78,7 @@
       <language>Astro</language>
       <languageColor>#ff5a03</languageColor>
       <stars>125</stars>
-      <forks>323</forks>
+      <forks>326</forks>
       <addStars>3</addStars>
       <contributors>
         <contributor>
@@ -139,7 +111,7 @@
       <language>Astro</language>
       <languageColor>#ff5a03</languageColor>
       <stars>26</stars>
-      <forks>196</forks>
+      <forks>198</forks>
       <addStars>0</addStars>
       <contributors>
         <contributor>
@@ -209,7 +181,7 @@
       <guid>https://github.com/arthelokyo/astrowind</guid>
       <language>Astro</language>
       <languageColor>#ff5a03</languageColor>
-      <stars>6,212</stars>
+      <stars>6,213</stars>
       <forks>1,717</forks>
       <addStars>19</addStars>
       <contributors>
@@ -357,7 +329,7 @@
       <language>Astro</language>
       <languageColor>#ff5a03</languageColor>
       <stars>33</stars>
-      <forks>192</forks>
+      <forks>193</forks>
       <addStars>1</addStars>
       <contributors>
         <contributor>

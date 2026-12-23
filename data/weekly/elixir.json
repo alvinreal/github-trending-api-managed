@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Weekly Trending",
   "description": "Weekly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 19:18:19 GMT",
+  "pubDate": "Tue, 22 Dec 2026 23:48:45 GMT",
   "items": [
     {
       "title": "elixir-lang/elixir",
@@ -10,7 +10,7 @@
       "description": "Simple from zero to scale",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "26,832",
+      "stars": "26,833",
       "forks": "3,592",
       "addStars": "23",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Automate code & data workflows with interactive Elixir notebooks",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "6,071",
+      "stars": "6,072",
       "forks": "546",
       "addStars": "35",
       "contributors": [
@@ -212,7 +212,7 @@
       "description": "A declarative, extensible framework for building Elixir applications.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "2,581",
+      "stars": "2,580",
       "forks": "483",
       "addStars": "5",
       "contributors": [
@@ -276,12 +276,39 @@
       ]
     },
     {
+      "title": "agentjido/req_llm",
+      "url": "https://github.com/agentjido/req_llm",
+      "description": "Composable Elixir library for LLM interactions built on Req and Finch",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "614",
+      "forks": "232",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84222?s=40&v=4",
+          "name": "mikehostetler",
+          "url": "https://github.com/mikehostetler"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37657?s=40&v=4",
+          "name": "neilberkman",
+          "url": "https://github.com/neilberkman"
+        }
+      ]
+    },
+    {
       "title": "operately/operately",
       "url": "https://github.com/operately/operately",
       "description": "Open source company operating system that brings goals, projects, and KPIs together.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "638",
+      "stars": "639",
       "forks": "88",
       "addStars": "2",
       "contributors": [
@@ -377,7 +404,7 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,436",
+      "stars": "9,438",
       "forks": "1,059",
       "addStars": "38",
       "contributors": [

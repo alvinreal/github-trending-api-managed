@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Monthly Trending",
   "description": "Monthly Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 19:18:19 GMT",
+  "pubDate": "Tue, 22 Dec 2026 23:48:45 GMT",
   "items": [
     {
       "title": "LibreELEC/LibreELEC.tv",
@@ -80,7 +80,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "756",
-      "forks": "309",
+      "forks": "310",
       "addStars": "6",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "Utility functions for dbt projects.",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "1,847",
+      "stars": "1,848",
       "forks": "650",
       "addStars": "16",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "A collection of android security related resources",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "9,922",
+      "stars": "9,923",
       "forks": "1,606",
       "addStars": "87",
       "contributors": [
@@ -291,8 +291,8 @@
       "description": "",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "1,712",
-      "forks": "445",
+      "stars": "1,713",
+      "forks": "446",
       "addStars": "50",
       "contributors": [
         {
@@ -424,7 +424,7 @@
       "description": "A Minecraft: Java Edition Launcher for iOS based on PojavLauncher",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "21",
+      "stars": "20",
       "forks": "30",
       "addStars": "6",
       "contributors": [

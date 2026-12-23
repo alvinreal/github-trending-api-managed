@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 19:18:19 GMT",
+  "pubDate": "Tue, 22 Dec 2026 23:48:45 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,463",
-      "forks": "2,881",
+      "stars": "38,472",
+      "forks": "2,882",
       "addStars": "2,052",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "20,843",
+      "stars": "20,845",
       "forks": "1,229",
       "addStars": "602",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "31,971",
-      "forks": "2,126",
+      "stars": "31,974",
+      "forks": "2,125",
       "addStars": "761",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Quickstart configs for Nvim LSP",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,042",
+      "stars": "14,044",
       "forks": "2,520",
       "addStars": "61",
       "contributors": [
@@ -203,7 +203,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "2,405",
-      "forks": "676",
+      "forks": "677",
       "addStars": "460",
       "contributors": [
         {
@@ -272,7 +272,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "5,626",
-      "forks": "2,508",
+      "forks": "2,507",
       "addStars": "103",
       "contributors": [
         {
@@ -372,7 +372,7 @@
       "description": "Neovim file explorer: edit your filesystem like a buffer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,105",
+      "stars": "7,104",
       "forks": "281",
       "addStars": "210",
       "contributors": [
@@ -547,7 +547,7 @@
       "description": "Neovim config for the lazy",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "28,048",
+      "stars": "28,052",
       "forks": "1,839",
       "addStars": "192",
       "contributors": [
@@ -579,7 +579,7 @@
       "description": "Improve viewing Markdown in Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,349",
+      "stars": "5,350",
       "forks": "166",
       "addStars": "86",
       "contributors": [

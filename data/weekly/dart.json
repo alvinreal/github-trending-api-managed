@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Weekly Trending",
   "description": "Weekly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 19:18:19 GMT",
+  "pubDate": "Tue, 22 Dec 2026 23:48:45 GMT",
   "items": [
     {
       "title": "lollipopkit/ServerBox",
@@ -10,7 +10,7 @@
       "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,349",
+      "stars": "9,356",
       "forks": "619",
       "addStars": "113",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,957",
+      "stars": "22,960",
       "forks": "775",
       "addStars": "309",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "105,608",
-      "forks": "6,180",
+      "stars": "105,631",
+      "forks": "6,185",
       "addStars": "1,539",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Featuring powerful AI capabilities and supporting various e-book formats, it makes reading smarter and more focused.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,497",
+      "stars": "9,501",
       "forks": "709",
       "addStars": "89",
       "contributors": [
@@ -186,7 +186,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "5,362",
-      "forks": "4,189",
+      "forks": "4,190",
       "addStars": "9",
       "contributors": [
         {
@@ -218,7 +218,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "17,284",
-      "forks": "11,034",
+      "forks": "11,033",
       "addStars": "110",
       "contributors": [
         {
@@ -254,7 +254,7 @@
       "description": "App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,187",
+      "stars": "1,190",
       "forks": "229",
       "addStars": "88",
       "contributors": [
@@ -318,7 +318,7 @@
       "description": "「什锦铺」免费开源的内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定 | Flutter UI + Rust 核心 | Android / Windows / Linux | 无广告",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,200",
+      "stars": "2,201",
       "forks": "339",
       "addStars": "114",
       "contributors": [
@@ -387,7 +387,7 @@
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,146",
+      "stars": "5,145",
       "forks": "604",
       "addStars": "138",
       "contributors": [
@@ -424,8 +424,8 @@
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "181,771",
-      "forks": "31,539",
+      "stars": "181,775",
+      "forks": "31,538",
       "addStars": "205",
       "contributors": [
         {
@@ -461,7 +461,7 @@
       "description": "JARVIS AI APP FOR ANDROID AND WINDOWS (2K+ Downloads!)",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "174",
+      "stars": "175",
       "forks": "104",
       "addStars": "17",
       "contributors": [

@@ -3,7 +3,7 @@
     <title>GitHub Lua Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Lua Languages in GitHub</description>
-    <pubDate>Tue, 22 Dec 2026 19:18:19 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 23:48:45 GMT</pubDate>
     <item>
       <title>Flowseal/zapret-discord-youtube</title>
       <link>https://github.com/Flowseal/zapret-discord-youtube</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Flowseal/zapret-discord-youtube</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>38,463</stars>
-      <forks>2,881</forks>
+      <stars>38,472</stars>
+      <forks>2,882</forks>
       <addStars>2,052</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/iDvel/rime-ice</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>20,843</stars>
+      <stars>20,845</stars>
       <forks>1,229</forks>
       <addStars>602</addStars>
       <contributors>
@@ -82,8 +82,8 @@
       <guid>https://github.com/koreader/koreader</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>31,971</stars>
-      <forks>2,126</forks>
+      <stars>31,974</stars>
+      <forks>2,125</forks>
       <addStars>761</addStars>
       <contributors>
         <contributor>
@@ -120,7 +120,7 @@
       <guid>https://github.com/neovim/nvim-lspconfig</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>14,042</stars>
+      <stars>14,044</stars>
       <forks>2,520</forks>
       <addStars>61</addStars>
       <contributors>
@@ -210,7 +210,7 @@
       <language>Lua</language>
       <languageColor>#000080</languageColor>
       <stars>2,405</stars>
-      <forks>676</forks>
+      <forks>677</forks>
       <addStars>460</addStars>
       <contributors>
         <contributor>
@@ -281,7 +281,7 @@
       <language>Lua</language>
       <languageColor>#000080</languageColor>
       <stars>5,626</stars>
-      <forks>2,508</forks>
+      <forks>2,507</forks>
       <addStars>103</addStars>
       <contributors>
         <contributor>
@@ -384,7 +384,7 @@
       <guid>https://github.com/stevearc/oil.nvim</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>7,105</stars>
+      <stars>7,104</stars>
       <forks>281</forks>
       <addStars>210</addStars>
       <contributors>
@@ -564,7 +564,7 @@
       <guid>https://github.com/LazyVim/LazyVim</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>28,048</stars>
+      <stars>28,052</stars>
       <forks>1,839</forks>
       <addStars>192</addStars>
       <contributors>
@@ -597,7 +597,7 @@
       <guid>https://github.com/MeanderingProgrammer/render-markdown.nvim</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>5,349</stars>
+      <stars>5,350</stars>
       <forks>166</forks>
       <addStars>86</addStars>
       <contributors>

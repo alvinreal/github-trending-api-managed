@@ -2,7 +2,7 @@
   "title": "GitHub Astro Languages Monthly Trending",
   "description": "Monthly Trending of Astro Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 19:18:19 GMT",
+  "pubDate": "Tue, 22 Dec 2026 23:48:45 GMT",
   "items": [
     {
       "title": "arthelokyo/astrowind",
@@ -10,7 +10,7 @@
       "description": "⭕️ AstroWind: A free template using Astro v7 and Tailwind CSS v4. Astro starter theme.",
       "language": "Astro",
       "languageColor": "#ff5a03",
-      "stars": "6,212",
+      "stars": "6,213",
       "forks": "1,717",
       "addStars": "76",
       "contributors": [
@@ -48,7 +48,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "26",
-      "forks": "196",
+      "forks": "198",
       "addStars": "6",
       "contributors": [
         {
@@ -85,7 +85,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "125",
-      "forks": "323",
+      "forks": "326",
       "addStars": "9",
       "contributors": [
         {
@@ -154,7 +154,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "4,527",
-      "forks": "911",
+      "forks": "912",
       "addStars": "31",
       "contributors": [
         {
@@ -213,33 +213,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/4465059?s=40&v=4",
           "name": "exzacklyright",
           "url": "https://github.com/exzacklyright"
-        }
-      ]
-    },
-    {
-      "title": "planetabhi/riseofmachine",
-      "url": "https://github.com/planetabhi/riseofmachine",
-      "description": "AI tools curated by autonomous AI agents for makers and SMBs",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": "124",
-      "forks": "144",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1704622?s=40&v=4",
-          "name": "planetabhi",
-          "url": "https://github.com/planetabhi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10821980?s=40&v=4",
-          "name": "steveebenezer",
-          "url": "https://github.com/steveebenezer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
         }
       ]
     },
@@ -340,7 +313,7 @@
       "description": "Long list of geospatial tools and resources",
       "language": "Astro",
       "languageColor": "#ff5a03",
-      "stars": "5,423",
+      "stars": "5,424",
       "forks": "935",
       "addStars": "45",
       "contributors": [

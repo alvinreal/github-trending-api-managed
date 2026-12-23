@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 19:18:19 GMT",
+  "pubDate": "Tue, 22 Dec 2026 23:48:45 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -10,7 +10,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,533",
+      "stars": "38,534",
       "forks": "9,401",
       "addStars": "561",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "767",
+      "stars": "774",
       "forks": "79",
       "addStars": "468",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,554",
-      "forks": "15,786",
+      "stars": "34,555",
+      "forks": "15,787",
       "addStars": "449",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,767",
-      "forks": "11,154",
+      "stars": "30,770",
+      "forks": "11,155",
       "addStars": "462",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,653",
-      "forks": "8,814",
+      "stars": "67,662",
+      "forks": "8,815",
       "addStars": "2,397",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,783",
-      "forks": "540",
+      "stars": "5,787",
+      "forks": "541",
       "addStars": "739",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,151",
+      "stars": "1,152",
       "forks": "156",
       "addStars": "492",
       "contributors": [
@@ -439,8 +439,8 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,558",
-      "forks": "4,137",
+      "stars": "41,560",
+      "forks": "4,138",
       "addStars": "790",
       "contributors": [
         {
@@ -476,8 +476,8 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,881",
-      "forks": "3,484",
+      "stars": "15,888",
+      "forks": "3,486",
       "addStars": "501",
       "contributors": [
         {
@@ -513,8 +513,8 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,519",
-      "forks": "374",
+      "stars": "2,521",
+      "forks": "377",
       "addStars": "401",
       "contributors": [
         {
@@ -577,7 +577,7 @@
       "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,869",
+      "stars": "5,871",
       "forks": "5,204",
       "addStars": "246",
       "contributors": [
@@ -599,7 +599,7 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "850",
+      "stars": "856",
       "forks": "48",
       "addStars": "402",
       "contributors": [
@@ -626,8 +626,8 @@
       "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "13,894",
-      "forks": "653",
+      "stars": "13,898",
+      "forks": "654",
       "addStars": "325",
       "contributors": [
         {

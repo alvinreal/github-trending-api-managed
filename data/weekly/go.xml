@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Go Languages in GitHub</description>
-    <pubDate>Tue, 22 Dec 2026 19:18:19 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 23:48:45 GMT</pubDate>
     <item>
       <title>aquasecurity/trivy</title>
       <link>https://github.com/aquasecurity/trivy</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/aquasecurity/trivy</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>41,289</stars>
-      <forks>1,114</forks>
+      <stars>41,294</stars>
+      <forks>1,116</forks>
       <addStars>1,086</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/t8y2/motty</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,253</stars>
-      <forks>486</forks>
+      <stars>5,258</stars>
+      <forks>488</forks>
       <addStars>973</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/aldinokemal/go-whatsapp-web-multidevice</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,321</stars>
-      <forks>1,303</forks>
+      <stars>5,322</stars>
+      <forks>1,304</forks>
       <addStars>116</addStars>
       <contributors>
         <contributor>
@@ -120,7 +120,7 @@
       <guid>https://github.com/sundowndev/phoneinfoga</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>19,077</stars>
+      <stars>19,080</stars>
       <forks>6,655</forks>
       <addStars>183</addStars>
       <contributors>
@@ -153,8 +153,8 @@
       <guid>https://github.com/ollama/ollama</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>191,075</stars>
-      <forks>19,817</forks>
+      <stars>191,088</stars>
+      <forks>19,825</forks>
       <addStars>950</addStars>
       <contributors>
         <contributor>
@@ -191,8 +191,8 @@
       <guid>https://github.com/HuskerMinion/techo5</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>1,894</stars>
-      <forks>232</forks>
+      <stars>1,901</stars>
+      <forks>233</forks>
       <addStars>454</addStars>
       <contributors>
         <contributor>
@@ -229,8 +229,8 @@
       <guid>https://github.com/betterleaks/betterleaks</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,657</stars>
-      <forks>283</forks>
+      <stars>3,662</stars>
+      <forks>284</forks>
       <addStars>306</addStars>
       <contributors>
         <contributor>
@@ -262,8 +262,8 @@
       <guid>https://github.com/mudler/LocalAI</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>51,085</stars>
-      <forks>4,730</forks>
+      <stars>51,089</stars>
+      <forks>4,732</forks>
       <addStars>196</addStars>
       <contributors>
         <contributor>
@@ -290,8 +290,8 @@
       <guid>https://github.com/dagucloud/dagu</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>4,896</stars>
-      <forks>496</forks>
+      <stars>4,900</stars>
+      <forks>498</forks>
       <addStars>66</addStars>
       <contributors>
         <contributor>
@@ -323,8 +323,8 @@
       <guid>https://github.com/eugenioenko/ttt</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>1,464</stars>
-      <forks>181</forks>
+      <stars>1,466</stars>
+      <forks>183</forks>
       <addStars>160</addStars>
       <contributors>
         <contributor>
@@ -356,8 +356,8 @@
       <guid>https://github.com/HelixDB/helix-foundry</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,801</stars>
-      <forks>383</forks>
+      <stars>2,804</stars>
+      <forks>386</forks>
       <addStars>182</addStars>
       <contributors>
         <contributor>
@@ -427,8 +427,8 @@
       <guid>https://github.com/Armur-Ai/Pentest-Swarm-AI</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,800</stars>
-      <forks>754</forks>
+      <stars>3,803</stars>
+      <forks>755</forks>
       <addStars>243</addStars>
       <contributors>
         <contributor>
@@ -465,8 +465,8 @@
       <guid>https://github.com/meshery/meshery</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>12,628</stars>
-      <forks>4,603</forks>
+      <stars>12,632</stars>
+      <forks>4,607</forks>
       <addStars>120</addStars>
       <contributors>
         <contributor>
@@ -503,7 +503,7 @@
       <guid>https://github.com/pocket-id/pocket-id</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>11,152</stars>
+      <stars>11,159</stars>
       <forks>388</forks>
       <addStars>183</addStars>
       <contributors>
@@ -569,7 +569,7 @@
       <guid>https://github.com/traefik/traefik</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>66,122</stars>
+      <stars>66,124</stars>
       <forks>6,404</forks>
       <addStars>141</addStars>
       <contributors>
@@ -607,8 +607,8 @@
       <guid>https://github.com/vllm-project/semantic-router</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>6,860</stars>
-      <forks>1,265</forks>
+      <stars>6,862</stars>
+      <forks>1,267</forks>
       <addStars>142</addStars>
       <contributors>
         <contributor>
@@ -640,7 +640,7 @@
       <guid>https://github.com/Christ9038/Ydisks-Xianyu-Helper</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,916</stars>
+      <stars>2,925</stars>
       <forks>744</forks>
       <addStars>229</addStars>
       <contributors>
@@ -678,8 +678,8 @@
       <guid>https://github.com/external-secrets/external-secrets</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>7,016</stars>
-      <forks>1,530</forks>
+      <stars>7,017</stars>
+      <forks>1,531</forks>
       <addStars>17</addStars>
       <contributors>
         <contributor>
@@ -706,7 +706,7 @@
       <guid>https://github.com/abhinavxd/libredesk</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,698</stars>
+      <stars>5,700</stars>
       <forks>533</forks>
       <addStars>1,010</addStars>
       <contributors>

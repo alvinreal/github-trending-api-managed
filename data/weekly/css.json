@@ -2,7 +2,7 @@
   "title": "GitHub Css Languages Weekly Trending",
   "description": "Weekly Trending of Css Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 19:18:19 GMT",
+  "pubDate": "Tue, 22 Dec 2026 23:48:45 GMT",
   "items": [
     {
       "title": "animate-css/animate.css",
@@ -10,8 +10,8 @@
       "description": "🍿 A cross-browser library of CSS animations. As easy to use as an easy thing.",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "83,159",
-      "forks": "15,842",
+      "stars": "83,160",
+      "forks": "15,838",
       "addStars": "47",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "10,726",
+      "stars": "10,728",
       "forks": "1,788",
       "addStars": "52",
       "contributors": [
@@ -175,8 +175,8 @@
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "72,079",
-      "forks": "4,186",
+      "stars": "72,114",
+      "forks": "4,189",
       "addStars": "1,678",
       "contributors": [
         {

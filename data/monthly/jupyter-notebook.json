@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 19:18:19 GMT",
+  "pubDate": "Tue, 22 Dec 2026 23:48:45 GMT",
   "items": [
     {
       "title": "openai/openai-cookbook",
@@ -11,7 +11,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "78,641",
-      "forks": "13,228",
+      "forks": "13,223",
       "addStars": "1,490",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,630",
-      "forks": "6,970",
+      "stars": "56,636",
+      "forks": "6,972",
       "addStars": "1,757",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,814",
+      "stars": "23,816",
       "forks": "2,806",
       "addStars": "697",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,934",
-      "forks": "4,600",
+      "stars": "40,937",
+      "forks": "4,601",
       "addStars": "1,362",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "83,910",
-      "forks": "27,460",
+      "stars": "83,922",
+      "forks": "27,463",
       "addStars": "3,284",
       "contributors": [
         {
@@ -207,7 +207,7 @@
       "description": "Google Research",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "39,871",
+      "stars": "39,873",
       "forks": "8,563",
       "addStars": "660",
       "contributors": [
@@ -276,8 +276,8 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,326",
-      "forks": "7,991",
+      "stars": "8,328",
+      "forks": "7,992",
       "addStars": "294",
       "contributors": [
         {
@@ -308,8 +308,8 @@
       "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,970",
-      "forks": "1,479",
+      "stars": "7,972",
+      "forks": "1,480",
       "addStars": "255",
       "contributors": [
         {
@@ -382,8 +382,8 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,301",
-      "forks": "2,877",
+      "stars": "18,302",
+      "forks": "2,878",
       "addStars": "353",
       "contributors": [
         {
@@ -419,8 +419,8 @@
       "description": "21 Lessons, Get Started Building with Generative AI",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "125,841",
-      "forks": "68,005",
+      "stars": "125,845",
+      "forks": "68,008",
       "addStars": "2,050",
       "contributors": [
         {
@@ -451,7 +451,7 @@
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,158",
+      "stars": "18,159",
       "forks": "4,564",
       "addStars": "206",
       "contributors": [
@@ -483,7 +483,7 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,390",
+      "stars": "110,393",
       "forks": "17,081",
       "addStars": "1,774",
       "contributors": [
@@ -557,8 +557,8 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,659",
-      "forks": "3,857",
+      "stars": "26,665",
+      "forks": "3,861",
       "addStars": "786",
       "contributors": [
         {
@@ -611,8 +611,8 @@
       "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,568",
-      "forks": "9,159",
+      "stars": "47,573",
+      "forks": "9,160",
       "addStars": "654",
       "contributors": [
         {
@@ -648,7 +648,7 @@
       "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "50,483",
+      "stars": "50,484",
       "forks": "7,864",
       "addStars": "417",
       "contributors": [
