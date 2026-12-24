@@ -3,7 +3,7 @@
     <title>GitHub Svelte Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Svelte Languages in GitHub</description>
-    <pubDate>Wed, 23 Dec 2026 23:43:19 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 01:18:17 GMT</pubDate>
     <item>
       <title>open-webui/open-webui</title>
       <link>https://github.com/open-webui/open-webui</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/open-webui/open-webui</guid>
       <language>Svelte</language>
       <languageColor>#ff3e00</languageColor>
-      <stars>161,863</stars>
-      <forks>23,455</forks>
+      <stars>161,870</stars>
+      <forks>23,456</forks>
       <addStars>732</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/open-webui/desktop</guid>
       <language>Svelte</language>
       <languageColor>#ff3e00</languageColor>
-      <stars>3,454</stars>
+      <stars>3,456</stars>
       <forks>316</forks>
       <addStars>61</addStars>
       <contributors>

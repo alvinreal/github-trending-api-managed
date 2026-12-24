@@ -2,7 +2,7 @@
   "title": "GitHub Clojure Languages Monthly Trending",
   "description": "Monthly Trending of Clojure Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "metabase/metabase",
@@ -10,9 +10,9 @@
       "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data 📊",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "51,102",
+      "stars": "51,103",
       "forks": "7,175",
-      "addStars": "704",
+      "addStars": "705",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1455846?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link: http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "46,041",
+      "stars": "46,043",
       "forks": "2,930",
-      "addStars": "462",
+      "addStars": "475",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/479169?s=40&v=4",
@@ -197,7 +197,7 @@
       "languageColor": "#db5855",
       "stars": "4,665",
       "forks": "290",
-      "addStars": "22",
+      "addStars": "21",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/284934?s=40&v=4",
@@ -234,7 +234,7 @@
       "languageColor": "#db5855",
       "stars": "82,260",
       "forks": "3,194",
-      "addStars": "139",
+      "addStars": "141",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/285292?s=40&v=4",

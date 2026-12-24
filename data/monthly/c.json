@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "Genymobile/scrcpy",
@@ -10,9 +10,9 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,954",
-      "forks": "14,523",
-      "addStars": "3,737",
+      "stars": "158,958",
+      "forks": "14,524",
+      "addStars": "3,739",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/543275?s=40&v=4",
@@ -49,7 +49,7 @@
       "languageColor": "#555555",
       "stars": "28,553",
       "forks": "2,788",
-      "addStars": "381",
+      "addStars": "383",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/750081?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "142,828",
-      "forks": "8,802",
-      "addStars": "1,806",
+      "stars": "142,836",
+      "forks": "8,796",
+      "addStars": "1,854",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1462282?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,845",
+      "stars": "29,846",
       "forks": "13,761",
-      "addStars": "566",
+      "addStars": "581",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/19352056?s=40&v=4",
@@ -160,7 +160,7 @@
       "languageColor": "#555555",
       "stars": "1,750",
       "forks": "418",
-      "addStars": "242",
+      "addStars": "250",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/15661096?s=40&v=4",
@@ -195,9 +195,9 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,271",
+      "stars": "17,274",
       "forks": "3,261",
-      "addStars": "249",
+      "addStars": "261",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2100061?s=40&v=4",
@@ -232,9 +232,9 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "34,607",
-      "forks": "8,453",
-      "addStars": "1,862",
+      "stars": "34,608",
+      "forks": "8,445",
+      "addStars": "1,707",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/201187?s=40&v=4",
@@ -269,9 +269,9 @@
       "description": "eBPF-based security platform",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,954",
-      "forks": "336",
-      "addStars": "2,755",
+      "stars": "2,956",
+      "forks": "335",
+      "addStars": "2,716",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/677393?s=40&v=4",
@@ -308,7 +308,7 @@
       "languageColor": "#555555",
       "stars": "28,151",
       "forks": "1,615",
-      "addStars": "456",
+      "addStars": "442",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
@@ -343,9 +343,9 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "766",
+      "stars": "768",
       "forks": "110",
-      "addStars": "241",
+      "addStars": "242",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/43535027?s=40&v=4",
@@ -380,9 +380,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,112",
-      "forks": "279",
-      "addStars": "1,434",
+      "stars": "3,130",
+      "forks": "280",
+      "addStars": "1,560",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
@@ -419,7 +419,7 @@
       "languageColor": "#555555",
       "stars": "3,172",
       "forks": "230",
-      "addStars": "1,233",
+      "addStars": "1,124",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/17293844?s=40&v=4",
@@ -456,7 +456,7 @@
       "languageColor": "#555555",
       "stars": "7,455",
       "forks": "2,968",
-      "addStars": "218",
+      "addStars": "219",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/240717?s=40&v=4",
@@ -491,9 +491,9 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "15,069",
+      "stars": "15,071",
       "forks": "1,361",
-      "addStars": "1,503",
+      "addStars": "1,524",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/72637910?s=40&v=4",
@@ -528,8 +528,8 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "64,899",
-      "forks": "28,788",
+      "stars": "64,898",
+      "forks": "28,782",
       "addStars": "615",
       "contributors": [
         {
@@ -565,9 +565,9 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,523",
+      "stars": "25,524",
       "forks": "1,803",
-      "addStars": "463",
+      "addStars": "477",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/628593?s=40&v=4",

@@ -2,7 +2,7 @@
   "title": "GitHub Blade Languages Daily Trending",
   "description": "Daily Trending of Blade Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "laravel/laravel",
@@ -11,8 +11,8 @@
       "language": "Blade",
       "languageColor": "#f7523f",
       "stars": "85,605",
-      "forks": "24,677",
-      "addStars": "35",
+      "forks": "24,673",
+      "addStars": "26",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/463230?s=40&v=4",

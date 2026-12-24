@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Monthly Trending",
   "description": "Monthly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "apache/spark",
@@ -195,7 +195,7 @@
       "description": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "300",
+      "stars": "301",
       "forks": "187",
       "addStars": "21",
       "contributors": [
@@ -444,7 +444,7 @@
       "description": "Berkeley's Spatial Array Generator",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "1,651",
+      "stars": "1,652",
       "forks": "320",
       "addStars": "61",
       "contributors": [

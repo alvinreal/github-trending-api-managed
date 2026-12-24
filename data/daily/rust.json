@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "ruvnet/RuView",
@@ -10,8 +10,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,030",
-      "forks": "14,178",
+      "stars": "110,074",
+      "forks": "14,181",
       "addStars": "649",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,824",
-      "forks": "721",
+      "stars": "5,827",
+      "forks": "720",
       "addStars": "246",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "34,200",
+      "stars": "34,201",
       "forks": "3,563",
       "addStars": "36",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "73,187",
+      "stars": "73,189",
       "forks": "3,686",
       "addStars": "82",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "121,942",
-      "forks": "16,265",
+      "stars": "121,950",
+      "forks": "16,228",
       "addStars": "111",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,811",
+      "stars": "13,818",
       "forks": "1,033",
       "addStars": "640",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,957",
+      "stars": "23,963",
       "forks": "2,791",
       "addStars": "269",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "97,483",
+      "stars": "97,484",
       "forks": "5,296",
       "addStars": "54",
       "contributors": [
@@ -323,8 +323,8 @@
       "description": "An extremely fast Python linter and code formatter, written in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "52,068",
-      "forks": "2,851",
+      "stars": "52,070",
+      "forks": "2,852",
       "addStars": "37",
       "contributors": [
         {
@@ -355,7 +355,7 @@
       "description": "A high-performance observability data pipeline.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,198",
+      "stars": "23,200",
       "forks": "2,501",
       "addStars": "5",
       "contributors": [
@@ -424,8 +424,8 @@
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,706",
-      "forks": "4,550",
+      "stars": "32,708",
+      "forks": "4,551",
       "addStars": "142",
       "contributors": [
         {
@@ -461,8 +461,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "34,596",
-      "forks": "1,127",
+      "stars": "34,693",
+      "forks": "1,129",
       "addStars": "1,659",
       "contributors": [
         {
@@ -498,8 +498,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "137,236",
-      "forks": "22,704",
+      "stars": "137,251",
+      "forks": "22,705",
       "addStars": "274",
       "contributors": [
         {
@@ -604,8 +604,8 @@
       "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,514",
-      "forks": "1,433",
+      "stars": "26,515",
+      "forks": "1,432",
       "addStars": "15",
       "contributors": [
         {
@@ -668,7 +668,7 @@
       "description": "Turn your coding agents into research agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,982",
+      "stars": "8,983",
       "forks": "657",
       "addStars": "18",
       "contributors": [
@@ -705,7 +705,7 @@
       "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,450",
+      "stars": "4,453",
       "forks": "425",
       "addStars": "29",
       "contributors": [

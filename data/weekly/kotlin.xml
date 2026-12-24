@@ -3,7 +3,7 @@
     <title>GitHub Kotlin Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Kotlin Languages in GitHub</description>
-    <pubDate>Wed, 23 Dec 2026 23:43:19 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 01:18:17 GMT</pubDate>
     <item>
       <title>realidkroo/Mochy-Music</title>
       <link>https://github.com/realidkroo/Mochy-Music</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/realidkroo/Mochy-Music</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>10,379</stars>
+      <stars>10,392</stars>
       <forks>368</forks>
-      <addStars>2,167</addStars>
+      <addStars>2,182</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/123474119?s=40&amp;v=4</avatar>
@@ -51,7 +51,7 @@
       <languageColor>#A97BFF</languageColor>
       <stars>1,336</stars>
       <forks>148</forks>
-      <addStars>444</addStars>
+      <addStars>464</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/29881338?s=40&amp;v=4</avatar>
@@ -87,9 +87,9 @@
       <guid>https://github.com/maxrave-dev/SimpMusic</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>15,105</stars>
+      <stars>15,107</stars>
       <forks>917</forks>
-      <addStars>340</addStars>
+      <addStars>325</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/113747128?s=40&amp;v=4</avatar>
@@ -125,9 +125,9 @@
       <guid>https://github.com/sudiptacmd/homedroid</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>4,753</stars>
-      <forks>453</forks>
-      <addStars>876</addStars>
+      <stars>4,759</stars>
+      <forks>454</forks>
+      <addStars>915</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/56980003?s=40&amp;v=4</avatar>
@@ -158,9 +158,9 @@
       <guid>https://github.com/RikkaApps/Shizuku</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>37,645</stars>
-      <forks>4,138</forks>
-      <addStars>814</addStars>
+      <stars>37,652</stars>
+      <forks>4,140</forks>
+      <addStars>788</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/12999176?s=40&amp;v=4</avatar>
@@ -198,7 +198,7 @@
       <languageColor>#A97BFF</languageColor>
       <stars>340</stars>
       <forks>32</forks>
-      <addStars>106</addStars>
+      <addStars>113</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/105504280?s=40&amp;v=4</avatar>
@@ -224,6 +224,44 @@
           <avatar>https://avatars.githubusercontent.com/u/50238787?s=40&amp;v=4</avatar>
           <name>KabirSinghBhatia</name>
           <url>https://github.com/KabirSinghBhatia</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>fw867/hypercar</title>
+      <link>https://github.com/fw867/hypercar</link>
+      <description>安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay</description>
+      <guid>https://github.com/fw867/hypercar</guid>
+      <language>Kotlin</language>
+      <languageColor>#A97BFF</languageColor>
+      <stars>507</stars>
+      <forks>75</forks>
+      <addStars>157</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2239543?s=40&amp;v=4</avatar>
+          <name>fw867</name>
+          <url>https://github.com/fw867</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/15059760?s=40&amp;v=4</avatar>
+          <name>AapeAlex</name>
+          <url>https://github.com/AapeAlex</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/36808766?s=40&amp;v=4</avatar>
+          <name>ghhccghk</name>
+          <url>https://github.com/ghhccghk</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
+          <name>cursoragent</name>
+          <url>https://github.com/cursoragent</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12139431?s=40&amp;v=4</avatar>
+          <name>ArchieMeng</name>
+          <url>https://github.com/ArchieMeng</url>
         </contributor>
       </contributors>
     </item>
@@ -262,9 +300,9 @@
       <guid>https://github.com/ReVanced/revanced-manager</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>30,537</stars>
-      <forks>1,208</forks>
-      <addStars>117</addStars>
+      <stars>30,539</stars>
+      <forks>1,209</forks>
+      <addStars>108</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/93124920?s=40&amp;v=4</avatar>
@@ -333,7 +371,7 @@
       <guid>https://github.com/Yigder/Prism</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>1,075</stars>
+      <stars>1,076</stars>
       <forks>86</forks>
       <addStars>100</addStars>
       <contributors>
@@ -371,9 +409,9 @@
       <guid>https://github.com/tiann/KernelSU</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>22,506</stars>
+      <stars>22,511</stars>
       <forks>5,754</forks>
-      <addStars>415</addStars>
+      <addStars>423</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/4233744?s=40&amp;v=4</avatar>
@@ -448,8 +486,8 @@
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
       <stars>1,628</stars>
-      <forks>142</forks>
-      <addStars>396</addStars>
+      <forks>143</forks>
+      <addStars>271</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/78946189?s=40&amp;v=4</avatar>
@@ -485,7 +523,7 @@
       <guid>https://github.com/compose-miuix-ui/miuix</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>2,118</stars>
+      <stars>2,120</stars>
       <forks>164</forks>
       <addStars>143</addStars>
       <contributors>
@@ -515,7 +553,7 @@
       <languageColor>#A97BFF</languageColor>
       <stars>5,032</stars>
       <forks>440</forks>
-      <addStars>114</addStars>
+      <addStars>113</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/66936649?s=40&amp;v=4</avatar>
@@ -546,9 +584,9 @@
       <guid>https://github.com/breezy-weather/breezy-weather</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>12,521</stars>
+      <stars>12,523</stars>
       <forks>472</forks>
-      <addStars>159</addStars>
+      <addStars>167</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1449159?s=40&amp;v=4</avatar>
@@ -579,7 +617,7 @@
       <guid>https://github.com/mihonapp/mihon</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>26,483</stars>
+      <stars>26,484</stars>
       <forks>2,036</forks>
       <addStars>242</addStars>
       <contributors>

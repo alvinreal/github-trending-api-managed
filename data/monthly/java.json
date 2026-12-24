@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -10,9 +10,9 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,563",
-      "forks": "9,414",
-      "addStars": "602",
+      "stars": "38,591",
+      "forks": "9,416",
+      "addStars": "610",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2271511?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,432",
-      "forks": "15,789",
-      "addStars": "487",
+      "stars": "34,452",
+      "forks": "15,790",
+      "addStars": "494",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8959638?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "791",
+      "stars": "794",
       "forks": "81",
-      "addStars": "471",
+      "addStars": "478",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/174107281?s=40&v=4",
@@ -99,14 +99,14 @@
           "url": "https://github.com/ErrorxCode"
         },
         {
+          "avatar": "https://avatars.githubusercontent.com/u/81681912?s=40&v=4",
+          "name": "ShivamXD6",
+          "url": "https://github.com/ShivamXD6"
+        },
+        {
           "avatar": "https://avatars.githubusercontent.com/u/289193971?s=40&v=4",
           "name": "socsieuquaypro-sketch",
           "url": "https://github.com/socsieuquaypro-sketch"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/153605036?s=40&v=4",
-          "name": "Capricornus007",
-          "url": "https://github.com/Capricornus007"
         }
       ]
     },
@@ -118,7 +118,7 @@
       "languageColor": "#b07219",
       "stars": "30,779",
       "forks": "11,169",
-      "addStars": "457",
+      "addStars": "448",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/56611696?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,734",
-      "forks": "8,832",
-      "addStars": "2,371",
+      "stars": "67,739",
+      "forks": "8,834",
+      "addStars": "2,368",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31106828?s=40&v=4",
@@ -186,8 +186,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "5,802",
-      "forks": "546",
-      "addStars": "742",
+      "forks": "547",
+      "addStars": "745",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/118716522?s=40&v=4",
@@ -224,7 +224,7 @@
       "languageColor": "#b07219",
       "stars": "1,168",
       "forks": "160",
-      "addStars": "499",
+      "addStars": "506",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/56937889?s=40&v=4",
@@ -245,11 +245,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/320154568?s=40&v=4",
           "name": "AuriSolCorues",
           "url": "https://github.com/AuriSolCorues"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/360023258?s=40&v=4",
-          "name": "hubowey",
-          "url": "https://github.com/hubowey"
         }
       ]
     },
@@ -260,8 +255,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "839",
-      "forks": "257",
-      "addStars": "110",
+      "forks": "258",
+      "addStars": "113",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/198057285?s=40&v=4",
@@ -298,7 +293,7 @@
       "languageColor": "#b07219",
       "stars": "4,916",
       "forks": "1,089",
-      "addStars": "229",
+      "addStars": "223",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/277251?s=40&v=4",
@@ -333,9 +328,9 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,583",
-      "forks": "4,139",
-      "addStars": "789",
+      "stars": "41,584",
+      "forks": "4,140",
+      "addStars": "798",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/17365767?s=40&v=4",
@@ -372,7 +367,7 @@
       "languageColor": "#b07219",
       "stars": "16,059",
       "forks": "3,460",
-      "addStars": "100",
+      "addStars": "99",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1279749?s=40&v=4",
@@ -404,7 +399,7 @@
       "languageColor": "#b07219",
       "stars": "6,374",
       "forks": "1,273",
-      "addStars": "164",
+      "addStars": "158",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6242627?s=40&v=4",
@@ -439,7 +434,7 @@
       "description": "Telegram client based on Android sources with new features",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,089",
+      "stars": "2,088",
       "forks": "657",
       "addStars": "643",
       "contributors": [
@@ -477,8 +472,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "5,879",
-      "forks": "5,211",
-      "addStars": "256",
+      "forks": "5,212",
+      "addStars": "261",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/112948305?s=40&v=4",
@@ -498,9 +493,9 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,910",
-      "forks": "3,488",
-      "addStars": "523",
+      "stars": "15,911",
+      "forks": "3,489",
+      "addStars": "552",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/994036?s=40&v=4",
@@ -537,7 +532,7 @@
       "languageColor": "#b07219",
       "stars": "2,530",
       "forks": "378",
-      "addStars": "401",
+      "addStars": "405",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/73614708?s=40&v=4",
@@ -610,7 +605,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "10,203",
-      "forks": "4,036",
+      "forks": "4,025",
       "addStars": "96",
       "contributors": [
         {
@@ -646,9 +641,9 @@
       "description": "The API and the developer guide for Shizuku and Sui.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,993",
+      "stars": "2,994",
       "forks": "1,432",
-      "addStars": "179",
+      "addStars": "183",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/12999176?s=40&v=4",
@@ -685,7 +680,7 @@
       "languageColor": "#b07219",
       "stars": "13,910",
       "forks": "654",
-      "addStars": "326",
+      "addStars": "336",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2387841?s=40&v=4",

@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "anomalyco/rune",
@@ -10,8 +10,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,253",
-      "forks": "642",
+      "stars": "14,264",
+      "forks": "643",
       "addStars": "6,430",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "137,236",
-      "forks": "22,704",
+      "stars": "137,251",
+      "forks": "22,705",
       "addStars": "6,628",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,496",
+      "stars": "5,500",
       "forks": "477",
       "addStars": "2,231",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "72,712",
+      "stars": "72,714",
       "forks": "3,504",
       "addStars": "5,794",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,030",
-      "forks": "14,178",
+      "stars": "110,074",
+      "forks": "14,181",
       "addStars": "5,411",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,714",
-      "forks": "2,088",
+      "stars": "24,729",
+      "forks": "2,089",
       "addStars": "16,573",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "34,596",
-      "forks": "1,127",
+      "stars": "34,693",
+      "forks": "1,129",
       "addStars": "31,784",
       "contributors": [
         {
@@ -254,7 +254,7 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,603",
+      "stars": "6,610",
       "forks": "357",
       "addStars": "5,337",
       "contributors": [
@@ -291,8 +291,8 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,166",
-      "forks": "3,407",
+      "stars": "24,170",
+      "forks": "3,406",
       "addStars": "4,703",
       "contributors": [
         {
@@ -365,8 +365,8 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "27,031",
-      "forks": "2,710",
+      "stars": "27,034",
+      "forks": "2,711",
       "addStars": "1,611",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,957",
+      "stars": "23,963",
       "forks": "2,791",
       "addStars": "2,037",
       "contributors": [
@@ -434,7 +434,7 @@
       "description": "A high-performance observability data pipeline.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,198",
+      "stars": "23,200",
       "forks": "2,501",
       "addStars": "386",
       "contributors": [
@@ -466,8 +466,8 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,593",
-      "forks": "301",
+      "stars": "7,603",
+      "forks": "302",
       "addStars": "4,629",
       "contributors": [
         {

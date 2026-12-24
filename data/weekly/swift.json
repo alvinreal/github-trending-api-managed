@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "xtool-org/xtool",
@@ -10,8 +10,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "19,566",
-      "forks": "1,390",
+      "stars": "19,572",
+      "forks": "1,389",
       "addStars": "994",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,317",
+      "stars": "15,318",
       "forks": "797",
       "addStars": "948",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Agent S: the state-of-the-art open source computer use agents",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "13,313",
+      "stars": "13,314",
       "forks": "1,564",
       "addStars": "98",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "52,776",
-      "forks": "1,825",
+      "stars": "52,777",
+      "forks": "1,816",
       "addStars": "401",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,594",
-      "forks": "11,724",
+      "stars": "121,596",
+      "forks": "11,726",
       "addStars": "546",
       "contributors": [
         {
@@ -301,7 +301,7 @@
       "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "29,298",
+      "stars": "29,299",
       "forks": "2,779",
       "addStars": "121",
       "contributors": [
@@ -338,7 +338,7 @@
       "description": "The Photoshop alternative for Mac",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "19,393",
+      "stars": "19,395",
       "forks": "1,933",
       "addStars": "212",
       "contributors": [
@@ -407,7 +407,7 @@
       "description": "给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "1,739",
+      "stars": "1,744",
       "forks": "466",
       "addStars": "248",
       "contributors": [
@@ -430,43 +430,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/321772445?s=40&v=4",
           "name": "fengms2019",
           "url": "https://github.com/fengms2019"
-        }
-      ]
-    },
-    {
-      "title": "qeude/Defi",
-      "url": "https://github.com/qeude/Defi",
-      "description": "A fast, native scrollable-tiling window manager for macOS, inspired by Niri.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "375",
-      "forks": "30",
-      "addStars": "94",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19294297?s=40&v=4",
-          "name": "qeude",
-          "url": "https://github.com/qeude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/280983?s=40&v=4",
-          "name": "marvelph",
-          "url": "https://github.com/marvelph"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2290861?s=40&v=4",
-          "name": "johonathan",
-          "url": "https://github.com/johonathan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10338?s=40&v=4",
-          "name": "BrandonSmith",
-          "url": "https://github.com/BrandonSmith"
         }
       ]
     }

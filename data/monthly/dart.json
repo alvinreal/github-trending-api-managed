@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,9 +10,9 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "105,825",
-      "forks": "6,213",
-      "addStars": "5,623",
+      "stars": "105,839",
+      "forks": "6,214",
+      "addStars": "5,656",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/38380847?s=40&v=4",
@@ -49,7 +49,7 @@
       "languageColor": "#00B4AB",
       "stars": "5,057",
       "forks": "639",
-      "addStars": "2,930",
+      "addStars": "2,903",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/52587647?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,300",
+      "stars": "31,303",
       "forks": "2,019",
-      "addStars": "942",
+      "addStars": "951",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/24503581?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,350",
-      "forks": "3,370",
-      "addStars": "1,152",
+      "stars": "35,352",
+      "forks": "3,371",
+      "addStars": "1,142",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/114227601?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "A comic app",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,708",
+      "stars": "11,709",
       "forks": "728",
-      "addStars": "316",
+      "addStars": "306",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/67669799?s=40&v=4",
@@ -259,9 +259,9 @@
       "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,372",
+      "stars": "9,373",
       "forks": "620",
-      "addStars": "336",
+      "addStars": "352",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10864310?s=40&v=4",
@@ -293,7 +293,7 @@
       "languageColor": "#00B4AB",
       "stars": "2,646",
       "forks": "319",
-      "addStars": "714",
+      "addStars": "712",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/193412982?s=40&v=4",
@@ -328,9 +328,9 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,002",
+      "stars": "23,007",
       "forks": "780",
-      "addStars": "1,248",
+      "addStars": "1,261",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/30463115?s=40&v=4",
@@ -365,7 +365,7 @@
       "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "3,294",
+      "stars": "3,295",
       "forks": "482",
       "addStars": "283",
       "contributors": [
@@ -397,9 +397,9 @@
       "description": "App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,199",
+      "stars": "1,201",
       "forks": "229",
-      "addStars": "233",
+      "addStars": "242",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127765312?s=40&v=4",
@@ -434,7 +434,7 @@
       "description": "An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "62,302",
+      "stars": "62,303",
       "forks": "6,953",
       "addStars": "415",
       "contributors": [
@@ -471,9 +471,9 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,507",
+      "stars": "22,511",
       "forks": "1,948",
-      "addStars": "1,313",
+      "addStars": "1,332",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/114972867?s=40&v=4",
@@ -508,9 +508,9 @@
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "80,834",
+      "stars": "80,835",
       "forks": "6,534",
-      "addStars": "1,586",
+      "addStars": "1,572",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/86001920?s=40&v=4",
@@ -577,9 +577,9 @@
       "description": "Clash Mihomo for iOS/MacOS/Android/Windows/Linux",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,345",
+      "stars": "11,347",
       "forks": "701",
-      "addStars": "745",
+      "addStars": "722",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/167741400?s=40&v=4",

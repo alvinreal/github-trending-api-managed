@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "antirez/ds4",
@@ -10,9 +10,9 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,252",
+      "stars": "25,253",
       "forks": "2,476",
-      "addStars": "643",
+      "addStars": "656",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
@@ -49,7 +49,7 @@
       "languageColor": "#555555",
       "stars": "42,053",
       "forks": "8,587",
-      "addStars": "160",
+      "addStars": "162",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2510034?s=40&v=4",
@@ -86,7 +86,7 @@
       "languageColor": "#555555",
       "stars": "1,992",
       "forks": "293",
-      "addStars": "436",
+      "addStars": "517",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1311964?s=40&v=4",
@@ -155,7 +155,7 @@
       "languageColor": "#555555",
       "stars": "3,558",
       "forks": "303",
-      "addStars": "317",
+      "addStars": "288",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/78507032?s=40&v=4",
@@ -190,7 +190,7 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,858",
+      "stars": "11,860",
       "forks": "668",
       "addStars": "224",
       "contributors": [
@@ -264,9 +264,9 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,845",
+      "stars": "29,846",
       "forks": "13,761",
-      "addStars": "168",
+      "addStars": "183",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/19352056?s=40&v=4",
@@ -301,9 +301,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,112",
-      "forks": "279",
-      "addStars": "464",
+      "stars": "3,129",
+      "forks": "280",
+      "addStars": "643",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
@@ -340,7 +340,7 @@
       "languageColor": "#555555",
       "stars": "3,413",
       "forks": "844",
-      "addStars": "162",
+      "addStars": "141",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/37190?s=40&v=4",
@@ -375,9 +375,9 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "13,792",
+      "stars": "13,793",
       "forks": "1,562",
-      "addStars": "125",
+      "addStars": "160",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/467069?s=40&v=4",
@@ -412,9 +412,9 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,523",
+      "stars": "25,524",
       "forks": "1,803",
-      "addStars": "128",
+      "addStars": "129",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/628593?s=40&v=4",
@@ -451,7 +451,7 @@
       "languageColor": "#555555",
       "stars": "8,106",
       "forks": "1,438",
-      "addStars": "45",
+      "addStars": "41",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3520734?s=40&v=4",

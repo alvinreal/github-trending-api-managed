@@ -3,7 +3,7 @@
     <title>GitHub Java Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Java Languages in GitHub</description>
-    <pubDate>Wed, 23 Dec 2026 23:43:19 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 01:18:17 GMT</pubDate>
     <item>
       <title>keycloak/keycloak</title>
       <link>https://github.com/keycloak/keycloak</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/keycloak/keycloak</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>38,563</stars>
-      <forks>9,414</forks>
-      <addStars>163</addStars>
+      <stars>38,591</stars>
+      <forks>9,416</forks>
+      <addStars>162</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2271511?s=40&amp;v=4</avatar>
@@ -46,7 +46,7 @@
       <languageColor>#b07219</languageColor>
       <stars>1,168</stars>
       <forks>160</forks>
-      <addStars>274</addStars>
+      <addStars>246</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/56937889?s=40&amp;v=4</avatar>
@@ -68,11 +68,6 @@
           <name>AuriSolCorues</name>
           <url>https://github.com/AuriSolCorues</url>
         </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/360023258?s=40&amp;v=4</avatar>
-          <name>hubowey</name>
-          <url>https://github.com/hubowey</url>
-        </contributor>
       </contributors>
     </item>
     <item>
@@ -82,9 +77,9 @@
       <guid>https://github.com/opendataloader-project/opendataloader-pdf</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>30,768</stars>
+      <stars>30,771</stars>
       <forks>2,934</forks>
-      <addStars>311</addStars>
+      <addStars>320</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -121,8 +116,8 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>82,050</stars>
-      <forks>41,984</forks>
-      <addStars>162</addStars>
+      <forks>41,976</forks>
+      <addStars>158</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/914682?s=40&amp;v=4</avatar>
@@ -158,9 +153,9 @@
       <guid>https://github.com/open-metadata/OpenMetadata</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>16,165</stars>
+      <stars>16,166</stars>
       <forks>2,597</forks>
-      <addStars>124</addStars>
+      <addStars>113</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -197,7 +192,7 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>10,203</stars>
-      <forks>4,036</forks>
+      <forks>4,025</forks>
       <addStars>32</addStars>
       <contributors>
         <contributor>
@@ -236,7 +231,7 @@
       <languageColor>#b07219</languageColor>
       <stars>11,284</stars>
       <forks>1,316</forks>
-      <addStars>79</addStars>
+      <addStars>82</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/5411982?s=40&amp;v=4</avatar>
@@ -272,9 +267,9 @@
       <guid>https://github.com/unitycatalog/unitycatalog</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>4,411</stars>
+      <stars>4,412</stars>
       <forks>809</forks>
-      <addStars>780</addStars>
+      <addStars>772</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/132314663?s=40&amp;v=4</avatar>
@@ -348,9 +343,9 @@
       <guid>https://github.com/halo-dev/halo</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>40,836</stars>
+      <stars>40,837</stars>
       <forks>10,309</forks>
-      <addStars>144</addStars>
+      <addStars>152</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/21301288?s=40&amp;v=4</avatar>
@@ -381,9 +376,9 @@
       <guid>https://github.com/microg/GmsCore</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>15,910</stars>
-      <forks>3,488</forks>
-      <addStars>132</addStars>
+      <stars>15,911</stars>
+      <forks>3,489</forks>
+      <addStars>154</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/994036?s=40&amp;v=4</avatar>
@@ -421,7 +416,7 @@
       <languageColor>#b07219</languageColor>
       <stars>67,639</stars>
       <forks>21,592</forks>
-      <addStars>171</addStars>
+      <addStars>133</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/19151554?s=40&amp;v=4</avatar>
@@ -454,7 +449,7 @@
       <languageColor>#b07219</languageColor>
       <stars>877</stars>
       <forks>49</forks>
-      <addStars>241</addStars>
+      <addStars>208</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/32096750?s=40&amp;v=4</avatar>
@@ -480,9 +475,9 @@
       <guid>https://github.com/comet-ml/opik</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>23,702</stars>
+      <stars>23,703</stars>
       <forks>2,082</forks>
-      <addStars>77</addStars>
+      <addStars>67</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -518,9 +513,9 @@
       <guid>https://github.com/apache/kafka</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>34,432</stars>
-      <forks>15,789</forks>
-      <addStars>91</addStars>
+      <stars>34,452</stars>
+      <forks>15,790</forks>
+      <addStars>104</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/8959638?s=40&amp;v=4</avatar>
@@ -558,7 +553,7 @@
       <languageColor>#b07219</languageColor>
       <stars>95,002</stars>
       <forks>27,272</forks>
-      <addStars>127</addStars>
+      <addStars>83</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/582346?s=40&amp;v=4</avatar>
@@ -585,8 +580,8 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>5,879</stars>
-      <forks>5,211</forks>
-      <addStars>121</addStars>
+      <forks>5,212</forks>
+      <addStars>125</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/112948305?s=40&amp;v=4</avatar>
@@ -609,7 +604,7 @@
       <languageColor>#b07219</languageColor>
       <stars>2,530</stars>
       <forks>378</forks>
-      <addStars>162</addStars>
+      <addStars>132</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/73614708?s=40&amp;v=4</avatar>
@@ -679,7 +674,7 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>9,606</stars>
-      <forks>2,871</forks>
+      <forks>2,872</forks>
       <addStars>30</addStars>
       <contributors>
         <contributor>
@@ -716,9 +711,9 @@
       <guid>https://github.com/dbeaver/dbeaver</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>52,796</stars>
+      <stars>52,797</stars>
       <forks>4,524</forks>
-      <addStars>111</addStars>
+      <addStars>109</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/6398845?s=40&amp;v=4</avatar>

@@ -2,17 +2,17 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "openai/openai-cookbook",
       "url": "https://github.com/openai/openai-cookbook",
       "description": "Examples and guides for using the OpenAI API",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "78,662",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "78,665",
       "forks": "13,230",
-      "addStars": "1,447",
+      "addStars": "1,369",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/95656834?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,691",
+      "stars": "56,696",
       "forks": "6,974",
-      "addStars": "1,687",
+      "addStars": "1,666",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/346275?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,820",
+      "stars": "23,819",
       "forks": "2,811",
-      "addStars": "677",
+      "addStars": "675",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5498438?s=40&v=4",
@@ -123,7 +123,7 @@
       "languageColor": "#DA5B0B",
       "stars": "40,949",
       "forks": "4,603",
-      "addStars": "1,353",
+      "addStars": "1,357",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/143411590?s=40&v=4",
@@ -143,9 +143,9 @@
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "83,989",
-      "forks": "27,506",
-      "addStars": "3,339",
+      "stars": "83,992",
+      "forks": "27,509",
+      "addStars": "3,327",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/99078115?s=40&v=4",
@@ -175,9 +175,9 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,757",
+      "stars": "2,758",
       "forks": "586",
-      "addStars": "380",
+      "addStars": "383",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/161380339?s=40&v=4",
@@ -209,7 +209,7 @@
       "languageColor": "#DA5B0B",
       "stars": "39,889",
       "forks": "8,562",
-      "addStars": "661",
+      "addStars": "667",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6813603?s=40&v=4",
@@ -241,7 +241,7 @@
       "languageColor": "#DA5B0B",
       "stars": "18,304",
       "forks": "2,876",
-      "addStars": "357",
+      "addStars": "358",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3638972?s=40&v=4",
@@ -276,9 +276,9 @@
       "description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "6,270",
+      "stars": "6,271",
       "forks": "1,052",
-      "addStars": "391",
+      "addStars": "394",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5618407?s=40&v=4",
@@ -352,7 +352,7 @@
       "languageColor": "#DA5B0B",
       "stars": "8,339",
       "forks": "7,999",
-      "addStars": "302",
+      "addStars": "301",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/96339824?s=40&v=4",
@@ -382,9 +382,9 @@
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,161",
+      "stars": "18,162",
       "forks": "4,562",
-      "addStars": "205",
+      "addStars": "197",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/13262395?s=40&v=4",
@@ -414,9 +414,9 @@
       "description": "21 Lessons, Get Started Building with Generative AI",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "125,878",
-      "forks": "68,037",
-      "addStars": "2,045",
+      "stars": "125,879",
+      "forks": "68,040",
+      "addStars": "2,021",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/99078115?s=40&v=4",
@@ -447,7 +447,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "20,412",
-      "forks": "2,636",
+      "forks": "2,637",
       "addStars": "224",
       "contributors": [
         {
@@ -483,9 +483,9 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,682",
+      "stars": "26,683",
       "forks": "3,862",
-      "addStars": "789",
+      "addStars": "774",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/241138?s=40&v=4",
@@ -542,9 +542,9 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,430",
+      "stars": "110,433",
       "forks": "17,089",
-      "addStars": "1,764",
+      "addStars": "1,731",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5618407?s=40&v=4",
@@ -581,7 +581,7 @@
       "languageColor": "#DA5B0B",
       "stars": "8,177",
       "forks": "6,747",
-      "addStars": "19",
+      "addStars": "20",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
@@ -597,11 +597,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/5184014?s=40&v=4",
           "name": "parthea",
           "url": "https://github.com/parthea"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81719?s=40&v=4",
-          "name": "engelke",
-          "url": "https://github.com/engelke"
         }
       ]
     },
@@ -611,7 +606,7 @@
       "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "55,319",
+      "stars": "55,320",
       "forks": "6,433",
       "addStars": "237",
       "contributors": [
@@ -687,7 +682,7 @@
       "languageColor": "#DA5B0B",
       "stars": "50,488",
       "forks": "7,863",
-      "addStars": "419",
+      "addStars": "409",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8000987?s=40&v=4",

@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -47,8 +47,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,594",
-      "forks": "11,724",
+      "stars": "121,596",
+      "forks": "11,726",
       "addStars": "2,638",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,317",
+      "stars": "15,318",
       "forks": "797",
       "addStars": "1,087",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,835",
+      "stars": "15,838",
       "forks": "1,495",
       "addStars": "1,353",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "47,661",
+      "stars": "47,663",
       "forks": "3,049",
       "addStars": "491",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,334",
+      "stars": "8,335",
       "forks": "511",
       "addStars": "167",
       "contributors": [
@@ -402,8 +402,8 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "52,776",
-      "forks": "1,825",
+      "stars": "52,777",
+      "forks": "1,816",
       "addStars": "848",
       "contributors": [
         {
@@ -439,8 +439,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "19,566",
-      "forks": "1,390",
+      "stars": "19,572",
+      "forks": "1,389",
       "addStars": "3,725",
       "contributors": [
         {
@@ -476,7 +476,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,761",
+      "stars": "8,762",
       "forks": "503",
       "addStars": "869",
       "contributors": [
@@ -545,7 +545,7 @@
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "25,184",
+      "stars": "25,186",
       "forks": "2,182",
       "addStars": "501",
       "contributors": [

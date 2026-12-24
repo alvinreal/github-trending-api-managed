@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Weekly Trending",
   "description": "Weekly Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "monoscope-tech/monoscope",
@@ -10,9 +10,9 @@
       "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "2,272",
-      "forks": "97",
-      "addStars": "38",
+      "stars": "2,273",
+      "forks": "98",
+      "addStars": "35",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6564482?s=40&v=4",
@@ -39,7 +39,7 @@
       "languageColor": "#5e5086",
       "stars": "12,601",
       "forks": "523",
-      "addStars": "26",
+      "addStars": "25",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/37621?s=40&v=4",
@@ -103,7 +103,7 @@
       "languageColor": "#5e5086",
       "stars": "40,555",
       "forks": "2,002",
-      "addStars": "85",
+      "addStars": "94",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2818758?s=40&v=4",
@@ -139,8 +139,8 @@
       "language": "Haskell",
       "languageColor": "#5e5086",
       "stars": "47,359",
-      "forks": "4,096",
-      "addStars": "71",
+      "forks": "4,095",
+      "addStars": "79",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3044?s=40&v=4",
@@ -251,7 +251,7 @@
       "languageColor": "#5e5086",
       "stars": "27,801",
       "forks": "1,251",
-      "addStars": "17",
+      "addStars": "12",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1829294?s=40&v=4",
@@ -324,8 +324,8 @@
       "language": "Haskell",
       "languageColor": "#5e5086",
       "stars": "19,947",
-      "forks": "1,297",
-      "addStars": "51",
+      "forks": "1,290",
+      "addStars": "52",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2769109?s=40&v=4",
@@ -399,7 +399,7 @@
       "languageColor": "#5e5086",
       "stars": "4,874",
       "forks": "437",
-      "addStars": "14",
+      "addStars": "13",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10144?s=40&v=4",
@@ -436,7 +436,7 @@
       "languageColor": "#5e5086",
       "stars": "1,538",
       "forks": "105",
-      "addStars": "23",
+      "addStars": "15",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1443107?s=40&v=4",

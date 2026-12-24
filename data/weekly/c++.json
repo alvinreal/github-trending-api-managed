@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "deepseek-ai/3FS",
@@ -10,14 +10,19 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "12,539",
-      "forks": "1,316",
-      "addStars": "1,383",
+      "stars": "12,550",
+      "forks": "1,317",
+      "addStars": "1,847",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
           "name": "mrin9",
           "url": "https://github.com/mrin9"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7477599?s=40&v=4",
+          "name": "SF-Zhou",
+          "url": "https://github.com/SF-Zhou"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/25190284?s=40&v=4",
@@ -28,6 +33,11 @@
           "avatar": "https://avatars.githubusercontent.com/u/91060732?s=40&v=4",
           "name": "yigitkucuk",
           "url": "https://github.com/yigitkucuk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/112823272?s=40&v=4",
+          "name": "pty3595",
+          "url": "https://github.com/pty3595"
         }
       ]
     },
@@ -37,9 +47,9 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,618",
-      "forks": "1,654",
-      "addStars": "2,060",
+      "stars": "9,627",
+      "forks": "1,656",
+      "addStars": "1,970",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
@@ -74,9 +84,9 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,477",
-      "forks": "1,183",
-      "addStars": "271",
+      "stars": "13,478",
+      "forks": "1,175",
+      "addStars": "272",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1621693?s=40&v=4",
@@ -106,9 +116,9 @@
       "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "279",
+      "stars": "280",
       "forks": "170",
-      "addStars": "71",
+      "addStars": "77",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/30328909?s=40&v=4",
@@ -138,9 +148,9 @@
       "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,443",
+      "stars": "4,444",
       "forks": "683",
-      "addStars": "373",
+      "addStars": "340",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/14845178?s=40&v=4",
@@ -175,9 +185,9 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,733",
+      "stars": "51,735",
       "forks": "9,528",
-      "addStars": "185",
+      "addStars": "190",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18581488?s=40&v=4",
@@ -249,9 +259,9 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,850",
-      "forks": "525",
-      "addStars": "537",
+      "stars": "4,856",
+      "forks": "526",
+      "addStars": "538",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/141193260?s=40&v=4",
@@ -286,9 +296,9 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,030",
+      "stars": "5,042",
       "forks": "668",
-      "addStars": "142",
+      "addStars": "134",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/231717474?s=40&v=4",
@@ -323,9 +333,9 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,497",
+      "stars": "5,498",
       "forks": "497",
-      "addStars": "161",
+      "addStars": "160",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/632766?s=40&v=4",
@@ -360,9 +370,9 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "140,415",
-      "forks": "27,725",
-      "addStars": "1,072",
+      "stars": "140,422",
+      "forks": "27,728",
+      "addStars": "1,075",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1991296?s=40&v=4",
@@ -399,7 +409,7 @@
       "languageColor": "#f34b7d",
       "stars": "2,543",
       "forks": "318",
-      "addStars": "38",
+      "addStars": "50",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1649964?s=40&v=4",
@@ -436,7 +446,7 @@
       "languageColor": "#f34b7d",
       "stars": "3,775",
       "forks": "547",
-      "addStars": "71",
+      "addStars": "68",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/154857592?s=40&v=4",
@@ -472,7 +482,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "4,224",
-      "forks": "566",
+      "forks": "567",
       "addStars": "79",
       "contributors": [
         {

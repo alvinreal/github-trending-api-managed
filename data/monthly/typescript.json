@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Monthly Trending",
   "description": "Monthly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "stablyai/orca",
@@ -10,8 +10,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "207,719",
-      "forks": "13,484",
+      "stars": "207,921",
+      "forks": "13,497",
       "addStars": "74,100",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "27,378",
-      "forks": "2,990",
+      "stars": "27,391",
+      "forks": "2,992",
       "addStars": "8,802",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "109,867",
-      "forks": "18,204",
+      "stars": "109,912",
+      "forks": "18,210",
       "addStars": "37,026",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "18,848",
-      "forks": "1,664",
+      "stars": "18,849",
+      "forks": "1,656",
       "addStars": "6,836",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "112,877",
-      "forks": "10,623",
+      "stars": "112,908",
+      "forks": "10,625",
       "addStars": "24,469",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "25,009",
-      "forks": "1,647",
+      "stars": "25,022",
+      "forks": "1,648",
       "addStars": "9,639",
       "contributors": [
         {
@@ -232,7 +232,7 @@
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,238",
+      "stars": "9,246",
       "forks": "765",
       "addStars": "4,526",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "83,247",
+      "stars": "83,251",
       "forks": "6,035",
       "addStars": "6,382",
       "contributors": [
@@ -286,8 +286,8 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "48,933",
-      "forks": "7,489",
+      "stars": "48,943",
+      "forks": "7,491",
       "addStars": "4,814",
       "contributors": [
         {
@@ -323,8 +323,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "223,472",
-      "forks": "11,648",
+      "stars": "223,485",
+      "forks": "11,651",
       "addStars": "16,649",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "96,092",
-      "forks": "14,712",
+      "stars": "96,100",
+      "forks": "14,715",
       "addStars": "5,266",
       "contributors": [
         {
@@ -387,8 +387,8 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "44,839",
-      "forks": "4,064",
+      "stars": "44,851",
+      "forks": "4,065",
       "addStars": "4,363",
       "contributors": [
         {
@@ -419,8 +419,8 @@
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "28,749",
-      "forks": "3,601",
+      "stars": "28,748",
+      "forks": "3,602",
       "addStars": "4,172",
       "contributors": [
         {
@@ -446,7 +446,7 @@
       "description": "A modern animation library for React and JavaScript",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "37,284",
+      "stars": "37,292",
       "forks": "1,807",
       "addStars": "1,863",
       "contributors": [
@@ -478,8 +478,8 @@
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,721",
-      "forks": "1,658",
+      "stars": "16,747",
+      "forks": "1,661",
       "addStars": "6,848",
       "contributors": [
         {
@@ -515,7 +515,7 @@
       "description": "Web framework built on Web Standards",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,600",
+      "stars": "33,602",
       "forks": "1,654",
       "addStars": "847",
       "contributors": [
@@ -547,7 +547,7 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "55,153",
+      "stars": "55,154",
       "forks": "6,493",
       "addStars": "3,077",
       "contributors": [
@@ -584,7 +584,7 @@
       "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,703",
+      "stars": "16,704",
       "forks": "2,074",
       "addStars": "981",
       "contributors": [
@@ -653,7 +653,7 @@
       "description": "Your AI workspace for models, agents, and productivity.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "54,751",
+      "stars": "54,750",
       "forks": "5,439",
       "addStars": "1,193",
       "contributors": [
@@ -690,8 +690,8 @@
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "66,875",
-      "forks": "3,421",
+      "stars": "66,880",
+      "forks": "3,423",
       "addStars": "1,705",
       "contributors": [
         {
@@ -717,8 +717,8 @@
       "description": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "84,993",
-      "forks": "9,354",
+      "stars": "84,996",
+      "forks": "9,342",
       "addStars": "1,283",
       "contributors": [
         {

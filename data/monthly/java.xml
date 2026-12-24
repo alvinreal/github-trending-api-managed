@@ -3,7 +3,7 @@
     <title>GitHub Java Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Java Languages in GitHub</description>
-    <pubDate>Wed, 23 Dec 2026 23:43:19 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 01:18:17 GMT</pubDate>
     <item>
       <title>keycloak/keycloak</title>
       <link>https://github.com/keycloak/keycloak</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/keycloak/keycloak</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>38,563</stars>
-      <forks>9,414</forks>
-      <addStars>602</addStars>
+      <stars>38,591</stars>
+      <forks>9,416</forks>
+      <addStars>610</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2271511?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/apache/kafka</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>34,432</stars>
-      <forks>15,789</forks>
-      <addStars>487</addStars>
+      <stars>34,452</stars>
+      <forks>15,790</forks>
+      <addStars>494</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/8959638?s=40&amp;v=4</avatar>
@@ -82,9 +82,9 @@
       <guid>https://github.com/yashoncode/meetube</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>791</stars>
+      <stars>794</stars>
       <forks>81</forks>
-      <addStars>471</addStars>
+      <addStars>478</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/174107281?s=40&amp;v=4</avatar>
@@ -102,14 +102,14 @@
           <url>https://github.com/ErrorxCode</url>
         </contributor>
         <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81681912?s=40&amp;v=4</avatar>
+          <name>ShivamXD6</name>
+          <url>https://github.com/ShivamXD6</url>
+        </contributor>
+        <contributor>
           <avatar>https://avatars.githubusercontent.com/u/289193971?s=40&amp;v=4</avatar>
           <name>socsieuquaypro-sketch</name>
           <url>https://github.com/socsieuquaypro-sketch</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/153605036?s=40&amp;v=4</avatar>
-          <name>Capricornus007</name>
-          <url>https://github.com/Capricornus007</url>
         </contributor>
       </contributors>
     </item>
@@ -122,7 +122,7 @@
       <languageColor>#b07219</languageColor>
       <stars>30,779</stars>
       <forks>11,169</forks>
-      <addStars>457</addStars>
+      <addStars>448</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/56611696?s=40&amp;v=4</avatar>
@@ -158,9 +158,9 @@
       <guid>https://github.com/termux/termux-app</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>67,734</stars>
-      <forks>8,832</forks>
-      <addStars>2,371</addStars>
+      <stars>67,739</stars>
+      <forks>8,834</forks>
+      <addStars>2,368</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/31106828?s=40&amp;v=4</avatar>
@@ -192,8 +192,8 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>5,802</stars>
-      <forks>546</forks>
-      <addStars>742</addStars>
+      <forks>547</forks>
+      <addStars>745</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/118716522?s=40&amp;v=4</avatar>
@@ -231,7 +231,7 @@
       <languageColor>#b07219</languageColor>
       <stars>1,168</stars>
       <forks>160</forks>
-      <addStars>499</addStars>
+      <addStars>506</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/56937889?s=40&amp;v=4</avatar>
@@ -253,11 +253,6 @@
           <name>AuriSolCorues</name>
           <url>https://github.com/AuriSolCorues</url>
         </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/360023258?s=40&amp;v=4</avatar>
-          <name>hubowey</name>
-          <url>https://github.com/hubowey</url>
-        </contributor>
       </contributors>
     </item>
     <item>
@@ -268,8 +263,8 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>839</stars>
-      <forks>257</forks>
-      <addStars>110</addStars>
+      <forks>258</forks>
+      <addStars>113</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/198057285?s=40&amp;v=4</avatar>
@@ -307,7 +302,7 @@
       <languageColor>#b07219</languageColor>
       <stars>4,916</stars>
       <forks>1,089</forks>
-      <addStars>229</addStars>
+      <addStars>223</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/277251?s=40&amp;v=4</avatar>
@@ -343,9 +338,9 @@
       <guid>https://github.com/TeamNewPipe/NewPipe</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>41,583</stars>
-      <forks>4,139</forks>
-      <addStars>789</addStars>
+      <stars>41,584</stars>
+      <forks>4,140</forks>
+      <addStars>798</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/17365767?s=40&amp;v=4</avatar>
@@ -383,7 +378,7 @@
       <languageColor>#b07219</languageColor>
       <stars>16,059</stars>
       <forks>3,460</forks>
-      <addStars>100</addStars>
+      <addStars>99</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1279749?s=40&amp;v=4</avatar>
@@ -416,7 +411,7 @@
       <languageColor>#b07219</languageColor>
       <stars>6,374</stars>
       <forks>1,273</forks>
-      <addStars>164</addStars>
+      <addStars>158</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/6242627?s=40&amp;v=4</avatar>
@@ -452,7 +447,7 @@
       <guid>https://github.com/exteraSquad/exteraGram</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>2,089</stars>
+      <stars>2,088</stars>
       <forks>657</forks>
       <addStars>643</addStars>
       <contributors>
@@ -491,8 +486,8 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>5,879</stars>
-      <forks>5,211</forks>
-      <addStars>256</addStars>
+      <forks>5,212</forks>
+      <addStars>261</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/112948305?s=40&amp;v=4</avatar>
@@ -513,9 +508,9 @@
       <guid>https://github.com/microg/GmsCore</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>15,910</stars>
-      <forks>3,488</forks>
-      <addStars>523</addStars>
+      <stars>15,911</stars>
+      <forks>3,489</forks>
+      <addStars>552</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/994036?s=40&amp;v=4</avatar>
@@ -553,7 +548,7 @@
       <languageColor>#b07219</languageColor>
       <stars>2,530</stars>
       <forks>378</forks>
-      <addStars>401</addStars>
+      <addStars>405</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/73614708?s=40&amp;v=4</avatar>
@@ -628,7 +623,7 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>10,203</stars>
-      <forks>4,036</forks>
+      <forks>4,025</forks>
       <addStars>96</addStars>
       <contributors>
         <contributor>
@@ -665,9 +660,9 @@
       <guid>https://github.com/RikkaApps/Shizuku-API</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>2,993</stars>
+      <stars>2,994</stars>
       <forks>1,432</forks>
-      <addStars>179</addStars>
+      <addStars>183</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/12999176?s=40&amp;v=4</avatar>
@@ -705,7 +700,7 @@
       <languageColor>#b07219</languageColor>
       <stars>13,910</stars>
       <forks>654</forks>
-      <addStars>326</addStars>
+      <addStars>336</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2387841?s=40&amp;v=4</avatar>

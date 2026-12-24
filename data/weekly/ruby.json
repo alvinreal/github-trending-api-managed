@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "jekyll/jekyll",
@@ -116,8 +116,8 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,172",
-      "forks": "22,427",
+      "stars": "59,174",
+      "forks": "22,403",
       "addStars": "111",
       "contributors": [
         {
@@ -297,7 +297,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "22,359",
-      "forks": "12,312",
+      "forks": "12,311",
       "addStars": "13",
       "contributors": [
         {
@@ -361,7 +361,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "11,223",
-      "forks": "447",
+      "forks": "448",
       "addStars": "72",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "15,735",
+      "stars": "15,736",
       "forks": "14,026",
       "addStars": "9",
       "contributors": [
@@ -467,7 +467,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "6,228",
-      "forks": "1,137",
+      "forks": "1,138",
       "addStars": "19",
       "contributors": [
         {
@@ -503,7 +503,7 @@
       "description": "Metasploit Framework",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "39,878",
+      "stars": "39,879",
       "forks": "15,123",
       "addStars": "58",
       "contributors": [
@@ -540,8 +540,8 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,829",
-      "forks": "7,582",
+      "stars": "50,833",
+      "forks": "7,583",
       "addStars": "161",
       "contributors": [
         {
@@ -567,7 +567,7 @@
       "description": "See what sticks",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "10,335",
+      "stars": "10,334",
       "forks": "2,155",
       "addStars": "33",
       "contributors": [
@@ -641,7 +641,7 @@
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,551",
+      "stars": "18,552",
       "forks": "4,002",
       "addStars": "190",
       "contributors": [

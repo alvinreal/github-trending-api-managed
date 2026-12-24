@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "mlflow/mlflow",
@@ -10,8 +10,8 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "29,407",
-      "forks": "6,796",
+      "stars": "29,499",
+      "forks": "6,799",
       "addStars": "14",
       "contributors": [
         {
@@ -37,8 +37,8 @@
       "description": "Data validation using Python type hints",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,109",
-      "forks": "3,400",
+      "stars": "30,158",
+      "forks": "3,402",
       "addStars": "34",
       "contributors": [
         {
@@ -69,8 +69,8 @@
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "99,410",
-      "forks": "26,711",
+      "stars": "99,424",
+      "forks": "26,715",
       "addStars": "55",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "168,500",
-      "forks": "17,601",
+      "stars": "168,573",
+      "forks": "17,603",
       "addStars": "1,249",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,557",
-      "forks": "852",
+      "stars": "8,650",
+      "forks": "860",
       "addStars": "851",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,132",
-      "forks": "922",
+      "stars": "11,205",
+      "forks": "926",
       "addStars": "2,957",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "170,182",
-      "forks": "35,599",
+      "stars": "170,183",
+      "forks": "35,593",
       "addStars": "59",
       "contributors": [
         {
@@ -254,7 +254,7 @@
       "description": "Streamlit — The agent-native framework for data apps and dashboards.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "46,941",
+      "stars": "46,940",
       "forks": "4,507",
       "addStars": "29",
       "contributors": [
@@ -286,8 +286,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,972",
-      "forks": "803",
+      "stars": "9,009",
+      "forks": "804",
       "addStars": "1,035",
       "contributors": [
         {
@@ -323,8 +323,8 @@
       "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "54,687",
-      "forks": "7,815",
+      "stars": "54,704",
+      "forks": "7,818",
       "addStars": "546",
       "contributors": [
         {
@@ -356,7 +356,7 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": "33,744",
-      "forks": "13,181",
+      "forks": "13,165",
       "addStars": "10",
       "contributors": [
         {
@@ -424,7 +424,7 @@
       "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,502",
+      "stars": "43,504",
       "forks": "5,151",
       "addStars": "6",
       "contributors": [
@@ -461,7 +461,7 @@
       "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,475",
+      "stars": "9,476",
       "forks": "1,083",
       "addStars": "64",
       "contributors": [
@@ -494,7 +494,7 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": "64,500",
-      "forks": "12,150",
+      "forks": "12,152",
       "addStars": "33",
       "contributors": [
         {
@@ -530,8 +530,8 @@
       "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "48,058",
-      "forks": "18,733",
+      "stars": "48,059",
+      "forks": "18,734",
       "addStars": "19",
       "contributors": [
         {
@@ -567,8 +567,8 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,155",
-      "forks": "2,257",
+      "stars": "27,159",
+      "forks": "2,258",
       "addStars": "441",
       "contributors": [
         {
@@ -636,8 +636,8 @@
       "description": "MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,485",
-      "forks": "203",
+      "stars": "1,486",
+      "forks": "204",
       "addStars": "34",
       "contributors": [
         {
@@ -700,8 +700,8 @@
       "description": "The Python programming language",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "76,808",
-      "forks": "36,141",
+      "stars": "76,812",
+      "forks": "36,126",
       "addStars": "32",
       "contributors": [
         {
@@ -737,7 +737,7 @@
       "description": "The batteries-included agent harness.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "32,201",
+      "stars": "32,204",
       "forks": "4,590",
       "addStars": "36",
       "contributors": [

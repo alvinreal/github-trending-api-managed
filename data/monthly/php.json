@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Monthly Trending",
   "description": "Monthly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "nextcloud/server",
@@ -10,9 +10,9 @@
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "38,007",
+      "stars": "38,009",
       "forks": "5,539",
-      "addStars": "501",
+      "addStars": "497",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/45821?s=40&v=4",
@@ -49,7 +49,7 @@
       "languageColor": "#4F5D95",
       "stars": "35,432",
       "forks": "12,135",
-      "addStars": "444",
+      "addStars": "416",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/463230?s=40&v=4",
@@ -86,7 +86,7 @@
       "languageColor": "#4F5D95",
       "stars": "68,615",
       "forks": "6,335",
-      "addStars": "2,400",
+      "addStars": "2,397",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5845193?s=40&v=4",
@@ -118,7 +118,7 @@
       "languageColor": "#4F5D95",
       "stars": "15,422",
       "forks": "4,142",
-      "addStars": "226",
+      "addStars": "217",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/197404?s=40&v=4",
@@ -155,7 +155,7 @@
       "languageColor": "#4F5D95",
       "stars": "26,142",
       "forks": "2,678",
-      "addStars": "364",
+      "addStars": "370",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61099?s=40&v=4",
@@ -192,7 +192,7 @@
       "languageColor": "#4F5D95",
       "stars": "31,508",
       "forks": "10,034",
-      "addStars": "216",
+      "addStars": "219",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/47313?s=40&v=4",
@@ -227,9 +227,9 @@
       "description": "MISP (core software) - Open Source Threat Intelligence and Sharing Platform",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "6,820",
-      "forks": "1,716",
-      "addStars": "129",
+      "stars": "6,822",
+      "forks": "1,718",
+      "addStars": "125",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3668672?s=40&v=4",
@@ -264,9 +264,9 @@
       "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "75,502",
+      "stars": "75,503",
       "forks": "25,209",
-      "addStars": "675",
+      "addStars": "686",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/535942?s=40&v=4",
@@ -297,8 +297,8 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "6,173",
-      "forks": "1,179",
-      "addStars": "243",
+      "forks": "1,177",
+      "addStars": "231",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/68234346?s=40&v=4",
@@ -333,9 +333,9 @@
       "description": "The most popular open source electronic health records and medical practice management solution.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "5,718",
-      "forks": "3,192",
-      "addStars": "104",
+      "stars": "5,720",
+      "forks": "3,191",
+      "addStars": "107",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/278968?s=40&v=4",
@@ -367,7 +367,7 @@
       "languageColor": "#4F5D95",
       "stars": "1,851",
       "forks": "148",
-      "addStars": "326",
+      "addStars": "324",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/782823?s=40&v=4",
@@ -439,9 +439,9 @@
       "description": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "8,003",
+      "stars": "8,004",
       "forks": "3,685",
-      "addStars": "122",
+      "addStars": "118",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/883887?s=40&v=4",
@@ -508,9 +508,9 @@
       "description": "A free, self-hostable news aggregator…",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "16,846",
+      "stars": "16,847",
       "forks": "1,431",
-      "addStars": "248",
+      "addStars": "253",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1008324?s=40&v=4",
@@ -609,9 +609,9 @@
       "description": "Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "9,048",
+      "stars": "9,049",
       "forks": "500",
-      "addStars": "194",
+      "addStars": "191",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3831180?s=40&v=4",
@@ -643,7 +643,7 @@
       "languageColor": "#4F5D95",
       "stars": "12,519",
       "forks": "671",
-      "addStars": "266",
+      "addStars": "272",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/39991107?s=40&v=4",
@@ -678,9 +678,9 @@
       "description": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "1,552",
+      "stars": "1,553",
       "forks": "180",
-      "addStars": "975",
+      "addStars": "936",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/326428?s=40&v=4",
@@ -712,7 +712,7 @@
       "languageColor": "#4F5D95",
       "stars": "32,776",
       "forks": "4,274",
-      "addStars": "287",
+      "addStars": "290",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/41773797?s=40&v=4",
@@ -747,7 +747,7 @@
       "description": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "24,414",
+      "stars": "24,415",
       "forks": "1,730",
       "addStars": "256",
       "contributors": [
@@ -784,9 +784,9 @@
       "description": "Async PHP client API for the telegram MTProto protocol",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "3,581",
+      "stars": "3,582",
       "forks": "953",
-      "addStars": "29",
+      "addStars": "28",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7339644?s=40&v=4",

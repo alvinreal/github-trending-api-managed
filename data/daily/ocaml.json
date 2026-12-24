@@ -2,7 +2,7 @@
   "title": "GitHub Ocaml Languages Daily Trending",
   "description": "Daily Trending of Ocaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "opengrep/opengrep",
@@ -12,7 +12,7 @@
       "languageColor": "#ef7a08",
       "stars": "3,554",
       "forks": "310",
-      "addStars": "11",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/22649114?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "A verification toolchain for Rust programs",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "1,573",
+      "stars": "1,574",
       "forks": "206",
-      "addStars": "9",
+      "addStars": "11",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/14029289?s=40&v=4",
@@ -86,7 +86,7 @@
       "languageColor": "#ef7a08",
       "stars": "995",
       "forks": "221",
-      "addStars": "4",
+      "addStars": "2",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5250680?s=40&v=4",

@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Daily Trending",
   "description": "Daily Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
+  "pubDate": "Thu, 24 Dec 2026 01:18:17 GMT",
   "items": [
     {
       "title": "JetBrains/kotlin",
@@ -47,9 +47,9 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "6,234",
+      "stars": "6,237",
       "forks": "1,127",
-      "addStars": "49",
+      "addStars": "48",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/26476232?s=40&v=4",
@@ -74,7 +74,7 @@
       "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "14,916",
+      "stars": "14,917",
       "forks": "1,916",
       "addStars": "42",
       "contributors": [
@@ -111,9 +111,9 @@
       "description": "微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,985",
-      "forks": "641",
-      "addStars": "21",
+      "stars": "2,986",
+      "forks": "642",
+      "addStars": "24",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/332400562?s=40&v=4",
@@ -143,8 +143,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,753",
-      "forks": "453",
+      "stars": "4,759",
+      "forks": "454",
       "addStars": "168",
       "contributors": [
         {
@@ -177,7 +177,7 @@
       "languageColor": "#A97BFF",
       "stars": "819",
       "forks": "155",
-      "addStars": "6",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/173235011?s=40&v=4",
@@ -212,9 +212,9 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,926",
-      "forks": "412",
-      "addStars": "27",
+      "stars": "3,928",
+      "forks": "413",
+      "addStars": "25",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/220272968?s=40&v=4",
@@ -281,8 +281,8 @@
       "description": "原生、纯净、可扩展 —— 重新定义你的 B 站体验",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,923",
-      "forks": "481",
+      "stars": "5,925",
+      "forks": "482",
       "addStars": "57",
       "contributors": [
         {
@@ -419,9 +419,9 @@
       "description": "A modded Slay the Spire I/II experience on Android.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "623",
+      "stars": "624",
       "forks": "16",
-      "addStars": "15",
+      "addStars": "16",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/78242039?s=40&v=4",
