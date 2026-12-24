@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Monthly Trending",
   "description": "Monthly Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 19:18:24 GMT",
+  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
   "items": [
     {
       "title": "LibreELEC/LibreELEC.tv",
@@ -47,8 +47,8 @@
       "description": "OpenTelemetry protocol (OTLP) specification and Protobuf definitions",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "836",
-      "forks": "331",
+      "stars": "837",
+      "forks": "332",
       "addStars": "8",
       "contributors": [
         {
@@ -70,43 +70,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/29006?s=40&v=4",
           "name": "jsuereth",
           "url": "https://github.com/jsuereth"
-        }
-      ]
-    },
-    {
-      "title": "adriannovegil/awesome-observability",
-      "url": "https://github.com/adriannovegil/awesome-observability",
-      "description": "Awesome observability page",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "757",
-      "forks": "312",
-      "addStars": "5",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2421793?s=40&v=4",
-          "name": "adriannovegil",
-          "url": "https://github.com/adriannovegil"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/170318752?s=40&v=4",
-          "name": "anovegil-steeldevelop",
-          "url": "https://github.com/anovegil-steeldevelop"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70347936?s=40&v=4",
-          "name": "lbarrosby",
-          "url": "https://github.com/lbarrosby"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/73443663?s=40&v=4",
-          "name": "talwgx",
-          "url": "https://github.com/talwgx"
         }
       ]
     },
@@ -148,39 +111,76 @@
       ]
     },
     {
-      "title": "dbt-labs/dbt-utils",
-      "url": "https://github.com/dbt-labs/dbt-utils",
-      "description": "Utility functions for dbt projects.",
+      "title": "adriannovegil/awesome-observability",
+      "url": "https://github.com/adriannovegil/awesome-observability",
+      "description": "Awesome observability page",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "1,849",
-      "forks": "651",
-      "addStars": "17",
+      "stars": "757",
+      "forks": "314",
+      "addStars": "5",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1541139?s=40&v=4",
-          "name": "drewbanin",
-          "url": "https://github.com/drewbanin"
+          "avatar": "https://avatars.githubusercontent.com/u/2421793?s=40&v=4",
+          "name": "adriannovegil",
+          "url": "https://github.com/adriannovegil"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/44704949?s=40&v=4",
-          "name": "dbeatty10",
-          "url": "https://github.com/dbeatty10"
+          "avatar": "https://avatars.githubusercontent.com/u/170318752?s=40&v=4",
+          "name": "anovegil-steeldevelop",
+          "url": "https://github.com/anovegil-steeldevelop"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7335046?s=40&v=4",
-          "name": "joellabes",
-          "url": "https://github.com/joellabes"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20294432?s=40&v=4",
-          "name": "clrcrl",
-          "url": "https://github.com/clrcrl"
+          "avatar": "https://avatars.githubusercontent.com/u/70347936?s=40&v=4",
+          "name": "lbarrosby",
+          "url": "https://github.com/lbarrosby"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13897643?s=40&v=4",
-          "name": "jtcohen6",
-          "url": "https://github.com/jtcohen6"
+          "avatar": "https://avatars.githubusercontent.com/u/73443663?s=40&v=4",
+          "name": "talwgx",
+          "url": "https://github.com/talwgx"
+        }
+      ]
+    },
+    {
+      "title": "deepseek-ai/DeepSeek-LLM",
+      "url": "https://github.com/deepseek-ai/DeepSeek-LLM",
+      "description": "DeepSeek LLM: Let there be answers",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "7,275",
+      "forks": "1,163",
+      "addStars": "38",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/152240452?s=40&v=4",
+          "name": "DeepSeekPH",
+          "url": "https://github.com/DeepSeekPH"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37035235?s=40&v=4",
+          "name": "stack-heap-overflow",
+          "url": "https://github.com/stack-heap-overflow"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33708987?s=40&v=4",
+          "name": "zdaxie",
+          "url": "https://github.com/zdaxie"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/101861465?s=40&v=4",
+          "name": "Freja71122",
+          "url": "https://github.com/Freja71122"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13479945?s=40&v=4",
+          "name": "luofuli",
+          "url": "https://github.com/luofuli"
         }
       ]
     },
@@ -190,7 +190,7 @@
       "description": "FreeBSD ports tree (read-only mirror)",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "1,246",
+      "stars": "1,247",
       "forks": "918",
       "addStars": "16",
       "contributors": [
@@ -218,6 +218,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/6019796?s=40&v=4",
           "name": "5u623l20",
           "url": "https://github.com/5u623l20"
+        }
+      ]
+    },
+    {
+      "title": "dbt-labs/dbt-utils",
+      "url": "https://github.com/dbt-labs/dbt-utils",
+      "description": "Utility functions for dbt projects.",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "1,850",
+      "forks": "651",
+      "addStars": "17",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1541139?s=40&v=4",
+          "name": "drewbanin",
+          "url": "https://github.com/drewbanin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44704949?s=40&v=4",
+          "name": "dbeatty10",
+          "url": "https://github.com/dbeatty10"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7335046?s=40&v=4",
+          "name": "joellabes",
+          "url": "https://github.com/joellabes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20294432?s=40&v=4",
+          "name": "clrcrl",
+          "url": "https://github.com/clrcrl"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13897643?s=40&v=4",
+          "name": "jtcohen6",
+          "url": "https://github.com/jtcohen6"
         }
       ]
     },
@@ -254,6 +291,43 @@
       ]
     },
     {
+      "title": "ROCKNIX/distribution",
+      "url": "https://github.com/ROCKNIX/distribution",
+      "description": "",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "1,715",
+      "forks": "448",
+      "addStars": "50",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/306166?s=40&v=4",
+          "name": "sraue",
+          "url": "https://github.com/sraue"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6086324?s=40&v=4",
+          "name": "heitbaum",
+          "url": "https://github.com/heitbaum"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/805038?s=40&v=4",
+          "name": "MilhouseVH",
+          "url": "https://github.com/MilhouseVH"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1355173?s=40&v=4",
+          "name": "CvH",
+          "url": "https://github.com/CvH"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/758738?s=40&v=4",
+          "name": "stefansaraev",
+          "url": "https://github.com/stefansaraev"
+        }
+      ]
+    },
+    {
       "title": "ashishb/android-security-awesome",
       "url": "https://github.com/ashishb/android-security-awesome",
       "description": "A collection of android security related resources",
@@ -286,43 +360,6 @@
       ]
     },
     {
-      "title": "ROCKNIX/distribution",
-      "url": "https://github.com/ROCKNIX/distribution",
-      "description": "",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "1,713",
-      "forks": "448",
-      "addStars": "50",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/306166?s=40&v=4",
-          "name": "sraue",
-          "url": "https://github.com/sraue"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6086324?s=40&v=4",
-          "name": "heitbaum",
-          "url": "https://github.com/heitbaum"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/805038?s=40&v=4",
-          "name": "MilhouseVH",
-          "url": "https://github.com/MilhouseVH"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1355173?s=40&v=4",
-          "name": "CvH",
-          "url": "https://github.com/CvH"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/758738?s=40&v=4",
-          "name": "stefansaraev",
-          "url": "https://github.com/stefansaraev"
-        }
-      ]
-    },
-    {
       "title": "liberationfonts/liberation-fonts",
       "url": "https://github.com/liberationfonts/liberation-fonts",
       "description": "The Liberation(tm) Fonts is a font family which aims at metric compatibility with Arial, Times New Roman, and Courier New.",
@@ -341,43 +378,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/20382324?s=40&v=4",
           "name": "vishalvvr",
           "url": "https://github.com/vishalvvr"
-        }
-      ]
-    },
-    {
-      "title": "qmk/qmk_userspace",
-      "url": "https://github.com/qmk/qmk_userspace",
-      "description": "Userspace for the open-source QMK keyboard firmware.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "197",
-      "forks": "2,873",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2985843?s=40&v=4",
-          "name": "tzarc",
-          "url": "https://github.com/tzarc"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63959?s=40&v=4",
-          "name": "peterjc",
-          "url": "https://github.com/peterjc"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/616082?s=40&v=4",
-          "name": "sigprof",
-          "url": "https://github.com/sigprof"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/690135?s=40&v=4",
-          "name": "kroleg",
-          "url": "https://github.com/kroleg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2642266?s=40&v=4",
-          "name": "cskeeters",
-          "url": "https://github.com/cskeeters"
         }
       ]
     },
@@ -456,39 +456,76 @@
       ]
     },
     {
-      "title": "SynoCommunity/spksrc",
-      "url": "https://github.com/SynoCommunity/spksrc",
-      "description": "Cross compilation framework to create native packages for the Synology's NAS",
+      "title": "openwrt/packages",
+      "url": "https://github.com/openwrt/packages",
+      "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "3,238",
-      "forks": "1,301",
-      "addStars": "19",
+      "stars": "4,695",
+      "forks": "4,086",
+      "addStars": "22",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/12009964?s=40&v=4",
-          "name": "hgy59",
-          "url": "https://github.com/hgy59"
+          "avatar": "https://avatars.githubusercontent.com/u/2918873?s=40&v=4",
+          "name": "neheb",
+          "url": "https://github.com/neheb"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1538260?s=40&v=4",
-          "name": "Dr-Bean",
-          "url": "https://github.com/Dr-Bean"
+          "avatar": "https://avatars.githubusercontent.com/u/7926856?s=40&v=4",
+          "name": "hnyman",
+          "url": "https://github.com/hnyman"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/17141866?s=40&v=4",
-          "name": "th0ma7",
-          "url": "https://github.com/th0ma7"
+          "avatar": "https://avatars.githubusercontent.com/u/2766732?s=40&v=4",
+          "name": "commodo",
+          "url": "https://github.com/commodo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/943378?s=40&v=4",
-          "name": "mreid-tt",
-          "url": "https://github.com/mreid-tt"
+          "avatar": "https://avatars.githubusercontent.com/u/9948313?s=40&v=4",
+          "name": "dangowrt",
+          "url": "https://github.com/dangowrt"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1071643?s=40&v=4",
-          "name": "moneytoo",
-          "url": "https://github.com/moneytoo"
+          "avatar": "https://avatars.githubusercontent.com/u/4096468?s=40&v=4",
+          "name": "BKPepe",
+          "url": "https://github.com/BKPepe"
+        }
+      ]
+    },
+    {
+      "title": "shaaravraghu/ClipWallet",
+      "url": "https://github.com/shaaravraghu/ClipWallet",
+      "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "270",
+      "forks": "26",
+      "addStars": "66",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/195157135?s=40&v=4",
+          "name": "shaaravraghu",
+          "url": "https://github.com/shaaravraghu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48431463?s=40&v=4",
+          "name": "Jay-Jay-Tee",
+          "url": "https://github.com/Jay-Jay-Tee"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/129141365?s=40&v=4",
+          "name": "xthxr",
+          "url": "https://github.com/xthxr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/228184960?s=40&v=4",
+          "name": "riddhima25bet10005-a11y",
+          "url": "https://github.com/riddhima25bet10005-a11y"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/130028816?s=40&v=4",
+          "name": "CYPHER8848",
+          "url": "https://github.com/CYPHER8848"
         }
       ]
     },
@@ -499,7 +536,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "2,047",
-      "forks": "506",
+      "forks": "505",
       "addStars": "9",
       "contributors": [
         {
@@ -530,39 +567,39 @@
       ]
     },
     {
-      "title": "Ysurac/openmptcprouter",
-      "url": "https://github.com/Ysurac/openmptcprouter",
-      "description": "OpenMPTCProuter is an open source solution to aggregate multiple internet connections using Multipath TCP (MPTCP) on OpenWrt",
+      "title": "SynoCommunity/spksrc",
+      "url": "https://github.com/SynoCommunity/spksrc",
+      "description": "Cross compilation framework to create native packages for the Synology's NAS",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "2,597",
-      "forks": "362",
-      "addStars": "45",
+      "stars": "3,239",
+      "forks": "1,302",
+      "addStars": "19",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6342954?s=40&v=4",
-          "name": "Ysurac",
-          "url": "https://github.com/Ysurac"
+          "avatar": "https://avatars.githubusercontent.com/u/12009964?s=40&v=4",
+          "name": "hgy59",
+          "url": "https://github.com/hgy59"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/19888555?s=40&v=4",
-          "name": "WelterRocks",
-          "url": "https://github.com/WelterRocks"
+          "avatar": "https://avatars.githubusercontent.com/u/1538260?s=40&v=4",
+          "name": "Dr-Bean",
+          "url": "https://github.com/Dr-Bean"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/196162?s=40&v=4",
-          "name": "pylaterreur",
-          "url": "https://github.com/pylaterreur"
+          "avatar": "https://avatars.githubusercontent.com/u/17141866?s=40&v=4",
+          "name": "th0ma7",
+          "url": "https://github.com/th0ma7"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/25760697?s=40&v=4",
-          "name": "user747",
-          "url": "https://github.com/user747"
+          "avatar": "https://avatars.githubusercontent.com/u/943378?s=40&v=4",
+          "name": "mreid-tt",
+          "url": "https://github.com/mreid-tt"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/36709460?s=40&v=4",
-          "name": "KaWiSo",
-          "url": "https://github.com/KaWiSo"
+          "avatar": "https://avatars.githubusercontent.com/u/1071643?s=40&v=4",
+          "name": "moneytoo",
+          "url": "https://github.com/moneytoo"
         }
       ]
     },
@@ -604,39 +641,39 @@
       ]
     },
     {
-      "title": "shaaravraghu/ClipWallet",
-      "url": "https://github.com/shaaravraghu/ClipWallet",
-      "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
+      "title": "Ysurac/openmptcprouter",
+      "url": "https://github.com/Ysurac/openmptcprouter",
+      "description": "OpenMPTCProuter is an open source solution to aggregate multiple internet connections using Multipath TCP (MPTCP) on OpenWrt",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "270",
-      "forks": "26",
-      "addStars": "66",
+      "stars": "2,597",
+      "forks": "362",
+      "addStars": "45",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/195157135?s=40&v=4",
-          "name": "shaaravraghu",
-          "url": "https://github.com/shaaravraghu"
+          "avatar": "https://avatars.githubusercontent.com/u/6342954?s=40&v=4",
+          "name": "Ysurac",
+          "url": "https://github.com/Ysurac"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/48431463?s=40&v=4",
-          "name": "Jay-Jay-Tee",
-          "url": "https://github.com/Jay-Jay-Tee"
+          "avatar": "https://avatars.githubusercontent.com/u/19888555?s=40&v=4",
+          "name": "WelterRocks",
+          "url": "https://github.com/WelterRocks"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/129141365?s=40&v=4",
-          "name": "xthxr",
-          "url": "https://github.com/xthxr"
+          "avatar": "https://avatars.githubusercontent.com/u/196162?s=40&v=4",
+          "name": "pylaterreur",
+          "url": "https://github.com/pylaterreur"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/228184960?s=40&v=4",
-          "name": "riddhima25bet10005-a11y",
-          "url": "https://github.com/riddhima25bet10005-a11y"
+          "avatar": "https://avatars.githubusercontent.com/u/25760697?s=40&v=4",
+          "name": "user747",
+          "url": "https://github.com/user747"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/130028816?s=40&v=4",
-          "name": "CYPHER8848",
-          "url": "https://github.com/CYPHER8848"
+          "avatar": "https://avatars.githubusercontent.com/u/36709460?s=40&v=4",
+          "name": "KaWiSo",
+          "url": "https://github.com/KaWiSo"
         }
       ]
     },

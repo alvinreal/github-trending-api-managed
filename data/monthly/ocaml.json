@@ -2,7 +2,7 @@
   "title": "GitHub Ocaml Languages Monthly Trending",
   "description": "Monthly Trending of Ocaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 19:18:24 GMT",
+  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
   "items": [
     {
       "title": "AeneasVerif/aeneas",
@@ -10,7 +10,7 @@
       "description": "A verification toolchain for Rust programs",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "1,571",
+      "stars": "1,573",
       "forks": "206",
       "addStars": "321",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "The core OCaml system: compilers, runtime system, base libraries",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "6,685",
+      "stars": "6,683",
       "forks": "1,357",
       "addStars": "68",
       "contributors": [
@@ -223,6 +223,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/3513142?s=40&v=4",
           "name": "sblackshear",
           "url": "https://github.com/sblackshear"
+        }
+      ]
+    },
+    {
+      "title": "bcpierce00/unison",
+      "url": "https://github.com/bcpierce00/unison",
+      "description": "Unison file synchronizer",
+      "language": "OCaml",
+      "languageColor": "#ef7a08",
+      "stars": "5,642",
+      "forks": "281",
+      "addStars": "44",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/69477666?s=40&v=4",
+          "name": "tleedjarv",
+          "url": "https://github.com/tleedjarv"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/515284?s=40&v=4",
+          "name": "gdt",
+          "url": "https://github.com/gdt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7014411?s=40&v=4",
+          "name": "bcpierce00",
+          "url": "https://github.com/bcpierce00"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3010005?s=40&v=4",
+          "name": "g-raud",
+          "url": "https://github.com/g-raud"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/956926?s=40&v=4",
+          "name": "ben-willmore",
+          "url": "https://github.com/ben-willmore"
         }
       ]
     }

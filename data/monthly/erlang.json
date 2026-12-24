@@ -2,7 +2,7 @@
   "title": "GitHub Erlang Languages Monthly Trending",
   "description": "Monthly Trending of Erlang Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 19:18:24 GMT",
+  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
   "items": [
     {
       "title": "emqx/emqx",
@@ -11,7 +11,7 @@
       "language": "Erlang",
       "languageColor": "#B83998",
       "stars": "17,024",
-      "forks": "2,605",
+      "forks": "2,606",
       "addStars": "113",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Erlang/OTP",
       "language": "Erlang",
       "languageColor": "#B83998",
-      "stars": "12,352",
+      "stars": "12,349",
       "forks": "3,206",
       "addStars": "41",
       "contributors": [

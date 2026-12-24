@@ -2,7 +2,7 @@
   "title": "GitHub Mustache Languages Monthly Trending",
   "description": "Monthly Trending of Mustache Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 19:18:24 GMT",
+  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
   "items": [
     {
       "title": "prometheus-community/helm-charts",
@@ -11,7 +11,7 @@
       "language": "Mustache",
       "languageColor": "#724b3b",
       "stars": "6,256",
-      "forks": "5,425",
+      "forks": "5,426",
       "addStars": "32",
       "contributors": [
         {
@@ -101,33 +101,6 @@
       ]
     },
     {
-      "title": "netbox-community/netbox-chart",
-      "url": "https://github.com/netbox-community/netbox-chart",
-      "description": "A Helm chart for NetBox",
-      "language": "Mustache",
-      "languageColor": "#724b3b",
-      "stars": "368",
-      "forks": "193",
-      "addStars": "6",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/846943?s=40&v=4",
-          "name": "LeoColomb",
-          "url": "https://github.com/LeoColomb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89252?s=40&v=4",
-          "name": "RangerRick",
-          "url": "https://github.com/RangerRick"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/796037?s=40&v=4",
-          "name": "bootc",
-          "url": "https://github.com/bootc"
-        }
-      ]
-    },
-    {
       "title": "renovatebot/helm-charts",
       "url": "https://github.com/renovatebot/helm-charts",
       "description": "",
@@ -188,6 +161,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/2841473?s=40&v=4",
           "name": "wy65701436",
           "url": "https://github.com/wy65701436"
+        }
+      ]
+    },
+    {
+      "title": "netbox-community/netbox-chart",
+      "url": "https://github.com/netbox-community/netbox-chart",
+      "description": "A Helm chart for NetBox",
+      "language": "Mustache",
+      "languageColor": "#724b3b",
+      "stars": "368",
+      "forks": "193",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/846943?s=40&v=4",
+          "name": "LeoColomb",
+          "url": "https://github.com/LeoColomb"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89252?s=40&v=4",
+          "name": "RangerRick",
+          "url": "https://github.com/RangerRick"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/796037?s=40&v=4",
+          "name": "bootc",
+          "url": "https://github.com/bootc"
         }
       ]
     }

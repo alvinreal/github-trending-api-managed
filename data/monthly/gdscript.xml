@@ -3,7 +3,7 @@
     <title>GitHub Gdscript Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Gdscript Languages in GitHub</description>
-    <pubDate>Wed, 23 Dec 2026 19:18:24 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 23:43:19 GMT</pubDate>
     <item>
       <title>RodZill4/material-maker</title>
       <link>https://github.com/RodZill4/material-maker</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/RodZill4/material-maker</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>6,662</stars>
+      <stars>6,663</stars>
       <forks>480</forks>
       <addStars>371</addStars>
       <contributors>
@@ -49,8 +49,8 @@
       <guid>https://github.com/hi-godot/godot-ai</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>4,303</stars>
-      <forks>236</forks>
+      <stars>4,308</stars>
+      <forks>237</forks>
       <addStars>645</addStars>
       <contributors>
         <contributor>
@@ -72,44 +72,6 @@
           <avatar>https://avatars.githubusercontent.com/u/254787923?s=40&amp;v=4</avatar>
           <name>michaltomczykowski</name>
           <url>https://github.com/michaltomczykowski</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>godotengine/godot-demo-projects</title>
-      <link>https://github.com/godotengine/godot-demo-projects</link>
-      <description>Demonstration and Template Projects</description>
-      <guid>https://github.com/godotengine/godot-demo-projects</guid>
-      <language>GDScript</language>
-      <languageColor>#355570</languageColor>
-      <stars>10,017</stars>
-      <forks>2,340</forks>
-      <addStars>214</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1646875?s=40&amp;v=4</avatar>
-          <name>aaronfranke</name>
-          <url>https://github.com/aaronfranke</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/180032?s=40&amp;v=4</avatar>
-          <name>Calinou</name>
-          <url>https://github.com/Calinou</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4701338?s=40&amp;v=4</avatar>
-          <name>akien-mga</name>
-          <url>https://github.com/akien-mga</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6265307?s=40&amp;v=4</avatar>
-          <name>reduz</name>
-          <url>https://github.com/reduz</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25082678?s=40&amp;v=4</avatar>
-          <name>TwistedTwigleg</name>
-          <url>https://github.com/TwistedTwigleg</url>
         </contributor>
       </contributors>
     </item>
@@ -148,6 +110,44 @@
           <avatar>https://avatars.githubusercontent.com/u/58960464?s=40&amp;v=4</avatar>
           <name>Erevoid</name>
           <url>https://github.com/Erevoid</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>godotengine/godot-demo-projects</title>
+      <link>https://github.com/godotengine/godot-demo-projects</link>
+      <description>Demonstration and Template Projects</description>
+      <guid>https://github.com/godotengine/godot-demo-projects</guid>
+      <language>GDScript</language>
+      <languageColor>#355570</languageColor>
+      <stars>10,018</stars>
+      <forks>2,340</forks>
+      <addStars>214</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1646875?s=40&amp;v=4</avatar>
+          <name>aaronfranke</name>
+          <url>https://github.com/aaronfranke</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/180032?s=40&amp;v=4</avatar>
+          <name>Calinou</name>
+          <url>https://github.com/Calinou</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4701338?s=40&amp;v=4</avatar>
+          <name>akien-mga</name>
+          <url>https://github.com/akien-mga</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6265307?s=40&amp;v=4</avatar>
+          <name>reduz</name>
+          <url>https://github.com/reduz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25082678?s=40&amp;v=4</avatar>
+          <name>TwistedTwigleg</name>
+          <url>https://github.com/TwistedTwigleg</url>
         </contributor>
       </contributors>
     </item>
@@ -257,8 +257,8 @@
       <guid>https://github.com/mbrlabs/Lorien</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>6,923</stars>
-      <forks>315</forks>
+      <stars>6,924</stars>
+      <forks>314</forks>
       <addStars>39</addStars>
       <contributors>
         <contributor>
@@ -295,7 +295,7 @@
       <guid>https://github.com/dialogic-godot/dialogic</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>6,268</stars>
+      <stars>6,269</stars>
       <forks>380</forks>
       <addStars>84</addStars>
       <contributors>
@@ -333,7 +333,7 @@
       <guid>https://github.com/Quaint-Studios/Reia</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>1,035</stars>
+      <stars>1,036</stars>
       <forks>73</forks>
       <addStars>31</addStars>
       <contributors>

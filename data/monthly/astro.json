@@ -2,7 +2,7 @@
   "title": "GitHub Astro Languages Monthly Trending",
   "description": "Monthly Trending of Astro Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 19:18:24 GMT",
+  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
   "items": [
     {
       "title": "arthelokyo/astrowind",
@@ -84,7 +84,7 @@
       "description": "Find 500+ AI tools by task across 19 categories. Compare pricing and open-source status, or download the CC0 catalog as JSON or CSV.",
       "language": "Astro",
       "languageColor": "#ff5a03",
-      "stars": "125",
+      "stars": "126",
       "forks": "332",
       "addStars": "8",
       "contributors": [
@@ -107,6 +107,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/1595061?s=40&v=4",
           "name": "IgorShadurin",
           "url": "https://github.com/IgorShadurin"
+        }
+      ]
+    },
+    {
+      "title": "tortuvshin/open-apps",
+      "url": "https://github.com/tortuvshin/open-apps",
+      "description": "A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn from production apps and find projects worth contributing to.",
+      "language": "Astro",
+      "languageColor": "#ff5a03",
+      "stars": "4,529",
+      "forks": "916",
+      "addStars": "30",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9257227?s=40&v=4",
+          "name": "tortuvshin",
+          "url": "https://github.com/tortuvshin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/57590688?s=40&v=4",
+          "name": "j-j-gajjar",
+          "url": "https://github.com/j-j-gajjar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3402688?s=40&v=4",
+          "name": "sridharkalaibala",
+          "url": "https://github.com/sridharkalaibala"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9362970?s=40&v=4",
+          "name": "LocNguyenHuu",
+          "url": "https://github.com/LocNguyenHuu"
         }
       ]
     },
@@ -148,34 +180,29 @@
       ]
     },
     {
-      "title": "tortuvshin/open-apps",
-      "url": "https://github.com/tortuvshin/open-apps",
-      "description": "A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn from production apps and find projects worth contributing to.",
+      "title": "planetabhi/riseofmachine",
+      "url": "https://github.com/planetabhi/riseofmachine",
+      "description": "AI tools curated by autonomous AI agents for makers and SMBs",
       "language": "Astro",
       "languageColor": "#ff5a03",
-      "stars": "4,529",
-      "forks": "916",
-      "addStars": "30",
+      "stars": "124",
+      "forks": "145",
+      "addStars": "4",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9257227?s=40&v=4",
-          "name": "tortuvshin",
-          "url": "https://github.com/tortuvshin"
+          "avatar": "https://avatars.githubusercontent.com/u/1704622?s=40&v=4",
+          "name": "planetabhi",
+          "url": "https://github.com/planetabhi"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/57590688?s=40&v=4",
-          "name": "j-j-gajjar",
-          "url": "https://github.com/j-j-gajjar"
+          "avatar": "https://avatars.githubusercontent.com/u/10821980?s=40&v=4",
+          "name": "steveebenezer",
+          "url": "https://github.com/steveebenezer"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3402688?s=40&v=4",
-          "name": "sridharkalaibala",
-          "url": "https://github.com/sridharkalaibala"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9362970?s=40&v=4",
-          "name": "LocNguyenHuu",
-          "url": "https://github.com/LocNguyenHuu"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     },
@@ -217,29 +244,29 @@
       ]
     },
     {
-      "title": "planetabhi/riseofmachine",
-      "url": "https://github.com/planetabhi/riseofmachine",
-      "description": "AI tools curated by autonomous AI agents for makers and SMBs",
+      "title": "RiccardoBiosas/awesome-MLSecOps",
+      "url": "https://github.com/RiccardoBiosas/awesome-MLSecOps",
+      "description": "A curated list of MLSecOps tools and resources for securing machine learning and AI systems - adversarial ML defense, LLM security, AI red teaming, model scanning, supply-chain protection, and MLOps pipeline security.",
       "language": "Astro",
       "languageColor": "#ff5a03",
-      "stars": "124",
-      "forks": "145",
-      "addStars": "4",
+      "stars": "504",
+      "forks": "159",
+      "addStars": "9",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1704622?s=40&v=4",
-          "name": "planetabhi",
-          "url": "https://github.com/planetabhi"
+          "avatar": "https://avatars.githubusercontent.com/u/65150720?s=40&v=4",
+          "name": "RiccardoBiosas",
+          "url": "https://github.com/RiccardoBiosas"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/10821980?s=40&v=4",
-          "name": "steveebenezer",
-          "url": "https://github.com/steveebenezer"
+          "avatar": "https://avatars.githubusercontent.com/u/129667548?s=40&v=4",
+          "name": "wearetyomsmnv",
+          "url": "https://github.com/wearetyomsmnv"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/590347?s=40&v=4",
+          "name": "badarahmed",
+          "url": "https://github.com/badarahmed"
         }
       ]
     },
@@ -272,33 +299,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/290977357?s=40&v=4",
           "name": "Whiteful51",
           "url": "https://github.com/Whiteful51"
-        }
-      ]
-    },
-    {
-      "title": "RiccardoBiosas/awesome-MLSecOps",
-      "url": "https://github.com/RiccardoBiosas/awesome-MLSecOps",
-      "description": "A curated list of MLSecOps tools and resources for securing machine learning and AI systems - adversarial ML defense, LLM security, AI red teaming, model scanning, supply-chain protection, and MLOps pipeline security.",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": "504",
-      "forks": "160",
-      "addStars": "9",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65150720?s=40&v=4",
-          "name": "RiccardoBiosas",
-          "url": "https://github.com/RiccardoBiosas"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/129667548?s=40&v=4",
-          "name": "wearetyomsmnv",
-          "url": "https://github.com/wearetyomsmnv"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/590347?s=40&v=4",
-          "name": "badarahmed",
-          "url": "https://github.com/badarahmed"
         }
       ]
     },
@@ -341,7 +341,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "5,426",
-      "forks": "935",
+      "forks": "934",
       "addStars": "43",
       "contributors": [
         {
@@ -372,34 +372,24 @@
       ]
     },
     {
-      "title": "RyanFitzgerald/devportfolio",
-      "url": "https://github.com/RyanFitzgerald/devportfolio",
-      "description": "A modern, minimalist portfolio template built with Astro and Tailwind CSS. Perfect for developers looking to showcase their skills, experience, and projects in a clean, professional way.",
+      "title": "samber/awesome-ai-native",
+      "url": "https://github.com/samber/awesome-ai-native",
+      "description": "A curated list of AI-native products: apps and tools where the LLM is the product itself, not a bolted-on feature.",
       "language": "Astro",
       "languageColor": "#ff5a03",
-      "stars": "5,011",
-      "forks": "4,146",
-      "addStars": "21",
+      "stars": "29",
+      "forks": "42",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9112801?s=40&v=4",
-          "name": "RyanFitzgerald",
-          "url": "https://github.com/RyanFitzgerald"
+          "avatar": "https://avatars.githubusercontent.com/u/2951285?s=40&v=4",
+          "name": "samber",
+          "url": "https://github.com/samber"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/21246070?s=40&v=4",
-          "name": "DevS1993",
-          "url": "https://github.com/DevS1993"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/999235?s=40&v=4",
-          "name": "yousefamar",
-          "url": "https://github.com/yousefamar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4408379?s=40&v=4",
-          "name": "lex111",
-          "url": "https://github.com/lex111"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     },

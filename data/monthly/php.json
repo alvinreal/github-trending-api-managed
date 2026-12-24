@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Monthly Trending",
   "description": "Monthly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 19:18:24 GMT",
+  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
   "items": [
     {
       "title": "nextcloud/server",
@@ -10,8 +10,8 @@
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "38,006",
-      "forks": "5,538",
+      "stars": "38,007",
+      "forks": "5,539",
       "addStars": "501",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "35,432",
-      "forks": "12,136",
+      "forks": "12,135",
       "addStars": "444",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "68,610",
-      "forks": "6,334",
+      "stars": "68,615",
+      "forks": "6,335",
       "addStars": "2,400",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "A free open source IT asset/license management system",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "15,423",
+      "stars": "15,422",
       "forks": "4,142",
       "addStars": "226",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "26,139",
+      "stars": "26,142",
       "forks": "2,678",
       "addStars": "364",
       "contributors": [
@@ -191,7 +191,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "31,508",
-      "forks": "10,032",
+      "forks": "10,034",
       "addStars": "216",
       "contributors": [
         {
@@ -265,7 +265,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "75,502",
-      "forks": "25,210",
+      "forks": "25,209",
       "addStars": "675",
       "contributors": [
         {
@@ -287,38 +287,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/50654?s=40&v=4",
           "name": "danielmiessler",
           "url": "https://github.com/danielmiessler"
-        }
-      ]
-    },
-    {
-      "title": "openemr/openemr",
-      "url": "https://github.com/openemr/openemr",
-      "description": "The most popular open source electronic health records and medical practice management solution.",
-      "language": "PHP",
-      "languageColor": "#4F5D95",
-      "stars": "5,719",
-      "forks": "3,190",
-      "addStars": "104",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/278968?s=40&v=4",
-          "name": "bradymiller",
-          "url": "https://github.com/bradymiller"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1566303?s=40&v=4",
-          "name": "kojiromike",
-          "url": "https://github.com/kojiromike"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5618372?s=40&v=4",
-          "name": "stephenwaite",
-          "url": "https://github.com/stephenwaite"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1859985?s=40&v=4",
-          "name": "sjpadgett",
-          "url": "https://github.com/sjpadgett"
         }
       ]
     },
@@ -360,34 +328,34 @@
       ]
     },
     {
-      "title": "metadist/synaplan",
-      "url": "https://github.com/metadist/synaplan",
-      "description": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
+      "title": "openemr/openemr",
+      "url": "https://github.com/openemr/openemr",
+      "description": "The most popular open source electronic health records and medical practice management solution.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "1,546",
-      "forks": "180",
-      "addStars": "975",
+      "stars": "5,718",
+      "forks": "3,192",
+      "addStars": "104",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/326428?s=40&v=4",
-          "name": "orgaralf",
-          "url": "https://github.com/orgaralf"
+          "avatar": "https://avatars.githubusercontent.com/u/278968?s=40&v=4",
+          "name": "bradymiller",
+          "url": "https://github.com/bradymiller"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/84351680?s=40&v=4",
-          "name": "cristiangrxs",
-          "url": "https://github.com/cristiangrxs"
+          "avatar": "https://avatars.githubusercontent.com/u/1566303?s=40&v=4",
+          "name": "kojiromike",
+          "url": "https://github.com/kojiromike"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/112771851?s=40&v=4",
-          "name": "FExB17",
-          "url": "https://github.com/FExB17"
+          "avatar": "https://avatars.githubusercontent.com/u/5618372?s=40&v=4",
+          "name": "stephenwaite",
+          "url": "https://github.com/stephenwaite"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
+          "avatar": "https://avatars.githubusercontent.com/u/1859985?s=40&v=4",
+          "name": "sjpadgett",
+          "url": "https://github.com/sjpadgett"
         }
       ]
     },
@@ -397,7 +365,7 @@
       "description": "A self hostable app that tracks prices and sends you notifications when prices match your preferences",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "1,850",
+      "stars": "1,851",
       "forks": "148",
       "addStars": "326",
       "contributors": [
@@ -466,39 +434,39 @@
       ]
     },
     {
-      "title": "filamentphp/filament",
-      "url": "https://github.com/filamentphp/filament",
-      "description": "An open-source framework for building polished, maintainable business software with Laravel.",
+      "title": "Dolibarr/dolibarr",
+      "url": "https://github.com/Dolibarr/dolibarr",
+      "description": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "32,776",
-      "forks": "4,274",
-      "addStars": "287",
+      "stars": "8,003",
+      "forks": "3,685",
+      "addStars": "122",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/41773797?s=40&v=4",
-          "name": "danharrin",
-          "url": "https://github.com/danharrin"
+          "avatar": "https://avatars.githubusercontent.com/u/883887?s=40&v=4",
+          "name": "eldy",
+          "url": "https://github.com/eldy"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/44533235?s=40&v=4",
-          "name": "zepfietje",
-          "url": "https://github.com/zepfietje"
+          "avatar": "https://avatars.githubusercontent.com/u/454387?s=40&v=4",
+          "name": "hregis",
+          "url": "https://github.com/hregis"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/881938?s=40&v=4",
-          "name": "ryanscherler",
-          "url": "https://github.com/ryanscherler"
+          "avatar": "https://avatars.githubusercontent.com/u/3624836?s=40&v=4",
+          "name": "frederic34",
+          "url": "https://github.com/frederic34"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/41837763?s=40&v=4",
-          "name": "ryangjchandler",
-          "url": "https://github.com/ryangjchandler"
+          "avatar": "https://avatars.githubusercontent.com/u/85827?s=40&v=4",
+          "name": "rodo",
+          "url": "https://github.com/rodo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/59207045?s=40&v=4",
-          "name": "ralphjsmit",
-          "url": "https://github.com/ralphjsmit"
+          "avatar": "https://avatars.githubusercontent.com/u/2341395?s=40&v=4",
+          "name": "aspangaro",
+          "url": "https://github.com/aspangaro"
         }
       ]
     },
@@ -540,8 +508,8 @@
       "description": "A free, self-hostable news aggregator…",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "16,843",
-      "forks": "1,430",
+      "stars": "16,846",
+      "forks": "1,431",
       "addStars": "248",
       "contributors": [
         {
@@ -599,43 +567,6 @@
       ]
     },
     {
-      "title": "Dolibarr/dolibarr",
-      "url": "https://github.com/Dolibarr/dolibarr",
-      "description": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
-      "language": "PHP",
-      "languageColor": "#4F5D95",
-      "stars": "8,001",
-      "forks": "3,685",
-      "addStars": "122",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/883887?s=40&v=4",
-          "name": "eldy",
-          "url": "https://github.com/eldy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/454387?s=40&v=4",
-          "name": "hregis",
-          "url": "https://github.com/hregis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3624836?s=40&v=4",
-          "name": "frederic34",
-          "url": "https://github.com/frederic34"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/85827?s=40&v=4",
-          "name": "rodo",
-          "url": "https://github.com/rodo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2341395?s=40&v=4",
-          "name": "aspangaro",
-          "url": "https://github.com/aspangaro"
-        }
-      ]
-    },
-    {
       "title": "bagisto/bagisto",
       "url": "https://github.com/bagisto/bagisto",
       "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
@@ -669,6 +600,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/41140572?s=40&v=4",
           "name": "prashant-webkul",
           "url": "https://github.com/prashant-webkul"
+        }
+      ]
+    },
+    {
+      "title": "ellite/Wallos",
+      "url": "https://github.com/ellite/Wallos",
+      "description": "Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.",
+      "language": "PHP",
+      "languageColor": "#4F5D95",
+      "stars": "9,048",
+      "forks": "500",
+      "addStars": "194",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3831180?s=40&v=4",
+          "name": "ellite",
+          "url": "https://github.com/ellite"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/134448024?s=40&v=4",
+          "name": "thorstenhornung1",
+          "url": "https://github.com/thorstenhornung1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8505845?s=40&v=4",
+          "name": "NodeJSmith",
+          "url": "https://github.com/NodeJSmith"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25246962?s=40&v=4",
+          "name": "devzwf",
+          "url": "https://github.com/devzwf"
         }
       ]
     },
@@ -710,6 +673,112 @@
       ]
     },
     {
+      "title": "metadist/synaplan",
+      "url": "https://github.com/metadist/synaplan",
+      "description": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
+      "language": "PHP",
+      "languageColor": "#4F5D95",
+      "stars": "1,552",
+      "forks": "180",
+      "addStars": "975",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/326428?s=40&v=4",
+          "name": "orgaralf",
+          "url": "https://github.com/orgaralf"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84351680?s=40&v=4",
+          "name": "cristiangrxs",
+          "url": "https://github.com/cristiangrxs"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/112771851?s=40&v=4",
+          "name": "FExB17",
+          "url": "https://github.com/FExB17"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ]
+    },
+    {
+      "title": "filamentphp/filament",
+      "url": "https://github.com/filamentphp/filament",
+      "description": "An open-source framework for building polished, maintainable business software with Laravel.",
+      "language": "PHP",
+      "languageColor": "#4F5D95",
+      "stars": "32,776",
+      "forks": "4,274",
+      "addStars": "287",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41773797?s=40&v=4",
+          "name": "danharrin",
+          "url": "https://github.com/danharrin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44533235?s=40&v=4",
+          "name": "zepfietje",
+          "url": "https://github.com/zepfietje"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/881938?s=40&v=4",
+          "name": "ryanscherler",
+          "url": "https://github.com/ryanscherler"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41837763?s=40&v=4",
+          "name": "ryangjchandler",
+          "url": "https://github.com/ryangjchandler"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59207045?s=40&v=4",
+          "name": "ralphjsmit",
+          "url": "https://github.com/ralphjsmit"
+        }
+      ]
+    },
+    {
+      "title": "krayin/laravel-crm",
+      "url": "https://github.com/krayin/laravel-crm",
+      "description": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
+      "language": "PHP",
+      "languageColor": "#4F5D95",
+      "stars": "24,414",
+      "forks": "1,730",
+      "addStars": "256",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/39991107?s=40&v=4",
+          "name": "jitendra-webkul",
+          "url": "https://github.com/jitendra-webkul"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/121420732?s=40&v=4",
+          "name": "suraj-webkul",
+          "url": "https://github.com/suraj-webkul"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/68321766?s=40&v=4",
+          "name": "devansh-webkul",
+          "url": "https://github.com/devansh-webkul"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/107629725?s=40&v=4",
+          "name": "VikassWebkul214254",
+          "url": "https://github.com/VikassWebkul214254"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/121868701?s=40&v=4",
+          "name": "shivendra-webkul",
+          "url": "https://github.com/shivendra-webkul"
+        }
+      ]
+    },
+    {
       "title": "danog/MadelineProto",
       "url": "https://github.com/danog/MadelineProto",
       "description": "Async PHP client API for the telegram MTProto protocol",
@@ -743,75 +812,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "cedar2025/Xboard",
-      "url": "https://github.com/cedar2025/Xboard",
-      "description": "High-performance panel based on V2board secondary development supporting new protocols and new features",
-      "language": "PHP",
-      "languageColor": "#4F5D95",
-      "stars": "5,002",
-      "forks": "1,402",
-      "addStars": "134",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/147830212?s=40&v=4",
-          "name": "cedar2025",
-          "url": "https://github.com/cedar2025"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15796229?s=40&v=4",
-          "name": "rebecca554owen",
-          "url": "https://github.com/rebecca554owen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17376915?s=40&v=4",
-          "name": "kuizw9",
-          "url": "https://github.com/kuizw9"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36358673?s=40&v=4",
-          "name": "socksprox",
-          "url": "https://github.com/socksprox"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/79433125?s=40&v=4",
-          "name": "superabbite1",
-          "url": "https://github.com/superabbite1"
-        }
-      ]
-    },
-    {
-      "title": "ellite/Wallos",
-      "url": "https://github.com/ellite/Wallos",
-      "description": "Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.",
-      "language": "PHP",
-      "languageColor": "#4F5D95",
-      "stars": "9,046",
-      "forks": "499",
-      "addStars": "194",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3831180?s=40&v=4",
-          "name": "ellite",
-          "url": "https://github.com/ellite"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/134448024?s=40&v=4",
-          "name": "thorstenhornung1",
-          "url": "https://github.com/thorstenhornung1"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8505845?s=40&v=4",
-          "name": "NodeJSmith",
-          "url": "https://github.com/NodeJSmith"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25246962?s=40&v=4",
-          "name": "devzwf",
-          "url": "https://github.com/devzwf"
         }
       ]
     }

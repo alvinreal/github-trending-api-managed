@@ -2,7 +2,7 @@
   "title": "GitHub Astro Languages Weekly Trending",
   "description": "Weekly Trending of Astro Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 19:18:24 GMT",
+  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
   "items": [
     {
       "title": "flick9000/winscript",
@@ -69,6 +69,38 @@
       ]
     },
     {
+      "title": "aliammari1/awesome-ai-tools",
+      "url": "https://github.com/aliammari1/awesome-ai-tools",
+      "description": "Find 500+ AI tools by task across 19 categories. Compare pricing and open-source status, or download the CC0 catalog as JSON or CSV.",
+      "language": "Astro",
+      "languageColor": "#ff5a03",
+      "stars": "126",
+      "forks": "332",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/100803794?s=40&v=4",
+          "name": "aliammari1",
+          "url": "https://github.com/aliammari1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/279605538?s=40&v=4",
+          "name": "Jason-Colapietro",
+          "url": "https://github.com/Jason-Colapietro"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1595061?s=40&v=4",
+          "name": "IgorShadurin",
+          "url": "https://github.com/IgorShadurin"
+        }
+      ]
+    },
+    {
       "title": "planetabhi/riseofmachine",
       "url": "https://github.com/planetabhi/riseofmachine",
       "description": "AI tools curated by autonomous AI agents for makers and SMBs",
@@ -92,38 +124,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "aliammari1/awesome-ai-tools",
-      "url": "https://github.com/aliammari1/awesome-ai-tools",
-      "description": "Find 500+ AI tools by task across 19 categories. Compare pricing and open-source status, or download the CC0 catalog as JSON or CSV.",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": "125",
-      "forks": "332",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/100803794?s=40&v=4",
-          "name": "aliammari1",
-          "url": "https://github.com/aliammari1"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/279605538?s=40&v=4",
-          "name": "Jason-Colapietro",
-          "url": "https://github.com/Jason-Colapietro"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1595061?s=40&v=4",
-          "name": "IgorShadurin",
-          "url": "https://github.com/IgorShadurin"
         }
       ]
     },
@@ -165,6 +165,28 @@
       ]
     },
     {
+      "title": "getprobo/awesome-compliance",
+      "url": "https://github.com/getprobo/awesome-compliance",
+      "description": "A curated list of tools, frameworks, and resources for IT compliance, security standards, and regulatory requirements",
+      "language": "Astro",
+      "languageColor": "#ff5a03",
+      "stars": "125",
+      "forks": "97",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/176605409?s=40&v=4",
+          "name": "abouchardy",
+          "url": "https://github.com/abouchardy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4477761?s=40&v=4",
+          "name": "gearnode",
+          "url": "https://github.com/gearnode"
+        }
+      ]
+    },
+    {
       "title": "Agenta-AI/awesome-ai-agent-platforms",
       "url": "https://github.com/Agenta-AI/awesome-ai-agent-platforms",
       "description": "A curated list of open-source AI agent platforms: AI coworkers and teammates, agent builders and frameworks, workflow automation platforms, browser agents, and coding agents, with licenses.",
@@ -193,43 +215,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/20690557?s=40&v=4",
           "name": "pafmercuri",
           "url": "https://github.com/pafmercuri"
-        }
-      ]
-    },
-    {
-      "title": "arthelokyo/astrowind",
-      "url": "https://github.com/arthelokyo/astrowind",
-      "description": "⭕️ AstroWind: A free template using Astro v7 and Tailwind CSS v4. Astro starter theme.",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": "6,219",
-      "forks": "1,715",
-      "addStars": "18",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/54446028?s=40&v=4",
-          "name": "prototypa",
-          "url": "https://github.com/prototypa"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/106940567?s=40&v=4",
-          "name": "widgeter",
-          "url": "https://github.com/widgeter"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/110838700?s=40&v=4",
-          "name": "ladunjexa",
-          "url": "https://github.com/ladunjexa"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/315601?s=40&v=4",
-          "name": "phanect",
-          "url": "https://github.com/phanect"
         }
       ]
     },
@@ -271,6 +256,38 @@
       ]
     },
     {
+      "title": "CuteLeaf/Firefly",
+      "url": "https://github.com/CuteLeaf/Firefly",
+      "description": "🍀Firefly, fresh and aesthetic Astro blog theme template.",
+      "language": "Astro",
+      "languageColor": "#ff5a03",
+      "stars": "2,599",
+      "forks": "2,032",
+      "addStars": "22",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43440669?s=40&v=4",
+          "name": "CuteLeaf",
+          "url": "https://github.com/CuteLeaf"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59259075?s=40&v=4",
+          "name": "LimLLL",
+          "url": "https://github.com/LimLLL"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50452144?s=40&v=4",
+          "name": "MoeSakuraW",
+          "url": "https://github.com/MoeSakuraW"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18096791?s=40&v=4",
+          "name": "hon454",
+          "url": "https://github.com/hon454"
+        }
+      ]
+    },
+    {
       "title": "elie222/botdirectory.ai",
       "url": "https://github.com/elie222/botdirectory.ai",
       "description": "Open-source directory of agent-bot prompts for Grok Bot, Rakazo, and any agent — botdirectory.ai",
@@ -308,51 +325,24 @@
       ]
     },
     {
-      "title": "CuteLeaf/Firefly",
-      "url": "https://github.com/CuteLeaf/Firefly",
-      "description": "🍀Firefly, fresh and aesthetic Astro blog theme template.",
+      "title": "arthelokyo/astrowind",
+      "url": "https://github.com/arthelokyo/astrowind",
+      "description": "⭕️ AstroWind: A free template using Astro v7 and Tailwind CSS v4. Astro starter theme.",
       "language": "Astro",
       "languageColor": "#ff5a03",
-      "stars": "2,599",
-      "forks": "2,032",
-      "addStars": "22",
+      "stars": "6,219",
+      "forks": "1,715",
+      "addStars": "18",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/43440669?s=40&v=4",
-          "name": "CuteLeaf",
-          "url": "https://github.com/CuteLeaf"
+          "avatar": "https://avatars.githubusercontent.com/u/54446028?s=40&v=4",
+          "name": "prototypa",
+          "url": "https://github.com/prototypa"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/59259075?s=40&v=4",
-          "name": "LimLLL",
-          "url": "https://github.com/LimLLL"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/50452144?s=40&v=4",
-          "name": "MoeSakuraW",
-          "url": "https://github.com/MoeSakuraW"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18096791?s=40&v=4",
-          "name": "hon454",
-          "url": "https://github.com/hon454"
-        }
-      ]
-    },
-    {
-      "title": "music-assistant/music-assistant.io",
-      "url": "https://github.com/music-assistant/music-assistant.io",
-      "description": "Documentation repo for Music Assistant",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": "33",
-      "forks": "193",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19848947?s=40&v=4",
-          "name": "OzGav",
-          "url": "https://github.com/OzGav"
+          "avatar": "https://avatars.githubusercontent.com/u/106940567?s=40&v=4",
+          "name": "widgeter",
+          "url": "https://github.com/widgeter"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -360,14 +350,14 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4980085?s=40&v=4",
-          "name": "dan-long-dev",
-          "url": "https://github.com/dan-long-dev"
+          "avatar": "https://avatars.githubusercontent.com/u/110838700?s=40&v=4",
+          "name": "ladunjexa",
+          "url": "https://github.com/ladunjexa"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/60214390?s=40&v=4",
-          "name": "jozefKruszynski",
-          "url": "https://github.com/jozefKruszynski"
+          "avatar": "https://avatars.githubusercontent.com/u/315601?s=40&v=4",
+          "name": "phanect",
+          "url": "https://github.com/phanect"
         }
       ]
     },
@@ -378,7 +368,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "504",
-      "forks": "160",
+      "forks": "159",
       "addStars": "1",
       "contributors": [
         {
@@ -405,7 +395,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "5,261",
-      "forks": "1,150",
+      "forks": "1,149",
       "addStars": "13",
       "contributors": [
         {

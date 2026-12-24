@@ -2,7 +2,7 @@
   "title": "GitHub Clojure Languages Monthly Trending",
   "description": "Monthly Trending of Clojure Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 19:18:24 GMT",
+  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
   "items": [
     {
       "title": "metabase/metabase",
@@ -10,8 +10,8 @@
       "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data 📊",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "51,100",
-      "forks": "7,174",
+      "stars": "51,102",
+      "forks": "7,175",
       "addStars": "704",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link: http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "46,039",
-      "forks": "2,929",
+      "stars": "46,041",
+      "forks": "2,930",
       "addStars": "462",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "63,707",
+      "stars": "63,711",
       "forks": "4,594",
       "addStars": "1,178",
       "contributors": [
@@ -153,6 +153,43 @@
       ]
     },
     {
+      "title": "logseq/og",
+      "url": "https://github.com/logseq/og",
+      "description": "Logseq og (file version)",
+      "language": "Clojure",
+      "languageColor": "#db5855",
+      "stars": "382",
+      "forks": "80",
+      "addStars": "26",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/479169?s=40&v=4",
+          "name": "tiensonqin",
+          "url": "https://github.com/tiensonqin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1779837?s=40&v=4",
+          "name": "xyhp915",
+          "url": "https://github.com/xyhp915"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/72891?s=40&v=4",
+          "name": "andelf",
+          "url": "https://github.com/andelf"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10744960?s=40&v=4",
+          "name": "sprocketc",
+          "url": "https://github.com/sprocketc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/584378?s=40&v=4",
+          "name": "pengx17",
+          "url": "https://github.com/pengx17"
+        }
+      ]
+    },
+    {
       "title": "babashka/babashka",
       "url": "https://github.com/babashka/babashka",
       "description": "Native, fast starting Clojure interpreter for scripting",
@@ -195,7 +232,7 @@
       "description": "Free monospaced font with programming ligatures",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "82,261",
+      "stars": "82,260",
       "forks": "3,194",
       "addStars": "139",
       "contributors": [
@@ -223,6 +260,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "clj-kondo/clj-kondo",
+      "url": "https://github.com/clj-kondo/clj-kondo",
+      "description": "Static analyzer and linter for Clojure code that sparks joy",
+      "language": "Clojure",
+      "languageColor": "#db5855",
+      "stars": "1,877",
+      "forks": "312",
+      "addStars": "11",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/284934?s=40&v=4",
+          "name": "borkdude",
+          "url": "https://github.com/borkdude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7820865?s=40&v=4",
+          "name": "ericdallo",
+          "url": "https://github.com/ericdallo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/23078744?s=40&v=4",
+          "name": "jramosg",
+          "url": "https://github.com/jramosg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/967328?s=40&v=4",
+          "name": "lread",
+          "url": "https://github.com/lread"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33435574?s=40&v=4",
+          "name": "tomdl89",
+          "url": "https://github.com/tomdl89"
         }
       ]
     }

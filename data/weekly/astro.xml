@@ -3,7 +3,7 @@
     <title>GitHub Astro Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Astro Languages in GitHub</description>
-    <pubDate>Wed, 23 Dec 2026 19:18:24 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 23:43:19 GMT</pubDate>
     <item>
       <title>flick9000/winscript</title>
       <link>https://github.com/flick9000/winscript</link>
@@ -71,6 +71,39 @@
       </contributors>
     </item>
     <item>
+      <title>aliammari1/awesome-ai-tools</title>
+      <link>https://github.com/aliammari1/awesome-ai-tools</link>
+      <description>Find 500+ AI tools by task across 19 categories. Compare pricing and open-source status, or download the CC0 catalog as JSON or CSV.</description>
+      <guid>https://github.com/aliammari1/awesome-ai-tools</guid>
+      <language>Astro</language>
+      <languageColor>#ff5a03</languageColor>
+      <stars>126</stars>
+      <forks>332</forks>
+      <addStars>3</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/100803794?s=40&amp;v=4</avatar>
+          <name>aliammari1</name>
+          <url>https://github.com/aliammari1</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/279605538?s=40&amp;v=4</avatar>
+          <name>Jason-Colapietro</name>
+          <url>https://github.com/Jason-Colapietro</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1595061?s=40&amp;v=4</avatar>
+          <name>IgorShadurin</name>
+          <url>https://github.com/IgorShadurin</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>planetabhi/riseofmachine</title>
       <link>https://github.com/planetabhi/riseofmachine</link>
       <description>AI tools curated by autonomous AI agents for makers and SMBs</description>
@@ -95,39 +128,6 @@
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>aliammari1/awesome-ai-tools</title>
-      <link>https://github.com/aliammari1/awesome-ai-tools</link>
-      <description>Find 500+ AI tools by task across 19 categories. Compare pricing and open-source status, or download the CC0 catalog as JSON or CSV.</description>
-      <guid>https://github.com/aliammari1/awesome-ai-tools</guid>
-      <language>Astro</language>
-      <languageColor>#ff5a03</languageColor>
-      <stars>125</stars>
-      <forks>332</forks>
-      <addStars>3</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/100803794?s=40&amp;v=4</avatar>
-          <name>aliammari1</name>
-          <url>https://github.com/aliammari1</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/279605538?s=40&amp;v=4</avatar>
-          <name>Jason-Colapietro</name>
-          <url>https://github.com/Jason-Colapietro</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1595061?s=40&amp;v=4</avatar>
-          <name>IgorShadurin</name>
-          <url>https://github.com/IgorShadurin</url>
         </contributor>
       </contributors>
     </item>
@@ -170,6 +170,29 @@
       </contributors>
     </item>
     <item>
+      <title>getprobo/awesome-compliance</title>
+      <link>https://github.com/getprobo/awesome-compliance</link>
+      <description>A curated list of tools, frameworks, and resources for IT compliance, security standards, and regulatory requirements</description>
+      <guid>https://github.com/getprobo/awesome-compliance</guid>
+      <language>Astro</language>
+      <languageColor>#ff5a03</languageColor>
+      <stars>125</stars>
+      <forks>97</forks>
+      <addStars>2</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/176605409?s=40&amp;v=4</avatar>
+          <name>abouchardy</name>
+          <url>https://github.com/abouchardy</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4477761?s=40&amp;v=4</avatar>
+          <name>gearnode</name>
+          <url>https://github.com/gearnode</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>Agenta-AI/awesome-ai-agent-platforms</title>
       <link>https://github.com/Agenta-AI/awesome-ai-agent-platforms</link>
       <description>A curated list of open-source AI agent platforms: AI coworkers and teammates, agent builders and frameworks, workflow automation platforms, browser agents, and coding agents, with licenses.</description>
@@ -199,44 +222,6 @@
           <avatar>https://avatars.githubusercontent.com/u/20690557?s=40&amp;v=4</avatar>
           <name>pafmercuri</name>
           <url>https://github.com/pafmercuri</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>arthelokyo/astrowind</title>
-      <link>https://github.com/arthelokyo/astrowind</link>
-      <description>⭕️ AstroWind: A free template using Astro v7 and Tailwind CSS v4. Astro starter theme.</description>
-      <guid>https://github.com/arthelokyo/astrowind</guid>
-      <language>Astro</language>
-      <languageColor>#ff5a03</languageColor>
-      <stars>6,219</stars>
-      <forks>1,715</forks>
-      <addStars>18</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/54446028?s=40&amp;v=4</avatar>
-          <name>prototypa</name>
-          <url>https://github.com/prototypa</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/106940567?s=40&amp;v=4</avatar>
-          <name>widgeter</name>
-          <url>https://github.com/widgeter</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/110838700?s=40&amp;v=4</avatar>
-          <name>ladunjexa</name>
-          <url>https://github.com/ladunjexa</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/315601?s=40&amp;v=4</avatar>
-          <name>phanect</name>
-          <url>https://github.com/phanect</url>
         </contributor>
       </contributors>
     </item>
@@ -279,6 +264,39 @@
       </contributors>
     </item>
     <item>
+      <title>CuteLeaf/Firefly</title>
+      <link>https://github.com/CuteLeaf/Firefly</link>
+      <description>🍀Firefly, fresh and aesthetic Astro blog theme template.</description>
+      <guid>https://github.com/CuteLeaf/Firefly</guid>
+      <language>Astro</language>
+      <languageColor>#ff5a03</languageColor>
+      <stars>2,599</stars>
+      <forks>2,032</forks>
+      <addStars>22</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/43440669?s=40&amp;v=4</avatar>
+          <name>CuteLeaf</name>
+          <url>https://github.com/CuteLeaf</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/59259075?s=40&amp;v=4</avatar>
+          <name>LimLLL</name>
+          <url>https://github.com/LimLLL</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/50452144?s=40&amp;v=4</avatar>
+          <name>MoeSakuraW</name>
+          <url>https://github.com/MoeSakuraW</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/18096791?s=40&amp;v=4</avatar>
+          <name>hon454</name>
+          <url>https://github.com/hon454</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>elie222/botdirectory.ai</title>
       <link>https://github.com/elie222/botdirectory.ai</link>
       <description>Open-source directory of agent-bot prompts for Grok Bot, Rakazo, and any agent — botdirectory.ai</description>
@@ -317,53 +335,25 @@
       </contributors>
     </item>
     <item>
-      <title>CuteLeaf/Firefly</title>
-      <link>https://github.com/CuteLeaf/Firefly</link>
-      <description>🍀Firefly, fresh and aesthetic Astro blog theme template.</description>
-      <guid>https://github.com/CuteLeaf/Firefly</guid>
+      <title>arthelokyo/astrowind</title>
+      <link>https://github.com/arthelokyo/astrowind</link>
+      <description>⭕️ AstroWind: A free template using Astro v7 and Tailwind CSS v4. Astro starter theme.</description>
+      <guid>https://github.com/arthelokyo/astrowind</guid>
       <language>Astro</language>
       <languageColor>#ff5a03</languageColor>
-      <stars>2,599</stars>
-      <forks>2,032</forks>
-      <addStars>22</addStars>
+      <stars>6,219</stars>
+      <forks>1,715</forks>
+      <addStars>18</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/43440669?s=40&amp;v=4</avatar>
-          <name>CuteLeaf</name>
-          <url>https://github.com/CuteLeaf</url>
+          <avatar>https://avatars.githubusercontent.com/u/54446028?s=40&amp;v=4</avatar>
+          <name>prototypa</name>
+          <url>https://github.com/prototypa</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59259075?s=40&amp;v=4</avatar>
-          <name>LimLLL</name>
-          <url>https://github.com/LimLLL</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/50452144?s=40&amp;v=4</avatar>
-          <name>MoeSakuraW</name>
-          <url>https://github.com/MoeSakuraW</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/18096791?s=40&amp;v=4</avatar>
-          <name>hon454</name>
-          <url>https://github.com/hon454</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>music-assistant/music-assistant.io</title>
-      <link>https://github.com/music-assistant/music-assistant.io</link>
-      <description>Documentation repo for Music Assistant</description>
-      <guid>https://github.com/music-assistant/music-assistant.io</guid>
-      <language>Astro</language>
-      <languageColor>#ff5a03</languageColor>
-      <stars>33</stars>
-      <forks>193</forks>
-      <addStars>1</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19848947?s=40&amp;v=4</avatar>
-          <name>OzGav</name>
-          <url>https://github.com/OzGav</url>
+          <avatar>https://avatars.githubusercontent.com/u/106940567?s=40&amp;v=4</avatar>
+          <name>widgeter</name>
+          <url>https://github.com/widgeter</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -371,14 +361,14 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4980085?s=40&amp;v=4</avatar>
-          <name>dan-long-dev</name>
-          <url>https://github.com/dan-long-dev</url>
+          <avatar>https://avatars.githubusercontent.com/u/110838700?s=40&amp;v=4</avatar>
+          <name>ladunjexa</name>
+          <url>https://github.com/ladunjexa</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/60214390?s=40&amp;v=4</avatar>
-          <name>jozefKruszynski</name>
-          <url>https://github.com/jozefKruszynski</url>
+          <avatar>https://avatars.githubusercontent.com/u/315601?s=40&amp;v=4</avatar>
+          <name>phanect</name>
+          <url>https://github.com/phanect</url>
         </contributor>
       </contributors>
     </item>
@@ -390,7 +380,7 @@
       <language>Astro</language>
       <languageColor>#ff5a03</languageColor>
       <stars>504</stars>
-      <forks>160</forks>
+      <forks>159</forks>
       <addStars>1</addStars>
       <contributors>
         <contributor>
@@ -418,7 +408,7 @@
       <language>Astro</language>
       <languageColor>#ff5a03</languageColor>
       <stars>5,261</stars>
-      <forks>1,150</forks>
+      <forks>1,149</forks>
       <addStars>13</addStars>
       <contributors>
         <contributor>

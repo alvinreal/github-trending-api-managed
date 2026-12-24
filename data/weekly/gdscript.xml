@@ -3,7 +3,7 @@
     <title>GitHub Gdscript Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Gdscript Languages in GitHub</description>
-    <pubDate>Wed, 23 Dec 2026 19:18:24 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 23:43:19 GMT</pubDate>
     <item>
       <title>RodZill4/material-maker</title>
       <link>https://github.com/RodZill4/material-maker</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/RodZill4/material-maker</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>6,662</stars>
+      <stars>6,663</stars>
       <forks>480</forks>
       <addStars>136</addStars>
       <contributors>
@@ -39,6 +39,39 @@
           <avatar>https://avatars.githubusercontent.com/u/180032?s=40&amp;v=4</avatar>
           <name>Calinou</name>
           <url>https://github.com/Calinou</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>hi-godot/godot-ai</title>
+      <link>https://github.com/hi-godot/godot-ai</link>
+      <description>Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.</description>
+      <guid>https://github.com/hi-godot/godot-ai</guid>
+      <language>GDScript</language>
+      <languageColor>#355570</languageColor>
+      <stars>4,308</stars>
+      <forks>237</forks>
+      <addStars>139</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2432103?s=40&amp;v=4</avatar>
+          <name>dsarno</name>
+          <url>https://github.com/dsarno</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/177586398?s=40&amp;v=4</avatar>
+          <name>Clubhouse1661</name>
+          <url>https://github.com/Clubhouse1661</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/254787923?s=40&amp;v=4</avatar>
+          <name>michaltomczykowski</name>
+          <url>https://github.com/michaltomczykowski</url>
         </contributor>
       </contributors>
     </item>
@@ -81,46 +114,13 @@
       </contributors>
     </item>
     <item>
-      <title>hi-godot/godot-ai</title>
-      <link>https://github.com/hi-godot/godot-ai</link>
-      <description>Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.</description>
-      <guid>https://github.com/hi-godot/godot-ai</guid>
-      <language>GDScript</language>
-      <languageColor>#355570</languageColor>
-      <stars>4,303</stars>
-      <forks>236</forks>
-      <addStars>139</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2432103?s=40&amp;v=4</avatar>
-          <name>dsarno</name>
-          <url>https://github.com/dsarno</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/177586398?s=40&amp;v=4</avatar>
-          <name>Clubhouse1661</name>
-          <url>https://github.com/Clubhouse1661</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/254787923?s=40&amp;v=4</avatar>
-          <name>michaltomczykowski</name>
-          <url>https://github.com/michaltomczykowski</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>godotengine/godot-demo-projects</title>
       <link>https://github.com/godotengine/godot-demo-projects</link>
       <description>Demonstration and Template Projects</description>
       <guid>https://github.com/godotengine/godot-demo-projects</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>10,017</stars>
+      <stars>10,018</stars>
       <forks>2,340</forks>
       <addStars>77</addStars>
       <contributors>
@@ -204,7 +204,7 @@
       <guid>https://github.com/dialogic-godot/dialogic</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>6,268</stars>
+      <stars>6,269</stars>
       <forks>380</forks>
       <addStars>32</addStars>
       <contributors>

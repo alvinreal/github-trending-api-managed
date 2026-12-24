@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 19:18:24 GMT",
+  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -10,8 +10,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,558",
-      "forks": "9,410",
+      "stars": "38,563",
+      "forks": "9,414",
       "addStars": "602",
       "contributors": [
         {
@@ -37,49 +37,12 @@
       ]
     },
     {
-      "title": "yashoncode/meetube",
-      "url": "https://github.com/yashoncode/meetube",
-      "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "stars": "786",
-      "forks": "80",
-      "addStars": "471",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/174107281?s=40&v=4",
-          "name": "yashoncode",
-          "url": "https://github.com/yashoncode"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/221634482?s=40&v=4",
-          "name": "MAKAKAIglitch",
-          "url": "https://github.com/MAKAKAIglitch"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65817230?s=40&v=4",
-          "name": "ErrorxCode",
-          "url": "https://github.com/ErrorxCode"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/289193971?s=40&v=4",
-          "name": "socsieuquaypro-sketch",
-          "url": "https://github.com/socsieuquaypro-sketch"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/153605036?s=40&v=4",
-          "name": "Capricornus007",
-          "url": "https://github.com/Capricornus007"
-        }
-      ]
-    },
-    {
       "title": "apache/kafka",
       "url": "https://github.com/apache/kafka",
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,473",
+      "stars": "34,432",
       "forks": "15,789",
       "addStars": "487",
       "contributors": [
@@ -111,12 +74,49 @@
       ]
     },
     {
+      "title": "yashoncode/meetube",
+      "url": "https://github.com/yashoncode/meetube",
+      "description": "MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": "791",
+      "forks": "81",
+      "addStars": "471",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/174107281?s=40&v=4",
+          "name": "yashoncode",
+          "url": "https://github.com/yashoncode"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/221634482?s=40&v=4",
+          "name": "MAKAKAIglitch",
+          "url": "https://github.com/MAKAKAIglitch"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65817230?s=40&v=4",
+          "name": "ErrorxCode",
+          "url": "https://github.com/ErrorxCode"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/289193971?s=40&v=4",
+          "name": "socsieuquaypro-sketch",
+          "url": "https://github.com/socsieuquaypro-sketch"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/153605036?s=40&v=4",
+          "name": "Capricornus007",
+          "url": "https://github.com/Capricornus007"
+        }
+      ]
+    },
+    {
       "title": "TelegramMessenger/Telegram-Android",
       "url": "https://github.com/TelegramMessenger/Telegram-Android",
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,774",
+      "stars": "30,779",
       "forks": "11,169",
       "addStars": "457",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,728",
-      "forks": "8,829",
+      "stars": "67,734",
+      "forks": "8,832",
       "addStars": "2,371",
       "contributors": [
         {
@@ -186,7 +186,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "5,802",
-      "forks": "543",
+      "forks": "546",
       "addStars": "742",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,167",
+      "stars": "1,168",
       "forks": "160",
       "addStars": "499",
       "contributors": [
@@ -254,45 +254,13 @@
       ]
     },
     {
-      "title": "halo-dev/halo",
-      "url": "https://github.com/halo-dev/halo",
-      "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "stars": "40,836",
-      "forks": "10,308",
-      "addStars": "531",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/21301288?s=40&v=4",
-          "name": "ruibaby",
-          "url": "https://github.com/ruibaby"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16865714?s=40&v=4",
-          "name": "JohnNiang",
-          "url": "https://github.com/JohnNiang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38999863?s=40&v=4",
-          "name": "guqing",
-          "url": "https://github.com/guqing"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31335418?s=40&v=4",
-          "name": "LIlGG",
-          "url": "https://github.com/LIlGG"
-        }
-      ]
-    },
-    {
       "title": "LiteLDev/LeviLauncher-Android",
       "url": "https://github.com/LiteLDev/LeviLauncher-Android",
       "description": "The launcher for Minecraft: Bedrock Edition on Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "836",
-      "forks": "256",
+      "stars": "839",
+      "forks": "257",
       "addStars": "110",
       "contributors": [
         {
@@ -323,50 +291,13 @@
       ]
     },
     {
-      "title": "RikkaApps/Shizuku-API",
-      "url": "https://github.com/RikkaApps/Shizuku-API",
-      "description": "The API and the developer guide for Shizuku and Sui.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "stars": "2,990",
-      "forks": "1,432",
-      "addStars": "179",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12999176?s=40&v=4",
-          "name": "RikkaW",
-          "url": "https://github.com/RikkaW"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26996262?s=40&v=4",
-          "name": "vvb2060",
-          "url": "https://github.com/vvb2060"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5022927?s=40&v=4",
-          "name": "yujincheng08",
-          "url": "https://github.com/yujincheng08"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13131972?s=40&v=4",
-          "name": "haruue",
-          "url": "https://github.com/haruue"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22442525?s=40&v=4",
-          "name": "ryuunoakaihitomi",
-          "url": "https://github.com/ryuunoakaihitomi"
-        }
-      ]
-    },
-    {
       "title": "termux/termux-api",
       "url": "https://github.com/termux/termux-api",
       "description": "Termux add-on app which exposes device functionality as API to command line programs.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,915",
-      "forks": "1,087",
+      "stars": "4,916",
+      "forks": "1,089",
       "addStars": "229",
       "contributors": [
         {
@@ -393,6 +324,75 @@
           "avatar": "https://avatars.githubusercontent.com/u/16612842?s=40&v=4",
           "name": "xalexalex",
           "url": "https://github.com/xalexalex"
+        }
+      ]
+    },
+    {
+      "title": "TeamNewPipe/NewPipe",
+      "url": "https://github.com/TeamNewPipe/NewPipe",
+      "description": "A libre lightweight streaming front-end for Android.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": "41,583",
+      "forks": "4,139",
+      "addStars": "789",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17365767?s=40&v=4",
+          "name": "TobiGr",
+          "url": "https://github.com/TobiGr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36421898?s=40&v=4",
+          "name": "Stypox",
+          "url": "https://github.com/Stypox"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1891273?s=40&v=4",
+          "name": "theScrabi",
+          "url": "https://github.com/theScrabi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
+          "name": "weblate",
+          "url": "https://github.com/weblate"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/40789489?s=40&v=4",
+          "name": "litetex",
+          "url": "https://github.com/litetex"
+        }
+      ]
+    },
+    {
+      "title": "quarkusio/quarkus",
+      "url": "https://github.com/quarkusio/quarkus",
+      "description": "Quarkus: Supersonic Subatomic Java.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": "16,059",
+      "forks": "3,460",
+      "addStars": "100",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1279749?s=40&v=4",
+          "name": "gsmet",
+          "url": "https://github.com/gsmet"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4374975?s=40&v=4",
+          "name": "geoand",
+          "url": "https://github.com/geoand"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/54133?s=40&v=4",
+          "name": "gastaldi",
+          "url": "https://github.com/gastaldi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/328571?s=40&v=4",
+          "name": "stuartwdouglas",
+          "url": "https://github.com/stuartwdouglas"
         }
       ]
     },
@@ -434,39 +434,61 @@
       ]
     },
     {
-      "title": "TeamNewPipe/NewPipe",
-      "url": "https://github.com/TeamNewPipe/NewPipe",
-      "description": "A libre lightweight streaming front-end for Android.",
+      "title": "exteraSquad/exteraGram",
+      "url": "https://github.com/exteraSquad/exteraGram",
+      "description": "Telegram client based on Android sources with new features",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,581",
-      "forks": "4,138",
-      "addStars": "789",
+      "stars": "2,089",
+      "forks": "657",
+      "addStars": "643",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/17365767?s=40&v=4",
-          "name": "TobiGr",
-          "url": "https://github.com/TobiGr"
+          "avatar": "https://avatars.githubusercontent.com/u/73192010?s=40&v=4",
+          "name": "immat0x1",
+          "url": "https://github.com/immat0x1"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/36421898?s=40&v=4",
-          "name": "Stypox",
-          "url": "https://github.com/Stypox"
+          "avatar": "https://avatars.githubusercontent.com/u/74150746?s=40&v=4",
+          "name": "Attorelle",
+          "url": "https://github.com/Attorelle"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1891273?s=40&v=4",
-          "name": "theScrabi",
-          "url": "https://github.com/theScrabi"
+          "avatar": "https://avatars.githubusercontent.com/u/69369?s=40&v=4",
+          "name": "DrKLO",
+          "url": "https://github.com/DrKLO"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
-          "name": "weblate",
-          "url": "https://github.com/weblate"
+          "avatar": "https://avatars.githubusercontent.com/u/7038595?s=40&v=4",
+          "name": "xaxtix",
+          "url": "https://github.com/xaxtix"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/40789489?s=40&v=4",
-          "name": "litetex",
-          "url": "https://github.com/litetex"
+          "avatar": "https://avatars.githubusercontent.com/u/94839871?s=40&v=4",
+          "name": "the8055u",
+          "url": "https://github.com/the8055u"
+        }
+      ]
+    },
+    {
+      "title": "NotHarshhaa/DevOps-Projects",
+      "url": "https://github.com/NotHarshhaa/DevOps-Projects",
+      "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": "5,879",
+      "forks": "5,211",
+      "addStars": "256",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/112948305?s=40&v=4",
+          "name": "NotHarshhaa",
+          "url": "https://github.com/NotHarshhaa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/198442436?s=40&v=4",
+          "name": "prodevopsguytech",
+          "url": "https://github.com/prodevopsguytech"
         }
       ]
     },
@@ -476,7 +498,7 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,908",
+      "stars": "15,910",
       "forks": "3,488",
       "addStars": "523",
       "contributors": [
@@ -513,7 +535,7 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,529",
+      "stars": "2,530",
       "forks": "378",
       "addStars": "401",
       "contributors": [
@@ -545,78 +567,113 @@
       ]
     },
     {
-      "title": "microsoft/copilot-sdk",
-      "url": "https://github.com/microsoft/copilot-sdk",
-      "description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
+      "title": "spring-projects/spring-framework",
+      "url": "https://github.com/spring-projects/spring-framework",
+      "description": "Spring Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "10,803",
-      "forks": "1,566",
-      "addStars": "151",
+      "stars": "60,392",
+      "forks": "39,834",
+      "addStars": "161",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2642209?s=40&v=4",
-          "name": "stephentoub",
-          "url": "https://github.com/stephentoub"
+          "avatar": "https://avatars.githubusercontent.com/u/1263688?s=40&v=4",
+          "name": "jhoeller",
+          "url": "https://github.com/jhoeller"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1101362?s=40&v=4",
-          "name": "SteveSandersonMS",
-          "url": "https://github.com/SteveSandersonMS"
+          "avatar": "https://avatars.githubusercontent.com/u/104798?s=40&v=4",
+          "name": "sbrannen",
+          "url": "https://github.com/sbrannen"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/75821?s=40&v=4",
-          "name": "edburns",
-          "url": "https://github.com/edburns"
+          "avatar": "https://avatars.githubusercontent.com/u/401908?s=40&v=4",
+          "name": "rstoyanchev",
+          "url": "https://github.com/rstoyanchev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/490484?s=40&v=4",
+          "name": "snicoll",
+          "url": "https://github.com/snicoll"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/103264?s=40&v=4",
+          "name": "bclozel",
+          "url": "https://github.com/bclozel"
         }
       ]
     },
     {
-      "title": "NotHarshhaa/DevOps-Projects",
-      "url": "https://github.com/NotHarshhaa/DevOps-Projects",
-      "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
+      "title": "apache/cassandra",
+      "url": "https://github.com/apache/cassandra",
+      "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,878",
-      "forks": "5,211",
-      "addStars": "256",
+      "stars": "10,203",
+      "forks": "4,036",
+      "addStars": "96",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/112948305?s=40&v=4",
-          "name": "NotHarshhaa",
-          "url": "https://github.com/NotHarshhaa"
+          "avatar": "https://avatars.githubusercontent.com/u/42158?s=40&v=4",
+          "name": "jbellis",
+          "url": "https://github.com/jbellis"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/198442436?s=40&v=4",
-          "name": "prodevopsguytech",
-          "url": "https://github.com/prodevopsguytech"
+          "avatar": "https://avatars.githubusercontent.com/u/44895?s=40&v=4",
+          "name": "driftx",
+          "url": "https://github.com/driftx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/479957?s=40&v=4",
+          "name": "pcmanus",
+          "url": "https://github.com/pcmanus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10309?s=40&v=4",
+          "name": "iamaleksey",
+          "url": "https://github.com/iamaleksey"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/162997?s=40&v=4",
+          "name": "krummas",
+          "url": "https://github.com/krummas"
         }
       ]
     },
     {
-      "title": "hxreborn/morphe-patches",
-      "url": "https://github.com/hxreborn/morphe-patches",
-      "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
+      "title": "RikkaApps/Shizuku-API",
+      "url": "https://github.com/RikkaApps/Shizuku-API",
+      "description": "The API and the developer guide for Shizuku and Sui.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "873",
-      "forks": "48",
-      "addStars": "428",
+      "stars": "2,993",
+      "forks": "1,432",
+      "addStars": "179",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32096750?s=40&v=4",
-          "name": "hxreborn",
-          "url": "https://github.com/hxreborn"
+          "avatar": "https://avatars.githubusercontent.com/u/12999176?s=40&v=4",
+          "name": "RikkaW",
+          "url": "https://github.com/RikkaW"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32174276?s=40&v=4",
-          "name": "semantic-release-bot",
-          "url": "https://github.com/semantic-release-bot"
+          "avatar": "https://avatars.githubusercontent.com/u/26996262?s=40&v=4",
+          "name": "vvb2060",
+          "url": "https://github.com/vvb2060"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/76851476?s=40&v=4",
-          "name": "oenderg",
-          "url": "https://github.com/oenderg"
+          "avatar": "https://avatars.githubusercontent.com/u/5022927?s=40&v=4",
+          "name": "yujincheng08",
+          "url": "https://github.com/yujincheng08"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13131972?s=40&v=4",
+          "name": "haruue",
+          "url": "https://github.com/haruue"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22442525?s=40&v=4",
+          "name": "ryuunoakaihitomi",
+          "url": "https://github.com/ryuunoakaihitomi"
         }
       ]
     },
@@ -626,7 +683,7 @@
       "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "13,908",
+      "stars": "13,910",
       "forks": "654",
       "addStars": "326",
       "contributors": [
@@ -658,34 +715,39 @@
       ]
     },
     {
-      "title": "quarkusio/quarkus",
-      "url": "https://github.com/quarkusio/quarkus",
-      "description": "Quarkus: Supersonic Subatomic Java.",
+      "title": "libgdx/libgdx",
+      "url": "https://github.com/libgdx/libgdx",
+      "description": "Desktop/Android/HTML5/iOS Java game development framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,059",
-      "forks": "3,461",
-      "addStars": "100",
+      "stars": "25,669",
+      "forks": "6,548",
+      "addStars": "174",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1279749?s=40&v=4",
-          "name": "gsmet",
-          "url": "https://github.com/gsmet"
+          "avatar": "https://avatars.githubusercontent.com/u/434010?s=40&v=4",
+          "name": "NathanSweet",
+          "url": "https://github.com/NathanSweet"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4374975?s=40&v=4",
-          "name": "geoand",
-          "url": "https://github.com/geoand"
+          "avatar": "https://avatars.githubusercontent.com/u/514052?s=40&v=4",
+          "name": "badlogic",
+          "url": "https://github.com/badlogic"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/54133?s=40&v=4",
-          "name": "gastaldi",
-          "url": "https://github.com/gastaldi"
+          "avatar": "https://avatars.githubusercontent.com/u/2349087?s=40&v=4",
+          "name": "xoppa",
+          "url": "https://github.com/xoppa"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/328571?s=40&v=4",
-          "name": "stuartwdouglas",
-          "url": "https://github.com/stuartwdouglas"
+          "avatar": "https://avatars.githubusercontent.com/u/1095464?s=40&v=4",
+          "name": "MobiDevelop",
+          "url": "https://github.com/MobiDevelop"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4346114?s=40&v=4",
+          "name": "Tom-Ski",
+          "url": "https://github.com/Tom-Ski"
         }
       ]
     }

@@ -2,37 +2,15 @@
   "title": "GitHub Perl Languages Monthly Trending",
   "description": "Monthly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 19:18:24 GMT",
+  "pubDate": "Wed, 23 Dec 2026 23:43:19 GMT",
   "items": [
-    {
-      "title": "exiftool/exiftool",
-      "url": "https://github.com/exiftool/exiftool",
-      "description": "ExifTool meta information reader/writer",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "5,464",
-      "forks": "523",
-      "addStars": "182",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/596983?s=40&v=4",
-          "name": "boardhead",
-          "url": "https://github.com/boardhead"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
-          "name": "r-downing",
-          "url": "https://github.com/r-downing"
-        }
-      ]
-    },
     {
       "title": "holzschu/a-shell",
       "url": "https://github.com/holzschu/a-shell",
       "description": "A terminal for iOS, with multiple windows",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "4,109",
+      "stars": "4,108",
       "forks": "244",
       "addStars": "77",
       "contributors": [
@@ -64,13 +42,35 @@
       ]
     },
     {
+      "title": "exiftool/exiftool",
+      "url": "https://github.com/exiftool/exiftool",
+      "description": "ExifTool meta information reader/writer",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "5,465",
+      "forks": "523",
+      "addStars": "182",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/596983?s=40&v=4",
+          "name": "boardhead",
+          "url": "https://github.com/boardhead"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
+          "name": "r-downing",
+          "url": "https://github.com/r-downing"
+        }
+      ]
+    },
+    {
       "title": "AlDanial/cloc",
       "url": "https://github.com/AlDanial/cloc",
       "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
       "language": "Perl",
       "languageColor": "#0298c3",
       "stars": "23,735",
-      "forks": "1,131",
+      "forks": "1,132",
       "addStars": "77",
       "contributors": [
         {
@@ -97,43 +97,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
           "name": "DecimalTurn",
           "url": "https://github.com/DecimalTurn"
-        }
-      ]
-    },
-    {
-      "title": "LMS-Community/slimserver",
-      "url": "https://github.com/LMS-Community/slimserver",
-      "description": "Server for Squeezebox and compatible players. This server is also called Lyrion Music Server.",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "1,847",
-      "forks": "396",
-      "addStars": "19",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1515327?s=40&v=4",
-          "name": "mherger",
-          "url": "https://github.com/mherger"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2789989?s=40&v=4",
-          "name": "michaelherger",
-          "url": "https://github.com/michaelherger"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1750332?s=40&v=4",
-          "name": "triode",
-          "url": "https://github.com/triode"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1647178?s=40&v=4",
-          "name": "logitech-replication",
-          "url": "https://github.com/logitech-replication"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9712599?s=40&v=4",
-          "name": "philippe44",
-          "url": "https://github.com/philippe44"
         }
       ]
     },
@@ -175,13 +138,50 @@
       ]
     },
     {
+      "title": "LMS-Community/slimserver",
+      "url": "https://github.com/LMS-Community/slimserver",
+      "description": "Server for Squeezebox and compatible players. This server is also called Lyrion Music Server.",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "1,847",
+      "forks": "396",
+      "addStars": "19",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1515327?s=40&v=4",
+          "name": "mherger",
+          "url": "https://github.com/mherger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2789989?s=40&v=4",
+          "name": "michaelherger",
+          "url": "https://github.com/michaelherger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1750332?s=40&v=4",
+          "name": "triode",
+          "url": "https://github.com/triode"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1647178?s=40&v=4",
+          "name": "logitech-replication",
+          "url": "https://github.com/logitech-replication"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9712599?s=40&v=4",
+          "name": "philippe44",
+          "url": "https://github.com/philippe44"
+        }
+      ]
+    },
+    {
       "title": "OpenKore/openkore",
       "url": "https://github.com/OpenKore/openkore",
       "description": "A free/open source client and automation tool for Ragnarok Online",
       "language": "Perl",
       "languageColor": "#0298c3",
       "stars": "1,570",
-      "forks": "1,235",
+      "forks": "1,234",
       "addStars": "23",
       "contributors": [
         {
