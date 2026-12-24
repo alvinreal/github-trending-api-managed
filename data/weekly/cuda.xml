@@ -3,7 +3,7 @@
     <title>GitHub Cuda Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Cuda Languages in GitHub</description>
-    <pubDate>Thu, 24 Dec 2026 13:18:24 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 19:18:25 GMT</pubDate>
     <item>
       <title>NVIDIA/cuvs</title>
       <link>https://github.com/NVIDIA/cuvs</link>
@@ -12,7 +12,7 @@
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
       <stars>923</stars>
-      <forks>285</forks>
+      <forks>284</forks>
       <addStars>4</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/flashinfer-ai/flashinfer</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>7,169</stars>
-      <forks>2,019</forks>
+      <stars>7,170</stars>
+      <forks>2,022</forks>
       <addStars>42</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/bpx03/QEngine</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>293</stars>
-      <forks>44</forks>
+      <stars>301</stars>
+      <forks>45</forks>
       <addStars>54</addStars>
       <contributors>
         <contributor>
@@ -110,8 +110,8 @@
       <guid>https://github.com/deepseek-ai/DeepEP</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>10,549</stars>
-      <forks>1,590</forks>
+      <stars>10,550</stars>
+      <forks>1,591</forks>
       <addStars>29</addStars>
       <contributors>
         <contributor>
@@ -186,7 +186,7 @@
       <guid>https://github.com/karpathy/llm.c</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>31,775</stars>
+      <stars>31,777</stars>
       <forks>3,861</forks>
       <addStars>59</addStars>
       <contributors>
@@ -263,7 +263,7 @@
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
       <stars>65</stars>
-      <forks>104</forks>
+      <forks>103</forks>
       <addStars>0</addStars>
       <contributors>
         <contributor>

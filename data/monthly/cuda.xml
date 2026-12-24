@@ -3,7 +3,7 @@
     <title>GitHub Cuda Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Cuda Languages in GitHub</description>
-    <pubDate>Thu, 24 Dec 2026 13:18:24 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 19:18:25 GMT</pubDate>
     <item>
       <title>flashinfer-ai/flashinfer</title>
       <link>https://github.com/flashinfer-ai/flashinfer</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/flashinfer-ai/flashinfer</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>7,169</stars>
-      <forks>2,019</forks>
+      <stars>7,170</stars>
+      <forks>2,022</forks>
       <addStars>177</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/karpathy/llm.c</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>31,775</stars>
+      <stars>31,777</stars>
       <forks>3,861</forks>
       <addStars>281</addStars>
       <contributors>
@@ -126,7 +126,7 @@
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
       <stars>923</stars>
-      <forks>285</forks>
+      <forks>284</forks>
       <addStars>20</addStars>
       <contributors>
         <contributor>
@@ -163,8 +163,8 @@
       <guid>https://github.com/deepseek-ai/DeepEP</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>10,549</stars>
-      <forks>1,590</forks>
+      <stars>10,550</stars>
+      <forks>1,591</forks>
       <addStars>88</addStars>
       <contributors>
         <contributor>
@@ -201,8 +201,8 @@
       <guid>https://github.com/bpx03/QEngine</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>293</stars>
-      <forks>44</forks>
+      <stars>301</stars>
+      <forks>45</forks>
       <addStars>204</addStars>
       <contributors>
         <contributor>
@@ -301,7 +301,7 @@
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
       <stars>1,724</stars>
-      <forks>416</forks>
+      <forks>415</forks>
       <addStars>16</addStars>
       <contributors>
         <contributor>
@@ -338,8 +338,8 @@
       <guid>https://github.com/NVlabs/instant-ngp</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>17,642</stars>
-      <forks>2,067</forks>
+      <stars>17,643</stars>
+      <forks>2,066</forks>
       <addStars>50</addStars>
       <contributors>
         <contributor>
