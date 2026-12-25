@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Weekly Trending",
   "description": "Weekly Trending of Nix Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 25 Dec 2026 01:18:20 GMT",
+  "pubDate": "Fri, 25 Dec 2026 07:18:17 GMT",
   "items": [
     {
       "title": "NixOS/nixpkgs",
@@ -10,8 +10,8 @@
       "description": "Nix Packages collection & NixOS",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "27,349",
-      "forks": "21,192",
+      "stars": "27,355",
+      "forks": "21,194",
       "addStars": "156",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Manage a user environment using Nix [maintainer=@khaneliman, @rycee]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "10,643",
+      "stars": "10,644",
       "forks": "2,546",
       "addStars": "24",
       "contributors": [
@@ -112,7 +112,7 @@
       "language": "Nix",
       "languageColor": "#7e7eff",
       "stars": "2,432",
-      "forks": "379",
+      "forks": "378",
       "addStars": "25",
       "contributors": [
         {
@@ -138,7 +138,7 @@
       "description": "A collection of NixOS modules covering hardware quirks.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "3,397",
+      "stars": "3,398",
       "forks": "1,021",
       "addStars": "9",
       "contributors": [
