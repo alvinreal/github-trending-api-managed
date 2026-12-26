@@ -2,7 +2,7 @@
   "title": "GitHub Fortran Languages Weekly Trending",
   "description": "Weekly Trending of Fortran Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "E3SM-Project/E3SM",
@@ -158,7 +158,7 @@
       "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": "1,005",
+      "stars": "1,006",
       "forks": "565",
       "addStars": "2",
       "contributors": [

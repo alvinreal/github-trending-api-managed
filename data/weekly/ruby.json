@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "ruby/ruby",
@@ -47,7 +47,7 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,244",
+      "stars": "59,245",
       "forks": "22,387",
       "addStars": "115",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,910",
+      "stars": "50,912",
       "forks": "7,587",
       "addStars": "167",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,912",
+      "stars": "50,911",
       "forks": "4,402",
       "addStars": "110",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "11,245",
+      "stars": "11,246",
       "forks": "451",
       "addStars": "74",
       "contributors": [
@@ -752,8 +752,8 @@
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,596",
-      "forks": "4,011",
+      "stars": "18,598",
+      "forks": "4,013",
       "addStars": "178",
       "contributors": [
         {
@@ -826,7 +826,7 @@
       "description": "See what sticks",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "10,340",
+      "stars": "10,341",
       "forks": "2,155",
       "addStars": "26",
       "contributors": [

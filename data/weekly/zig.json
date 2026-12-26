@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,7 +10,7 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,876",
+      "stars": "43,877",
       "forks": "2,254",
       "addStars": "407",
       "contributors": [
@@ -85,7 +85,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "773",
-      "forks": "90",
+      "forks": "91",
       "addStars": "62",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,669",
+      "stars": "17,666",
       "forks": "964",
       "addStars": "37",
       "contributors": [
@@ -159,7 +159,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "2,875",
-      "forks": "617",
+      "forks": "618",
       "addStars": "91",
       "contributors": [
         {
@@ -355,7 +355,7 @@
       "description": "Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "13,172",
+      "stars": "13,173",
       "forks": "395",
       "addStars": "24",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "pydantic/monty",
@@ -10,7 +10,7 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,366",
+      "stars": "10,368",
       "forks": "617",
       "addStars": "341",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "A simple, decentralized mesh VPN with WireGuard support.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,980",
-      "forks": "1,678",
+      "stars": "15,982",
+      "forks": "1,679",
       "addStars": "24",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "17,261",
+      "stars": "17,264",
       "forks": "1,170",
       "addStars": "43",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Turn your coding agents into research agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,268",
+      "stars": "9,274",
       "forks": "680",
       "addStars": "184",
       "contributors": [
@@ -212,7 +212,7 @@
       "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "17,265",
+      "stars": "17,266",
       "forks": "6,408",
       "addStars": "33",
       "contributors": [
@@ -244,7 +244,7 @@
       "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,012",
+      "stars": "2,017",
       "forks": "208",
       "addStars": "100",
       "contributors": [

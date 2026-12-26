@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Weekly Trending",
   "description": "Weekly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "Leonxlnx/cinetic",
@@ -10,8 +10,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "13,401",
-      "forks": "833",
+      "stars": "13,423",
+      "forks": "836",
       "addStars": "9,306",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "124,204",
+      "stars": "124,210",
       "forks": "8,096",
       "addStars": "2,295",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "85,061",
+      "stars": "85,062",
       "forks": "9,347",
       "addStars": "589",
       "contributors": [
@@ -143,8 +143,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "214,581",
-      "forks": "13,976",
+      "stars": "214,692",
+      "forks": "13,987",
       "addStars": "19,413",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "129,773",
-      "forks": "16,885",
+      "stars": "129,778",
+      "forks": "16,888",
       "addStars": "2,118",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "7,790",
+      "stars": "7,797",
       "forks": "225",
       "addStars": "2,773",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "26,897",
+      "stars": "26,899",
       "forks": "3,370",
       "addStars": "553",
       "contributors": [
@@ -291,8 +291,8 @@
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "7,486",
-      "forks": "1,303",
+      "stars": "7,491",
+      "forks": "1,304",
       "addStars": "782",
       "contributors": [
         {
@@ -329,7 +329,7 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": "100,776",
-      "forks": "54,624",
+      "forks": "54,626",
       "addStars": "135",
       "contributors": [
         {
@@ -365,7 +365,7 @@
       "description": "The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "49,337",
+      "stars": "49,340",
       "forks": "5,281",
       "addStars": "166",
       "contributors": [
@@ -461,7 +461,7 @@
       "description": "Web framework built on Web Standards",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,655",
+      "stars": "33,657",
       "forks": "1,666",
       "addStars": "206",
       "contributors": [
@@ -525,7 +525,7 @@
       "description": "The world's most flexible commerce platform for agents and developers",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "37,901",
+      "stars": "37,902",
       "forks": "5,680",
       "addStars": "147",
       "contributors": [
@@ -557,7 +557,7 @@
       "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "77,464",
+      "stars": "77,465",
       "forks": "8,608",
       "addStars": "207",
       "contributors": [
@@ -621,7 +621,7 @@
       "description": "Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and others",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,734",
+      "stars": "6,735",
       "forks": "376",
       "addStars": "562",
       "contributors": [
@@ -649,7 +649,7 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": "46,851",
-      "forks": "14,377",
+      "forks": "14,378",
       "addStars": "195",
       "contributors": [
         {

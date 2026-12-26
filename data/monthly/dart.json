@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "ccch1mneyyy/dsh-Go",
@@ -10,8 +10,8 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "79,171",
-      "forks": "3,290",
+      "stars": "79,263",
+      "forks": "3,302",
       "addStars": "47,045",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "106,434",
-      "forks": "6,264",
+      "stars": "106,448",
+      "forks": "6,265",
       "addStars": "5,740",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,365",
+      "stars": "31,368",
       "forks": "2,036",
       "addStars": "939",
       "contributors": [
@@ -217,7 +217,7 @@
       "description": "💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,421",
+      "stars": "9,422",
       "forks": "626",
       "addStars": "378",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,197",
+      "stars": "5,202",
       "forks": "615",
       "addStars": "450",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,657",
+      "stars": "2,659",
       "forks": "318",
       "addStars": "686",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,718",
+      "stars": "22,724",
       "forks": "1,990",
       "addStars": "1,413",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,101",
+      "stars": "23,102",
       "forks": "790",
       "addStars": "1,273",
       "contributors": [
@@ -434,7 +434,7 @@
       "description": "App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,232",
+      "stars": "1,233",
       "forks": "234",
       "addStars": "259",
       "contributors": [
@@ -503,7 +503,7 @@
       "description": "学习通/雨课堂课程管理，支持签到、随堂练习等功能",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "781",
+      "stars": "782",
       "forks": "78",
       "addStars": "253",
       "contributors": [
@@ -572,8 +572,8 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,443",
-      "forks": "3,379",
+      "stars": "35,448",
+      "forks": "3,381",
       "addStars": "1,132",
       "contributors": [
         {

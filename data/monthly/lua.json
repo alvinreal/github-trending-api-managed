@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,276",
-      "forks": "2,811",
+      "stars": "38,275",
+      "forks": "2,812",
       "addStars": "1,982",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "💤 A modern plugin manager for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "21,920",
+      "stars": "21,921",
       "forks": "683",
       "addStars": "285",
       "contributors": [
@@ -175,7 +175,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,437",
+      "stars": "2,438",
       "forks": "704",
       "addStars": "492",
       "contributors": [
@@ -271,7 +271,7 @@
       "description": "Nvim Treesitter configurations and abstraction layer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,723",
+      "stars": "14,724",
       "forks": "1,460",
       "addStars": "238",
       "contributors": [
@@ -367,7 +367,7 @@
       "description": "Advanced Damage System mod for Farming Simulator 25",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "383",
+      "stars": "384",
       "forks": "37",
       "addStars": "51",
       "contributors": [
@@ -404,7 +404,7 @@
       "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,475",
+      "stars": "5,476",
       "forks": "189",
       "addStars": "317",
       "contributors": [
@@ -542,7 +542,7 @@
       "description": "FS25_RealisticLivestock - Ritter version",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "253",
+      "stars": "254",
       "forks": "25",
       "addStars": "46",
       "contributors": [
@@ -580,7 +580,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "31,775",
-      "forks": "45,996",
+      "forks": "45,995",
       "addStars": "130",
       "contributors": [
         {
@@ -685,7 +685,7 @@
       "description": "Lightweight yet powerful formatter plugin for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,519",
+      "stars": "5,520",
       "forks": "340",
       "addStars": "198",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Weekly Trending",
   "description": "Weekly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "HuskerMinion/techo5",
@@ -10,8 +10,8 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,275",
-      "forks": "254",
+      "stars": "2,278",
+      "forks": "255",
       "addStars": "996",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Production-Grade Container Scheduling and Management",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "127,886",
-      "forks": "44,611",
+      "stars": "127,888",
+      "forks": "44,612",
       "addStars": "259",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "940",
-      "forks": "175",
+      "stars": "944",
+      "forks": "177",
       "addStars": "436",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "An open source real-time network topology and protocols analyzer",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,332",
+      "stars": "3,333",
       "forks": "500",
       "addStars": "237",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "Podman: A tool for managing OCI containers and pods.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "33,611",
+      "stars": "33,612",
       "forks": "3,542",
       "addStars": "85",
       "contributors": [
@@ -217,8 +217,8 @@
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,388",
-      "forks": "572",
+      "stars": "2,390",
+      "forks": "573",
       "addStars": "348",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "191,470",
-      "forks": "19,901",
+      "stars": "191,474",
+      "forks": "19,902",
       "addStars": "910",
       "contributors": [
         {
@@ -471,7 +471,7 @@
       "description": "CNCF Jaeger, a Distributed Tracing Platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "23,588",
+      "stars": "23,589",
       "forks": "3,413",
       "addStars": "64",
       "contributors": [
@@ -535,7 +535,7 @@
       "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,169",
+      "stars": "3,171",
       "forks": "789",
       "addStars": "434",
       "contributors": [
@@ -572,7 +572,7 @@
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "61,967",
+      "stars": "61,968",
       "forks": "5,947",
       "addStars": "195",
       "contributors": [
@@ -646,7 +646,7 @@
       "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "89,842",
+      "stars": "89,843",
       "forks": "8,898",
       "addStars": "141",
       "contributors": [
@@ -678,7 +678,7 @@
       "description": "Open Source Continuous File Synchronization",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "92,163",
+      "stars": "92,166",
       "forks": "5,725",
       "addStars": "373",
       "contributors": [
@@ -715,7 +715,7 @@
       "description": "The Go programming language",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "138,583",
+      "stars": "138,588",
       "forks": "19,600",
       "addStars": "412",
       "contributors": [

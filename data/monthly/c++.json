@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Monthly Trending",
   "description": "Monthly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "jesdga95/basalt",
@@ -10,8 +10,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "10,140",
-      "forks": "1,757",
+      "stars": "10,154",
+      "forks": "1,758",
       "addStars": "7,891",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "92,545",
-      "forks": "39,611",
+      "stars": "92,546",
+      "forks": "39,612",
       "addStars": "1,990",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,618",
+      "stars": "13,621",
       "forks": "1,194",
       "addStars": "1,192",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,027",
+      "stars": "5,029",
       "forks": "560",
       "addStars": "2,225",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "Port of OpenAI's Whisper model in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "56,473",
-      "forks": "6,460",
+      "stars": "56,475",
+      "forks": "6,461",
       "addStars": "1,164",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "17,994",
+      "stars": "17,995",
       "forks": "3,305",
       "addStars": "525",
       "contributors": [
@@ -301,8 +301,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "69,455",
-      "forks": "7,826",
+      "stars": "69,475",
+      "forks": "7,832",
       "addStars": "21,518",
       "contributors": [
         {
@@ -338,8 +338,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "140,775",
-      "forks": "27,893",
+      "stars": "140,779",
+      "forks": "27,897",
       "addStars": "5,227",
       "contributors": [
         {
@@ -375,7 +375,7 @@
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "14,918",
+      "stars": "14,919",
       "forks": "1,620",
       "addStars": "7,253",
       "contributors": [
@@ -412,8 +412,8 @@
       "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,311",
-      "forks": "688",
+      "stars": "9,314",
+      "forks": "689",
       "addStars": "1,289",
       "contributors": [
         {
@@ -449,7 +449,7 @@
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "43,109",
+      "stars": "43,111",
       "forks": "5,121",
       "addStars": "1,256",
       "contributors": [
@@ -486,8 +486,8 @@
       "description": "Telegram Desktop messaging app",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "34,043",
-      "forks": "7,989",
+      "stars": "34,042",
+      "forks": "7,991",
       "addStars": "457",
       "contributors": [
         {
@@ -523,7 +523,7 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "122,859",
+      "stars": "122,862",
       "forks": "28,121",
       "addStars": "2,477",
       "contributors": [
@@ -597,7 +597,7 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,574",
+      "stars": "5,579",
       "forks": "514",
       "addStars": "734",
       "contributors": [
@@ -666,7 +666,7 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "16,904",
+      "stars": "16,906",
       "forks": "2,075",
       "addStars": "689",
       "contributors": [
@@ -704,7 +704,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "17,075",
-      "forks": "3,773",
+      "forks": "3,775",
       "addStars": "444",
       "contributors": [
         {
@@ -740,7 +740,7 @@
       "description": "Sunshine fork - The easiest way to stream with the native resolution of your client device",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "12,203",
+      "stars": "12,204",
       "forks": "669",
       "addStars": "549",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "wuwangzhang1216/congcong-school",
@@ -10,8 +10,8 @@
       "description": "给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "1,993",
-      "forks": "516",
+      "stars": "1,995",
+      "forks": "518",
       "addStars": "177",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,785",
-      "forks": "11,855",
+      "stars": "121,791",
+      "forks": "11,856",
       "addStars": "89",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,928",
-      "forks": "510",
+      "stars": "8,929",
+      "forks": "511",
       "addStars": "31",
       "contributors": [
         {
@@ -175,8 +175,8 @@
       "description": "TheBoringNotch: Not so boring notch That Rocks 🎸🎶",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "11,668",
-      "forks": "1,349",
+      "stars": "11,669",
+      "forks": "1,350",
       "addStars": "7",
       "contributors": [
         {
@@ -207,7 +207,7 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,468",
+      "stars": "3,467",
       "forks": "587",
       "addStars": "6",
       "contributors": [

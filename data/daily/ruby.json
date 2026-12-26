@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Daily Trending",
   "description": "Daily Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "mastodon/mastodon",
@@ -10,7 +10,7 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,910",
+      "stars": "50,912",
       "forks": "7,587",
       "addStars": "23",
       "contributors": [
@@ -74,7 +74,7 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,244",
+      "stars": "59,245",
       "forks": "22,387",
       "addStars": "20",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "19,749",
+      "stars": "19,750",
       "forks": "1,757",
       "addStars": "25",
       "contributors": [
@@ -387,7 +387,7 @@
       "description": "See what sticks",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "10,340",
+      "stars": "10,341",
       "forks": "2,155",
       "addStars": "4",
       "contributors": [
@@ -690,8 +690,8 @@
       "description": "Liquid markup language. Safe, customer facing template language for flexible web apps.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "11,983",
-      "forks": "1,561",
+      "stars": "11,985",
+      "forks": "1,562",
       "addStars": "37",
       "contributors": [
         {
@@ -727,7 +727,7 @@
       "description": "🏦 Open source, transparency-orientated fiscal sponsorship platform for hackers & creatives.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "887",
+      "stars": "888",
       "forks": "157",
       "addStars": "0",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Daily Trending",
   "description": "Daily Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "bagisto/bagisto",
@@ -10,8 +10,8 @@
       "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "28,658",
-      "forks": "3,449",
+      "stars": "28,660",
+      "forks": "3,450",
       "addStars": "20",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "A free, self-hostable news aggregator…",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "16,880",
-      "forks": "1,446",
+      "stars": "16,879",
+      "forks": "1,447",
       "addStars": "21",
       "contributors": [
         {
@@ -488,7 +488,7 @@
       "description": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "1,597",
+      "stars": "1,599",
       "forks": "181",
       "addStars": "26",
       "contributors": [
@@ -754,7 +754,7 @@
       "description": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "6,201",
+      "stars": "6,203",
       "forks": "1,175",
       "addStars": "16",
       "contributors": [

@@ -3,7 +3,7 @@
     <title>GitHub C Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of C Languages in GitHub</description>
-    <pubDate>Sat, 26 Dec 2026 13:18:17 GMT</pubDate>
+    <pubDate>Sat, 26 Dec 2026 14:11:29 GMT</pubDate>
     <item>
       <title>Genymobile/scrcpy</title>
       <link>https://github.com/Genymobile/scrcpy</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Genymobile/scrcpy</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>159,236</stars>
-      <forks>14,551</forks>
+      <stars>159,241</stars>
+      <forks>14,553</forks>
       <addStars>3,738</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/microsoft/PowerToys</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>143,030</stars>
-      <forks>8,796</forks>
+      <stars>143,031</stars>
+      <forks>8,795</forks>
       <addStars>1,951</addStars>
       <contributors>
         <contributor>
@@ -88,7 +88,7 @@
       <language>C</language>
       <languageColor>#555555</languageColor>
       <stars>29,900</stars>
-      <forks>13,791</forks>
+      <forks>13,793</forks>
       <addStars>590</addStars>
       <contributors>
         <contributor>
@@ -125,7 +125,7 @@
       <guid>https://github.com/Gamer92000/echo-dot-assist</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>3,930</stars>
+      <stars>3,943</stars>
       <forks>352</forks>
       <addStars>2,120</addStars>
       <contributors>
@@ -201,7 +201,7 @@
       <guid>https://github.com/VirtualBox/virtualbox</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>1,767</stars>
+      <stars>1,768</stars>
       <forks>432</forks>
       <addStars>265</addStars>
       <contributors>
@@ -240,7 +240,7 @@
       <language>C</language>
       <languageColor>#555555</languageColor>
       <stars>28,169</stars>
-      <forks>1,621</forks>
+      <forks>1,622</forks>
       <addStars>425</addStars>
       <contributors>
         <contributor>
@@ -278,7 +278,7 @@
       <language>C</language>
       <languageColor>#555555</languageColor>
       <stars>786</stars>
-      <forks>112</forks>
+      <forks>113</forks>
       <addStars>250</addStars>
       <contributors>
         <contributor>
@@ -353,7 +353,7 @@
       <guid>https://github.com/madler/zlib</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>7,459</stars>
+      <stars>7,460</stars>
       <forks>2,967</forks>
       <addStars>215</addStars>
       <contributors>
@@ -391,7 +391,7 @@
       <guid>https://github.com/Dr-TSNG/ZygiskNext</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>11,796</stars>
+      <stars>11,797</stars>
       <forks>653</forks>
       <addStars>649</addStars>
       <contributors>
@@ -408,51 +408,13 @@
       </contributors>
     </item>
     <item>
-      <title>bol-van/zapret2</title>
-      <link>https://github.com/bol-van/zapret2</link>
-      <description>anti-dpi software</description>
-      <guid>https://github.com/bol-van/zapret2</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>7,086</stars>
-      <forks>349</forks>
-      <addStars>655</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9076680?s=40&amp;v=4</avatar>
-          <name>bol-van</name>
-          <url>https://github.com/bol-van</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/50713272?s=40&amp;v=4</avatar>
-          <name>Pavel4e5</name>
-          <url>https://github.com/Pavel4e5</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/164490047?s=40&amp;v=4</avatar>
-          <name>sasha-spb-ru</name>
-          <url>https://github.com/sasha-spb-ru</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/162756409?s=40&amp;v=4</avatar>
-          <name>goodrussian666</name>
-          <url>https://github.com/goodrussian666</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20772987?s=40&amp;v=4</avatar>
-          <name>maxsupermanhd</name>
-          <url>https://github.com/maxsupermanhd</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>HandBrake/HandBrake</title>
       <link>https://github.com/HandBrake/HandBrake</link>
       <description>HandBrake's development repository</description>
       <guid>https://github.com/HandBrake/HandBrake</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>25,569</stars>
+      <stars>25,571</stars>
       <forks>1,807</forks>
       <addStars>485</addStars>
       <contributors>
@@ -491,7 +453,7 @@
       <language>C</language>
       <languageColor>#555555</languageColor>
       <stars>5,339</stars>
-      <forks>1,396</forks>
+      <forks>1,397</forks>
       <addStars>381</addStars>
       <contributors>
         <contributor>
@@ -561,7 +523,7 @@
       <guid>https://github.com/tr4m0ryp/tr4mpass</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>1,990</stars>
+      <stars>1,991</stars>
       <forks>498</forks>
       <addStars>429</addStars>
       <contributors>
@@ -589,7 +551,7 @@
       <guid>https://github.com/effekseer/Effekseer</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>2,885</stars>
+      <stars>2,888</stars>
       <forks>478</forks>
       <addStars>726</addStars>
       <contributors>

@@ -3,7 +3,7 @@
     <title>GitHub Elixir Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Elixir Languages in GitHub</description>
-    <pubDate>Sat, 26 Dec 2026 13:18:17 GMT</pubDate>
+    <pubDate>Sat, 26 Dec 2026 14:11:29 GMT</pubDate>
     <item>
       <title>elixir-lang/elixir</title>
       <link>https://github.com/elixir-lang/elixir</link>
@@ -322,13 +322,41 @@
       </contributors>
     </item>
     <item>
+      <title>agentjido/jido</title>
+      <link>https://github.com/agentjido/jido</link>
+      <description>🤖 Autonomous agent framework for Elixir. Built for distributed, autonomous behavior and dynamic workflows.</description>
+      <guid>https://github.com/agentjido/jido</guid>
+      <language>Elixir</language>
+      <languageColor>#8847B9</languageColor>
+      <stars>1,960</stars>
+      <forks>125</forks>
+      <addStars>4</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/84222?s=40&amp;v=4</avatar>
+          <name>mikehostetler</name>
+          <url>https://github.com/mikehostetler</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/289058786?s=40&amp;v=4</avatar>
+          <name>ampagent</name>
+          <url>https://github.com/ampagent</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>AFK-surf/Comma</title>
       <link>https://github.com/AFK-surf/Comma</link>
       <description>Best free &amp; open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.</description>
       <guid>https://github.com/AFK-surf/Comma</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>859</stars>
+      <stars>860</stars>
       <forks>77</forks>
       <addStars>12</addStars>
       <contributors>

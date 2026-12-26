@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "Thysrael/Horizon",
@@ -10,8 +10,8 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "18,881",
-      "forks": "2,652",
+      "stars": "18,973",
+      "forks": "2,660",
       "addStars": "1,295",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,734",
-      "forks": "751",
+      "stars": "7,772",
+      "forks": "752",
       "addStars": "519",
       "contributors": [
         {
@@ -64,8 +64,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "172,419",
-      "forks": "17,916",
+      "stars": "172,488",
+      "forks": "17,921",
       "addStars": "1,280",
       "contributors": [
         {
@@ -101,8 +101,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,243",
-      "forks": "1,126",
+      "stars": "12,304",
+      "forks": "1,134",
       "addStars": "1,377",
       "contributors": [
         {
@@ -138,7 +138,7 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,178",
+      "stars": "6,209",
       "forks": "792",
       "addStars": "1,180",
       "contributors": [
@@ -175,8 +175,8 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,951",
-      "forks": "1,103",
+      "stars": "6,982",
+      "forks": "1,105",
       "addStars": "33",
       "contributors": [
         {
@@ -202,8 +202,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "85,873",
-      "forks": "7,046",
+      "stars": "85,924",
+      "forks": "7,052",
       "addStars": "51",
       "contributors": [
         {
@@ -234,8 +234,8 @@
       "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "37,424",
-      "forks": "3,986",
+      "stars": "37,439",
+      "forks": "3,989",
       "addStars": "199",
       "contributors": [
         {
@@ -271,7 +271,7 @@
       "description": "Inspect: A framework for large language model evaluations",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,668",
+      "stars": "3,670",
       "forks": "1,188",
       "addStars": "19",
       "contributors": [
@@ -308,7 +308,7 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,473",
+      "stars": "30,480",
       "forks": "6,859",
       "addStars": "362",
       "contributors": [
@@ -335,8 +335,8 @@
       "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "84,283",
-      "forks": "15,240",
+      "stars": "84,291",
+      "forks": "15,244",
       "addStars": "175",
       "contributors": [
         {
@@ -367,8 +367,8 @@
       "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "29,129",
-      "forks": "2,821",
+      "stars": "29,130",
+      "forks": "2,823",
       "addStars": "10",
       "contributors": [
         {
@@ -399,8 +399,8 @@
       "description": "Read and analyze SEC EDGAR filings in Python. 10-K, 8-K, XBRL financials, Form 3/4/5, 13F, ADV — clean API, well-typed, MIT-licensed.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,046",
-      "forks": "583",
+      "stars": "3,047",
+      "forks": "585",
       "addStars": "12",
       "contributors": [
         {
@@ -436,8 +436,8 @@
       "description": "An MCP server for interacting with Google Colab",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,154",
-      "forks": "345",
+      "stars": "2,159",
+      "forks": "347",
       "addStars": "37",
       "contributors": [
         {
@@ -458,8 +458,8 @@
       "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,703",
-      "forks": "3,055",
+      "stars": "11,714",
+      "forks": "3,057",
       "addStars": "193",
       "contributors": [
         {
@@ -480,7 +480,7 @@
       "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,584",
+      "stars": "4,587",
       "forks": "547",
       "addStars": "24",
       "contributors": [
@@ -502,9 +502,9 @@
       "description": "Easy to Use, 100% Open Source Learning Management System",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,547",
+      "stars": "3,550",
       "forks": "1,656",
-      "addStars": "18",
+      "addStars": "25",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31363128?s=40&v=4",

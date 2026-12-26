@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Daily Trending",
   "description": "Daily Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "ccch1mneyyy/dsh-Go",
@@ -10,8 +10,8 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "79,171",
-      "forks": "3,290",
+      "stars": "79,263",
+      "forks": "3,302",
       "addStars": "2,709",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,718",
+      "stars": "22,724",
       "forks": "1,990",
       "addStars": "89",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "106,434",
-      "forks": "6,264",
+      "stars": "106,448",
+      "forks": "6,265",
       "addStars": "219",
       "contributors": [
         {
@@ -180,7 +180,7 @@
       "description": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "3,147",
+      "stars": "3,148",
       "forks": "446",
       "addStars": "12",
       "contributors": [
@@ -254,8 +254,8 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,443",
-      "forks": "3,379",
+      "stars": "35,448",
+      "forks": "3,381",
       "addStars": "40",
       "contributors": [
         {
@@ -329,7 +329,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "181,817",
-      "forks": "31,534",
+      "forks": "31,533",
       "addStars": "43",
       "contributors": [
         {
@@ -365,8 +365,8 @@
       "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "16,817",
-      "forks": "1,400",
+      "stars": "16,820",
+      "forks": "1,401",
       "addStars": "19",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,232",
+      "stars": "1,233",
       "forks": "234",
       "addStars": "8",
       "contributors": [
@@ -439,7 +439,7 @@
       "description": "💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,421",
+      "stars": "9,422",
       "forks": "626",
       "addStars": "13",
       "contributors": [
@@ -494,6 +494,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/22925034?s=40&v=4",
           "name": "x315600",
           "url": "https://github.com/x315600"
+        }
+      ]
+    },
+    {
+      "title": "looplj/reveric",
+      "url": "https://github.com/looplj/reveric",
+      "description": "Agent Native 一站式 AI 小说，短剧桌面创作工作台",
+      "language": "Dart",
+      "languageColor": "#00B4AB",
+      "stars": "1,253",
+      "forks": "295",
+      "addStars": "8",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/231043908?s=40&v=4",
+          "name": "looplj",
+          "url": "https://github.com/looplj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32682251?s=40&v=4",
+          "name": "aonoa",
+          "url": "https://github.com/aonoa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13307672?s=40&v=4",
+          "name": "mocker12345",
+          "url": "https://github.com/mocker12345"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7829073?s=40&v=4",
+          "name": "zhenzou",
+          "url": "https://github.com/zhenzou"
         }
       ]
     }

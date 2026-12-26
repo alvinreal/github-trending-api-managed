@@ -2,7 +2,7 @@
   "title": "GitHub Powershell Languages Monthly Trending",
   "description": "Monthly Trending of Powershell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "Raphire/Win11Debloat",
@@ -10,8 +10,8 @@
       "description": "A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstalled apps, disable telemetry, get rid of ads and suggestions, and much more.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "66,774",
-      "forks": "2,994",
+      "stars": "66,779",
+      "forks": "2,993",
       "addStars": "3,295",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "69,116",
+      "stars": "69,123",
       "forks": "4,018",
       "addStars": "2,571",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "An open and lightweight modification to Windows, designed to optimise performance, privacy and usability.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "22,852",
+      "stars": "22,851",
       "forks": "815",
       "addStars": "670",
       "contributors": [
@@ -223,7 +223,7 @@
       "language": "PowerShell",
       "languageColor": "#012456",
       "stars": "2,197",
-      "forks": "1,988",
+      "forks": "1,989",
       "addStars": "20",
       "contributors": [
         {
@@ -415,7 +415,7 @@
       "language": "PowerShell",
       "languageColor": "#012456",
       "stars": "22",
-      "forks": "152",
+      "forks": "153",
       "addStars": "3",
       "contributors": [
         {

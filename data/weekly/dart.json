@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Weekly Trending",
   "description": "Weekly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,8 +10,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "106,434",
-      "forks": "6,264",
+      "stars": "106,448",
+      "forks": "6,265",
       "addStars": "1,637",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,421",
+      "stars": "9,422",
       "forks": "626",
       "addStars": "197",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "79,171",
-      "forks": "3,290",
+      "stars": "79,263",
+      "forks": "3,302",
       "addStars": "14,902",
       "contributors": [
         {
@@ -112,7 +112,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "181,817",
-      "forks": "31,534",
+      "forks": "31,533",
       "addStars": "239",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,718",
+      "stars": "22,724",
       "forks": "1,990",
       "addStars": "418",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,101",
+      "stars": "23,102",
       "forks": "790",
       "addStars": "325",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,232",
+      "stars": "1,233",
       "forks": "234",
       "addStars": "71",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,197",
+      "stars": "5,202",
       "forks": "615",
       "addStars": "146",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,365",
+      "stars": "31,368",
       "forks": "2,036",
       "addStars": "212",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,464",
+      "stars": "1,465",
       "forks": "291",
       "addStars": "69",
       "contributors": [

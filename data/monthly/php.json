@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Monthly Trending",
   "description": "Monthly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "nextcloud/server",
@@ -153,8 +153,8 @@
       "description": "A free, self-hostable news aggregator…",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "16,880",
-      "forks": "1,446",
+      "stars": "16,879",
+      "forks": "1,447",
       "addStars": "260",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "26,149",
+      "stars": "26,150",
       "forks": "2,688",
       "addStars": "363",
       "contributors": [
@@ -228,7 +228,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "31,512",
-      "forks": "10,043",
+      "forks": "10,044",
       "addStars": "217",
       "contributors": [
         {
@@ -301,7 +301,7 @@
       "description": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "6,201",
+      "stars": "6,203",
       "forks": "1,175",
       "addStars": "254",
       "contributors": [
@@ -435,7 +435,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "1,030",
-      "forks": "712",
+      "forks": "714",
       "addStars": "30",
       "contributors": [
         {
@@ -540,8 +540,8 @@
       "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "28,658",
-      "forks": "3,449",
+      "stars": "28,660",
+      "forks": "3,450",
       "addStars": "271",
       "contributors": [
         {
@@ -646,7 +646,7 @@
       "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "10,795",
+      "stars": "10,797",
       "forks": "2,888",
       "addStars": "196",
       "contributors": [
@@ -789,7 +789,7 @@
       "description": "Free and Open Source ERP software",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "12,548",
+      "stars": "12,550",
       "forks": "676",
       "addStars": "275",
       "contributors": [

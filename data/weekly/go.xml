@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Go Languages in GitHub</description>
-    <pubDate>Sat, 26 Dec 2026 13:18:17 GMT</pubDate>
+    <pubDate>Sat, 26 Dec 2026 14:11:29 GMT</pubDate>
     <item>
       <title>HuskerMinion/techo5</title>
       <link>https://github.com/HuskerMinion/techo5</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/HuskerMinion/techo5</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,275</stars>
-      <forks>254</forks>
+      <stars>2,278</stars>
+      <forks>255</forks>
       <addStars>996</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/kubernetes/kubernetes</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>127,886</stars>
-      <forks>44,611</forks>
+      <stars>127,888</stars>
+      <forks>44,612</forks>
       <addStars>259</addStars>
       <contributors>
         <contributor>
@@ -115,8 +115,8 @@
       <guid>https://github.com/margbug01/OpenBar</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>940</stars>
-      <forks>175</forks>
+      <stars>944</stars>
+      <forks>177</forks>
       <addStars>436</addStars>
       <contributors>
         <contributor>
@@ -153,7 +153,7 @@
       <guid>https://github.com/skydive-project/skydive</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,332</stars>
+      <stars>3,333</stars>
       <forks>500</forks>
       <addStars>237</addStars>
       <contributors>
@@ -191,7 +191,7 @@
       <guid>https://github.com/podman-container-tools/podman</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>33,611</stars>
+      <stars>33,612</stars>
       <forks>3,542</forks>
       <addStars>85</addStars>
       <contributors>
@@ -224,8 +224,8 @@
       <guid>https://github.com/misakano7545/workbuddy2api-panel</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,388</stars>
-      <forks>572</forks>
+      <stars>2,390</stars>
+      <forks>573</forks>
       <addStars>348</addStars>
       <contributors>
         <contributor>
@@ -295,8 +295,8 @@
       <guid>https://github.com/ollama/ollama</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>191,470</stars>
-      <forks>19,901</forks>
+      <stars>191,474</stars>
+      <forks>19,902</forks>
       <addStars>910</addStars>
       <contributors>
         <contributor>
@@ -485,7 +485,7 @@
       <guid>https://github.com/jaegertracing/jaeger</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>23,588</stars>
+      <stars>23,589</stars>
       <forks>3,413</forks>
       <addStars>64</addStars>
       <contributors>
@@ -551,7 +551,7 @@
       <guid>https://github.com/Christ9038/Ydisks-Xianyu-Helper</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,169</stars>
+      <stars>3,171</stars>
       <forks>789</forks>
       <addStars>434</addStars>
       <contributors>
@@ -589,7 +589,7 @@
       <guid>https://github.com/rclone/rclone</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>61,967</stars>
+      <stars>61,968</stars>
       <forks>5,947</forks>
       <addStars>195</addStars>
       <contributors>
@@ -665,7 +665,7 @@
       <guid>https://github.com/gin-gonic/gin</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>89,842</stars>
+      <stars>89,843</stars>
       <forks>8,898</forks>
       <addStars>141</addStars>
       <contributors>
@@ -698,7 +698,7 @@
       <guid>https://github.com/syncthing/syncthing</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>92,163</stars>
+      <stars>92,166</stars>
       <forks>5,725</forks>
       <addStars>373</addStars>
       <contributors>
@@ -736,7 +736,7 @@
       <guid>https://github.com/golang/go</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>138,583</stars>
+      <stars>138,588</stars>
       <forks>19,600</forks>
       <addStars>412</addStars>
       <contributors>

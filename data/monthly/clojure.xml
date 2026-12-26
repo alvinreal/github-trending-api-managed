@@ -3,7 +3,7 @@
     <title>GitHub Clojure Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Clojure Languages in GitHub</description>
-    <pubDate>Sat, 26 Dec 2026 13:18:17 GMT</pubDate>
+    <pubDate>Sat, 26 Dec 2026 14:11:29 GMT</pubDate>
     <item>
       <title>logseq/logseq</title>
       <link>https://github.com/logseq/logseq</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/logseq/logseq</guid>
       <language>Clojure</language>
       <languageColor>#db5855</languageColor>
-      <stars>46,072</stars>
+      <stars>46,074</stars>
       <forks>2,934</forks>
       <addStars>479</addStars>
       <contributors>
@@ -87,8 +87,8 @@
       <guid>https://github.com/penpot/penpot</guid>
       <language>Clojure</language>
       <languageColor>#db5855</languageColor>
-      <stars>63,783</stars>
-      <forks>4,600</forks>
+      <stars>63,784</stars>
+      <forks>4,601</forks>
       <addStars>1,160</addStars>
       <contributors>
         <contributor>
@@ -277,7 +277,7 @@
       <guid>https://github.com/tonsky/FiraCode</guid>
       <language>Clojure</language>
       <languageColor>#db5855</languageColor>
-      <stars>82,257</stars>
+      <stars>82,256</stars>
       <forks>3,190</forks>
       <addStars>140</addStars>
       <contributors>

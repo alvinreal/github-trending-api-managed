@@ -3,7 +3,7 @@
     <title>GitHub Typescript Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Typescript Languages in GitHub</description>
-    <pubDate>Sat, 26 Dec 2026 13:18:17 GMT</pubDate>
+    <pubDate>Sat, 26 Dec 2026 14:11:29 GMT</pubDate>
     <item>
       <title>anthropics/claude-code-action</title>
       <link>https://github.com/anthropics/claude-code-action</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/anthropics/claude-code-action</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>10,868</stars>
-      <forks>2,409</forks>
+      <stars>10,885</stars>
+      <forks>2,410</forks>
       <addStars>251</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/thesysdev/openui</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>26,425</stars>
-      <forks>1,736</forks>
+      <stars>26,464</stars>
+      <forks>1,738</forks>
       <addStars>910</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/meta/astryx</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>37,646</stars>
-      <forks>2,861</forks>
+      <stars>37,670</stars>
+      <forks>2,863</forks>
       <addStars>271</addStars>
       <contributors>
         <contributor>
@@ -120,7 +120,7 @@
       <guid>https://github.com/TanStack/table</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>28,880</stars>
+      <stars>28,882</stars>
       <forks>3,637</forks>
       <addStars>51</addStars>
       <contributors>
@@ -214,8 +214,8 @@
       <guid>https://github.com/stablyai/orca</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>214,581</stars>
-      <forks>13,976</forks>
+      <stars>214,692</stars>
+      <forks>13,987</forks>
       <addStars>2,825</addStars>
       <contributors>
         <contributor>
@@ -252,7 +252,7 @@
       <guid>https://github.com/makecindy/cindy</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>11,599</stars>
+      <stars>11,603</stars>
       <forks>1,627</forks>
       <addStars>61</addStars>
       <contributors>
@@ -290,7 +290,7 @@
       <guid>https://github.com/rmyndharis/OpenWA</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>18,086</stars>
+      <stars>18,088</stars>
       <forks>4,205</forks>
       <addStars>39</addStars>
       <contributors>
@@ -323,8 +323,8 @@
       <guid>https://github.com/Bennettxai/FounderOS</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>2,384</stars>
-      <forks>571</forks>
+      <stars>2,386</stars>
+      <forks>572</forks>
       <addStars>103</addStars>
       <contributors>
         <contributor>
@@ -361,8 +361,8 @@
       <guid>https://github.com/pingdotgg/t3code</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>112,902</stars>
-      <forks>18,566</forks>
+      <stars>112,941</stars>
+      <forks>18,575</forks>
       <addStars>1,263</addStars>
       <contributors>
         <contributor>
@@ -399,8 +399,8 @@
       <guid>https://github.com/cheaper-inference/OmniRoute</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>96,593</stars>
-      <forks>15,464</forks>
+      <stars>96,609</stars>
+      <forks>15,468</forks>
       <addStars>277</addStars>
       <contributors>
         <contributor>
@@ -437,8 +437,8 @@
       <guid>https://github.com/promptfoo/promptfoo</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>28,890</stars>
-      <forks>3,160</forks>
+      <stars>28,891</stars>
+      <forks>3,162</forks>
       <addStars>42</addStars>
       <contributors>
         <contributor>
@@ -459,13 +459,51 @@
       </contributors>
     </item>
     <item>
+      <title>chrisryugj/kordoc</title>
+      <link>https://github.com/chrisryugj/kordoc</link>
+      <description>📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.</description>
+      <guid>https://github.com/chrisryugj/kordoc</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>3,411</stars>
+      <forks>599</forks>
+      <addStars>9</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/212630997?s=40&amp;v=4</avatar>
+          <name>chrisryugj</name>
+          <url>https://github.com/chrisryugj</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/107241795?s=40&amp;v=4</avatar>
+          <name>VerifiedIdiot</name>
+          <url>https://github.com/VerifiedIdiot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/277417572?s=40&amp;v=4</avatar>
+          <name>orca-ide</name>
+          <url>https://github.com/orca-ide</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/191600949?s=40&amp;v=4</avatar>
+          <name>billy-baek</name>
+          <url>https://github.com/billy-baek</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>emilkowalski/sonner</title>
       <link>https://github.com/emilkowalski/sonner</link>
       <description>An opinionated toast component for React.</description>
       <guid>https://github.com/emilkowalski/sonner</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>13,798</stars>
+      <stars>13,803</stars>
       <forks>543</forks>
       <addStars>80</addStars>
       <contributors>
@@ -503,7 +541,7 @@
       <guid>https://github.com/FxEmbed/FxEmbed</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>6,734</stars>
+      <stars>6,735</stars>
       <forks>376</forks>
       <addStars>37</addStars>
       <contributors>
@@ -531,8 +569,8 @@
       <guid>https://github.com/LodyAI/Lody</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>2,197</stars>
-      <forks>247</forks>
+      <stars>2,203</stars>
+      <forks>248</forks>
       <addStars>82</addStars>
       <contributors>
         <contributor>
@@ -569,8 +607,8 @@
       <guid>https://github.com/reactive-resume/reactive-resume</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>46,974</stars>
-      <forks>5,070</forks>
+      <stars>46,976</stars>
+      <forks>5,071</forks>
       <addStars>15</addStars>
       <contributors>
         <contributor>

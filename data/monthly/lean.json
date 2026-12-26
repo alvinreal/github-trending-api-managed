@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "anthropics/formal-math",
@@ -48,7 +48,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "4,926",
-      "forks": "2,132",
+      "forks": "2,133",
       "addStars": "280",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,574",
+      "stars": "1,575",
       "forks": "982",
       "addStars": "176",
       "contributors": [

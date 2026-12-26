@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 13:18:17 GMT",
+  "pubDate": "Sat, 26 Dec 2026 14:11:29 GMT",
   "items": [
     {
       "title": "fastrepl/anarlog",
@@ -10,7 +10,7 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,592",
+      "stars": "14,602",
       "forks": "1,072",
       "addStars": "4,169",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "38,161",
-      "forks": "1,243",
+      "stars": "38,221",
+      "forks": "1,244",
       "addStars": "11,506",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,776",
-      "forks": "685",
+      "stars": "14,785",
+      "forks": "686",
       "addStars": "2,885",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,124",
+      "stars": "24,126",
       "forks": "2,812",
       "addStars": "1,435",
       "contributors": [
@@ -143,7 +143,7 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,072",
+      "stars": "8,076",
       "forks": "697",
       "addStars": "406",
       "contributors": [
@@ -180,8 +180,8 @@
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "122,154",
-      "forks": "16,239",
+      "stars": "122,158",
+      "forks": "16,240",
       "addStars": "679",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "A fast, free and open-source GIS in pure Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,705",
+      "stars": "3,707",
       "forks": "574",
       "addStars": "320",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,366",
+      "stars": "10,368",
       "forks": "617",
       "addStars": "756",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "97,558",
+      "stars": "97,556",
       "forks": "5,297",
       "addStars": "368",
       "contributors": [
@@ -323,8 +323,8 @@
       "description": "The open source coding agent.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "236,504",
-      "forks": "32,723",
+      "stars": "236,514",
+      "forks": "32,728",
       "addStars": "2,339",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,485",
+      "stars": "110,488",
       "forks": "14,215",
       "addStars": "2,869",
       "contributors": [
@@ -424,8 +424,8 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,062",
-      "forks": "758",
+      "stars": "6,068",
+      "forks": "759",
       "addStars": "1,293",
       "contributors": [
         {
@@ -461,7 +461,7 @@
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,102",
+      "stars": "2,104",
       "forks": "136",
       "addStars": "617",
       "contributors": [
@@ -498,7 +498,7 @@
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,604",
+      "stars": "6,612",
       "forks": "587",
       "addStars": "1,466",
       "contributors": [
