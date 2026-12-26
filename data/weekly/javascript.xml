@@ -3,7 +3,7 @@
     <title>GitHub Javascript Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Javascript Languages in GitHub</description>
-    <pubDate>Sat, 26 Dec 2026 14:11:29 GMT</pubDate>
+    <pubDate>Sat, 26 Dec 2026 19:18:21 GMT</pubDate>
     <item>
       <title>mrdoob/three.js</title>
       <link>https://github.com/mrdoob/three.js</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/mrdoob/three.js</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>122,750</stars>
-      <forks>37,522</forks>
+      <stars>122,798</stars>
+      <forks>37,533</forks>
       <addStars>1,100</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/sveltejs/svelte</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>90,422</stars>
-      <forks>5,452</forks>
+      <stars>90,433</stars>
+      <forks>5,455</forks>
       <addStars>367</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/mui/material-ui</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>99,582</stars>
-      <forks>32,455</forks>
+      <stars>99,586</stars>
+      <forks>32,457</forks>
       <addStars>93</addStars>
       <contributors>
         <contributor>
@@ -110,8 +110,8 @@
       <guid>https://github.com/webpack/webpack</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>66,024</stars>
-      <forks>9,501</forks>
+      <stars>66,027</stars>
+      <forks>9,505</forks>
       <addStars>48</addStars>
       <contributors>
         <contributor>
@@ -138,8 +138,8 @@
       <guid>https://github.com/chartjs/Chart.js</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>67,914</stars>
-      <forks>12,053</forks>
+      <stars>67,921</stars>
+      <forks>12,057</forks>
       <addStars>62</addStars>
       <contributors>
         <contributor>
@@ -176,8 +176,8 @@
       <guid>https://github.com/HiveForensics-AI/knolo-core</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>1,418</stars>
-      <forks>439</forks>
+      <stars>1,419</stars>
+      <forks>444</forks>
       <addStars>1,184</addStars>
       <contributors>
         <contributor>
@@ -214,8 +214,8 @@
       <guid>https://github.com/twbs/bootstrap</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>175,679</stars>
-      <forks>78,571</forks>
+      <stars>175,684</stars>
+      <forks>78,573</forks>
       <addStars>535</addStars>
       <contributors>
         <contributor>
@@ -247,8 +247,8 @@
       <guid>https://github.com/InukaAsith/TwinDesk</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>7,920</stars>
-      <forks>680</forks>
+      <stars>7,935</stars>
+      <forks>684</forks>
       <addStars>1,138</addStars>
       <contributors>
         <contributor>
@@ -285,8 +285,8 @@
       <guid>https://github.com/greensock/GSAP</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>33,067</stars>
-      <forks>2,690</forks>
+      <stars>33,090</stars>
+      <forks>2,695</forks>
       <addStars>539</addStars>
       <contributors>
         <contributor>
@@ -308,7 +308,7 @@
       <guid>https://github.com/maboloshi/github-chinese</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>42,545</stars>
+      <stars>42,581</stars>
       <forks>2,308</forks>
       <addStars>1,072</addStars>
       <contributors>
@@ -336,7 +336,7 @@
       <guid>https://github.com/openai/plugins</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>13,228</stars>
+      <stars>13,246</stars>
       <forks>1,537</forks>
       <addStars>1,245</addStars>
       <contributors>
@@ -374,8 +374,8 @@
       <guid>https://github.com/eslint/eslint</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>27,816</stars>
-      <forks>5,245</forks>
+      <stars>27,823</stars>
+      <forks>5,248</forks>
       <addStars>121</addStars>
       <contributors>
         <contributor>
@@ -412,8 +412,8 @@
       <guid>https://github.com/nodejs/node</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>122,663</stars>
-      <forks>37,566</forks>
+      <stars>122,677</stars>
+      <forks>37,569</forks>
       <addStars>288</addStars>
       <contributors>
         <contributor>
@@ -450,8 +450,8 @@
       <guid>https://github.com/react/react</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>251,635</stars>
-      <forks>51,932</forks>
+      <stars>251,645</stars>
+      <forks>51,931</forks>
       <addStars>410</addStars>
       <contributors>
         <contributor>
@@ -488,8 +488,8 @@
       <guid>https://github.com/axios/axios</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>109,597</stars>
-      <forks>12,145</forks>
+      <stars>109,601</stars>
+      <forks>12,148</forks>
       <addStars>169</addStars>
       <contributors>
         <contributor>
@@ -521,8 +521,8 @@
       <guid>https://github.com/lodash/lodash</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>61,508</stars>
-      <forks>7,264</forks>
+      <stars>61,523</stars>
+      <forks>7,271</forks>
       <addStars>163</addStars>
       <contributors>
         <contributor>
