@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 19:18:21 GMT",
+  "pubDate": "Sat, 26 Dec 2026 22:46:23 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,7 +10,7 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,881",
+      "stars": "43,883",
       "forks": "2,256",
       "addStars": "407",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,384",
+      "stars": "43,386",
       "forks": "3,058",
       "addStars": "52",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,667",
+      "stars": "17,668",
       "forks": "964",
       "addStars": "37",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,877",
-      "forks": "617",
+      "stars": "2,880",
+      "forks": "616",
       "addStars": "91",
       "contributors": [
         {
@@ -323,7 +323,7 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "3,000",
+      "stars": "3,001",
       "forks": "342",
       "addStars": "72",
       "contributors": [
@@ -356,7 +356,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "13,174",
-      "forks": "395",
+      "forks": "394",
       "addStars": "24",
       "contributors": [
         {

@@ -3,7 +3,7 @@
     <title>GitHub Kotlin Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Kotlin Languages in GitHub</description>
-    <pubDate>Sat, 26 Dec 2026 19:18:21 GMT</pubDate>
+    <pubDate>Sat, 26 Dec 2026 22:46:23 GMT</pubDate>
     <item>
       <title>realidkroo/Mochy-Music</title>
       <link>https://github.com/realidkroo/Mochy-Music</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/realidkroo/Mochy-Music</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>11,189</stars>
+      <stars>11,233</stars>
       <forks>388</forks>
       <addStars>8,500</addStars>
       <contributors>
@@ -49,7 +49,7 @@
       <guid>https://github.com/RikkaApps/Shizuku</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>37,939</stars>
+      <stars>37,945</stars>
       <forks>4,180</forks>
       <addStars>3,368</addStars>
       <contributors>
@@ -87,7 +87,7 @@
       <guid>https://github.com/justshivv/Opentune</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>1,671</stars>
+      <stars>1,674</stars>
       <forks>149</forks>
       <addStars>1,235</addStars>
       <contributors>
@@ -125,8 +125,8 @@
       <guid>https://github.com/Mahmud0808/TeleDrive</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>1,390</stars>
-      <forks>155</forks>
+      <stars>1,394</stars>
+      <forks>156</forks>
       <addStars>807</addStars>
       <contributors>
         <contributor>
@@ -163,7 +163,7 @@
       <guid>https://github.com/RookieEnough/Orion-Store</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>5,068</stars>
+      <stars>5,073</stars>
       <forks>193</forks>
       <addStars>679</addStars>
       <contributors>
@@ -201,7 +201,7 @@
       <guid>https://github.com/breezy-weather/breezy-weather</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>12,557</stars>
+      <stars>12,559</stars>
       <forks>475</forks>
       <addStars>472</addStars>
       <contributors>
@@ -234,8 +234,8 @@
       <guid>https://github.com/rushiranpise/Shizuku-Next</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>4,308</stars>
-      <forks>164</forks>
+      <stars>4,314</stars>
+      <forks>165</forks>
       <addStars>1,992</addStars>
       <contributors>
         <contributor>
@@ -267,8 +267,8 @@
       <guid>https://github.com/maxrave-dev/SimpMusic</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>15,211</stars>
-      <forks>932</forks>
+      <stars>15,214</stars>
+      <forks>933</forks>
       <addStars>1,395</addStars>
       <contributors>
         <contributor>
@@ -306,7 +306,7 @@
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
       <stars>2,299</stars>
-      <forks>128</forks>
+      <forks>129</forks>
       <addStars>423</addStars>
       <contributors>
         <contributor>
@@ -343,7 +343,7 @@
       <guid>https://github.com/deniscerri/ytdlnis</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>11,863</stars>
+      <stars>11,870</stars>
       <forks>593</forks>
       <addStars>580</addStars>
       <contributors>
@@ -370,41 +370,13 @@
       </contributors>
     </item>
     <item>
-      <title>LUC4N3X/Levyra-deepsound</title>
-      <link>https://github.com/LUC4N3X/Levyra-deepsound</link>
-      <description>Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫</description>
-      <guid>https://github.com/LUC4N3X/Levyra-deepsound</guid>
-      <language>Kotlin</language>
-      <languageColor>#A97BFF</languageColor>
-      <stars>4,202</stars>
-      <forks>166</forks>
-      <addStars>2,721</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/241364318?s=40&amp;v=4</avatar>
-          <name>LUC4N3X</name>
-          <url>https://github.com/LUC4N3X</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/193658509?s=40&amp;v=4</avatar>
-          <name>Boy-Offi9</name>
-          <url>https://github.com/Boy-Offi9</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/50426683?s=40&amp;v=4</avatar>
-          <name>qwerty70020</name>
-          <url>https://github.com/qwerty70020</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>Kyant0/AndroidLiquidGlass</title>
       <link>https://github.com/Kyant0/AndroidLiquidGlass</link>
       <description>Compose Multiplatform Liquid Glass effect</description>
       <guid>https://github.com/Kyant0/AndroidLiquidGlass</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>5,307</stars>
+      <stars>5,310</stars>
       <forks>442</forks>
       <addStars>520</addStars>
       <contributors>
@@ -432,8 +404,8 @@
       <guid>https://github.com/topjohnwu/Magisk</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>65,127</stars>
-      <forks>19,988</forks>
+      <stars>65,133</stars>
+      <forks>19,996</forks>
       <addStars>935</addStars>
       <contributors>
         <contributor>
@@ -470,7 +442,7 @@
       <guid>https://github.com/MorpheApp/morphe-manager</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>12,082</stars>
+      <stars>12,090</stars>
       <forks>352</forks>
       <addStars>1,249</addStars>
       <contributors>
@@ -508,8 +480,8 @@
       <guid>https://github.com/recloudstream/cloudstream</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>11,755</stars>
-      <forks>1,326</forks>
+      <stars>11,757</stars>
+      <forks>1,328</forks>
       <addStars>365</addStars>
       <contributors>
         <contributor>
@@ -547,7 +519,7 @@
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
       <stars>1,496</stars>
-      <forks>123</forks>
+      <forks>124</forks>
       <addStars>593</addStars>
       <contributors>
         <contributor>
@@ -584,7 +556,7 @@
       <guid>https://github.com/NihilDigit/piko</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>2,012</stars>
+      <stars>2,013</stars>
       <forks>107</forks>
       <addStars>931</addStars>
       <contributors>
@@ -622,7 +594,7 @@
       <guid>https://github.com/aquamarine5/ChaoxingSignFaker</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>2,039</stars>
+      <stars>2,040</stars>
       <forks>140</forks>
       <addStars>808</addStars>
       <contributors>

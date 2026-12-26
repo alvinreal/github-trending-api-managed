@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 19:18:21 GMT",
+  "pubDate": "Sat, 26 Dec 2026 22:46:23 GMT",
   "items": [
     {
       "title": "apache/kafka",
@@ -10,7 +10,7 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,544",
+      "stars": "34,549",
       "forks": "15,808",
       "addStars": "208",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "82,117",
+      "stars": "82,127",
       "forks": "41,973",
       "addStars": "155",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,451",
-      "forks": "817",
+      "stars": "4,454",
+      "forks": "818",
       "addStars": "596",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,758",
-      "forks": "9,441",
+      "stars": "38,763",
+      "forks": "9,444",
       "addStars": "314",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "14,338",
-      "forks": "1,980",
+      "stars": "14,341",
+      "forks": "1,982",
       "addStars": "123",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "716",
-      "forks": "132",
+      "stars": "721",
+      "forks": "133",
       "addStars": "149",
       "contributors": [
         {
@@ -301,7 +301,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,198",
+      "stars": "1,199",
       "forks": "162",
       "addStars": "185",
       "contributors": [
@@ -333,8 +333,8 @@
       "description": "Spring Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "60,399",
-      "forks": "39,834",
+      "stars": "60,401",
+      "forks": "39,836",
       "addStars": "48",
       "contributors": [
         {
@@ -370,7 +370,7 @@
       "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "10,208",
+      "stars": "10,210",
       "forks": "4,022",
       "addStars": "31",
       "contributors": [
@@ -408,7 +408,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "23,726",
-      "forks": "2,088",
+      "forks": "2,090",
       "addStars": "72",
       "contributors": [
         {
@@ -444,8 +444,8 @@
       "description": "Quarkus: Supersonic Subatomic Java.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,067",
-      "forks": "3,468",
+      "stars": "16,068",
+      "forks": "3,469",
       "addStars": "31",
       "contributors": [
         {
@@ -476,8 +476,8 @@
       "description": "Graphs for Everyone",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "17,633",
-      "forks": "2,769",
+      "stars": "17,636",
+      "forks": "2,770",
       "addStars": "58",
       "contributors": [
         {
@@ -514,7 +514,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "9,698",
-      "forks": "4,508",
+      "forks": "4,509",
       "addStars": "13",
       "contributors": [
         {
@@ -545,8 +545,8 @@
       "description": "Desktop/Android/HTML5/iOS Java game development framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "25,691",
-      "forks": "6,550",
+      "stars": "25,694",
+      "forks": "6,552",
       "addStars": "53",
       "contributors": [
         {
@@ -620,7 +620,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "9,613",
-      "forks": "2,903",
+      "forks": "2,904",
       "addStars": "32",
       "contributors": [
         {
@@ -657,7 +657,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "6,458",
-      "forks": "5,225",
+      "forks": "5,226",
       "addStars": "13",
       "contributors": [
         {

@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Rust Languages in GitHub</description>
-    <pubDate>Sat, 26 Dec 2026 19:18:21 GMT</pubDate>
+    <pubDate>Sat, 26 Dec 2026 22:46:23 GMT</pubDate>
     <item>
       <title>pydantic/monty</title>
       <link>https://github.com/pydantic/monty</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/pydantic/monty</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>10,380</stars>
-      <forks>620</forks>
+      <stars>10,387</stars>
+      <forks>621</forks>
       <addStars>341</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/EasyTier/EasyTier</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,989</stars>
+      <stars>15,992</stars>
       <forks>1,684</forks>
       <addStars>24</addStars>
       <contributors>
@@ -87,8 +87,8 @@
       <guid>https://github.com/stalwartlabs/stalwart</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>17,271</stars>
-      <forks>1,170</forks>
+      <stars>17,276</stars>
+      <forks>1,171</forks>
       <addStars>43</addStars>
       <contributors>
         <contributor>
@@ -120,7 +120,7 @@
       <guid>https://github.com/alphaXiv/OpenResearch</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>9,300</stars>
+      <stars>9,319</stars>
       <forks>682</forks>
       <addStars>184</addStars>
       <contributors>
@@ -158,8 +158,8 @@
       <guid>https://github.com/max-sixty/worktrunk</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>13,153</stars>
-      <forks>543</forks>
+      <stars>13,154</stars>
+      <forks>544</forks>
       <addStars>17</addStars>
       <contributors>
         <contributor>
@@ -186,7 +186,7 @@
       <guid>https://github.com/uutils/coreutils</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>24,562</stars>
+      <stars>24,570</stars>
       <forks>2,335</forks>
       <addStars>11</addStars>
       <contributors>
@@ -219,8 +219,8 @@
       <guid>https://github.com/storytold/lightcraft</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>17,271</stars>
-      <forks>6,411</forks>
+      <stars>17,282</stars>
+      <forks>6,412</forks>
       <addStars>33</addStars>
       <contributors>
         <contributor>
@@ -252,7 +252,7 @@
       <guid>https://github.com/jazzenchen/agent-hud-open</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>2,028</stars>
+      <stars>2,033</stars>
       <forks>213</forks>
       <addStars>69</addStars>
       <contributors>

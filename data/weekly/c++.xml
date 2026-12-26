@@ -3,7 +3,7 @@
     <title>GitHub C++ Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of C++ Languages in GitHub</description>
-    <pubDate>Sat, 26 Dec 2026 19:18:21 GMT</pubDate>
+    <pubDate>Sat, 26 Dec 2026 22:46:23 GMT</pubDate>
     <item>
       <title>deepseek-ai/3FS</title>
       <link>https://github.com/deepseek-ai/3FS</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/deepseek-ai/3FS</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>12,873</stars>
-      <forks>1,347</forks>
+      <stars>12,885</stars>
+      <forks>1,348</forks>
       <addStars>2,137</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/electron/electron</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>124,665</stars>
+      <stars>124,667</stars>
       <forks>18,018</forks>
       <addStars>273</addStars>
       <contributors>
@@ -87,8 +87,8 @@
       <guid>https://github.com/incoai/splash</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>5,039</stars>
-      <forks>563</forks>
+      <stars>5,052</stars>
+      <forks>564</forks>
       <addStars>563</addStars>
       <contributors>
         <contributor>
@@ -125,7 +125,7 @@
       <guid>https://github.com/villevu/UnhobbleX</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>2,664</stars>
+      <stars>2,673</stars>
       <forks>79</forks>
       <addStars>1,619</addStars>
       <contributors>
@@ -163,8 +163,8 @@
       <guid>https://github.com/dmlc/xgboost</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>29,249</stars>
-      <forks>9,052</forks>
+      <stars>29,253</stars>
+      <forks>9,055</forks>
       <addStars>152</addStars>
       <contributors>
         <contributor>
@@ -201,8 +201,8 @@
       <guid>https://github.com/ClickHouse/ClickHouse</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>51,781</stars>
-      <forks>9,545</forks>
+      <stars>51,787</stars>
+      <forks>9,547</forks>
       <addStars>195</addStars>
       <contributors>
         <contributor>
@@ -239,8 +239,8 @@
       <guid>https://github.com/jrouwe/JoltPhysics</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,641</stars>
-      <forks>1,196</forks>
+      <stars>13,655</stars>
+      <forks>1,199</forks>
       <addStars>320</addStars>
       <contributors>
         <contributor>
@@ -272,8 +272,8 @@
       <guid>https://github.com/godotengine/godot</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>122,888</stars>
-      <forks>28,133</forks>
+      <stars>122,909</stars>
+      <forks>28,140</forks>
       <addStars>600</addStars>
       <contributors>
         <contributor>
@@ -310,8 +310,8 @@
       <guid>https://github.com/0xShug0/audio.cpp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>5,161</stars>
-      <forks>688</forks>
+      <stars>5,165</stars>
+      <forks>689</forks>
       <addStars>252</addStars>
       <contributors>
         <contributor>
@@ -348,7 +348,7 @@
       <guid>https://github.com/MariaDB/server</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>8,860</stars>
+      <stars>8,864</stars>
       <forks>2,325</forks>
       <addStars>72</addStars>
       <contributors>
@@ -386,8 +386,8 @@
       <guid>https://github.com/mongodb/mongo</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>28,858</stars>
-      <forks>5,875</forks>
+      <stars>28,861</stars>
+      <forks>5,878</forks>
       <addStars>130</addStars>
       <contributors>
         <contributor>
@@ -424,8 +424,8 @@
       <guid>https://github.com/microsoft/onnxruntime</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>317</stars>
-      <forks>200</forks>
+      <stars>318</stars>
+      <forks>204</forks>
       <addStars>86</addStars>
       <contributors>
         <contributor>
@@ -457,8 +457,8 @@
       <guid>https://github.com/tesseract-ocr/tesseract</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>78,109</stars>
-      <forks>10,972</forks>
+      <stars>78,112</stars>
+      <forks>10,973</forks>
       <addStars>153</addStars>
       <contributors>
         <contributor>
@@ -495,7 +495,7 @@
       <guid>https://github.com/grpc/grpc</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>45,559</stars>
+      <stars>45,563</stars>
       <forks>11,342</forks>
       <addStars>61</addStars>
       <contributors>
@@ -533,8 +533,8 @@
       <guid>https://github.com/official-stockfish/Stockfish</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>18,007</stars>
-      <forks>3,306</forks>
+      <stars>18,010</stars>
+      <forks>3,308</forks>
       <addStars>163</addStars>
       <contributors>
         <contributor>

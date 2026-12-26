@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 19:18:21 GMT",
+  "pubDate": "Sat, 26 Dec 2026 22:46:23 GMT",
   "items": [
     {
       "title": "Genymobile/scrcpy",
@@ -10,8 +10,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "159,264",
-      "forks": "14,556",
+      "stars": "159,269",
+      "forks": "14,557",
       "addStars": "3,738",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "143,047",
-      "forks": "8,795",
+      "stars": "143,052",
+      "forks": "8,799",
       "addStars": "1,951",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,904",
-      "forks": "13,795",
+      "stars": "29,906",
+      "forks": "13,802",
       "addStars": "590",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,005",
-      "forks": "358",
+      "stars": "4,029",
+      "forks": "360",
       "addStars": "2,120",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,768",
-      "forks": "432",
+      "stars": "1,770",
+      "forks": "434",
       "addStars": "265",
       "contributors": [
         {
@@ -232,8 +232,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,176",
-      "forks": "1,626",
+      "stars": "28,177",
+      "forks": "1,628",
       "addStars": "425",
       "contributors": [
         {
@@ -269,7 +269,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "788",
+      "stars": "793",
       "forks": "113",
       "addStars": "250",
       "contributors": [
@@ -306,8 +306,8 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "64,973",
-      "forks": "28,782",
+      "stars": "64,976",
+      "forks": "28,784",
       "addStars": "633",
       "contributors": [
         {
@@ -343,8 +343,8 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,461",
-      "forks": "2,967",
+      "stars": "7,462",
+      "forks": "2,966",
       "addStars": "215",
       "contributors": [
         {
@@ -380,7 +380,7 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,804",
+      "stars": "11,807",
       "forks": "653",
       "addStars": "649",
       "contributors": [
@@ -402,7 +402,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,574",
+      "stars": "25,576",
       "forks": "1,807",
       "addStars": "485",
       "contributors": [
@@ -439,8 +439,8 @@
       "description": "An advanced Kernel based root solution for Android",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "5,346",
-      "forks": "1,397",
+      "stars": "5,348",
+      "forks": "1,398",
       "addStars": "381",
       "contributors": [
         {
@@ -476,8 +476,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,091",
-      "forks": "309",
+      "stars": "2,099",
+      "forks": "311",
       "addStars": "712",
       "contributors": [
         {
@@ -503,40 +503,13 @@
       ]
     },
     {
-      "title": "tr4m0ryp/tr4mpass",
-      "url": "https://github.com/tr4m0ryp/tr4mpass",
-      "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "1,999",
-      "forks": "502",
-      "addStars": "429",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/175369445?s=40&v=4",
-          "name": "tr4m0ryp",
-          "url": "https://github.com/tr4m0ryp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/64815950?s=40&v=4",
-          "name": "Apocrypha12",
-          "url": "https://github.com/Apocrypha12"
-        }
-      ]
-    },
-    {
       "title": "effekseer/Effekseer",
       "url": "https://github.com/effekseer/Effekseer",
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,899",
-      "forks": "480",
+      "stars": "2,906",
+      "forks": "483",
       "addStars": "726",
       "contributors": [
         {

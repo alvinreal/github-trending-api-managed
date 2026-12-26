@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 19:18:21 GMT",
+  "pubDate": "Sat, 26 Dec 2026 22:46:23 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,8 +10,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,005",
-      "forks": "358",
+      "stars": "4,029",
+      "forks": "360",
       "addStars": "1,100",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,309",
-      "forks": "2,482",
+      "stars": "25,310",
+      "forks": "2,483",
       "addStars": "607",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,091",
-      "forks": "309",
+      "stars": "2,099",
+      "forks": "311",
       "addStars": "497",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "13,844",
-      "forks": "1,573",
+      "stars": "13,845",
+      "forks": "1,572",
       "addStars": "191",
       "contributors": [
         {
@@ -148,40 +148,13 @@
       ]
     },
     {
-      "title": "tr4m0ryp/tr4mpass",
-      "url": "https://github.com/tr4m0ryp/tr4mpass",
-      "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "1,999",
-      "forks": "502",
-      "addStars": "235",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/175369445?s=40&v=4",
-          "name": "tr4m0ryp",
-          "url": "https://github.com/tr4m0ryp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/64815950?s=40&v=4",
-          "name": "Apocrypha12",
-          "url": "https://github.com/Apocrypha12"
-        }
-      ]
-    },
-    {
       "title": "PureDarwin/PureDarwin",
       "url": "https://github.com/PureDarwin/PureDarwin",
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,588",
-      "forks": "310",
+      "stars": "3,590",
+      "forks": "311",
       "addStars": "233",
       "contributors": [
         {
@@ -217,8 +190,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,904",
-      "forks": "13,795",
+      "stars": "29,906",
+      "forks": "13,802",
       "addStars": "195",
       "contributors": [
         {
@@ -254,8 +227,8 @@
       "description": "The PHP Interpreter",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "42,067",
-      "forks": "8,585",
+      "stars": "42,069",
+      "forks": "8,588",
       "addStars": "112",
       "contributors": [
         {
@@ -291,7 +264,7 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,927",
+      "stars": "11,930",
       "forks": "671",
       "addStars": "175",
       "contributors": [
@@ -328,8 +301,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,176",
-      "forks": "1,626",
+      "stars": "28,177",
+      "forks": "1,628",
       "addStars": "90",
       "contributors": [
         {
@@ -365,8 +338,8 @@
       "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "51,023",
-      "forks": "3,130",
+      "stars": "51,026",
+      "forks": "3,131",
       "addStars": "185",
       "contributors": [
         {
@@ -402,7 +375,7 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "81,756",
+      "stars": "81,769",
       "forks": "11,733",
       "addStars": "562",
       "contributors": [
@@ -439,7 +412,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,574",
+      "stars": "25,576",
       "forks": "1,807",
       "addStars": "143",
       "contributors": [
@@ -513,7 +486,7 @@
       "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "10,111",
+      "stars": "10,114",
       "forks": "444",
       "addStars": "161",
       "contributors": [
@@ -550,7 +523,7 @@
       "description": "WiFi security auditing tools suite",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "8,121",
+      "stars": "8,122",
       "forks": "1,443",
       "addStars": "45",
       "contributors": [
@@ -587,7 +560,7 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,804",
+      "stars": "11,807",
       "forks": "653",
       "addStars": "235",
       "contributors": [
