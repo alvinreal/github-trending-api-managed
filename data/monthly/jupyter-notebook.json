@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "microsoft/ai-agents-for-beginners",
@@ -10,7 +10,7 @@
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "84,213",
+      "stars": "84,217",
       "forks": "27,594",
       "addStars": "3,313",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,926",
+      "stars": "23,927",
       "forks": "2,831",
       "addStars": "754",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,815",
+      "stars": "2,818",
       "forks": "591",
       "addStars": "411",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "41,015",
+      "stars": "41,018",
       "forks": "4,617",
       "addStars": "1,232",
       "contributors": [
@@ -133,8 +133,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,888",
-      "forks": "7,008",
+      "stars": "56,893",
+      "forks": "7,009",
       "addStars": "1,668",
       "contributors": [
         {
@@ -170,7 +170,7 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,374",
+      "stars": "8,377",
       "forks": "8,033",
       "addStars": "306",
       "contributors": [
@@ -239,7 +239,7 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,339",
+      "stars": "18,340",
       "forks": "2,880",
       "addStars": "357",
       "contributors": [
@@ -277,7 +277,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "203",
-      "forks": "555",
+      "forks": "556",
       "addStars": "72",
       "contributors": [
         {
@@ -314,7 +314,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "18,184",
-      "forks": "4,571",
+      "forks": "4,572",
       "addStars": "199",
       "contributors": [
         {
@@ -383,7 +383,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "55,333",
-      "forks": "6,436",
+      "forks": "6,437",
       "addStars": "241",
       "contributors": [
         {
@@ -420,7 +420,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "18,818",
-      "forks": "2,765",
+      "forks": "2,766",
       "addStars": "412",
       "contributors": [
         {
@@ -456,7 +456,7 @@
       "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,018",
+      "stars": "8,022",
       "forks": "684",
       "addStars": "423",
       "contributors": [
@@ -520,8 +520,8 @@
       "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "45,647",
-      "forks": "9,528",
+      "stars": "45,651",
+      "forks": "9,530",
       "addStars": "416",
       "contributors": [
         {
@@ -557,8 +557,8 @@
       "description": "The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "20,433",
-      "forks": "2,637",
+      "stars": "20,434",
+      "forks": "2,638",
       "addStars": "211",
       "contributors": [
         {
@@ -594,8 +594,8 @@
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "72,258",
-      "forks": "14,181",
+      "stars": "72,265",
+      "forks": "14,182",
       "addStars": "1,105",
       "contributors": [
         {
@@ -631,8 +631,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,591",
-      "forks": "17,111",
+      "stars": "110,599",
+      "forks": "17,113",
       "addStars": "1,673",
       "contributors": [
         {
@@ -668,7 +668,7 @@
       "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,632",
+      "stars": "47,634",
       "forks": "9,178",
       "addStars": "617",
       "contributors": [
@@ -696,33 +696,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/34094921?s=40&v=4",
           "name": "wrussell1999",
           "url": "https://github.com/wrussell1999"
-        }
-      ]
-    },
-    {
-      "title": "The-Art-of-Hacking/h4cker",
-      "url": "https://github.com/The-Art-of-Hacking/h4cker",
-      "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "30,823",
-      "forks": "5,527",
-      "addStars": "456",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1690898?s=40&v=4",
-          "name": "santosomar",
-          "url": "https://github.com/santosomar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/160459796?s=40&v=4",
-          "name": "bad-antics",
-          "url": "https://github.com/bad-antics"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3711627?s=40&v=4",
-          "name": "ogarrett",
-          "url": "https://github.com/ogarrett"
         }
       ]
     }

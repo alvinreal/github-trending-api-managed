@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Weekly Trending",
   "description": "Weekly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "OpenXiangShan/XiangShan",
@@ -47,8 +47,8 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "44,857",
-      "forks": "29,589",
+      "stars": "44,862",
+      "forks": "29,588",
       "addStars": "86",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "Apache DataFusion Comet Spark Accelerator",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "1,334",
+      "stars": "1,335",
       "forks": "438",
       "addStars": "0",
       "contributors": [
@@ -302,7 +302,7 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "9,117",
-      "forks": "2,249",
+      "forks": "2,250",
       "addStars": "7",
       "contributors": [
         {
@@ -513,7 +513,7 @@
       "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "74,162",
+      "stars": "74,161",
       "forks": "13,194",
       "addStars": "41",
       "contributors": [
@@ -627,7 +627,7 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "302",
-      "forks": "190",
+      "forks": "191",
       "addStars": "5",
       "contributors": [
         {
@@ -737,7 +737,7 @@
       "description": "Find and download ontologies, and validate and convert LinkML schemas. One CLI for Linux, macOS and Windows, with libraries for Python, JS, the JVM and native code.",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "167",
+      "stars": "169",
       "forks": "14",
       "addStars": "28",
       "contributors": [

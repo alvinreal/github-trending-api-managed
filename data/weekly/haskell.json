@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Weekly Trending",
   "description": "Weekly Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "monoscope-tech/monoscope",
@@ -10,7 +10,7 @@
       "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "2,303",
+      "stars": "2,305",
       "forks": "97",
       "addStars": "46",
       "contributors": [
@@ -37,8 +37,8 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "40,608",
-      "forks": "2,010",
+      "stars": "40,609",
+      "forks": "2,009",
       "addStars": "106",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "19,967",
+      "stars": "19,968",
       "forks": "1,289",
       "addStars": "53",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "Universal markup converter",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "47,409",
+      "stars": "47,410",
       "forks": "4,091",
       "addStars": "90",
       "contributors": [
@@ -181,7 +181,7 @@
       "language": "Haskell",
       "languageColor": "#5e5086",
       "stars": "12,610",
-      "forks": "527",
+      "forks": "526",
       "addStars": "19",
       "contributors": [
         {
@@ -430,7 +430,7 @@
       "language": "Haskell",
       "languageColor": "#5e5086",
       "stars": "2,842",
-      "forks": "221",
+      "forks": "222",
       "addStars": "14",
       "contributors": [
         {

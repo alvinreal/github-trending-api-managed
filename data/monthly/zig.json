@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Monthly Trending",
   "description": "Monthly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "beamivalice/sushi",
@@ -158,7 +158,7 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,886",
+      "stars": "2,889",
       "forks": "622",
       "addStars": "420",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,507",
-      "forks": "4,124",
+      "stars": "65,509",
+      "forks": "4,126",
       "addStars": "1,275",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,559",
+      "stars": "4,560",
       "forks": "225",
       "addStars": "220",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "3,021",
+      "stars": "3,022",
       "forks": "341",
       "addStars": "413",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "Pacman alternative for ArchLinux, designed with you in mind.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,345",
+      "stars": "1,344",
       "forks": "126",
       "addStars": "71",
       "contributors": [

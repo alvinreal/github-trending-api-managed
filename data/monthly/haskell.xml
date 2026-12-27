@@ -3,7 +3,7 @@
     <title>GitHub Haskell Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Haskell Languages in GitHub</description>
-    <pubDate>Sun, 27 Dec 2026 19:18:19 GMT</pubDate>
+    <pubDate>Sun, 27 Dec 2026 22:51:41 GMT</pubDate>
     <item>
       <title>simplex-chat/simplex-chat</title>
       <link>https://github.com/simplex-chat/simplex-chat</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/simplex-chat/simplex-chat</guid>
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
-      <stars>19,967</stars>
+      <stars>19,968</stars>
       <forks>1,289</forks>
       <addStars>250</addStars>
       <contributors>
@@ -50,7 +50,7 @@
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
       <stars>12,610</stars>
-      <forks>527</forks>
+      <forks>526</forks>
       <addStars>73</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/koalaman/shellcheck</guid>
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
-      <stars>40,608</stars>
-      <forks>2,010</forks>
+      <stars>40,609</stars>
+      <forks>2,009</forks>
       <addStars>254</addStars>
       <contributors>
         <contributor>
@@ -191,7 +191,7 @@
       <guid>https://github.com/monoscope-tech/monoscope</guid>
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
-      <stars>2,303</stars>
+      <stars>2,305</stars>
       <forks>97</forks>
       <addStars>159</addStars>
       <contributors>
@@ -257,7 +257,7 @@
       <guid>https://github.com/jgm/pandoc</guid>
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
-      <stars>47,409</stars>
+      <stars>47,410</stars>
       <forks>4,091</forks>
       <addStars>496</addStars>
       <contributors>
@@ -295,7 +295,7 @@
       <guid>https://github.com/reanimate/reanimate</guid>
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
-      <stars>1,547</stars>
+      <stars>1,548</stars>
       <forks>106</forks>
       <addStars>110</addStars>
       <contributors>

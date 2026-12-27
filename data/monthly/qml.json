@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Monthly Trending",
   "description": "Monthly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "Sn3akyy1/lucid",
@@ -10,7 +10,7 @@
       "description": "A dynamic desktop shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "579",
+      "stars": "580",
       "forks": "39",
       "addStars": "190",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Interface for Pond",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "249",
+      "stars": "250",
       "forks": "36",
       "addStars": "128",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "8,141",
+      "stars": "8,144",
       "forks": "411",
       "addStars": "371",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "MacOS Tahoe-like shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "634",
+      "stars": "636",
       "forks": "65",
       "addStars": "197",
       "contributors": [
@@ -301,7 +301,7 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,914",
+      "stars": "13,917",
       "forks": "1,082",
       "addStars": "421",
       "contributors": [
@@ -481,7 +481,7 @@
       "description": "A highly tasteful Linux-theme, reminiscent of art-nouveau and old drawings related to astronomy, science, and mythology.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "1,173",
+      "stars": "1,174",
       "forks": "27",
       "addStars": "32",
       "contributors": [
@@ -503,7 +503,7 @@
       "description": "Usability-first dotfiles",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "16,955",
+      "stars": "16,957",
       "forks": "1,463",
       "addStars": "300",
       "contributors": [

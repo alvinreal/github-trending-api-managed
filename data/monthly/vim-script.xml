@@ -3,7 +3,7 @@
     <title>GitHub Vim-script Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Vim-script Languages in GitHub</description>
-    <pubDate>Sun, 27 Dec 2026 19:18:19 GMT</pubDate>
+    <pubDate>Sun, 27 Dec 2026 22:51:41 GMT</pubDate>
     <item>
       <title>neovim/neovim</title>
       <link>https://github.com/neovim/neovim</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/neovim/neovim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>104,617</stars>
-      <forks>7,413</forks>
+      <stars>104,619</stars>
+      <forks>7,411</forks>
       <addStars>1,595</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/vim/vim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>41,622</stars>
-      <forks>6,273</forks>
+      <stars>41,623</stars>
+      <forks>6,274</forks>
       <addStars>535</addStars>
       <contributors>
         <contributor>
@@ -164,7 +164,7 @@
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
       <stars>21,825</stars>
-      <forks>1,089</forks>
+      <forks>1,090</forks>
       <addStars>18</addStars>
       <contributors>
         <contributor>
@@ -202,7 +202,7 @@
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
       <stars>3,168</stars>
-      <forks>412</forks>
+      <forks>413</forks>
       <addStars>2</addStars>
       <contributors>
         <contributor>
@@ -267,8 +267,8 @@
       <guid>https://github.com/dense-analysis/ale</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>14,027</stars>
-      <forks>1,494</forks>
+      <stars>14,026</stars>
+      <forks>1,495</forks>
       <addStars>14</addStars>
       <contributors>
         <contributor>

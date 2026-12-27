@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Daily Trending",
   "description": "Daily Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "simplex-chat/simplex-chat",
@@ -10,7 +10,7 @@
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "19,967",
+      "stars": "19,968",
       "forks": "1,289",
       "addStars": "6",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "40,608",
-      "forks": "2,010",
+      "stars": "40,609",
+      "forks": "2,009",
       "addStars": "11",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Universal markup converter",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "47,409",
+      "stars": "47,410",
       "forks": "4,091",
       "addStars": "11",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Agda is a dependently typed programming language / interactive theorem prover.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "3,014",
+      "stars": "3,015",
       "forks": "443",
       "addStars": "1",
       "contributors": [

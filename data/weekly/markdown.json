@@ -2,7 +2,7 @@
   "title": "GitHub Markdown Languages Weekly Trending",
   "description": "Weekly Trending of Markdown Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "tldr-pages/tldr",
@@ -10,8 +10,8 @@
       "description": "Collaborative cheatsheets for console commands 📚.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "64,534",
-      "forks": "5,701",
+      "stars": "64,535",
+      "forks": "5,702",
       "addStars": "98",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "571,482",
-      "forks": "53,239",
+      "stars": "571,518",
+      "forks": "53,241",
       "addStars": "1,505",
       "contributors": [
         {
@@ -117,7 +117,7 @@
       "language": "Markdown",
       "languageColor": "#083fa1",
       "stars": "11,032",
-      "forks": "21,676",
+      "forks": "21,675",
       "addStars": "4",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "🎮 📝 A list of Game Development resources to make magic happen.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "18,139",
+      "stars": "18,140",
       "forks": "1,522",
       "addStars": "55",
       "contributors": [
@@ -218,7 +218,7 @@
       "language": "Markdown",
       "languageColor": "#083fa1",
       "stars": "11,246",
-      "forks": "23,326",
+      "forks": "23,328",
       "addStars": "22",
       "contributors": [
         {
@@ -249,35 +249,13 @@
       ]
     },
     {
-      "title": "HDVinnie/TrackerHub",
-      "url": "https://github.com/HDVinnie/TrackerHub",
-      "description": "Monitor tracker uptime",
-      "language": "Markdown",
-      "languageColor": "#083fa1",
-      "stars": "197",
-      "forks": "5",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/73812536?s=40&v=4",
-          "name": "upptime-bot",
-          "url": "https://github.com/upptime-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12850699?s=40&v=4",
-          "name": "HDVinnie",
-          "url": "https://github.com/HDVinnie"
-        }
-      ]
-    },
-    {
       "title": "emilkowalski/skills",
       "url": "https://github.com/emilkowalski/skills",
       "description": "Skills for Designers and Engineers.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "68,677",
-      "forks": "4,197",
+      "stars": "68,722",
+      "forks": "4,201",
       "addStars": "1,672",
       "contributors": [
         {
@@ -313,7 +291,7 @@
       "description": "A collection of agent skills that help you build great interfaces.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "14,658",
+      "stars": "14,663",
       "forks": "594",
       "addStars": "330",
       "contributors": [

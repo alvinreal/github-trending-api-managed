@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "GoogleCloudPlatform/python-docs-samples",
@@ -32,40 +32,13 @@
       ]
     },
     {
-      "title": "The-Art-of-Hacking/h4cker",
-      "url": "https://github.com/The-Art-of-Hacking/h4cker",
-      "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "30,823",
-      "forks": "5,527",
-      "addStars": "147",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1690898?s=40&v=4",
-          "name": "santosomar",
-          "url": "https://github.com/santosomar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/160459796?s=40&v=4",
-          "name": "bad-antics",
-          "url": "https://github.com/bad-antics"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3711627?s=40&v=4",
-          "name": "ogarrett",
-          "url": "https://github.com/ogarrett"
-        }
-      ]
-    },
-    {
       "title": "facebookresearch/segment-anything",
       "url": "https://github.com/facebookresearch/segment-anything",
       "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "55,333",
-      "forks": "6,436",
+      "forks": "6,437",
       "addStars": "87",
       "contributors": [
         {
@@ -101,8 +74,8 @@
       "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "45,647",
-      "forks": "9,528",
+      "stars": "45,651",
+      "forks": "9,530",
       "addStars": "117",
       "contributors": [
         {
@@ -138,7 +111,7 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,374",
+      "stars": "8,377",
       "forks": "8,033",
       "addStars": "75",
       "contributors": [
@@ -170,8 +143,8 @@
       "description": "A game theoretic approach to explain the output of any machine learning model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "25,954",
-      "forks": "3,863",
+      "stars": "25,956",
+      "forks": "3,865",
       "addStars": "18",
       "contributors": [
         {
@@ -203,7 +176,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "18,184",
-      "forks": "4,571",
+      "forks": "4,572",
       "addStars": "35",
       "contributors": [
         {
@@ -271,8 +244,8 @@
       "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "93,061",
-      "forks": "23,147",
+      "stars": "93,067",
+      "forks": "23,149",
       "addStars": "179",
       "contributors": [
         {
@@ -341,7 +314,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "18,818",
-      "forks": "2,765",
+      "forks": "2,766",
       "addStars": "112",
       "contributors": [
         {
@@ -436,7 +409,7 @@
       "description": "FinRL®: Financial Reinforcement Learning. 🔥",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "17,410",
+      "stars": "17,412",
       "forks": "3,706",
       "addStars": "53",
       "contributors": [
@@ -547,7 +520,7 @@
       "description": "Python training for business analysts and traders",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "14,719",
+      "stars": "14,722",
       "forks": "2,339",
       "addStars": "100",
       "contributors": [
@@ -580,7 +553,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "24,118",
-      "forks": "2,744",
+      "forks": "2,745",
       "addStars": "56",
       "contributors": [
         {
@@ -653,7 +626,7 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,339",
+      "stars": "18,340",
       "forks": "2,880",
       "addStars": "51",
       "contributors": [
@@ -690,8 +663,8 @@
       "description": "📚 从零开始构建大模型",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "35,493",
-      "forks": "3,389",
+      "stars": "35,494",
+      "forks": "3,390",
       "addStars": "134",
       "contributors": [
         {
@@ -727,7 +700,7 @@
       "description": "Robyn is an experimental, AI/ML-powered and open sourced Marketing Mix Modeling (MMM) package from Meta Marketing Science. Our mission is to democratise modeling knowledge, inspire the industry through innovation, reduce human bias in the modeling process & build a strong open source marketing science community.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "1,556",
+      "stars": "1,557",
       "forks": "448",
       "addStars": "5",
       "contributors": [

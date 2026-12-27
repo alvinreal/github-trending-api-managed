@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Monthly Trending",
   "description": "Monthly Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "neovim/neovim",
@@ -10,8 +10,8 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "104,617",
-      "forks": "7,413",
+      "stars": "104,619",
+      "forks": "7,411",
       "addStars": "1,595",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "The official Vim repository",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "41,622",
-      "forks": "6,273",
+      "stars": "41,623",
+      "forks": "6,274",
       "addStars": "535",
       "contributors": [
         {
@@ -159,7 +159,7 @@
       "language": "Vim Script",
       "languageColor": "#199f4b",
       "stars": "21,825",
-      "forks": "1,089",
+      "forks": "1,090",
       "addStars": "18",
       "contributors": [
         {
@@ -196,7 +196,7 @@
       "language": "Vim Script",
       "languageColor": "#199f4b",
       "stars": "3,168",
-      "forks": "412",
+      "forks": "413",
       "addStars": "2",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "14,027",
-      "forks": "1,494",
+      "stars": "14,026",
+      "forks": "1,495",
       "addStars": "14",
       "contributors": [
         {

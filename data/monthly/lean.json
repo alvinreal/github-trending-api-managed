@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "anthropics/formal-math",
@@ -10,7 +10,7 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,608",
+      "stars": "2,609",
       "forks": "310",
       "addStars": "1,543",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,934",
-      "forks": "2,145",
+      "stars": "4,937",
+      "forks": "2,146",
       "addStars": "266",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,580",
+      "stars": "1,581",
       "forks": "988",
       "addStars": "172",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,235",
+      "stars": "11,238",
       "forks": "1,248",
       "addStars": "806",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,002",
-      "forks": "308",
+      "stars": "1,001",
+      "forks": "309",
       "addStars": "108",
       "contributors": [
         {
@@ -603,7 +603,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "115",
-      "forks": "92",
+      "forks": "93",
       "addStars": "43",
       "contributors": [
         {
@@ -640,7 +640,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "151",
-      "forks": "62",
+      "forks": "63",
       "addStars": "38",
       "contributors": [
         {

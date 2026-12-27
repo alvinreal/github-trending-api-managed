@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "google/GNM",
@@ -10,8 +10,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,501",
-      "forks": "974",
+      "stars": "10,566",
+      "forks": "979",
       "addStars": "7,764",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,824",
-      "forks": "2,817",
+      "stars": "20,967",
+      "forks": "2,828",
       "addStars": "2,691",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,775",
-      "forks": "1,273",
+      "stars": "13,863",
+      "forks": "1,276",
       "addStars": "6,164",
       "contributors": [
         {
@@ -111,13 +111,45 @@
       ]
     },
     {
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "55,430",
+      "forks": "7,943",
+      "addStars": "3,392",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
+          "name": "sickn33",
+          "url": "https://github.com/sickn33"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/188885273?s=40&v=4",
+          "name": "sck000",
+          "url": "https://github.com/sck000"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84014263?s=40&v=4",
+          "name": "WHOISABHISHEKADHIKARI",
+          "url": "https://github.com/WHOISABHISHEKADHIKARI"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "44,255",
-      "forks": "6,940",
+      "stars": "44,288",
+      "forks": "6,941",
       "addStars": "3,586",
       "contributors": [
         {
@@ -148,7 +180,7 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,612",
+      "stars": "30,626",
       "forks": "6,866",
       "addStars": "1,207",
       "contributors": [
@@ -175,8 +207,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "102,629",
-      "forks": "14,903",
+      "stars": "102,643",
+      "forks": "14,907",
       "addStars": "2,782",
       "contributors": [
         {
@@ -212,8 +244,8 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,471",
-      "forks": "1,969",
+      "stars": "13,485",
+      "forks": "1,970",
       "addStars": "2,811",
       "contributors": [
         {
@@ -244,8 +276,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "173,746",
-      "forks": "18,023",
+      "stars": "173,812",
+      "forks": "18,033",
       "addStars": "7,219",
       "contributors": [
         {
@@ -281,8 +313,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "33,744",
-      "forks": "3,301",
+      "stars": "33,755",
+      "forks": "3,302",
       "addStars": "3,219",
       "contributors": [
         {
@@ -318,8 +350,8 @@
       "description": "Data validation using Python type hints",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,514",
-      "forks": "3,438",
+      "stars": "30,519",
+      "forks": "3,439",
       "addStars": "532",
       "contributors": [
         {
@@ -350,8 +382,8 @@
       "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,606",
-      "forks": "383",
+      "stars": "3,623",
+      "forks": "386",
       "addStars": "424",
       "contributors": [
         {
@@ -387,8 +419,8 @@
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "106,466",
-      "forks": "30,392",
+      "stars": "106,472",
+      "forks": "30,391",
       "addStars": "338",
       "contributors": [
         {
@@ -424,8 +456,8 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,793",
-      "forks": "2,304",
+      "stars": "27,804",
+      "forks": "2,308",
       "addStars": "1,462",
       "contributors": [
         {
@@ -461,8 +493,8 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "136,491",
-      "forks": "15,324",
+      "stars": "136,542",
+      "forks": "15,330",
       "addStars": "5,950",
       "contributors": [
         {
@@ -498,8 +530,8 @@
       "description": "A Django content management system focused on flexibility and user experience",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,988",
-      "forks": "4,805",
+      "stars": "20,991",
+      "forks": "4,806",
       "addStars": "132",
       "contributors": [
         {
@@ -535,8 +567,8 @@
       "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "31,860",
-      "forks": "4,714",
+      "stars": "31,863",
+      "forks": "4,715",
       "addStars": "443",
       "contributors": [
         {
@@ -572,8 +604,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,820",
-      "forks": "816",
+      "stars": "8,911",
+      "forks": "820",
       "addStars": "1,520",
       "contributors": [
         {
@@ -594,8 +626,8 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,032",
-      "forks": "3,036",
+      "stars": "21,059",
+      "forks": "3,039",
       "addStars": "601",
       "contributors": [
         {
@@ -631,7 +663,7 @@
       "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,961",
+      "stars": "4,966",
       "forks": "784",
       "addStars": "716",
       "contributors": [
@@ -663,7 +695,7 @@
       "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,520",
+      "stars": "43,523",
       "forks": "5,168",
       "addStars": "72",
       "contributors": [

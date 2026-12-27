@@ -3,7 +3,7 @@
     <title>GitHub Nix Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Nix Languages in GitHub</description>
-    <pubDate>Sun, 27 Dec 2026 19:18:19 GMT</pubDate>
+    <pubDate>Sun, 27 Dec 2026 22:51:41 GMT</pubDate>
     <item>
       <title>nix-community/home-manager</title>
       <link>https://github.com/nix-community/home-manager</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/nix-community/home-manager</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>10,658</stars>
-      <forks>2,552</forks>
+      <stars>10,659</stars>
+      <forks>2,553</forks>
       <addStars>8</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/NixOS/nixpkgs</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>27,401</stars>
-      <forks>21,221</forks>
+      <stars>27,402</stars>
+      <forks>21,224</forks>
       <addStars>12</addStars>
       <contributors>
         <contributor>
@@ -87,7 +87,7 @@
       <guid>https://github.com/numtide/llm-agents.nix</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>2,440</stars>
+      <stars>2,443</stars>
       <forks>382</forks>
       <addStars>3</addStars>
       <contributors>
@@ -148,7 +148,7 @@
       <guid>https://github.com/nix-darwin/nix-darwin</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>6,177</stars>
+      <stars>6,179</stars>
       <forks>691</forks>
       <addStars>7</addStars>
       <contributors>

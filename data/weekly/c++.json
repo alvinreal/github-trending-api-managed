@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "deepseek-ai/3FS",
@@ -10,8 +10,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "12,950",
-      "forks": "1,356",
+      "stars": "12,957",
+      "forks": "1,357",
       "addStars": "2,021",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "15,859",
-      "forks": "2,737",
+      "stars": "15,920",
+      "forks": "2,745",
       "addStars": "939",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,136",
+      "stars": "5,144",
       "forks": "573",
       "addStars": "557",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,727",
-      "forks": "1,210",
+      "stars": "13,740",
+      "forks": "1,213",
       "addStars": "333",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "122,999",
-      "forks": "28,154",
+      "stars": "123,011",
+      "forks": "28,156",
       "addStars": "622",
       "contributors": [
         {
@@ -227,7 +227,7 @@
       "description": "Multithreaded CPU PhysX for classic PhysX games: Metro, Borderlands 2, Mafia II, Batman: Arkham and more.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "2,710",
+      "stars": "2,718",
       "forks": "80",
       "addStars": "1,364",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,798",
+      "stars": "51,799",
       "forks": "9,555",
       "addStars": "189",
       "contributors": [
@@ -301,7 +301,7 @@
       "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "124,685",
+      "stars": "124,688",
       "forks": "18,023",
       "addStars": "292",
       "contributors": [
@@ -375,7 +375,7 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,173",
+      "stars": "5,175",
       "forks": "694",
       "addStars": "250",
       "contributors": [
@@ -412,7 +412,7 @@
       "description": "MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,871",
+      "stars": "8,873",
       "forks": "2,326",
       "addStars": "79",
       "contributors": [
@@ -449,8 +449,8 @@
       "description": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "329",
-      "forks": "213",
+      "stars": "331",
+      "forks": "216",
       "addStars": "91",
       "contributors": [
         {
@@ -481,7 +481,7 @@
       "description": "Tesseract Open Source OCR Engine (main repository)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "78,127",
+      "stars": "78,128",
       "forks": "10,979",
       "addStars": "154",
       "contributors": [
@@ -518,8 +518,8 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "18,028",
-      "forks": "3,312",
+      "stars": "18,030",
+      "forks": "3,313",
       "addStars": "164",
       "contributors": [
         {
@@ -555,8 +555,8 @@
       "description": "An Open Source Machine Learning Framework for Everyone",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "200,376",
-      "forks": "76,813",
+      "stars": "200,379",
+      "forks": "76,816",
       "addStars": "323",
       "contributors": [
         {

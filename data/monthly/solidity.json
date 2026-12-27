@@ -2,7 +2,7 @@
   "title": "GitHub Solidity Languages Monthly Trending",
   "description": "Monthly Trending of Solidity Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "OpenZeppelin/openzeppelin-contracts",
@@ -11,7 +11,7 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": "27,401",
-      "forks": "12,435",
+      "forks": "12,436",
       "addStars": "64",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": "1,066",
-      "forks": "562",
+      "forks": "563",
       "addStars": "5",
       "contributors": [
         {
@@ -80,7 +80,7 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": "228",
-      "forks": "48",
+      "forks": "49",
       "addStars": "4",
       "contributors": [
         {
@@ -176,7 +176,7 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": "786",
-      "forks": "1,157",
+      "forks": "1,158",
       "addStars": "15",
       "contributors": [
         {
@@ -318,7 +318,7 @@
       "description": "🔑🔑🔑 next generation token approvals mechanism",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": "959",
+      "stars": "960",
       "forks": "312",
       "addStars": "7",
       "contributors": [

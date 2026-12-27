@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -10,8 +10,8 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,769",
-      "forks": "10,968",
+      "stars": "70,770",
+      "forks": "10,969",
       "addStars": "267",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,895",
-      "forks": "11,939",
+      "stars": "121,906",
+      "forks": "11,947",
       "addStars": "2,630",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "297",
-      "forks": "398",
+      "stars": "302",
+      "forks": "401",
       "addStars": "170",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,372",
-      "forks": "809",
+      "stars": "15,375",
+      "forks": "810",
       "addStars": "1,113",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "An an app similar to iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,273",
+      "stars": "3,276",
       "forks": "260",
       "addStars": "1,194",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,952",
+      "stars": "8,954",
       "forks": "513",
       "addStars": "1,005",
       "contributors": [
@@ -217,8 +217,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,770",
-      "forks": "3,662",
+      "stars": "9,771",
+      "forks": "3,669",
       "addStars": "301",
       "contributors": [
         {
@@ -255,7 +255,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "52,833",
-      "forks": "1,823",
+      "forks": "1,825",
       "addStars": "864",
       "contributors": [
         {
@@ -328,7 +328,7 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,477",
+      "stars": "3,478",
       "forks": "588",
       "addStars": "140",
       "contributors": [
@@ -365,8 +365,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "16,026",
-      "forks": "1,523",
+      "stars": "16,030",
+      "forks": "1,525",
       "addStars": "1,352",
       "contributors": [
         {
@@ -513,7 +513,7 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,347",
+      "stars": "8,348",
       "forks": "514",
       "addStars": "168",
       "contributors": [

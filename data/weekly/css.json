@@ -2,7 +2,7 @@
   "title": "GitHub Css Languages Weekly Trending",
   "description": "Weekly Trending of Css Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 19:18:19 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
   "items": [
     {
       "title": "ryanoasis/nerd-fonts",
@@ -10,7 +10,7 @@
       "description": "Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, & more",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "65,585",
+      "stars": "65,586",
       "forks": "3,987",
       "addStars": "112",
       "contributors": [
@@ -75,7 +75,7 @@
       "language": "CSS",
       "languageColor": "#663399",
       "stars": "76",
-      "forks": "138",
+      "forks": "139",
       "addStars": "1",
       "contributors": [
         {
@@ -244,7 +244,7 @@
       "description": "Modern CSS framework based on Flexbox",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "50,011",
+      "stars": "50,009",
       "forks": "3,846",
       "addStars": "6",
       "contributors": [
@@ -377,7 +377,7 @@
       "description": "MacOS like theme for all gtk based desktops",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "9,527",
+      "stars": "9,529",
       "forks": "739",
       "addStars": "20",
       "contributors": [
