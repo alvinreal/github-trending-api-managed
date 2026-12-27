@@ -2,7 +2,7 @@
   "title": "GitHub Astro Languages Daily Trending",
   "description": "Daily Trending of Astro Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 13:18:41 GMT",
+  "pubDate": "Sun, 27 Dec 2026 14:30:55 GMT",
   "items": [
     {
       "title": "ZeroPointRepo/GrokBotDev",
@@ -348,7 +348,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "191",
-      "forks": "88",
+      "forks": "87",
       "addStars": "0",
       "contributors": [
         {
@@ -374,45 +374,13 @@
       ]
     },
     {
-      "title": "songtianlun/selfhost-hub",
-      "url": "https://github.com/songtianlun/selfhost-hub",
-      "description": "Awesome Selfhosted",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": "146",
-      "forks": "40",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31945314?s=40&v=4",
-          "name": "songtianlun",
-          "url": "https://github.com/songtianlun"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9169332?s=40&v=4",
-          "name": "GeiserX",
-          "url": "https://github.com/GeiserX"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/77681625?s=40&v=4",
-          "name": "rodrgds",
-          "url": "https://github.com/rodrgds"
-        }
-      ]
-    },
-    {
       "title": "lissy93/awesome-privacy",
       "url": "https://github.com/lissy93/awesome-privacy",
       "description": "🦄 A curated list of privacy & security-focused software and services",
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "10,239",
-      "forks": "755",
+      "forks": "756",
       "addStars": "3",
       "contributors": [
         {
@@ -486,7 +454,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "26",
-      "forks": "217",
+      "forks": "218",
       "addStars": "0",
       "contributors": [
         {

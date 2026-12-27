@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Weekly Trending",
   "description": "Weekly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 13:18:41 GMT",
+  "pubDate": "Sun, 27 Dec 2026 14:30:55 GMT",
   "items": [
     {
       "title": "openhackai/OpenHack",
@@ -10,8 +10,8 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,086",
-      "forks": "926",
+      "stars": "6,105",
+      "forks": "928",
       "addStars": "3,738",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "14,070",
-      "forks": "884",
+      "stars": "14,120",
+      "forks": "890",
       "addStars": "8,807",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "124,400",
+      "stars": "124,410",
       "forks": "8,115",
       "addStars": "2,331",
       "contributors": [
@@ -106,7 +106,7 @@
       "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,633",
+      "stars": "8,635",
       "forks": "772",
       "addStars": "1,032",
       "contributors": [
@@ -143,7 +143,7 @@
       "description": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "85,079",
+      "stars": "85,078",
       "forks": "9,350",
       "addStars": "597",
       "contributors": [
@@ -175,8 +175,8 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "129,928",
-      "forks": "16,918",
+      "stars": "129,944",
+      "forks": "16,923",
       "addStars": "2,179",
       "contributors": [
         {
@@ -249,7 +249,7 @@
       "description": "The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "49,357",
+      "stars": "49,360",
       "forks": "5,287",
       "addStars": "174",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "7,997",
+      "stars": "8,010",
       "forks": "226",
       "addStars": "2,842",
       "contributors": [
@@ -323,8 +323,8 @@
       "description": "An enterprise-class UI design language and React UI library",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "100,797",
-      "forks": "54,640",
+      "stars": "100,798",
+      "forks": "54,641",
       "addStars": "140",
       "contributors": [
         {
@@ -360,7 +360,7 @@
       "description": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "30,513",
+      "stars": "30,514",
       "forks": "8,249",
       "addStars": "70",
       "contributors": [
@@ -397,7 +397,7 @@
       "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "41,126",
+      "stars": "41,127",
       "forks": "1,836",
       "addStars": "162",
       "contributors": [
@@ -420,7 +420,7 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": "37,300",
-      "forks": "1,272",
+      "forks": "1,273",
       "addStars": "171",
       "contributors": [
         {
@@ -451,8 +451,8 @@
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "26,948",
-      "forks": "3,380",
+      "stars": "26,954",
+      "forks": "3,381",
       "addStars": "541",
       "contributors": [
         {
@@ -488,8 +488,8 @@
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "7,511",
-      "forks": "1,309",
+      "stars": "7,513",
+      "forks": "1,310",
       "addStars": "862",
       "contributors": [
         {
@@ -525,7 +525,7 @@
       "description": "Web framework built on Web Standards",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,681",
+      "stars": "33,683",
       "forks": "1,670",
       "addStars": "212",
       "contributors": [
@@ -557,8 +557,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "216,324",
-      "forks": "14,124",
+      "stars": "216,479",
+      "forks": "14,130",
       "addStars": "19,236",
       "contributors": [
         {
@@ -594,7 +594,7 @@
       "description": "Bidirectional and low-latency communication for every platform",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "63,319",
+      "stars": "63,318",
       "forks": "10,199",
       "addStars": "46",
       "contributors": [
@@ -631,8 +631,8 @@
       "description": "",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,149",
-      "forks": "2,431",
+      "stars": "11,155",
+      "forks": "2,432",
       "addStars": "768",
       "contributors": [
         {
@@ -668,7 +668,7 @@
       "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "12,150",
+      "stars": "12,152",
       "forks": "1,506",
       "addStars": "143",
       "contributors": [

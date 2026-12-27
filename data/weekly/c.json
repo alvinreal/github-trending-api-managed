@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 13:18:41 GMT",
+  "pubDate": "Sun, 27 Dec 2026 14:30:55 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,7 +10,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,144",
+      "stars": "4,152",
       "forks": "367",
       "addStars": "1,405",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,124",
-      "forks": "318",
+      "stars": "2,125",
+      "forks": "320",
       "addStars": "471",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "13,849",
+      "stars": "13,850",
       "forks": "1,573",
       "addStars": "190",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,332",
+      "stars": "25,334",
       "forks": "2,485",
       "addStars": "538",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,176",
+      "stars": "28,178",
       "forks": "1,634",
       "addStars": "91",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,917",
-      "forks": "13,809",
+      "stars": "29,918",
+      "forks": "13,811",
       "addStars": "200",
       "contributors": [
         {
@@ -227,7 +227,7 @@
       "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "51,034",
+      "stars": "51,039",
       "forks": "3,135",
       "addStars": "189",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "143,083",
+      "stars": "143,086",
       "forks": "8,804",
       "addStars": "579",
       "contributors": [
@@ -301,7 +301,7 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,594",
+      "stars": "3,595",
       "forks": "313",
       "addStars": "180",
       "contributors": [
@@ -412,8 +412,8 @@
       "description": "Disk encryption with strong security based on TrueCrypt",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "12,487",
-      "forks": "1,448",
+      "stars": "12,488",
+      "forks": "1,449",
       "addStars": "114",
       "contributors": [
         {
@@ -449,7 +449,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,593",
+      "stars": "25,594",
       "forks": "1,808",
       "addStars": "148",
       "contributors": [
@@ -486,7 +486,7 @@
       "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "10,120",
+      "stars": "10,122",
       "forks": "444",
       "addStars": "165",
       "contributors": [

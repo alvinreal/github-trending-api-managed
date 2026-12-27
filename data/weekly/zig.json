@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 13:18:41 GMT",
+  "pubDate": "Sun, 27 Dec 2026 14:30:55 GMT",
   "items": [
     {
       "title": "ziglang/zig",
@@ -47,7 +47,7 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,899",
+      "stars": "43,901",
       "forks": "2,257",
       "addStars": "395",
       "contributors": [
@@ -85,7 +85,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "776",
-      "forks": "92",
+      "forks": "93",
       "addStars": "55",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "6,388",
+      "stars": "6,389",
       "forks": "444",
       "addStars": "18",
       "contributors": [
@@ -159,7 +159,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "2,882",
-      "forks": "618",
+      "forks": "619",
       "addStars": "86",
       "contributors": [
         {
@@ -227,7 +227,7 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,502",
+      "stars": "65,504",
       "forks": "4,122",
       "addStars": "224",
       "contributors": [
@@ -360,8 +360,8 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "3,012",
-      "forks": "342",
+      "stars": "3,016",
+      "forks": "341",
       "addStars": "80",
       "contributors": [
         {

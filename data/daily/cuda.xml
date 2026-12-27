@@ -3,7 +3,7 @@
     <title>GitHub Cuda Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Cuda Languages in GitHub</description>
-    <pubDate>Sun, 27 Dec 2026 13:18:41 GMT</pubDate>
+    <pubDate>Sun, 27 Dec 2026 14:30:55 GMT</pubDate>
     <item>
       <title>deepseek-ai/DeepGEMM</title>
       <link>https://github.com/deepseek-ai/DeepGEMM</link>
@@ -50,7 +50,7 @@
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
       <stars>10,556</stars>
-      <forks>1,594</forks>
+      <forks>1,595</forks>
       <addStars>2</addStars>
       <contributors>
         <contributor>
@@ -239,7 +239,7 @@
       <guid>https://github.com/karpathy/llm.c</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>31,785</stars>
+      <stars>31,787</stars>
       <forks>3,867</forks>
       <addStars>6</addStars>
       <contributors>

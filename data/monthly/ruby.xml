@@ -3,7 +3,7 @@
     <title>GitHub Ruby Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Ruby Languages in GitHub</description>
-    <pubDate>Sun, 27 Dec 2026 13:18:41 GMT</pubDate>
+    <pubDate>Sun, 27 Dec 2026 14:30:55 GMT</pubDate>
     <item>
       <title>ruby/ruby</title>
       <link>https://github.com/ruby/ruby</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/ruby/ruby</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>23,952</stars>
+      <stars>23,953</stars>
       <forks>5,751</forks>
       <addStars>144</addStars>
       <contributors>
@@ -49,7 +49,7 @@
       <guid>https://github.com/Homebrew/homebrew-cask</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>22,365</stars>
+      <stars>22,366</stars>
       <forks>12,327</forks>
       <addStars>66</addStars>
       <contributors>
@@ -126,7 +126,7 @@
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
       <stars>13,919</stars>
-      <forks>5,589</forks>
+      <forks>5,590</forks>
       <addStars>136</addStars>
       <contributors>
         <contributor>
@@ -201,8 +201,8 @@
       <guid>https://github.com/opf/openproject</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>18,612</stars>
-      <forks>4,020</forks>
+      <stars>18,615</stars>
+      <forks>4,019</forks>
       <addStars>859</addStars>
       <contributors>
         <contributor>
@@ -239,7 +239,7 @@
       <guid>https://github.com/chatwoot/chatwoot</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>42,001</stars>
+      <stars>42,003</stars>
       <forks>10,258</forks>
       <addStars>1,429</addStars>
       <contributors>
@@ -315,8 +315,8 @@
       <guid>https://github.com/mastodon/mastodon</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>50,948</stars>
-      <forks>7,592</forks>
+      <stars>50,949</stars>
+      <forks>7,591</forks>
       <addStars>595</addStars>
       <contributors>
         <contributor>
@@ -377,7 +377,7 @@
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
       <stars>5,926</stars>
-      <forks>1,656</forks>
+      <forks>1,655</forks>
       <addStars>65</addStars>
       <contributors>
         <contributor>
@@ -409,8 +409,8 @@
       <guid>https://github.com/rails/rails</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>59,288</stars>
-      <forks>22,390</forks>
+      <stars>59,289</stars>
+      <forks>22,391</forks>
       <addStars>556</addStars>
       <contributors>
         <contributor>
@@ -518,7 +518,7 @@
       <guid>https://github.com/jekyll/jekyll</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>51,851</stars>
+      <stars>51,850</stars>
       <forks>10,319</forks>
       <addStars>110</addStars>
       <contributors>
@@ -797,7 +797,7 @@
       <guid>https://github.com/community/community</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>9,051</stars>
+      <stars>9,052</stars>
       <forks>4,959</forks>
       <addStars>104</addStars>
       <contributors>

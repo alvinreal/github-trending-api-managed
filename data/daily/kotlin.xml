@@ -3,7 +3,7 @@
     <title>GitHub Kotlin Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Kotlin Languages in GitHub</description>
-    <pubDate>Sun, 27 Dec 2026 13:18:41 GMT</pubDate>
+    <pubDate>Sun, 27 Dec 2026 14:30:55 GMT</pubDate>
     <item>
       <title>macedonga/visor</title>
       <link>https://github.com/macedonga/visor</link>
@@ -44,7 +44,7 @@
       <guid>https://github.com/SimonSchubert/omalauncher</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>1,786</stars>
+      <stars>1,787</stars>
       <forks>289</forks>
       <addStars>72</addStars>
       <contributors>
@@ -82,7 +82,7 @@
       <guid>https://github.com/kuafuai/andee</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>3,719</stars>
+      <stars>3,720</stars>
       <forks>307</forks>
       <addStars>21</addStars>
       <contributors>
@@ -120,7 +120,7 @@
       <guid>https://github.com/kotlalipopus/Expressive-Keyboard</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>402</stars>
+      <stars>403</stars>
       <forks>50</forks>
       <addStars>10</addStars>
       <contributors>
@@ -142,47 +142,14 @@
       </contributors>
     </item>
     <item>
-      <title>ahXN00/OwnTV</title>
-      <link>https://github.com/ahXN00/OwnTV</link>
-      <description>Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U and Stalker portals, EPG, catch-up TV, profiles and downloads.</description>
-      <guid>https://github.com/ahXN00/OwnTV</guid>
-      <language>Kotlin</language>
-      <languageColor>#A97BFF</languageColor>
-      <stars>1,120</stars>
-      <forks>249</forks>
-      <addStars>24</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/53382135?s=40&amp;v=4</avatar>
-          <name>ahXN00</name>
-          <url>https://github.com/ahXN00</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2361358?s=40&amp;v=4</avatar>
-          <name>codeVerine</name>
-          <url>https://github.com/codeVerine</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11496433?s=40&amp;v=4</avatar>
-          <name>Kevsosmooth</name>
-          <url>https://github.com/Kevsosmooth</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>RikkaApps/Shizuku</title>
       <link>https://github.com/RikkaApps/Shizuku</link>
       <description>Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.</description>
       <guid>https://github.com/RikkaApps/Shizuku</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>38,012</stars>
-      <forks>4,193</forks>
+      <stars>38,021</stars>
+      <forks>4,196</forks>
       <addStars>126</addStars>
       <contributors>
         <contributor>
@@ -219,7 +186,7 @@
       <guid>https://github.com/feice11/mochi-compose</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>423</stars>
+      <stars>428</stars>
       <forks>38</forks>
       <addStars>60</addStars>
       <contributors>
@@ -253,7 +220,7 @@
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
       <stars>2,521</stars>
-      <forks>839</forks>
+      <forks>842</forks>
       <addStars>11</addStars>
       <contributors>
         <contributor>
@@ -361,8 +328,8 @@
       <guid>https://github.com/orailnoor/DroidDesk</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>5,146</stars>
-      <forks>463</forks>
+      <stars>5,147</stars>
+      <forks>464</forks>
       <addStars>22</addStars>
       <contributors>
         <contributor>
@@ -422,8 +389,8 @@
       <guid>https://github.com/utkarshdalal/GameNative</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>12,569</stars>
-      <forks>579</forks>
+      <stars>12,571</stars>
+      <forks>580</forks>
       <addStars>30</addStars>
       <contributors>
         <contributor>
@@ -460,7 +427,7 @@
       <guid>https://github.com/gkd-kit/gkd</guid>
       <language>Kotlin</language>
       <languageColor>#A97BFF</languageColor>
-      <stars>46,924</stars>
+      <stars>46,928</stars>
       <forks>2,204</forks>
       <addStars>39</addStars>
       <contributors>

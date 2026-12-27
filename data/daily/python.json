@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 13:18:41 GMT",
+  "pubDate": "Sun, 27 Dec 2026 14:30:55 GMT",
   "items": [
     {
       "title": "Thysrael/Horizon",
@@ -10,8 +10,8 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,400",
-      "forks": "2,785",
+      "stars": "20,517",
+      "forks": "2,795",
       "addStars": "1,578",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,563",
-      "forks": "801",
+      "stars": "8,637",
+      "forks": "804",
       "addStars": "770",
       "contributors": [
         {
@@ -64,8 +64,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "125,908",
-      "forks": "11,412",
+      "stars": "126,047",
+      "forks": "11,421",
       "addStars": "1,925",
       "contributors": [
         {
@@ -101,8 +101,8 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,634",
-      "forks": "1,131",
+      "stars": "7,691",
+      "forks": "1,133",
       "addStars": "679",
       "contributors": [
         {
@@ -128,8 +128,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "86,792",
-      "forks": "7,088",
+      "stars": "86,853",
+      "forks": "7,093",
       "addStars": "962",
       "contributors": [
         {
@@ -160,8 +160,8 @@
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "115,949",
-      "forks": "14,084",
+      "stars": "116,003",
+      "forks": "14,089",
       "addStars": "249",
       "contributors": [
         {
@@ -197,8 +197,8 @@
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,814",
-      "forks": "814",
+      "stars": "7,846",
+      "forks": "817",
       "addStars": "208",
       "contributors": [
         {
@@ -234,7 +234,7 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,841",
+      "stars": "6,867",
       "forks": "813",
       "addStars": "674",
       "contributors": [
@@ -271,7 +271,7 @@
       "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "37,522",
+      "stars": "37,525",
       "forks": "3,996",
       "addStars": "239",
       "contributors": [
@@ -308,8 +308,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,558",
-      "forks": "1,246",
+      "stars": "13,590",
+      "forks": "1,252",
       "addStars": "1,396",
       "contributors": [
         {
@@ -345,8 +345,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "173,573",
-      "forks": "18,007",
+      "stars": "173,623",
+      "forks": "18,011",
       "addStars": "1,274",
       "contributors": [
         {
@@ -382,7 +382,7 @@
       "description": "The absolute trainer to light up AI agents.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "19,343",
+      "stars": "19,346",
       "forks": "1,772",
       "addStars": "78",
       "contributors": [
@@ -419,8 +419,8 @@
       "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "105,779",
-      "forks": "10,369",
+      "stars": "105,780",
+      "forks": "10,370",
       "addStars": "80",
       "contributors": [
         {
@@ -441,8 +441,8 @@
       "description": "Python toolkit for quantitative finance",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,163",
-      "forks": "2,145",
+      "stars": "15,166",
+      "forks": "2,147",
       "addStars": "163",
       "contributors": [
         {
@@ -478,7 +478,7 @@
       "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,569",
+      "stars": "3,573",
       "forks": "379",
       "addStars": "70",
       "contributors": [

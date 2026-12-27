@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Monthly Trending",
   "description": "Monthly Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 13:18:41 GMT",
+  "pubDate": "Sun, 27 Dec 2026 14:30:55 GMT",
   "items": [
     {
       "title": "openwrt/packages",
@@ -158,8 +158,8 @@
       "description": "A collection of android security related resources",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "9,935",
-      "forks": "1,611",
+      "stars": "9,938",
+      "forks": "1,612",
       "addStars": "85",
       "contributors": [
         {
@@ -297,7 +297,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "1,294",
-      "forks": "1,626",
+      "forks": "1,625",
       "addStars": "49",
       "contributors": [
         {
@@ -439,7 +439,7 @@
       "description": "Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "819",
+      "stars": "820",
       "forks": "89",
       "addStars": "25",
       "contributors": [

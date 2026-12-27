@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 13:18:41 GMT",
+  "pubDate": "Sun, 27 Dec 2026 14:30:55 GMT",
   "items": [
     {
       "title": "google/or-tools",
@@ -10,8 +10,8 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "15,702",
-      "forks": "2,715",
+      "stars": "15,747",
+      "forks": "2,723",
       "addStars": "645",
       "contributors": [
         {
@@ -75,7 +75,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "200,365",
-      "forks": "76,806",
+      "forks": "76,807",
       "addStars": "65",
       "contributors": [
         {
@@ -170,7 +170,7 @@
       "description": "Pure-native C++20/Rust all-in-one Windows suite (GPUI/Slint, 0 Electron/WebView2): instant NTFS & full-text search (+ MCP), clipboard, 50-lang offline OCR & translate, capture/pins/Studio, QuickLook, To Do, Workflows/Lua, SnapZones & <2 MB viewer.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "2,504",
+      "stars": "2,509",
       "forks": "175",
       "addStars": "136",
       "contributors": [
@@ -197,7 +197,7 @@
       "description": "Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows. Runs Mistral 5 Nano, Muse Glimmer 1.5, Qwen4-35B-A3B, Qwen3.8-27B, Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B and Inkling-2-Mini on one to three 24 GB cards. OpenAI and Anthropic API, up to 1M context.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "386",
+      "stars": "389",
       "forks": "54",
       "addStars": "58",
       "contributors": [
@@ -235,7 +235,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "8,789",
-      "forks": "3,047",
+      "forks": "3,048",
       "addStars": "12",
       "contributors": [
         {
@@ -345,7 +345,7 @@
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "43,154",
+      "stars": "43,157",
       "forks": "5,131",
       "addStars": "47",
       "contributors": [
@@ -419,7 +419,7 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,703",
+      "stars": "13,705",
       "forks": "1,207",
       "addStars": "83",
       "contributors": [
@@ -451,7 +451,7 @@
       "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "37,035",
+      "stars": "37,039",
       "forks": "6,685",
       "addStars": "42",
       "contributors": [
@@ -488,7 +488,7 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,714",
+      "stars": "9,716",
       "forks": "822",
       "addStars": "30",
       "contributors": [
@@ -525,8 +525,8 @@
       "description": "Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "19,348",
-      "forks": "4,606",
+      "stars": "19,350",
+      "forks": "4,607",
       "addStars": "17",
       "contributors": [
         {
@@ -599,8 +599,8 @@
       "description": "Tool for automatic PS5 executables porting to Linux and Windows",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "64,071",
-      "forks": "6,216",
+      "stars": "64,070",
+      "forks": "6,218",
       "addStars": "28",
       "contributors": [
         {

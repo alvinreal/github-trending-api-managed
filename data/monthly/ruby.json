@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Monthly Trending",
   "description": "Monthly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 13:18:41 GMT",
+  "pubDate": "Sun, 27 Dec 2026 14:30:55 GMT",
   "items": [
     {
       "title": "ruby/ruby",
@@ -10,7 +10,7 @@
       "description": "The Ruby Programming Language",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "23,952",
+      "stars": "23,953",
       "forks": "5,751",
       "addStars": "144",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "22,365",
+      "stars": "22,366",
       "forks": "12,327",
       "addStars": "66",
       "contributors": [
@@ -122,7 +122,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "13,919",
-      "forks": "5,589",
+      "forks": "5,590",
       "addStars": "136",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,612",
-      "forks": "4,020",
+      "stars": "18,615",
+      "forks": "4,019",
       "addStars": "859",
       "contributors": [
         {
@@ -232,7 +232,7 @@
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,001",
+      "stars": "42,003",
       "forks": "10,258",
       "addStars": "1,429",
       "contributors": [
@@ -306,8 +306,8 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,948",
-      "forks": "7,592",
+      "stars": "50,949",
+      "forks": "7,591",
       "addStars": "595",
       "contributors": [
         {
@@ -366,7 +366,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "5,926",
-      "forks": "1,656",
+      "forks": "1,655",
       "addStars": "65",
       "contributors": [
         {
@@ -397,8 +397,8 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,288",
-      "forks": "22,390",
+      "stars": "59,289",
+      "forks": "22,391",
       "addStars": "556",
       "contributors": [
         {
@@ -503,7 +503,7 @@
       "description": "🌐 Jekyll is a blog-aware static site generator in Ruby",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "51,851",
+      "stars": "51,850",
       "forks": "10,319",
       "addStars": "110",
       "contributors": [
@@ -774,7 +774,7 @@
       "description": "Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "9,051",
+      "stars": "9,052",
       "forks": "4,959",
       "addStars": "104",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Monthly Trending",
   "description": "Monthly Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 13:18:41 GMT",
+  "pubDate": "Sun, 27 Dec 2026 14:30:55 GMT",
   "items": [
     {
       "title": "RikkaApps/websites",
@@ -11,7 +11,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "495",
-      "forks": "83,652",
+      "forks": "83,670",
       "addStars": "14",
       "contributors": [
         {
@@ -112,7 +112,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "4,083",
-      "forks": "628",
+      "forks": "627",
       "addStars": "124",
       "contributors": [
         {
@@ -286,7 +286,7 @@
       "description": "Utility for mass-downloading LRC synced lyrics for your offline music library.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "3,511",
+      "stars": "3,512",
       "forks": "139",
       "addStars": "135",
       "contributors": [
@@ -590,7 +590,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "3,564",
-      "forks": "1,075",
+      "forks": "1,076",
       "addStars": "56",
       "contributors": [
         {

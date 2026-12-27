@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Weekly Trending",
   "description": "Weekly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 13:18:41 GMT",
+  "pubDate": "Sun, 27 Dec 2026 14:30:55 GMT",
   "items": [
     {
       "title": "os-autoinst/os-autoinst-distri-opensuse",
@@ -306,7 +306,7 @@
       "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "5,488",
+      "stars": "5,489",
       "forks": "528",
       "addStars": "42",
       "contributors": [
@@ -329,7 +329,7 @@
       "language": "Perl",
       "languageColor": "#0298c3",
       "stars": "4,116",
-      "forks": "248",
+      "forks": "250",
       "addStars": "20",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "23,738",
+      "stars": "23,739",
       "forks": "1,133",
       "addStars": "19",
       "contributors": [

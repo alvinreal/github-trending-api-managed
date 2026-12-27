@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 13:18:41 GMT",
+  "pubDate": "Sun, 27 Dec 2026 14:30:55 GMT",
   "items": [
     {
       "title": "rails/rails",
@@ -10,8 +10,8 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,288",
-      "forks": "22,390",
+      "stars": "59,289",
+      "forks": "22,391",
       "addStars": "141",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "The Ruby Programming Language",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "23,952",
+      "stars": "23,953",
       "forks": "5,751",
       "addStars": "41",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,948",
-      "forks": "7,592",
+      "stars": "50,949",
+      "forks": "7,591",
       "addStars": "194",
       "contributors": [
         {
@@ -143,7 +143,7 @@
       "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "11,251",
+      "stars": "11,253",
       "forks": "453",
       "addStars": "78",
       "contributors": [
@@ -213,7 +213,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "13,919",
-      "forks": "5,589",
+      "forks": "5,590",
       "addStars": "70",
       "contributors": [
         {
@@ -281,7 +281,7 @@
       "description": "🌐 Jekyll is a blog-aware static site generator in Ruby",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "51,851",
+      "stars": "51,850",
       "forks": "10,319",
       "addStars": "30",
       "contributors": [
@@ -424,7 +424,7 @@
       "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "22,365",
+      "stars": "22,366",
       "forks": "12,327",
       "addStars": "14",
       "contributors": [
@@ -461,8 +461,8 @@
       "description": "Library packaging and distribution for Ruby.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "4,005",
-      "forks": "1,997",
+      "stars": "4,006",
+      "forks": "1,996",
       "addStars": "5",
       "contributors": [
         {
@@ -572,8 +572,8 @@
       "description": "Metasploit Framework",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "39,903",
-      "forks": "15,132",
+      "stars": "39,906",
+      "forks": "15,133",
       "addStars": "64",
       "contributors": [
         {
@@ -647,7 +647,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "12,934",
-      "forks": "3,195",
+      "forks": "3,197",
       "addStars": "6",
       "contributors": [
         {
@@ -683,7 +683,7 @@
       "description": "🍺 The Package Manager for Everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,649",
+      "stars": "50,648",
       "forks": "11,477",
       "addStars": "61",
       "contributors": [

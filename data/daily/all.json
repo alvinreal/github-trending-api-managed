@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 13:18:41 GMT",
+  "pubDate": "Sun, 27 Dec 2026 14:30:55 GMT",
   "items": [
     {
       "title": "Thysrael/Horizon",
@@ -10,8 +10,8 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,381",
-      "forks": "2,783",
+      "stars": "20,492",
+      "forks": "2,792",
       "addStars": "1,578",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,547",
-      "forks": "800",
+      "stars": "8,610",
+      "forks": "803",
       "addStars": "770",
       "contributors": [
         {
@@ -64,8 +64,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "125,889",
-      "forks": "11,410",
+      "stars": "126,012",
+      "forks": "11,420",
       "addStars": "1,925",
       "contributors": [
         {
@@ -101,8 +101,8 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,618",
-      "forks": "1,131",
+      "stars": "7,675",
+      "forks": "1,132",
       "addStars": "679",
       "contributors": [
         {
@@ -128,8 +128,8 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "15,702",
-      "forks": "2,715",
+      "stars": "15,745",
+      "forks": "2,723",
       "addStars": "645",
       "contributors": [
         {
@@ -165,8 +165,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "86,784",
-      "forks": "7,088",
+      "stars": "86,835",
+      "forks": "7,092",
       "addStars": "962",
       "contributors": [
         {
@@ -197,8 +197,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "11,054",
-      "forks": "681",
+      "stars": "11,091",
+      "forks": "684",
       "addStars": "505",
       "contributors": [
         {
@@ -229,8 +229,8 @@
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "115,939",
-      "forks": "14,084",
+      "stars": "115,993",
+      "forks": "14,088",
       "addStars": "249",
       "contributors": [
         {
@@ -266,8 +266,8 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "13,224",
-      "forks": "1,396",
+      "stars": "13,390",
+      "forks": "1,409",
       "addStars": "1,465",
       "contributors": [
         {
@@ -298,8 +298,8 @@
       "description": "Web UI for the pi coding agent",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,438",
-      "forks": "1,432",
+      "stars": "9,456",
+      "forks": "1,435",
       "addStars": "196",
       "contributors": [
         {
@@ -335,8 +335,8 @@
       "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "1,347",
-      "forks": "219",
+      "stars": "1,396",
+      "forks": "226",
       "addStars": "46",
       "contributors": [
         {
@@ -367,8 +367,8 @@
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,808",
-      "forks": "813",
+      "stars": "7,842",
+      "forks": "816",
       "addStars": "208",
       "contributors": [
         {

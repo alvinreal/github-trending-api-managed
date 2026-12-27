@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 13:18:41 GMT",
+  "pubDate": "Sun, 27 Dec 2026 14:30:55 GMT",
   "items": [
     {
       "title": "Genymobile/scrcpy",
@@ -10,7 +10,7 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "159,322",
+      "stars": "159,325",
       "forks": "14,567",
       "addStars": "3,749",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "143,083",
+      "stars": "143,086",
       "forks": "8,804",
       "addStars": "1,985",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,145",
+      "stars": "4,152",
       "forks": "367",
       "addStars": "2,460",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,176",
+      "stars": "28,178",
       "forks": "1,634",
       "addStars": "412",
       "contributors": [
@@ -232,8 +232,8 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "64,981",
-      "forks": "28,788",
+      "stars": "64,982",
+      "forks": "28,787",
       "addStars": "651",
       "contributors": [
         {
@@ -269,7 +269,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "800",
+      "stars": "801",
       "forks": "115",
       "addStars": "257",
       "contributors": [
@@ -306,8 +306,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,917",
-      "forks": "13,809",
+      "stars": "29,918",
+      "forks": "13,811",
       "addStars": "601",
       "contributors": [
         {
@@ -343,8 +343,8 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,824",
-      "forks": "654",
+      "stars": "11,825",
+      "forks": "653",
       "addStars": "667",
       "contributors": [
         {
@@ -402,8 +402,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,124",
-      "forks": "318",
+      "stars": "2,125",
+      "forks": "320",
       "addStars": "721",
       "contributors": [
         {
@@ -434,7 +434,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,593",
+      "stars": "25,594",
       "forks": "1,808",
       "addStars": "493",
       "contributors": [
@@ -508,7 +508,7 @@
       "description": "An advanced Kernel based root solution for Android",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "5,357",
+      "stars": "5,359",
       "forks": "1,401",
       "addStars": "385",
       "contributors": [
