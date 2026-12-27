@@ -3,7 +3,7 @@
     <title>GitHub Swift Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Swift Languages in GitHub</description>
-    <pubDate>Sat, 26 Dec 2026 22:46:23 GMT</pubDate>
+    <pubDate>Sun, 27 Dec 2026 01:18:16 GMT</pubDate>
     <item>
       <title>swiftlang/swift</title>
       <link>https://github.com/swiftlang/swift</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/swiftlang/swift</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>70,769</stars>
+      <stars>70,766</stars>
       <forks>10,969</forks>
-      <addStars>266</addStars>
+      <addStars>267</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/15467072?s=40&amp;v=4</avatar>
@@ -49,9 +49,9 @@
       <guid>https://github.com/jaywcjlove/awesome-mac</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>121,825</stars>
-      <forks>11,893</forks>
-      <addStars>2,625</addStars>
+      <stars>121,832</stars>
+      <forks>11,895</forks>
+      <addStars>2,630</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1680273?s=40&amp;v=4</avatar>
@@ -84,7 +84,7 @@
       <languageColor>#F05138</languageColor>
       <stars>294</stars>
       <forks>392</forks>
-      <addStars>161</addStars>
+      <addStars>170</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/327445525?s=40&amp;v=4</avatar>
@@ -120,9 +120,9 @@
       <guid>https://github.com/FrizzleM/SideInstaller</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>3,239</stars>
-      <forks>256</forks>
-      <addStars>1,444</addStars>
+      <stars>3,242</stars>
+      <forks>257</forks>
+      <addStars>1,194</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -153,9 +153,9 @@
       <guid>https://github.com/seemoo-lab/openhaystack</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>15,359</stars>
-      <forks>807</forks>
-      <addStars>1,099</addStars>
+      <stars>15,360</stars>
+      <forks>808</forks>
+      <addStars>1,113</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/5541715?s=40&amp;v=4</avatar>
@@ -192,7 +192,7 @@
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
       <stars>9,760</stars>
-      <forks>3,656</forks>
+      <forks>3,658</forks>
       <addStars>301</addStars>
       <contributors>
         <contributor>
@@ -229,9 +229,9 @@
       <guid>https://github.com/apple/container</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>52,824</stars>
+      <stars>52,825</stars>
       <forks>1,820</forks>
-      <addStars>862</addStars>
+      <addStars>864</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1019924?s=40&amp;v=4</avatar>
@@ -267,9 +267,9 @@
       <guid>https://github.com/momenbasel/PureMac</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>8,938</stars>
-      <forks>513</forks>
-      <addStars>989</addStars>
+      <stars>8,940</stars>
+      <forks>512</forks>
+      <addStars>1,005</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/8724766?s=40&amp;v=4</avatar>
@@ -302,7 +302,7 @@
       <languageColor>#F05138</languageColor>
       <stars>3,470</stars>
       <forks>587</forks>
-      <addStars>139</addStars>
+      <addStars>140</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/36247722?s=40&amp;v=4</avatar>
@@ -338,9 +338,9 @@
       <guid>https://github.com/LiveContainer/LiveContainer</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>15,963</stars>
+      <stars>15,967</stars>
       <forks>1,513</forks>
-      <addStars>1,347</addStars>
+      <addStars>1,352</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/60165378?s=40&amp;v=4</avatar>
@@ -376,9 +376,9 @@
       <guid>https://github.com/yonaskolb/XcodeGen</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>9,065</stars>
+      <stars>9,066</stars>
       <forks>930</forks>
-      <addStars>97</addStars>
+      <addStars>95</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2393781?s=40&amp;v=4</avatar>
@@ -414,9 +414,9 @@
       <guid>https://github.com/exelban/stats</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>44,253</stars>
-      <forks>1,729</forks>
-      <addStars>689</addStars>
+      <stars>44,259</stars>
+      <forks>1,728</forks>
+      <addStars>674</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/13332412?s=40&amp;v=4</avatar>
@@ -454,7 +454,7 @@
       <languageColor>#F05138</languageColor>
       <stars>30,568</stars>
       <forks>1,083</forks>
-      <addStars>269</addStars>
+      <addStars>263</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/13651296?s=40&amp;v=4</avatar>
@@ -490,9 +490,9 @@
       <guid>https://github.com/osaurus-ai/osaurus</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>8,343</stars>
+      <stars>8,344</stars>
       <forks>514</forks>
-      <addStars>167</addStars>
+      <addStars>168</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/189663?s=40&amp;v=4</avatar>
@@ -523,9 +523,9 @@
       <guid>https://github.com/vsouza/awesome-ios</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>54,439</stars>
+      <stars>54,440</stars>
       <forks>7,032</forks>
-      <addStars>378</addStars>
+      <addStars>384</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/6511079?s=40&amp;v=4</avatar>
@@ -563,7 +563,7 @@
       <languageColor>#F05138</languageColor>
       <stars>8,574</stars>
       <forks>855</forks>
-      <addStars>22</addStars>
+      <addStars>23</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/624238?s=40&amp;v=4</avatar>
@@ -601,7 +601,7 @@
       <languageColor>#F05138</languageColor>
       <stars>940</stars>
       <forks>147</forks>
-      <addStars>245</addStars>
+      <addStars>240</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/6590895?s=40&amp;v=4</avatar>

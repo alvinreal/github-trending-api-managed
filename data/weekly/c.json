@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 22:46:23 GMT",
+  "pubDate": "Sun, 27 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,9 +10,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,029",
-      "forks": "360",
-      "addStars": "1,100",
+      "stars": "4,064",
+      "forks": "362",
+      "addStars": "1,405",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
@@ -49,7 +49,7 @@
       "languageColor": "#555555",
       "stars": "25,310",
       "forks": "2,483",
-      "addStars": "607",
+      "addStars": "538",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,099",
-      "forks": "311",
-      "addStars": "497",
+      "stars": "2,107",
+      "forks": "314",
+      "addStars": "471",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1311964?s=40&v=4",
@@ -118,7 +118,7 @@
       "languageColor": "#555555",
       "stars": "13,845",
       "forks": "1,572",
-      "addStars": "191",
+      "addStars": "190",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/467069?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,590",
-      "forks": "311",
-      "addStars": "233",
+      "stars": "3,591",
+      "forks": "313",
+      "addStars": "180",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/78507032?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,906",
-      "forks": "13,802",
-      "addStars": "195",
+      "stars": "29,908",
+      "forks": "13,803",
+      "addStars": "200",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/19352056?s=40&v=4",
@@ -228,8 +228,8 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "42,069",
-      "forks": "8,588",
-      "addStars": "112",
+      "forks": "8,590",
+      "addStars": "56",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2510034?s=40&v=4",
@@ -265,8 +265,8 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "11,930",
-      "forks": "671",
-      "addStars": "175",
+      "forks": "672",
+      "addStars": "172",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3902025?s=40&v=4",
@@ -301,9 +301,9 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,177",
+      "stars": "28,175",
       "forks": "1,628",
-      "addStars": "90",
+      "addStars": "91",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
@@ -338,9 +338,9 @@
       "description": "tmux source code",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "51,026",
-      "forks": "3,131",
-      "addStars": "185",
+      "stars": "51,027",
+      "forks": "3,132",
+      "addStars": "189",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/304243?s=40&v=4",
@@ -375,9 +375,9 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "81,769",
-      "forks": "11,733",
-      "addStars": "562",
+      "stars": "81,772",
+      "forks": "11,734",
+      "addStars": "541",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2084112?s=40&v=4",
@@ -412,9 +412,9 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,576",
+      "stars": "25,577",
       "forks": "1,807",
-      "addStars": "143",
+      "addStars": "148",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/628593?s=40&v=4",
@@ -451,7 +451,7 @@
       "languageColor": "#555555",
       "stars": "4,185",
       "forks": "1,850",
-      "addStars": "13",
+      "addStars": "11",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7749654?s=40&v=4",
@@ -486,9 +486,9 @@
       "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "10,114",
+      "stars": "10,116",
       "forks": "444",
-      "addStars": "161",
+      "addStars": "165",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1561141?s=40&v=4",
@@ -525,7 +525,7 @@
       "languageColor": "#555555",
       "stars": "8,122",
       "forks": "1,443",
-      "addStars": "45",
+      "addStars": "44",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3520734?s=40&v=4",
@@ -562,7 +562,7 @@
       "languageColor": "#555555",
       "stars": "11,807",
       "forks": "653",
-      "addStars": "235",
+      "addStars": "244",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/56485584?s=40&v=4",

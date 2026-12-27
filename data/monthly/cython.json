@@ -2,7 +2,7 @@
   "title": "GitHub Cython Languages Monthly Trending",
   "description": "Monthly Trending of Cython Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 22:46:23 GMT",
+  "pubDate": "Sun, 27 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "TA-Lib/ta-lib-python",
@@ -49,7 +49,7 @@
       "languageColor": "#fedf5b",
       "stars": "3,447",
       "forks": "359",
-      "addStars": "26",
+      "addStars": "27",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5534781?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "Ultra fast asyncio event loop.",
       "language": "Cython",
       "languageColor": "#fedf5b",
-      "stars": "11,960",
+      "stars": "11,961",
       "forks": "629",
-      "addStars": "17",
+      "addStars": "18",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1751601?s=40&v=4",
