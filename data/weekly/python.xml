@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Python Languages in GitHub</description>
-    <pubDate>Mon, 28 Dec 2026 01:18:16 GMT</pubDate>
+    <pubDate>Mon, 28 Dec 2026 07:18:18 GMT</pubDate>
     <item>
       <title>google/GNM</title>
       <link>https://github.com/google/GNM</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/google/GNM</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,612</stars>
-      <forks>981</forks>
+      <stars>10,790</stars>
+      <forks>996</forks>
       <addStars>6,797</addStars>
       <contributors>
         <contributor>
@@ -45,12 +45,12 @@
     <item>
       <title>Thysrael/Horizon</title>
       <link>https://github.com/Thysrael/Horizon</link>
-      <description>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</description>
+      <description>📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</description>
       <guid>https://github.com/Thysrael/Horizon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>21,109</stars>
-      <forks>2,837</forks>
+      <stars>21,722</stars>
+      <forks>2,893</forks>
       <addStars>4,365</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>13,949</stars>
-      <forks>1,283</forks>
+      <stars>14,184</stars>
+      <forks>1,322</forks>
       <addStars>7,331</addStars>
       <contributors>
         <contributor>
@@ -120,8 +120,8 @@
       <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>55,466</stars>
-      <forks>7,945</forks>
+      <stars>55,545</stars>
+      <forks>7,956</forks>
       <addStars>2,930</addStars>
       <contributors>
         <contributor>
@@ -153,8 +153,8 @@
       <guid>https://github.com/HKUDS/Vibe-Trading</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>44,313</stars>
-      <forks>6,945</forks>
+      <stars>44,403</stars>
+      <forks>6,959</forks>
       <addStars>3,217</addStars>
       <contributors>
         <contributor>
@@ -186,8 +186,8 @@
       <guid>https://github.com/mlflow/mlflow</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>30,642</stars>
-      <forks>6,869</forks>
+      <stars>30,670</stars>
+      <forks>6,873</forks>
       <addStars>1,320</addStars>
       <contributors>
         <contributor>
@@ -214,8 +214,8 @@
       <guid>https://github.com/hacksider/Deep-Live-Cam</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>102,661</stars>
-      <forks>14,911</forks>
+      <stars>102,755</stars>
+      <forks>14,925</forks>
       <addStars>2,940</addStars>
       <contributors>
         <contributor>
@@ -252,8 +252,8 @@
       <guid>https://github.com/NVIDIA/garak</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>13,498</stars>
-      <forks>1,972</forks>
+      <stars>13,536</stars>
+      <forks>1,974</forks>
       <addStars>2,921</addStars>
       <contributors>
         <contributor>
@@ -285,8 +285,8 @@
       <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>173,874</stars>
-      <forks>18,037</forks>
+      <stars>174,108</stars>
+      <forks>18,053</forks>
       <addStars>7,935</addStars>
       <contributors>
         <contributor>
@@ -323,8 +323,8 @@
       <guid>https://github.com/google-research/harness2</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>33,768</stars>
-      <forks>3,306</forks>
+      <stars>33,812</stars>
+      <forks>3,311</forks>
       <addStars>3,131</addStars>
       <contributors>
         <contributor>
@@ -361,8 +361,8 @@
       <guid>https://github.com/pydantic/pydantic</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>30,520</stars>
-      <forks>3,440</forks>
+      <stars>30,522</stars>
+      <forks>3,443</forks>
       <addStars>557</addStars>
       <contributors>
         <contributor>
@@ -394,7 +394,7 @@
       <guid>https://github.com/DenisSergeevitch/ex-ussr-kinship-research</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>3,637</stars>
+      <stars>3,655</stars>
       <forks>386</forks>
       <addStars>438</addStars>
       <contributors>
@@ -432,8 +432,8 @@
       <guid>https://github.com/pytorch/pytorch</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>106,474</stars>
-      <forks>30,391</forks>
+      <stars>106,487</stars>
+      <forks>30,390</forks>
       <addStars>354</addStars>
       <contributors>
         <contributor>
@@ -470,8 +470,8 @@
       <guid>https://github.com/google/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>27,818</stars>
-      <forks>2,309</forks>
+      <stars>27,863</stars>
+      <forks>2,318</forks>
       <addStars>1,472</addStars>
       <contributors>
         <contributor>
@@ -508,8 +508,8 @@
       <guid>https://github.com/debpalash/VoiceStudio</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>136,576</stars>
-      <forks>15,336</forks>
+      <stars>136,731</stars>
+      <forks>15,356</forks>
       <addStars>5,709</addStars>
       <contributors>
         <contributor>
@@ -547,7 +547,7 @@
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
       <stars>20,992</stars>
-      <forks>4,806</forks>
+      <forks>4,808</forks>
       <addStars>151</addStars>
       <contributors>
         <contributor>
@@ -584,8 +584,8 @@
       <guid>https://github.com/wilsonfreitas/awesome-quant</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>31,865</stars>
-      <forks>4,717</forks>
+      <stars>31,869</stars>
+      <forks>4,723</forks>
       <addStars>404</addStars>
       <contributors>
         <contributor>
@@ -622,8 +622,8 @@
       <guid>https://github.com/0x0funky/agent-sprite-forge</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>9,068</stars>
-      <forks>825</forks>
+      <stars>9,618</stars>
+      <forks>861</forks>
       <addStars>1,780</addStars>
       <contributors>
         <contributor>
@@ -645,8 +645,8 @@
       <guid>https://github.com/Wan-Video/Wan2.2</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>21,082</stars>
-      <forks>3,040</forks>
+      <stars>21,146</stars>
+      <forks>3,045</forks>
       <addStars>648</addStars>
       <contributors>
         <contributor>
@@ -683,8 +683,8 @@
       <guid>https://github.com/Anil-matcha/open-skydive</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>4,971</stars>
-      <forks>784</forks>
+      <stars>4,984</stars>
+      <forks>787</forks>
       <addStars>574</addStars>
       <contributors>
         <contributor>
@@ -716,8 +716,8 @@
       <guid>https://github.com/deepspeedai/DeepSpeed</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>43,523</stars>
-      <forks>5,168</forks>
+      <stars>43,528</stars>
+      <forks>5,167</forks>
       <addStars>74</addStars>
       <contributors>
         <contributor>
