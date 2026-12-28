@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Daily Trending",
   "description": "Daily Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
+  "pubDate": "Mon, 28 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "apache/pulsar",
@@ -10,7 +10,7 @@
       "description": "Apache Pulsar - distributed pub-sub messaging system",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,422",
+      "stars": "15,424",
       "forks": "3,830",
       "addStars": "5",
       "contributors": [
@@ -35,9 +35,9 @@
           "url": "https://github.com/rdhabalia"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1217863?s=40&v=4",
-          "name": "sijie",
-          "url": "https://github.com/sijie"
+          "avatar": "https://avatars.githubusercontent.com/u/25195800?s=40&v=4",
+          "name": "poorbarcode",
+          "url": "https://github.com/poorbarcode"
         }
       ]
     },
@@ -49,7 +49,7 @@
       "languageColor": "#b07219",
       "stars": "1,447",
       "forks": "133",
-      "addStars": "11",
+      "addStars": "12",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/73547259?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,913",
+      "stars": "5,914",
       "forks": "558",
-      "addStars": "34",
+      "addStars": "35",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/118716522?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Jenkins automation server",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "26,869",
-      "forks": "9,885",
-      "addStars": "1",
+      "stars": "26,870",
+      "forks": "9,886",
+      "addStars": "2",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/50003?s=40&v=4",
@@ -150,7 +150,7 @@
       "languageColor": "#b07219",
       "stars": "15,418",
       "forks": "1,630",
-      "addStars": "8",
+      "addStars": "6",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4289501?s=40&v=4",
@@ -187,7 +187,7 @@
       "languageColor": "#b07219",
       "stars": "5,460",
       "forks": "430",
-      "addStars": "12",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/19233890?s=40&v=4",
@@ -224,7 +224,7 @@
       "languageColor": "#b07219",
       "stars": "3,621",
       "forks": "834",
-      "addStars": "8",
+      "addStars": "9",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/46931079?s=40&v=4",
@@ -251,7 +251,7 @@
       "languageColor": "#b07219",
       "stars": "5,993",
       "forks": "467",
-      "addStars": "2",
+      "addStars": "1",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1031227?s=40&v=4",
@@ -318,9 +318,9 @@
       "description": "morphe patches for twitter and instagram",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,483",
-      "forks": "330",
-      "addStars": "51",
+      "stars": "6,484",
+      "forks": "331",
+      "addStars": "53",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/44558091?s=40&v=4",
@@ -431,7 +431,7 @@
       "languageColor": "#b07219",
       "stars": "25,694",
       "forks": "6,553",
-      "addStars": "15",
+      "addStars": "13",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/434010?s=40&v=4",
@@ -466,9 +466,9 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "82,157",
+      "stars": "82,158",
       "forks": "41,979",
-      "addStars": "43",
+      "addStars": "41",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/914682?s=40&v=4",
@@ -503,9 +503,9 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "755",
-      "forks": "137",
-      "addStars": "36",
+      "stars": "757",
+      "forks": "138",
+      "addStars": "37",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/33120058?s=40&v=4",
@@ -646,9 +646,9 @@
       "description": "HyperOS enhancement module - Make HyperOS Great Again!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,054",
-      "forks": "527",
-      "addStars": "12",
+      "stars": "6,057",
+      "forks": "528",
+      "addStars": "9",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/80700814?s=40&v=4",
@@ -684,8 +684,8 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "60,395",
-      "forks": "39,879",
-      "addStars": "6",
+      "forks": "39,890",
+      "addStars": "7",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1263688?s=40&v=4",
@@ -722,7 +722,7 @@
       "languageColor": "#b07219",
       "stars": "1,544",
       "forks": "1,013",
-      "addStars": "2",
+      "addStars": "1",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/40351467?s=40&v=4",

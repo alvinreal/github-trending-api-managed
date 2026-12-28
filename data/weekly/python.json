@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
+  "pubDate": "Mon, 28 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "google/GNM",
@@ -10,9 +10,9 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,566",
-      "forks": "979",
-      "addStars": "7,764",
+      "stars": "10,612",
+      "forks": "981",
+      "addStars": "6,797",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1136795?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,967",
-      "forks": "2,828",
-      "addStars": "2,691",
+      "stars": "21,109",
+      "forks": "2,837",
+      "addStars": "4,365",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/72613958?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,863",
-      "forks": "1,276",
-      "addStars": "6,164",
+      "stars": "13,949",
+      "forks": "1,283",
+      "addStars": "7,331",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "55,430",
-      "forks": "7,943",
-      "addStars": "3,392",
+      "stars": "55,466",
+      "forks": "7,945",
+      "addStars": "2,930",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "44,288",
-      "forks": "6,941",
-      "addStars": "3,586",
+      "stars": "44,313",
+      "forks": "6,945",
+      "addStars": "3,217",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
@@ -180,9 +180,9 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,626",
-      "forks": "6,866",
-      "addStars": "1,207",
+      "stars": "30,642",
+      "forks": "6,869",
+      "addStars": "1,320",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/17039389?s=40&v=4",
@@ -207,9 +207,9 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "102,643",
-      "forks": "14,907",
-      "addStars": "2,782",
+      "stars": "102,661",
+      "forks": "14,911",
+      "addStars": "2,940",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1267200?s=40&v=4",
@@ -244,9 +244,9 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,485",
-      "forks": "1,970",
-      "addStars": "2,811",
+      "stars": "13,498",
+      "forks": "1,972",
+      "addStars": "2,921",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/121934?s=40&v=4",
@@ -276,9 +276,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "173,812",
-      "forks": "18,033",
-      "addStars": "7,219",
+      "stars": "173,874",
+      "forks": "18,037",
+      "addStars": "7,935",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -313,9 +313,9 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "33,755",
-      "forks": "3,302",
-      "addStars": "3,219",
+      "stars": "33,768",
+      "forks": "3,306",
+      "addStars": "3,131",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/63894509?s=40&v=4",
@@ -350,9 +350,9 @@
       "description": "Data validation using Python type hints",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,519",
-      "forks": "3,439",
-      "addStars": "532",
+      "stars": "30,520",
+      "forks": "3,440",
+      "addStars": "557",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4039449?s=40&v=4",
@@ -382,9 +382,9 @@
       "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,623",
+      "stars": "3,637",
       "forks": "386",
-      "addStars": "424",
+      "addStars": "438",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2140110?s=40&v=4",
@@ -419,9 +419,9 @@
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "106,472",
+      "stars": "106,474",
       "forks": "30,391",
-      "addStars": "338",
+      "addStars": "354",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/97764156?s=40&v=4",
@@ -456,9 +456,9 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,804",
-      "forks": "2,308",
-      "addStars": "1,462",
+      "stars": "27,818",
+      "forks": "2,309",
+      "addStars": "1,472",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/277152880?s=40&v=4",
@@ -493,9 +493,9 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "136,542",
-      "forks": "15,330",
-      "addStars": "5,950",
+      "stars": "136,576",
+      "forks": "15,336",
+      "addStars": "5,709",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4178343?s=40&v=4",
@@ -530,9 +530,9 @@
       "description": "A Django content management system focused on flexibility and user experience",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,991",
+      "stars": "20,992",
       "forks": "4,806",
-      "addStars": "132",
+      "addStars": "151",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/85097?s=40&v=4",
@@ -567,9 +567,9 @@
       "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "31,863",
-      "forks": "4,715",
-      "addStars": "443",
+      "stars": "31,865",
+      "forks": "4,717",
+      "addStars": "404",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1583922?s=40&v=4",
@@ -604,9 +604,9 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,911",
-      "forks": "820",
-      "addStars": "1,520",
+      "stars": "9,068",
+      "forks": "825",
+      "addStars": "1,780",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
@@ -626,9 +626,9 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,059",
-      "forks": "3,039",
-      "addStars": "601",
+      "stars": "21,082",
+      "forks": "3,040",
+      "addStars": "648",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/199940953?s=40&v=4",
@@ -663,9 +663,9 @@
       "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,966",
+      "stars": "4,971",
       "forks": "784",
-      "addStars": "716",
+      "addStars": "574",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4326215?s=40&v=4",
@@ -673,14 +673,14 @@
           "url": "https://github.com/Anil-matcha"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
-          "name": "codex",
-          "url": "https://github.com/codex"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
+          "name": "codex",
+          "url": "https://github.com/codex"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/114457757?s=40&v=4",
@@ -697,7 +697,7 @@
       "languageColor": "#3572A5",
       "stars": "43,523",
       "forks": "5,168",
-      "addStars": "72",
+      "addStars": "74",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/645595?s=40&v=4",

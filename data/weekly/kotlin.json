@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
+  "pubDate": "Mon, 28 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "andreknieriem/open-headunit",
@@ -10,9 +10,9 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,030",
-      "forks": "426",
-      "addStars": "186",
+      "stars": "4,032",
+      "forks": "427",
+      "addStars": "187",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/220272968?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,414",
+      "stars": "1,415",
       "forks": "162",
-      "addStars": "333",
+      "addStars": "213",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/29881338?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,537",
-      "forks": "399",
-      "addStars": "2,165",
+      "stars": "11,573",
+      "forks": "402",
+      "addStars": "2,171",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/123474119?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,891",
-      "forks": "594",
-      "addStars": "203",
+      "stars": "11,893",
+      "forks": "595",
+      "addStars": "208",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/64997243?s=40&v=4",
@@ -150,7 +150,7 @@
       "languageColor": "#A97BFF",
       "stars": "14,633",
       "forks": "1,360",
-      "addStars": "36",
+      "addStars": "38",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/762598?s=40&v=4",
@@ -182,7 +182,7 @@
       "languageColor": "#A97BFF",
       "stars": "585",
       "forks": "91",
-      "addStars": "151",
+      "addStars": "146",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2239543?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "Infinitely customisable Android launcher.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "941",
+      "stars": "944",
       "forks": "86",
-      "addStars": "191",
+      "addStars": "197",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/11060605?s=40&v=4",
@@ -244,9 +244,9 @@
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "53,709",
+      "stars": "53,710",
       "forks": "6,538",
-      "addStars": "55",
+      "addStars": "53",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/292714?s=40&v=4",
@@ -281,9 +281,9 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "6,314",
+      "stars": "6,315",
       "forks": "1,135",
-      "addStars": "160",
+      "addStars": "177",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/26476232?s=40&v=4",
@@ -308,9 +308,9 @@
       "description": "Auto-battle app for F/GO Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,544",
+      "stars": "2,545",
       "forks": "405",
-      "addStars": "36",
+      "addStars": "33",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10654537?s=40&v=4",
@@ -335,9 +335,9 @@
       "description": "An open-source reimplementation of the phone side of Android Auto",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "996",
+      "stars": "999",
       "forks": "108",
-      "addStars": "164",
+      "addStars": "171",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1549232?s=40&v=4",
@@ -372,9 +372,9 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "32,078",
-      "forks": "1,689",
-      "addStars": "286",
+      "stars": "32,076",
+      "forks": "1,690",
+      "addStars": "303",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/69683722?s=40&v=4",
@@ -409,9 +409,9 @@
       "description": "The Magic Mask for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "65,158",
+      "stars": "65,161",
       "forks": "20,014",
-      "addStars": "223",
+      "addStars": "228",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7337301?s=40&v=4",
@@ -446,9 +446,9 @@
       "description": "A de-metaified Meta Glasses client for Android, iOS, Windows, macOS and Linux.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "383",
-      "forks": "90",
-      "addStars": "58",
+      "stars": "384",
+      "forks": "91",
+      "addStars": "66",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/19750900?s=40&v=4",
@@ -478,9 +478,9 @@
       "description": "Legado 3.0 Book Reader with powerful controls",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,384",
-      "forks": "537",
-      "addStars": "106",
+      "stars": "2,386",
+      "forks": "536",
+      "addStars": "110",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8674809?s=40&v=4",
@@ -510,9 +510,9 @@
       "description": "A UI library for Compose Multiplatform",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,200",
+      "stars": "2,199",
       "forks": "171",
-      "addStars": "153",
+      "addStars": "151",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/70465933?s=40&v=4",
@@ -537,9 +537,9 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "15,250",
+      "stars": "15,252",
       "forks": "940",
-      "addStars": "305",
+      "addStars": "285",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/113747128?s=40&v=4",

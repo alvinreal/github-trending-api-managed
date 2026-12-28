@@ -2,7 +2,7 @@
   "title": "GitHub Svelte Languages Monthly Trending",
   "description": "Monthly Trending of Svelte Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 22:51:41 GMT",
+  "pubDate": "Mon, 28 Dec 2026 01:18:16 GMT",
   "items": [
     {
       "title": "open-webui/open-webui",
@@ -10,9 +10,9 @@
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "162,258",
-      "forks": "23,503",
-      "addStars": "2,996",
+      "stars": "162,266",
+      "forks": "23,505",
+      "addStars": "3,011",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25473318?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Open WebUI Desktop 🌐",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "3,480",
-      "forks": "316",
-      "addStars": "236",
+      "stars": "3,482",
+      "forks": "315",
+      "addStars": "231",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25473318?s=40&v=4",
@@ -140,7 +140,7 @@
       "languageColor": "#ff3e00",
       "stars": "9,662",
       "forks": "326",
-      "addStars": "143",
+      "addStars": "147",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8364240?s=40&v=4",
@@ -172,7 +172,7 @@
       "languageColor": "#ff3e00",
       "stars": "204",
       "forks": "59",
-      "addStars": "7",
+      "addStars": "9",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2166159?s=40&v=4",
@@ -199,7 +199,7 @@
       "languageColor": "#ff3e00",
       "stars": "490",
       "forks": "61",
-      "addStars": "5",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/47723802?s=40&v=4",
@@ -236,7 +236,7 @@
       "languageColor": "#ff3e00",
       "stars": "2,697",
       "forks": "353",
-      "addStars": "14",
+      "addStars": "13",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/47742487?s=40&v=4",
