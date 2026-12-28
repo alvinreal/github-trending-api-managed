@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "microsoft/ai-agents-for-beginners",
@@ -10,8 +10,8 @@
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "84,234",
-      "forks": "27,602",
+      "stars": "84,238",
+      "forks": "27,604",
       "addStars": "3,293",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,821",
+      "stars": "2,822",
       "forks": "593",
       "addStars": "427",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "41,023",
-      "forks": "4,618",
+      "stars": "41,024",
+      "forks": "4,619",
       "addStars": "1,171",
       "contributors": [
         {
@@ -133,8 +133,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,911",
-      "forks": "7,011",
+      "stars": "56,914",
+      "forks": "7,012",
       "addStars": "1,661",
       "contributors": [
         {
@@ -520,7 +520,7 @@
       "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "45,655",
+      "stars": "45,656",
       "forks": "9,532",
       "addStars": "416",
       "contributors": [
@@ -594,7 +594,7 @@
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "72,270",
+      "stars": "72,275",
       "forks": "14,185",
       "addStars": "1,110",
       "contributors": [
@@ -631,8 +631,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,621",
-      "forks": "17,118",
+      "stars": "110,626",
+      "forks": "17,119",
       "addStars": "1,663",
       "contributors": [
         {
@@ -669,7 +669,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "47,637",
-      "forks": "9,178",
+      "forks": "9,179",
       "addStars": "618",
       "contributors": [
         {

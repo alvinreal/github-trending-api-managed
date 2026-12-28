@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "rustdesk/rustdesk",
@@ -10,8 +10,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "138,030",
-      "forks": "22,832",
+      "stars": "138,039",
+      "forks": "22,834",
       "addStars": "6,507",
       "contributors": [
         {
@@ -42,12 +42,44 @@
       ]
     },
     {
+      "title": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "15,132",
+      "forks": "712",
+      "addStars": "6,875",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
+          "name": "Hona",
+          "url": "https://github.com/Hona"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7587245?s=40&v=4",
+          "name": "kitlangton",
+          "url": "https://github.com/kitlangton"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/826656?s=40&v=4",
+          "name": "thdxr",
+          "url": "https://github.com/thdxr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/335157?s=40&v=4",
+          "name": "kommander",
+          "url": "https://github.com/kommander"
+        }
+      ]
+    },
+    {
       "title": "ardia-browser/ardia",
       "url": "https://github.com/ardia-browser/ardia",
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,236",
+      "stars": "6,242",
       "forks": "783",
       "addStars": "3,037",
       "contributors": [
@@ -84,8 +116,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,638",
-      "forks": "14,239",
+      "stars": "110,642",
+      "forks": "14,241",
       "addStars": "5,583",
       "contributors": [
         {
@@ -116,7 +148,7 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,702",
+      "stars": "5,704",
       "forks": "508",
       "addStars": "2,135",
       "contributors": [
@@ -153,8 +185,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "25,776",
-      "forks": "2,201",
+      "stars": "25,784",
+      "forks": "2,202",
       "addStars": "16,754",
       "contributors": [
         {
@@ -185,8 +217,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "40,590",
-      "forks": "1,312",
+      "stars": "40,676",
+      "forks": "1,317",
       "addStars": "36,797",
       "contributors": [
         {
@@ -222,7 +254,7 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "50,924",
+      "stars": "50,927",
       "forks": "5,282",
       "addStars": "966",
       "contributors": [
@@ -260,7 +292,7 @@
       "language": "Rust",
       "languageColor": "#dea584",
       "stars": "24,190",
-      "forks": "2,824",
+      "forks": "2,825",
       "addStars": "2,233",
       "contributors": [
         {
@@ -291,7 +323,7 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,062",
+      "stars": "9,066",
       "forks": "608",
       "addStars": "6,506",
       "contributors": [
@@ -328,7 +360,7 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "72,900",
+      "stars": "72,902",
       "forks": "3,526",
       "addStars": "3,557",
       "contributors": [
@@ -365,7 +397,7 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,469",
+      "stars": "7,477",
       "forks": "407",
       "addStars": "5,388",
       "contributors": [
@@ -439,8 +471,8 @@
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,851",
-      "forks": "614",
+      "stars": "6,858",
+      "forks": "615",
       "addStars": "5,617",
       "contributors": [
         {
@@ -476,7 +508,7 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "27,202",
+      "stars": "27,204",
       "forks": "2,738",
       "addStars": "1,555",
       "contributors": [
@@ -513,7 +545,7 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,006",
+      "stars": "15,011",
       "forks": "1,103",
       "addStars": "4,900",
       "contributors": [
@@ -545,7 +577,7 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "42,047",
+      "stars": "42,048",
       "forks": "2,780",
       "addStars": "2,738",
       "contributors": [

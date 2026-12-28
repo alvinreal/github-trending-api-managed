@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Rust Languages in GitHub</description>
-    <pubDate>Mon, 28 Dec 2026 07:18:18 GMT</pubDate>
+    <pubDate>Mon, 28 Dec 2026 08:03:37 GMT</pubDate>
     <item>
       <title>fastrepl/anarlog</title>
       <link>https://github.com/fastrepl/anarlog</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,006</stars>
+      <stars>15,011</stars>
       <forks>1,103</forks>
       <addStars>3,474</addStars>
       <contributors>
@@ -44,8 +44,8 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>40,590</stars>
-      <forks>1,312</forks>
+      <stars>40,676</stars>
+      <forks>1,317</forks>
       <addStars>11,111</addStars>
       <contributors>
         <contributor>
@@ -83,7 +83,7 @@
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
       <stars>24,190</stars>
-      <forks>2,824</forks>
+      <forks>2,825</forks>
       <addStars>1,350</addStars>
       <contributors>
         <contributor>
@@ -147,14 +147,47 @@
       </contributors>
     </item>
     <item>
+      <title>anomalyco/rune</title>
+      <link>https://github.com/anomalyco/rune</link>
+      <description>Rune: Native UI framework</description>
+      <guid>https://github.com/anomalyco/rune</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>15,132</stars>
+      <forks>712</forks>
+      <addStars>1,740</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10430890?s=40&amp;v=4</avatar>
+          <name>Hona</name>
+          <url>https://github.com/Hona</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7587245?s=40&amp;v=4</avatar>
+          <name>kitlangton</name>
+          <url>https://github.com/kitlangton</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/826656?s=40&amp;v=4</avatar>
+          <name>thdxr</name>
+          <url>https://github.com/thdxr</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/335157?s=40&amp;v=4</avatar>
+          <name>kommander</name>
+          <url>https://github.com/kommander</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>rust-lang/rust</title>
       <link>https://github.com/rust-lang/rust</link>
       <description>Empowering everyone to build reliable and efficient software.</description>
       <guid>https://github.com/rust-lang/rust</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>122,314</stars>
-      <forks>16,259</forks>
+      <stars>122,317</stars>
+      <forks>16,258</forks>
       <addStars>708</addStars>
       <contributors>
         <contributor>
@@ -191,7 +224,7 @@
       <guid>https://github.com/oven-sh/bun</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>97,601</stars>
+      <stars>97,603</stars>
       <forks>5,302</forks>
       <addStars>316</addStars>
       <contributors>
@@ -224,8 +257,8 @@
       <guid>https://github.com/nautechsystems/nautilus_trader</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>32,917</stars>
-      <forks>4,595</forks>
+      <stars>32,918</stars>
+      <forks>4,596</forks>
       <addStars>425</addStars>
       <contributors>
         <contributor>
@@ -262,8 +295,8 @@
       <guid>https://github.com/anomalyco/opencode</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>237,009</stars>
-      <forks>32,840</forks>
+      <stars>237,023</stars>
+      <forks>32,841</forks>
       <addStars>2,324</addStars>
       <contributors>
         <contributor>
@@ -295,7 +328,7 @@
       <guid>https://github.com/pnpm/pnpm</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>37,388</stars>
+      <stars>37,389</stars>
       <forks>2,072</forks>
       <addStars>102</addStars>
       <contributors>
@@ -333,8 +366,8 @@
       <guid>https://github.com/ruvnet/RuView</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>110,638</stars>
-      <forks>14,239</forks>
+      <stars>110,642</stars>
+      <forks>14,241</forks>
       <addStars>2,856</addStars>
       <contributors>
         <contributor>
@@ -366,8 +399,8 @@
       <guid>https://github.com/thisnick/agent-wechat</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>2,659</stars>
-      <forks>1,258</forks>
+      <stars>2,691</stars>
+      <forks>1,273</forks>
       <addStars>1,581</addStars>
       <contributors>
         <contributor>
@@ -399,7 +432,7 @@
       <guid>https://github.com/opengeos/RustGIS</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>3,745</stars>
+      <stars>3,746</stars>
       <forks>579</forks>
       <addStars>349</addStars>
       <contributors>
@@ -437,7 +470,7 @@
       <guid>https://github.com/DayuanJiang/PecoFence</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>2,264</stars>
+      <stars>2,273</stars>
       <forks>143</forks>
       <addStars>610</addStars>
       <contributors>
@@ -475,7 +508,7 @@
       <guid>https://github.com/ardia-browser/ardia</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>6,236</stars>
+      <stars>6,242</stars>
       <forks>783</forks>
       <addStars>1,200</addStars>
       <contributors>

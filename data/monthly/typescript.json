@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Monthly Trending",
   "description": "Monthly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "stablyai/orca",
@@ -10,8 +10,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "218,269",
-      "forks": "14,247",
+      "stars": "218,394",
+      "forks": "14,252",
       "addStars": "75,708",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "27,581",
-      "forks": "1,794",
+      "stars": "27,622",
+      "forks": "1,799",
       "addStars": "11,767",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "28,170",
-      "forks": "3,083",
+      "stars": "28,193",
+      "forks": "3,085",
       "addStars": "8,280",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "114,648",
-      "forks": "18,795",
+      "stars": "114,683",
+      "forks": "18,800",
       "addStars": "33,103",
       "contributors": [
         {
@@ -158,7 +158,7 @@
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,984",
+      "stars": "9,990",
       "forks": "816",
       "addStars": "4,758",
       "contributors": [
@@ -180,8 +180,8 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "115,194",
-      "forks": "11,050",
+      "stars": "115,219",
+      "forks": "11,056",
       "addStars": "24,087",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "96,306",
+      "stars": "96,311",
       "forks": "14,758",
       "addStars": "5,346",
       "contributors": [
@@ -286,8 +286,8 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "49,496",
-      "forks": "7,576",
+      "stars": "49,503",
+      "forks": "7,578",
       "addStars": "4,766",
       "contributors": [
         {
@@ -323,8 +323,8 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "124,547",
-      "forks": "8,122",
+      "stars": "124,550",
+      "forks": "8,123",
       "addStars": "4,564",
       "contributors": [
         {
@@ -387,7 +387,7 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "45,411",
+      "stars": "45,416",
       "forks": "4,165",
       "addStars": "4,358",
       "contributors": [
@@ -419,8 +419,8 @@
       "description": "A modern animation library for React and JavaScript",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "37,563",
-      "forks": "1,829",
+      "stars": "37,565",
+      "forks": "1,830",
       "addStars": "1,975",
       "contributors": [
         {
@@ -473,7 +473,7 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "83,392",
+      "stars": "83,393",
       "forks": "6,036",
       "addStars": "4,304",
       "contributors": [
@@ -505,7 +505,7 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "55,351",
+      "stars": "55,355",
       "forks": "6,527",
       "addStars": "3,129",
       "contributors": [
@@ -616,8 +616,8 @@
       "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "54,877",
-      "forks": "5,472",
+      "stars": "54,879",
+      "forks": "5,473",
       "addStars": "1,165",
       "contributors": [
         {
@@ -653,7 +653,7 @@
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,109",
+      "stars": "8,110",
       "forks": "1,218",
       "addStars": "3,900",
       "contributors": [
@@ -727,8 +727,8 @@
       "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,432",
-      "forks": "1,759",
+      "stars": "17,445",
+      "forks": "1,761",
       "addStars": "6,991",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Gdscript Languages Daily Trending",
   "description": "Daily Trending of Gdscript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "RodZill4/material-maker",
@@ -10,7 +10,7 @@
       "description": "A procedural textures authoring and 3D model painting tool based on the Godot game engine",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "6,810",
+      "stars": "6,811",
       "forks": "508",
       "addStars": "55",
       "contributors": [
@@ -271,7 +271,7 @@
       "description": "💬 Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Game!",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "6,278",
+      "stars": "6,279",
       "forks": "381",
       "addStars": "1",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Weekly Trending",
   "description": "Weekly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "openhackai/OpenHack",
@@ -10,8 +10,8 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,322",
-      "forks": "951",
+      "stars": "6,334",
+      "forks": "952",
       "addStars": "3,707",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "14,727",
-      "forks": "932",
+      "stars": "14,764",
+      "forks": "934",
       "addStars": "8,024",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "124,547",
-      "forks": "8,122",
+      "stars": "124,550",
+      "forks": "8,123",
       "addStars": "1,863",
       "contributors": [
         {
@@ -106,7 +106,7 @@
       "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,651",
+      "stars": "8,652",
       "forks": "776",
       "addStars": "1,042",
       "contributors": [
@@ -143,8 +143,8 @@
       "description": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "85,093",
-      "forks": "9,352",
+      "stars": "85,094",
+      "forks": "9,353",
       "addStars": "592",
       "contributors": [
         {
@@ -175,7 +175,7 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "130,093",
+      "stars": "130,102",
       "forks": "16,942",
       "addStars": "2,225",
       "contributors": [
@@ -212,7 +212,7 @@
       "description": "The toolchain for agent-written machine code",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,112",
+      "stars": "6,113",
       "forks": "387",
       "addStars": "275",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "49,373",
+      "stars": "49,376",
       "forks": "5,289",
       "addStars": "170",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,231",
+      "stars": "8,254",
       "forks": "230",
       "addStars": "2,769",
       "contributors": [
@@ -419,7 +419,7 @@
       "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "37,299",
+      "stars": "37,300",
       "forks": "1,280",
       "addStars": "175",
       "contributors": [
@@ -488,7 +488,7 @@
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "7,550",
+      "stars": "7,554",
       "forks": "1,314",
       "addStars": "879",
       "contributors": [
@@ -557,8 +557,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "218,269",
-      "forks": "14,247",
+      "stars": "218,391",
+      "forks": "14,252",
       "addStars": "18,778",
       "contributors": [
         {
@@ -631,7 +631,7 @@
       "description": "",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,235",
+      "stars": "11,236",
       "forks": "2,439",
       "addStars": "777",
       "contributors": [
@@ -705,7 +705,7 @@
       "description": "Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and others",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,767",
+      "stars": "6,770",
       "forks": "380",
       "addStars": "584",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Html Languages Daily Trending",
   "description": "Daily Trending of Html Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "Unstructured-IO/unstructured",
@@ -11,7 +11,7 @@
       "language": "HTML",
       "languageColor": "#e34c26",
       "stars": "16,045",
-      "forks": "1,495",
+      "forks": "1,494",
       "addStars": "7",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/Vue/React等项目构建为轻量级(小于5M)多端桌面应用和手机应用仅需几分钟. https://ppofficial.netlify.app",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "16,799",
-      "forks": "8,606",
+      "stars": "16,801",
+      "forks": "8,607",
       "addStars": "10",
       "contributors": [
         {
@@ -286,7 +286,7 @@
       "description": "GenAI Mesh Gradient: a research-informed agent skill for controllable visual generation, connecting user intent, design constraints and feedback to editable Figma gradients and SVG artwork.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "222",
+      "stars": "224",
       "forks": "18",
       "addStars": "7",
       "contributors": [

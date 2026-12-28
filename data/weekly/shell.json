@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Weekly Trending",
   "description": "Weekly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "nvm-sh/nvm",
@@ -47,8 +47,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "4,349",
-      "forks": "418",
+      "stars": "4,356",
+      "forks": "419",
       "addStars": "660",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "63,117",
+      "stars": "63,120",
       "forks": "3,442",
       "addStars": "248",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "191,748",
+      "stars": "191,749",
       "forks": "26,465",
       "addStars": "393",
       "contributors": [
@@ -239,7 +239,7 @@
       "description": "",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "2,274",
+      "stars": "2,275",
       "forks": "261",
       "addStars": "73",
       "contributors": [
@@ -308,8 +308,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "44,800",
-      "forks": "5,970",
+      "stars": "44,807",
+      "forks": "5,972",
       "addStars": "951",
       "contributors": [
         {
@@ -367,8 +367,8 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "49,128",
-      "forks": "6,857",
+      "stars": "49,129",
+      "forks": "6,858",
       "addStars": "364",
       "contributors": [
         {
@@ -404,7 +404,7 @@
       "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "6,265",
+      "stars": "6,266",
       "forks": "403",
       "addStars": "95",
       "contributors": [

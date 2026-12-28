@@ -2,7 +2,7 @@
   "title": "GitHub C# Languages Daily Trending",
   "description": "Daily Trending of C# Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "flipperdevices/flipperzero-firmware",
@@ -47,7 +47,7 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,436",
+      "stars": "3,438",
       "forks": "256",
       "addStars": "105",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,254",
+      "stars": "4,256",
       "forks": "387",
       "addStars": "187",
       "contributors": [
@@ -122,7 +122,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "4,366",
-      "forks": "1,816",
+      "forks": "1,817",
       "addStars": "9",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,744",
-      "forks": "6,623",
+      "stars": "7,745",
+      "forks": "6,624",
       "addStars": "21",
       "contributors": [
         {
@@ -370,7 +370,7 @@
       "description": "An SDK for PS5 payloads that uses dynamic linking",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "369",
+      "stars": "370",
       "forks": "91",
       "addStars": "6",
       "contributors": [
@@ -445,7 +445,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "4,437",
-      "forks": "1,739",
+      "forks": "1,740",
       "addStars": "2",
       "contributors": [
         {

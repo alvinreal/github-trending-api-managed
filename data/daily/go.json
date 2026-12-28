@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "alibaba/open-code-review",
@@ -10,8 +10,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "62,179",
-      "forks": "4,821",
+      "stars": "62,184",
+      "forks": "4,822",
       "addStars": "534",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "89,870",
+      "stars": "89,872",
       "forks": "8,913",
       "addStars": "20",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,962",
+      "stars": "2,968",
       "forks": "174",
       "addStars": "172",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "🌸 A command-line fuzzy finder",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "85,079",
+      "stars": "85,081",
       "forks": "3,127",
       "addStars": "28",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "32,269",
+      "stars": "32,270",
       "forks": "1,983",
       "addStars": "111",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "The Kubernetes Package Manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "30,838",
+      "stars": "30,839",
       "forks": "8,028",
       "addStars": "10",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "The Prometheus monitoring system and time series database.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "68,486",
+      "stars": "68,487",
       "forks": "11,218",
       "addStars": "28",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "Cost monitoring for Kubernetes workloads and cloud costs",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,877",
+      "stars": "6,878",
       "forks": "1,009",
       "addStars": "1",
       "contributors": [
@@ -360,8 +360,8 @@
       "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "45,034",
-      "forks": "4,459",
+      "stars": "45,037",
+      "forks": "4,460",
       "addStars": "10",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "13,364",
+      "stars": "13,365",
       "forks": "581",
       "addStars": "46",
       "contributors": [
@@ -424,8 +424,8 @@
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,123",
-      "forks": "207",
+      "stars": "1,124",
+      "forks": "208",
       "addStars": "120",
       "contributors": [
         {
@@ -461,7 +461,7 @@
       "description": "BKN Foundry is the Ontology back-end foundation of OpenBKN. It transforms ontology-driven business semantics into runtime services: data, logic, actions, security governance, and observability.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,883",
+      "stars": "2,886",
       "forks": "257",
       "addStars": "68",
       "contributors": [
@@ -530,7 +530,7 @@
       "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "4,967",
+      "stars": "4,968",
       "forks": "507",
       "addStars": "24",
       "contributors": [
@@ -562,7 +562,7 @@
       "description": "Orchestration-builder SDK for multi-agent coding workflows",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,722",
+      "stars": "1,723",
       "forks": "524",
       "addStars": "3",
       "contributors": [

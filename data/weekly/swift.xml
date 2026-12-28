@@ -3,7 +3,7 @@
     <title>GitHub Swift Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Swift Languages in GitHub</description>
-    <pubDate>Mon, 28 Dec 2026 07:18:18 GMT</pubDate>
+    <pubDate>Mon, 28 Dec 2026 08:03:37 GMT</pubDate>
     <item>
       <title>TelegramMessenger/telegram-macos</title>
       <link>https://github.com/TelegramMessenger/telegram-macos</link>
@@ -12,7 +12,7 @@
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
       <stars>302</stars>
-      <forks>401</forks>
+      <forks>403</forks>
       <addStars>61</addStars>
       <contributors>
         <contributor>
@@ -120,7 +120,7 @@
       <guid>https://github.com/seemoo-lab/openhaystack</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>15,377</stars>
+      <stars>15,378</stars>
       <forks>810</forks>
       <addStars>162</addStars>
       <contributors>
@@ -159,7 +159,7 @@
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
       <stars>7,005</stars>
-      <forks>201</forks>
+      <forks>200</forks>
       <addStars>208</addStars>
       <contributors>
         <contributor>
@@ -196,8 +196,8 @@
       <guid>https://github.com/jaywcjlove/awesome-mac</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>121,930</stars>
-      <forks>11,966</forks>
+      <stars>121,929</stars>
+      <forks>11,969</forks>
       <addStars>592</addStars>
       <contributors>
         <contributor>
@@ -300,8 +300,8 @@
       <guid>https://github.com/utmapp/UTM</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>37,657</stars>
-      <forks>1,963</forks>
+      <stars>37,658</stars>
+      <forks>1,964</forks>
       <addStars>253</addStars>
       <contributors>
         <contributor>
@@ -376,7 +376,7 @@
       <guid>https://github.com/wuwangzhang1216/congcong-school</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>2,022</stars>
+      <stars>2,023</stars>
       <forks>520</forks>
       <addStars>461</addStars>
       <contributors>
@@ -409,7 +409,7 @@
       <guid>https://github.com/xtool-org/xtool</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>19,968</stars>
+      <stars>19,972</stars>
       <forks>1,457</forks>
       <addStars>865</addStars>
       <contributors>
@@ -437,44 +437,6 @@
           <avatar>https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4</avatar>
           <name>mvanhorn</name>
           <url>https://github.com/mvanhorn</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>Lakr233/vphone-cli</title>
-      <link>https://github.com/Lakr233/vphone-cli</link>
-      <description>Run a virtual iPhone on an Apple Silicon Mac.</description>
-      <guid>https://github.com/Lakr233/vphone-cli</guid>
-      <language>Swift</language>
-      <languageColor>#F05138</languageColor>
-      <stars>17,750</stars>
-      <forks>2,080</forks>
-      <addStars>229</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25259084?s=40&amp;v=4</avatar>
-          <name>Lakr233</name>
-          <url>https://github.com/Lakr233</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13096985?s=40&amp;v=4</avatar>
-          <name>0xJacky</name>
-          <url>https://github.com/0xJacky</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19415570?s=40&amp;v=4</avatar>
-          <name>zqxwce</name>
-          <url>https://github.com/zqxwce</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/22845248?s=40&amp;v=4</avatar>
-          <name>mpass99</name>
-          <url>https://github.com/mpass99</url>
         </contributor>
       </contributors>
     </item>

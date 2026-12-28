@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Weekly Trending",
   "description": "Weekly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "symfony/symfony",
@@ -47,7 +47,7 @@
       "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "28,683",
+      "stars": "28,684",
       "forks": "3,456",
       "addStars": "103",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "A free, self-hostable news aggregator…",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "16,901",
+      "stars": "16,902",
       "forks": "1,453",
       "addStars": "91",
       "contributors": [
@@ -159,7 +159,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "26,164",
-      "forks": "2,693",
+      "forks": "2,694",
       "addStars": "57",
       "contributors": [
         {
@@ -338,8 +338,8 @@
       "description": "High-performance panel based on V2board secondary development supporting new protocols and new features",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "5,023",
-      "forks": "1,404",
+      "stars": "5,024",
+      "forks": "1,405",
       "addStars": "42",
       "contributors": [
         {
@@ -376,7 +376,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "15,433",
-      "forks": "4,149",
+      "forks": "4,148",
       "addStars": "20",
       "contributors": [
         {
@@ -555,8 +555,8 @@
       "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "68,778",
-      "forks": "6,352",
+      "stars": "68,780",
+      "forks": "6,353",
       "addStars": "310",
       "contributors": [
         {

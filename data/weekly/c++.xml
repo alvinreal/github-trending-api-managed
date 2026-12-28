@@ -3,7 +3,7 @@
     <title>GitHub C++ Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of C++ Languages in GitHub</description>
-    <pubDate>Mon, 28 Dec 2026 07:18:18 GMT</pubDate>
+    <pubDate>Mon, 28 Dec 2026 08:03:37 GMT</pubDate>
     <item>
       <title>deepseek-ai/3FS</title>
       <link>https://github.com/deepseek-ai/3FS</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/deepseek-ai/3FS</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,000</stars>
+      <stars>13,003</stars>
       <forks>1,361</forks>
       <addStars>2,004</addStars>
       <contributors>
@@ -49,7 +49,7 @@
       <guid>https://github.com/google/or-tools</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>16,157</stars>
+      <stars>16,176</stars>
       <forks>2,769</forks>
       <addStars>1,032</addStars>
       <contributors>
@@ -87,7 +87,7 @@
       <guid>https://github.com/incoai/splash</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>5,178</stars>
+      <stars>5,180</stars>
       <forks>576</forks>
       <addStars>556</addStars>
       <contributors>
@@ -125,7 +125,7 @@
       <guid>https://github.com/dmlc/xgboost</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>29,261</stars>
+      <stars>29,262</stars>
       <forks>9,060</forks>
       <addStars>164</addStars>
       <contributors>
@@ -163,8 +163,8 @@
       <guid>https://github.com/jrouwe/JoltPhysics</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,767</stars>
-      <forks>1,222</forks>
+      <stars>13,768</stars>
+      <forks>1,224</forks>
       <addStars>370</addStars>
       <contributors>
         <contributor>
@@ -196,7 +196,7 @@
       <guid>https://github.com/godotengine/godot</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>123,037</stars>
+      <stars>123,039</stars>
       <forks>28,169</forks>
       <addStars>650</addStars>
       <contributors>
@@ -462,7 +462,7 @@
       <guid>https://github.com/microsoft/onnxruntime</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>337</stars>
+      <stars>338</stars>
       <forks>222</forks>
       <addStars>98</addStars>
       <contributors>
@@ -495,7 +495,7 @@
       <guid>https://github.com/tesseract-ocr/tesseract</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>78,132</stars>
+      <stars>78,134</stars>
       <forks>10,979</forks>
       <addStars>150</addStars>
       <contributors>
@@ -534,7 +534,7 @@
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
       <stars>18,037</stars>
-      <forks>3,313</forks>
+      <forks>3,314</forks>
       <addStars>163</addStars>
       <contributors>
         <contributor>
@@ -571,7 +571,7 @@
       <guid>https://github.com/tensorflow/tensorflow</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>200,384</stars>
+      <stars>200,386</stars>
       <forks>76,816</forks>
       <addStars>320</addStars>
       <contributors>

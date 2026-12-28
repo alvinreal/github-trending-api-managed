@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "google/GNM",
@@ -10,8 +10,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,790",
-      "forks": "996",
+      "stars": "10,817",
+      "forks": "998",
       "addStars": "6,797",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,722",
-      "forks": "2,893",
+      "stars": "21,809",
+      "forks": "2,896",
       "addStars": "4,365",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,184",
-      "forks": "1,322",
+      "stars": "14,214",
+      "forks": "1,327",
       "addStars": "7,331",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "55,545",
-      "forks": "7,956",
+      "stars": "55,558",
+      "forks": "7,957",
       "addStars": "2,930",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "44,403",
-      "forks": "6,959",
+      "stars": "44,421",
+      "forks": "6,961",
       "addStars": "3,217",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,670",
-      "forks": "6,873",
+      "stars": "30,676",
+      "forks": "6,872",
       "addStars": "1,320",
       "contributors": [
         {
@@ -207,8 +207,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "102,755",
-      "forks": "14,925",
+      "stars": "102,770",
+      "forks": "14,926",
       "addStars": "2,940",
       "contributors": [
         {
@@ -244,7 +244,7 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,536",
+      "stars": "13,542",
       "forks": "1,974",
       "addStars": "2,921",
       "contributors": [
@@ -276,8 +276,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "174,108",
-      "forks": "18,053",
+      "stars": "174,131",
+      "forks": "18,058",
       "addStars": "7,935",
       "contributors": [
         {
@@ -313,8 +313,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "33,812",
-      "forks": "3,311",
+      "stars": "33,816",
+      "forks": "3,313",
       "addStars": "3,131",
       "contributors": [
         {
@@ -382,8 +382,8 @@
       "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,655",
-      "forks": "386",
+      "stars": "3,659",
+      "forks": "387",
       "addStars": "438",
       "contributors": [
         {
@@ -419,7 +419,7 @@
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "106,487",
+      "stars": "106,488",
       "forks": "30,390",
       "addStars": "354",
       "contributors": [
@@ -456,7 +456,7 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,863",
+      "stars": "27,866",
       "forks": "2,318",
       "addStars": "1,472",
       "contributors": [
@@ -493,8 +493,8 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "136,731",
-      "forks": "15,356",
+      "stars": "136,754",
+      "forks": "15,359",
       "addStars": "5,709",
       "contributors": [
         {
@@ -567,7 +567,7 @@
       "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "31,869",
+      "stars": "31,870",
       "forks": "4,723",
       "addStars": "404",
       "contributors": [
@@ -604,8 +604,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,618",
-      "forks": "861",
+      "stars": "9,681",
+      "forks": "866",
       "addStars": "1,780",
       "contributors": [
         {
@@ -626,8 +626,8 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,146",
-      "forks": "3,045",
+      "stars": "21,155",
+      "forks": "3,048",
       "addStars": "648",
       "contributors": [
         {
@@ -663,7 +663,7 @@
       "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,984",
+      "stars": "4,987",
       "forks": "787",
       "addStars": "574",
       "contributors": [
@@ -695,8 +695,8 @@
       "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,528",
-      "forks": "5,167",
+      "stars": "43,529",
+      "forks": "5,168",
       "addStars": "74",
       "contributors": [
         {

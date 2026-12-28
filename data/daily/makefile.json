@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Daily Trending",
   "description": "Daily Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "openwrt/packages",
@@ -407,7 +407,7 @@
       "description": "Full BIOS collection for RetroPie",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "2,199",
+      "stars": "2,200",
       "forks": "135",
       "addStars": "1",
       "contributors": [

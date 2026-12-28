@@ -3,11 +3,11 @@
     <title>GitHub Cuda Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Cuda Languages in GitHub</description>
-    <pubDate>Mon, 28 Dec 2026 07:18:18 GMT</pubDate>
+    <pubDate>Mon, 28 Dec 2026 08:03:37 GMT</pubDate>
     <item>
       <title>HenryNdubuaku/intelligent-systems-compendium</title>
       <link>https://github.com/HenryNdubuaku/intelligent-systems-compendium</link>
-      <description>Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.</description>
+      <description>Textbook for Members of Technical staff in AI research.</description>
       <guid>https://github.com/HenryNdubuaku/intelligent-systems-compendium</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/karpathy/llm.c</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>31,796</stars>
+      <stars>31,798</stars>
       <forks>3,871</forks>
       <addStars>261</addStars>
       <contributors>
@@ -88,7 +88,7 @@
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
       <stars>7,189</stars>
-      <forks>2,052</forks>
+      <forks>2,053</forks>
       <addStars>175</addStars>
       <contributors>
         <contributor>
@@ -163,7 +163,7 @@
       <guid>https://github.com/NVIDIA/cuopt</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>1,179</stars>
+      <stars>1,180</stars>
       <forks>284</forks>
       <addStars>38</addStars>
       <contributors>

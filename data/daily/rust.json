@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "pydantic/monty",
@@ -79,8 +79,8 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,660",
-      "forks": "1,259",
+      "stars": "2,691",
+      "forks": "1,273",
       "addStars": "1,183",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "Durable, searchable memory of your past agent sessions.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,710",
+      "stars": "1,721",
       "forks": "121",
       "addStars": "287",
       "contributors": [
@@ -138,7 +138,7 @@
       "description": "Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "269",
+      "stars": "270",
       "forks": "31",
       "addStars": "60",
       "contributors": [
@@ -202,7 +202,7 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,723",
+      "stars": "5,728",
       "forks": "364",
       "addStars": "120",
       "contributors": [
@@ -239,7 +239,7 @@
       "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "17,362",
+      "stars": "17,364",
       "forks": "6,421",
       "addStars": "55",
       "contributors": [
@@ -271,7 +271,7 @@
       "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "39,223",
+      "stars": "39,224",
       "forks": "4,017",
       "addStars": "16",
       "contributors": [

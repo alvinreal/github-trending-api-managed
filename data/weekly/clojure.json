@@ -2,7 +2,7 @@
   "title": "GitHub Clojure Languages Weekly Trending",
   "description": "Weekly Trending of Clojure Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "logseq/logseq",
@@ -47,7 +47,7 @@
       "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data 📊",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "51,156",
+      "stars": "51,157",
       "forks": "7,182",
       "addStars": "142",
       "contributors": [
@@ -159,7 +159,7 @@
       "language": "Clojure",
       "languageColor": "#db5855",
       "stars": "63,852",
-      "forks": "4,609",
+      "forks": "4,610",
       "addStars": "235",
       "contributors": [
         {

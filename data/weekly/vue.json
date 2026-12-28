@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Weekly Trending",
   "description": "Weekly Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "RikkaApps/websites",
@@ -11,7 +11,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "496",
-      "forks": "83,817",
+      "forks": "83,831",
       "addStars": "6",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "27,309",
+      "stars": "27,308",
       "forks": "1,999",
       "addStars": "71",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Fluidd, the klipper UI.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "1,875",
+      "stars": "1,874",
       "forks": "638",
       "addStars": "8",
       "contributors": [
@@ -148,8 +148,8 @@
       "description": "Collection of handy online tools for developers, with great UX.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "41,612",
-      "forks": "5,665",
+      "stars": "41,614",
+      "forks": "5,666",
       "addStars": "102",
       "contributors": [
         {
@@ -318,6 +318,38 @@
       ]
     },
     {
+      "title": "MoeKoeMusic/MoeKoeMusic",
+      "url": "https://github.com/MoeKoeMusic/MoeKoeMusic",
+      "description": "一款开源简洁高颜值的酷狗第三方客户端 An open-source, concise, and aesthetically pleasing third-party client for KuGou that supports Windows / macOS / Linux / Web",
+      "language": "Vue",
+      "languageColor": "#41b883",
+      "stars": "7,487",
+      "forks": "482",
+      "addStars": "55",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32321958?s=40&v=4",
+          "name": "iAJue",
+          "url": "https://github.com/iAJue"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/127290936?s=40&v=4",
+          "name": "LateChan",
+          "url": "https://github.com/LateChan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/23579304?s=40&v=4",
+          "name": "Youngxj",
+          "url": "https://github.com/Youngxj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/209092336?s=40&v=4",
+          "name": "Yngu196",
+          "url": "https://github.com/Yngu196"
+        }
+      ]
+    },
+    {
       "title": "frappe/helpdesk",
       "url": "https://github.com/frappe/helpdesk",
       "description": "Modern, Streamlined, Free and Open Source Customer Service Software",
@@ -360,7 +392,7 @@
       "description": "Next Generation Vue UI Component Library",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "14,446",
+      "stars": "14,447",
       "forks": "1,795",
       "addStars": "7",
       "contributors": [
@@ -466,7 +498,7 @@
       "description": "Wechat MiniProgram and Uniapp UI components lib for TDesign",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "1,823",
+      "stars": "1,824",
       "forks": "350",
       "addStars": "4",
       "contributors": [
@@ -536,7 +568,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "53,934",
-      "forks": "14,313",
+      "forks": "14,312",
       "addStars": "5",
       "contributors": [
         {
@@ -609,7 +641,7 @@
       "description": "跨平台微信小程序反编译 GUI 工具，.wxapkg 文件扫描 + 解密 + 解包工具",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "4,526",
+      "stars": "4,527",
       "forks": "944",
       "addStars": "31",
       "contributors": [

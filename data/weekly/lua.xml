@@ -3,7 +3,7 @@
     <title>GitHub Lua Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Lua Languages in GitHub</description>
-    <pubDate>Mon, 28 Dec 2026 07:18:18 GMT</pubDate>
+    <pubDate>Mon, 28 Dec 2026 08:03:37 GMT</pubDate>
     <item>
       <title>koreader/koreader</title>
       <link>https://github.com/koreader/koreader</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/koreader/koreader</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>32,108</stars>
+      <stars>32,109</stars>
       <forks>2,148</forks>
       <addStars>176</addStars>
       <contributors>
@@ -115,7 +115,7 @@
       <guid>https://github.com/nvim-treesitter/nvim-treesitter</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>14,727</stars>
+      <stars>14,728</stars>
       <forks>1,458</forks>
       <addStars>45</addStars>
       <contributors>
@@ -262,7 +262,7 @@
       <guid>https://github.com/xmake-io/xmake</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>12,410</stars>
+      <stars>12,411</stars>
       <forks>977</forks>
       <addStars>42</addStars>
       <contributors>
@@ -551,7 +551,7 @@
       <guid>https://github.com/iDvel/rime-ice</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>20,961</stars>
+      <stars>20,963</stars>
       <forks>1,232</forks>
       <addStars>186</addStars>
       <contributors>

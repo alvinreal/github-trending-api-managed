@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "rails/rails",
@@ -48,7 +48,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "23,957",
-      "forks": "5,751",
+      "forks": "5,750",
       "addStars": "52",
       "contributors": [
         {
@@ -143,7 +143,7 @@
       "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "11,262",
+      "stars": "11,264",
       "forks": "454",
       "addStars": "81",
       "contributors": [
@@ -683,7 +683,7 @@
       "description": "🍺 The Package Manager for Everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,652",
+      "stars": "50,653",
       "forks": "11,478",
       "addStars": "65",
       "contributors": [

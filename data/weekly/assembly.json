@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Weekly Trending",
   "description": "Weekly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "ROCm/rocm-libraries",
@@ -408,7 +408,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "3,267",
-      "forks": "1,093",
+      "forks": "1,094",
       "addStars": "8",
       "contributors": [
         {
@@ -619,7 +619,7 @@
       "description": "ROMs for the 86Box emulator. For development versions of 86Box, the recommended way to use this repository is to clone it instead of downloading the tagged releases.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "771",
+      "stars": "772",
       "forks": "172",
       "addStars": "4",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "google/or-tools",
@@ -10,7 +10,7 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "16,157",
+      "stars": "16,176",
       "forks": "2,769",
       "addStars": "649",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "A decompiled PC Port of Super Mario Galaxy, intended to work on Windows, Linux, MacOS, Android, and iOS/iPadOS.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "840",
+      "stars": "841",
       "forks": "58",
       "addStars": "24",
       "contributors": [
@@ -74,7 +74,7 @@
       "description": "An Open Source Machine Learning Framework for Everyone",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "200,384",
+      "stars": "200,386",
       "forks": "76,816",
       "addStars": "62",
       "contributors": [
@@ -170,7 +170,7 @@
       "description": "Pure-native C++20/Rust all-in-one Windows suite (GPUI/Slint, 0 Electron/WebView2): instant NTFS & full-text search (+ MCP), clipboard, 50-lang offline OCR & translate, capture/pins/Studio, QuickLook, To Do, Workflows/Lua, SnapZones & <2 MB viewer.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "2,553",
+      "stars": "2,559",
       "forks": "176",
       "addStars": "74",
       "contributors": [
@@ -234,7 +234,7 @@
       "description": "The official firmware for Meshtastic, an open-source, off-grid mesh communication system.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,795",
+      "stars": "8,796",
       "forks": "3,054",
       "addStars": "11",
       "contributors": [
@@ -271,7 +271,7 @@
       "description": "DuckDB is a high-performance analytical database system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "44,540",
+      "stars": "44,543",
       "forks": "4,440",
       "addStars": "50",
       "contributors": [
@@ -308,8 +308,8 @@
       "description": "Official inference framework for 1-bit LLMs",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "43,076",
-      "forks": "4,089",
+      "stars": "43,080",
+      "forks": "4,090",
       "addStars": "42",
       "contributors": [
         {
@@ -345,8 +345,8 @@
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "43,195",
-      "forks": "5,134",
+      "stars": "43,197",
+      "forks": "5,135",
       "addStars": "52",
       "contributors": [
         {
@@ -419,8 +419,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,767",
-      "forks": "1,222",
+      "stars": "13,768",
+      "forks": "1,224",
       "addStars": "85",
       "contributors": [
         {
@@ -451,8 +451,8 @@
       "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "37,069",
-      "forks": "6,692",
+      "stars": "37,070",
+      "forks": "6,694",
       "addStars": "47",
       "contributors": [
         {
@@ -488,7 +488,7 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,732",
+      "stars": "9,733",
       "forks": "827",
       "addStars": "33",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Daily Trending",
   "description": "Daily Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "apache/spark",
@@ -794,7 +794,7 @@
       "description": "Gobra is an automated, modular verifier for Go programs, based on the Viper verification infrastructure.",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "294",
+      "stars": "295",
       "forks": "50",
       "addStars": "2",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Dockerfile Languages Monthly Trending",
   "description": "Monthly Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:18:18 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
   "items": [
     {
       "title": "vulhub/vulhub",
@@ -85,7 +85,7 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "2,176",
-      "forks": "1,457",
+      "forks": "1,458",
       "addStars": "307",
       "contributors": [
         {
@@ -218,7 +218,7 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "12,360",
-      "forks": "3,754",
+      "forks": "3,755",
       "addStars": "95",
       "contributors": [
         {
@@ -389,7 +389,7 @@
       "description": "Full PHP development environment for Docker. Run Laravel, Symfony, CodeIgniter, Phalcon, WordPress, Drupal, Magento, Moodle, or any PHP project with 70+ pre-configured services: Nginx, Apache, PHP-FPM, MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch & more.",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "12,668",
+      "stars": "12,667",
       "forks": "4,278",
       "addStars": "10",
       "contributors": [
