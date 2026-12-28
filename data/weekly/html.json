@@ -2,7 +2,7 @@
   "title": "GitHub Html Languages Weekly Trending",
   "description": "Weekly Trending of Html Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 08:03:37 GMT",
+  "pubDate": "Mon, 28 Dec 2026 13:18:21 GMT",
   "items": [
     {
       "title": "Jakubantalik/transitions.dev",
@@ -10,8 +10,8 @@
       "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "8,439",
-      "forks": "397",
+      "stars": "8,473",
+      "forks": "398",
       "addStars": "1,326",
       "contributors": [
         {
@@ -37,8 +37,8 @@
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "14,408",
-      "forks": "1,480",
+      "stars": "14,439",
+      "forks": "1,483",
       "addStars": "2,740",
       "contributors": [
         {
@@ -64,8 +64,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "76,511",
-      "forks": "7,379",
+      "stars": "76,569",
+      "forks": "7,378",
       "addStars": "2,079",
       "contributors": [
         {
@@ -97,7 +97,7 @@
       "language": "HTML",
       "languageColor": "#e34c26",
       "stars": "16,045",
-      "forks": "1,494",
+      "forks": "1,496",
       "addStars": "50",
       "contributors": [
         {
@@ -133,7 +133,7 @@
       "description": "Autonomous GitHub Project build → QA → review loop for Claude Code. One-line install.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "1,015",
+      "stars": "1,017",
       "forks": "247",
       "addStars": "168",
       "contributors": [
@@ -156,38 +156,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
           "name": "codex",
           "url": "https://github.com/codex"
-        }
-      ]
-    },
-    {
-      "title": "home-assistant/home-assistant.io",
-      "url": "https://github.com/home-assistant/home-assistant.io",
-      "description": "📘 Home Assistant User documentation",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": "10,477",
-      "forks": "8,965",
-      "addStars": "58",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/195327?s=40&v=4",
-          "name": "frenck",
-          "url": "https://github.com/frenck"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38767475?s=40&v=4",
-          "name": "c0ffeeca7",
-          "url": "https://github.com/c0ffeeca7"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/116184?s=40&v=4",
-          "name": "fabaff",
-          "url": "https://github.com/fabaff"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1444314?s=40&v=4",
-          "name": "balloob",
-          "url": "https://github.com/balloob"
         }
       ]
     },
@@ -224,12 +192,44 @@
       ]
     },
     {
+      "title": "home-assistant/home-assistant.io",
+      "url": "https://github.com/home-assistant/home-assistant.io",
+      "description": "📘 Home Assistant User documentation",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": "10,477",
+      "forks": "8,971",
+      "addStars": "58",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/195327?s=40&v=4",
+          "name": "frenck",
+          "url": "https://github.com/frenck"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38767475?s=40&v=4",
+          "name": "c0ffeeca7",
+          "url": "https://github.com/c0ffeeca7"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/116184?s=40&v=4",
+          "name": "fabaff",
+          "url": "https://github.com/fabaff"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1444314?s=40&v=4",
+          "name": "balloob",
+          "url": "https://github.com/balloob"
+        }
+      ]
+    },
+    {
       "title": "alpinejs/alpine",
       "url": "https://github.com/alpinejs/alpine",
       "description": "A rugged, minimal framework for composing JavaScript behavior in your markup.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "32,116",
+      "stars": "32,119",
       "forks": "1,428",
       "addStars": "51",
       "contributors": [
@@ -257,38 +257,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/882837?s=40&v=4",
           "name": "joshhanley",
           "url": "https://github.com/joshhanley"
-        }
-      ]
-    },
-    {
-      "title": "TandoorRecipes/recipes",
-      "url": "https://github.com/TandoorRecipes/recipes",
-      "description": "Application for managing recipes, planning meals, building shopping lists and much much more!",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": "8,798",
-      "forks": "933",
-      "addStars": "20",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6819595?s=40&v=4",
-          "name": "vabene1111",
-          "url": "https://github.com/vabene1111"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1808639?s=40&v=4",
-          "name": "smilerz",
-          "url": "https://github.com/smilerz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9949045?s=40&v=4",
-          "name": "Kaibu",
-          "url": "https://github.com/Kaibu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2921350?s=40&v=4",
-          "name": "embraced",
-          "url": "https://github.com/embraced"
         }
       ]
     }
