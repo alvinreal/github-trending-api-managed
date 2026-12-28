@@ -2,7 +2,7 @@
   "title": "GitHub Css Languages Weekly Trending",
   "description": "Weekly Trending of Css Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "ryanoasis/nerd-fonts",
@@ -10,7 +10,7 @@
       "description": "Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, & more",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "65,592",
+      "stars": "65,596",
       "forks": "3,987",
       "addStars": "108",
       "contributors": [
@@ -37,7 +37,7 @@
       "description": "Set of icons representing programming languages, designing & development tools",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "11,902",
+      "stars": "11,903",
       "forks": "2,459",
       "addStars": "12",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "The Most Complete React UI Component Library",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "8,310",
+      "stars": "8,311",
       "forks": "1,226",
       "addStars": "2",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Emacs-lisp Languages Weekly Trending",
   "description": "Weekly Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "syl20bnr/spacemacs",
@@ -47,7 +47,7 @@
       "description": "Style guides for Google-originated open-source projects",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "39,996",
+      "stars": "39,997",
       "forks": "12,896",
       "addStars": "37",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "Brings your favorite AI agents to Emacs, keeping you at home: familiar buffers and bindings, no terminal emulation. Powered by ACP.",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "2,199",
+      "stars": "2,200",
       "forks": "285",
       "addStars": "17",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "A simple, extensible LLM client for Emacs",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "3,589",
+      "stars": "3,590",
       "forks": "470",
       "addStars": "6",
       "contributors": [
@@ -265,7 +265,7 @@
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
       "stars": "22,884",
-      "forks": "3,131",
+      "forks": "3,132",
       "addStars": "17",
       "contributors": [
         {
@@ -375,7 +375,7 @@
       "description": "Terminal emulator powered by libghostty",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "1,226",
+      "stars": "1,227",
       "forks": "84",
       "addStars": "5",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Daily Trending",
   "description": "Daily Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "Donchitos/Claude-Code-Game-Studios",
@@ -10,8 +10,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "44,890",
-      "forks": "5,984",
+      "stars": "44,912",
+      "forks": "5,989",
       "addStars": "165",
       "contributors": [
         {
@@ -32,8 +32,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "4,441",
-      "forks": "422",
+      "stars": "4,471",
+      "forks": "424",
       "addStars": "188",
       "contributors": [
         {
@@ -64,7 +64,7 @@
       "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "2,558",
+      "stars": "2,561",
       "forks": "120",
       "addStars": "8",
       "contributors": [
@@ -101,8 +101,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "344,975",
-      "forks": "30,573",
+      "stars": "345,056",
+      "forks": "30,578",
       "addStars": "553",
       "contributors": [
         {
@@ -176,7 +176,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "1,399",
-      "forks": "185",
+      "forks": "186",
       "addStars": "18",
       "contributors": [
         {
@@ -207,7 +207,7 @@
       "description": "",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "2,279",
+      "stars": "2,280",
       "forks": "262",
       "addStars": "9",
       "contributors": [
@@ -240,7 +240,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "4,635",
-      "forks": "995",
+      "forks": "997",
       "addStars": "0",
       "contributors": [
         {
@@ -276,7 +276,7 @@
       "description": "一键DD/重装脚本 (One-click reinstall OS on VPS)",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "14,641",
+      "stars": "14,642",
       "forks": "2,311",
       "addStars": "10",
       "contributors": [
@@ -350,7 +350,7 @@
       "description": "Open source, compact, and material designed cursor set.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "4,461",
+      "stars": "4,462",
       "forks": "160",
       "addStars": "12",
       "contributors": [
@@ -387,8 +387,8 @@
       "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "79,314",
-      "forks": "2,934",
+      "stars": "79,322",
+      "forks": "2,936",
       "addStars": "103",
       "contributors": [
         {
@@ -414,7 +414,7 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "17,692",
+      "stars": "17,693",
       "forks": "4,682",
       "addStars": "7",
       "contributors": [
@@ -451,7 +451,7 @@
       "description": "Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "53,054",
+      "stars": "53,051",
       "forks": "2,869",
       "addStars": "8",
       "contributors": [
@@ -483,7 +483,7 @@
       "description": "Turn your PS5 into a Steam console: Bazzite with Steam Gaming Mode and one-click updates, built for the PlayStation 5",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "719",
+      "stars": "725",
       "forks": "29",
       "addStars": "4",
       "contributors": [

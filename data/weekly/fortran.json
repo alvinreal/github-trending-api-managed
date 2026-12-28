@@ -2,7 +2,7 @@
   "title": "GitHub Fortran Languages Weekly Trending",
   "description": "Weekly Trending of Fortran Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "E3SM-Project/E3SM",
@@ -154,7 +154,7 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": "1,839",
-      "forks": "920",
+      "forks": "921",
       "addStars": "3",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Community Terrestrial Systems Model (includes the Community Land Model of CESM)",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": "362",
+      "stars": "363",
       "forks": "374",
       "addStars": "1",
       "contributors": [

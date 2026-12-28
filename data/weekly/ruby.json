@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "rails/rails",
@@ -10,8 +10,8 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,297",
-      "forks": "22,388",
+      "stars": "59,299",
+      "forks": "22,386",
       "addStars": "167",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,969",
+      "stars": "50,971",
       "forks": "7,593",
       "addStars": "218",
       "contributors": [
@@ -112,7 +112,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "13,927",
-      "forks": "5,604",
+      "forks": "5,605",
       "addStars": "74",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "11,276",
-      "forks": "455",
+      "stars": "11,279",
+      "forks": "457",
       "addStars": "81",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,937",
-      "forks": "4,407",
+      "stars": "50,939",
+      "forks": "4,408",
       "addStars": "106",
       "contributors": [
         {
@@ -212,7 +212,7 @@
       "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "15,911",
+      "stars": "15,912",
       "forks": "5,345",
       "addStars": "16",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,724",
+      "stars": "42,726",
       "forks": "6,096",
       "addStars": "44",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "A platform for community discussion. Free, open, simple.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "48,236",
+      "stars": "48,237",
       "forks": "9,069",
       "addStars": "37",
       "contributors": [
@@ -318,7 +318,7 @@
       "description": "🌐 Jekyll is a blog-aware static site generator in Ruby",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "51,852",
+      "stars": "51,853",
       "forks": "10,322",
       "addStars": "31",
       "contributors": [
@@ -392,8 +392,8 @@
       "description": "Metasploit Framework",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "39,926",
-      "forks": "15,135",
+      "stars": "39,932",
+      "forks": "15,136",
       "addStars": "73",
       "contributors": [
         {
@@ -430,7 +430,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "12,935",
-      "forks": "3,197",
+      "forks": "3,198",
       "addStars": "6",
       "contributors": [
         {
@@ -467,7 +467,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "4,007",
-      "forks": "1,997",
+      "forks": "1,998",
       "addStars": "5",
       "contributors": [
         {
@@ -504,7 +504,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "22,370",
-      "forks": "12,327",
+      "forks": "12,328",
       "addStars": "18",
       "contributors": [
         {
@@ -615,7 +615,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "3,493",
-      "forks": "1,395",
+      "forks": "1,394",
       "addStars": "6",
       "contributors": [
         {
@@ -641,8 +641,8 @@
       "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "15,744",
-      "forks": "14,034",
+      "stars": "15,743",
+      "forks": "14,033",
       "addStars": "15",
       "contributors": [
         {
@@ -811,8 +811,8 @@
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,644",
-      "forks": "4,028",
+      "stars": "18,646",
+      "forks": "4,029",
       "addStars": "141",
       "contributors": [
         {

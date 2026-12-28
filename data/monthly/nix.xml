@@ -3,7 +3,7 @@
     <title>GitHub Nix Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Nix Languages in GitHub</description>
-    <pubDate>Mon, 28 Dec 2026 19:18:25 GMT</pubDate>
+    <pubDate>Mon, 28 Dec 2026 23:21:09 GMT</pubDate>
     <item>
       <title>NixOS/nixpkgs</title>
       <link>https://github.com/NixOS/nixpkgs</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/NixOS/nixpkgs</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>27,418</stars>
-      <forks>21,244</forks>
+      <stars>27,423</stars>
+      <forks>21,245</forks>
       <addStars>466</addStars>
       <contributors>
         <contributor>
@@ -232,8 +232,8 @@
       <guid>https://github.com/microvm-nix/microvm.nix</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>3,186</stars>
-      <forks>252</forks>
+      <stars>3,187</stars>
+      <forks>253</forks>
       <addStars>71</addStars>
       <contributors>
         <contributor>

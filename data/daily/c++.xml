@@ -3,7 +3,7 @@
     <title>GitHub C++ Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of C++ Languages in GitHub</description>
-    <pubDate>Mon, 28 Dec 2026 19:18:25 GMT</pubDate>
+    <pubDate>Mon, 28 Dec 2026 23:21:09 GMT</pubDate>
     <item>
       <title>google/or-tools</title>
       <link>https://github.com/google/or-tools</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/google/or-tools</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>16,426</stars>
-      <forks>2,790</forks>
+      <stars>16,511</stars>
+      <forks>2,798</forks>
       <addStars>604</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/bpx03/QEngine</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>441</stars>
+      <stars>445</stars>
       <forks>60</forks>
       <addStars>46</addStars>
       <contributors>
@@ -87,7 +87,7 @@
       <guid>https://github.com/boykopovar/AnyPS5</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>64,087</stars>
+      <stars>64,089</stars>
       <forks>6,217</forks>
       <addStars>32</addStars>
       <contributors>
@@ -163,8 +163,8 @@
       <guid>https://github.com/jrouwe/JoltPhysics</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,801</stars>
-      <forks>1,229</forks>
+      <stars>13,820</stars>
+      <forks>1,232</forks>
       <addStars>78</addStars>
       <contributors>
         <contributor>
@@ -196,7 +196,7 @@
       <guid>https://github.com/google/filament</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>21,383</stars>
+      <stars>21,393</stars>
       <forks>2,386</forks>
       <addStars>226</addStars>
       <contributors>
@@ -234,8 +234,8 @@
       <guid>https://github.com/xbmc/xbmc</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>21,694</stars>
-      <forks>6,776</forks>
+      <stars>21,695</stars>
+      <forks>6,777</forks>
       <addStars>11</addStars>
       <contributors>
         <contributor>
@@ -272,7 +272,7 @@
       <guid>https://github.com/M-Abozaid/esp32-c3-adblock</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>3,993</stars>
+      <stars>3,997</stars>
       <forks>461</forks>
       <addStars>79</addStars>
       <contributors>
@@ -312,7 +312,7 @@
       <languageColor>#f34b7d</languageColor>
       <stars>5,272</stars>
       <forks>1,766</forks>
-      <addStars>1</addStars>
+      <addStars>2</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/877549?s=40&amp;v=4</avatar>
@@ -348,8 +348,8 @@
       <guid>https://github.com/PixarAnimationStudios/OpenUSD</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>7,829</stars>
-      <forks>1,506</forks>
+      <stars>7,830</stars>
+      <forks>1,509</forks>
       <addStars>42</addStars>
       <contributors>
         <contributor>
@@ -386,7 +386,7 @@
       <guid>https://github.com/man-group/ArcticDB</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>3,159</stars>
+      <stars>3,162</stars>
       <forks>325</forks>
       <addStars>16</addStars>
       <contributors>
@@ -424,7 +424,7 @@
       <guid>https://github.com/Sq00ky/Supra-iDrive6-Android-Auto</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>678</stars>
+      <stars>681</stars>
       <forks>159</forks>
       <addStars>10</addStars>
       <contributors>
@@ -500,7 +500,7 @@
       <guid>https://github.com/OrcaSlicer/OrcaSlicer</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>17,117</stars>
+      <stars>17,120</stars>
       <forks>3,792</forks>
       <addStars>29</addStars>
       <contributors>
@@ -538,7 +538,7 @@
       <guid>https://github.com/78/xiaozhi-esp32</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>35,273</stars>
+      <stars>35,279</stars>
       <forks>8,690</forks>
       <addStars>84</addStars>
       <contributors>
@@ -576,8 +576,8 @@
       <guid>https://github.com/dolphin-emu/dolphin</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>16,035</stars>
-      <forks>3,497</forks>
+      <stars>16,036</stars>
+      <forks>3,496</forks>
       <addStars>12</addStars>
       <contributors>
         <contributor>
@@ -614,8 +614,8 @@
       <guid>https://github.com/meshtastic/firmware</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>8,798</stars>
-      <forks>3,054</forks>
+      <stars>8,799</stars>
+      <forks>3,056</forks>
       <addStars>10</addStars>
       <contributors>
         <contributor>
@@ -652,7 +652,7 @@
       <guid>https://github.com/FreeCAD/FreeCAD</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>37,098</stars>
+      <stars>37,106</stars>
       <forks>6,701</forks>
       <addStars>52</addStars>
       <contributors>

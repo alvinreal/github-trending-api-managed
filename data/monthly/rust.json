@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "rustdesk/rustdesk",
@@ -10,8 +10,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "138,166",
-      "forks": "22,850",
+      "stars": "138,190",
+      "forks": "22,860",
       "addStars": "6,507",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,192",
-      "forks": "712",
+      "stars": "15,214",
+      "forks": "714",
       "addStars": "6,875",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,696",
-      "forks": "14,252",
+      "stars": "110,710",
+      "forks": "14,253",
       "addStars": "5,583",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,744",
-      "forks": "513",
+      "stars": "5,747",
+      "forks": "514",
       "addStars": "2,135",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "41,599",
-      "forks": "1,345",
+      "stars": "41,757",
+      "forks": "1,352",
       "addStars": "36,797",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "25,878",
-      "forks": "2,209",
+      "stars": "25,917",
+      "forks": "2,214",
       "addStars": "16,754",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,210",
-      "forks": "2,826",
+      "stars": "24,214",
+      "forks": "2,830",
       "addStars": "2,233",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,108",
-      "forks": "622",
+      "stars": "9,118",
+      "forks": "625",
       "addStars": "6,506",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "50,947",
-      "forks": "5,287",
+      "stars": "50,957",
+      "forks": "5,288",
       "addStars": "966",
       "contributors": [
         {
@@ -323,8 +323,8 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,582",
-      "forks": "412",
+      "stars": "7,598",
+      "forks": "415",
       "addStars": "5,388",
       "contributors": [
         {
@@ -360,7 +360,7 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,268",
+      "stars": "24,269",
       "forks": "3,416",
       "addStars": "4,704",
       "contributors": [
@@ -397,8 +397,8 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "27,233",
-      "forks": "2,740",
+      "stars": "27,238",
+      "forks": "2,741",
       "addStars": "1,555",
       "contributors": [
         {
@@ -434,7 +434,7 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,118",
+      "stars": "15,157",
       "forks": "1,106",
       "addStars": "4,900",
       "contributors": [
@@ -466,8 +466,8 @@
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,928",
-      "forks": "623",
+      "stars": "6,949",
+      "forks": "625",
       "addStars": "5,617",
       "contributors": [
         {
@@ -503,7 +503,7 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "42,070",
+      "stars": "42,076",
       "forks": "2,782",
       "addStars": "2,738",
       "contributors": [
@@ -530,7 +530,7 @@
       "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,811",
+      "stars": "21,813",
       "forks": "2,278",
       "addStars": "530",
       "contributors": [
@@ -567,8 +567,8 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,973",
-      "forks": "330",
+      "stars": "7,982",
+      "forks": "331",
       "addStars": "4,995",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "LiveContainer/LiveContainer",
@@ -10,8 +10,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "16,099",
-      "forks": "1,545",
+      "stars": "16,104",
+      "forks": "1,547",
       "addStars": "82",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "780",
-      "forks": "82",
+      "forks": "83",
       "addStars": "38",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,397",
-      "forks": "2,008",
+      "stars": "15,400",
+      "forks": "2,010",
       "addStars": "26",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,867",
-      "forks": "172",
+      "stars": "3,868",
+      "forks": "174",
       "addStars": "35",
       "contributors": [
         {
@@ -158,7 +158,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "44,306",
+      "stars": "44,305",
       "forks": "1,738",
       "addStars": "34",
       "contributors": [
@@ -195,8 +195,8 @@
       "description": "An iOS port of iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,308",
-      "forks": "262",
+      "stars": "3,312",
+      "forks": "263",
       "addStars": "37",
       "contributors": [
         {
@@ -227,7 +227,7 @@
       "description": "The mouse and trackpad utility for Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "7,399",
+      "stars": "7,403",
       "forks": "227",
       "addStars": "11",
       "contributors": [
@@ -264,8 +264,8 @@
       "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "13,871",
-      "forks": "1,076",
+      "stars": "13,873",
+      "forks": "1,077",
       "addStars": "30",
       "contributors": [
         {
@@ -338,7 +338,7 @@
       "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "11,121",
+      "stars": "11,128",
       "forks": "1,305",
       "addStars": "60",
       "contributors": [
@@ -407,8 +407,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,971",
-      "forks": "12,004",
+      "stars": "121,983",
+      "forks": "12,015",
       "addStars": "86",
       "contributors": [
         {
@@ -439,7 +439,7 @@
       "description": "Dynamic Island for macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "5,558",
+      "stars": "5,557",
       "forks": "436",
       "addStars": "7",
       "contributors": [
@@ -472,7 +472,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "6,901",
-      "forks": "536",
+      "forks": "538",
       "addStars": "10",
       "contributors": [
         {

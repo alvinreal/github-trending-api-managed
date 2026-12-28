@@ -2,7 +2,7 @@
   "title": "GitHub Coffeescript Languages Weekly Trending",
   "description": "Weekly Trending of Coffeescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "jashkenas/coffeescript",
@@ -10,7 +10,7 @@
       "description": "Unfancy JavaScript",
       "language": "CoffeeScript",
       "languageColor": "#244776",
-      "stars": "16,597",
+      "stars": "16,596",
       "forks": "1,974",
       "addStars": "6",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "The motion graphics toolbelt for the web",
       "language": "CoffeeScript",
       "languageColor": "#244776",
-      "stars": "19,021",
+      "stars": "19,023",
       "forks": "916",
       "addStars": "21",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Monthly Trending",
   "description": "Monthly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "beamivalice/sushi",
@@ -10,7 +10,7 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "786",
+      "stars": "787",
       "forks": "93",
       "addStars": "250",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,436",
+      "stars": "4,435",
       "forks": "524",
       "addStars": "405",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,676",
+      "stars": "17,678",
       "forks": "964",
       "addStars": "309",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,898",
+      "stars": "2,897",
       "forks": "624",
       "addStars": "406",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,523",
+      "stars": "65,526",
       "forks": "4,134",
       "addStars": "1,259",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "6,391",
+      "stars": "6,392",
       "forks": "442",
       "addStars": "185",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical effects.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "3,816",
+      "stars": "3,817",
       "forks": "254",
       "addStars": "54",
       "contributors": [
@@ -457,43 +457,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/2286349?s=40&v=4",
           "name": "leecannon",
           "url": "https://github.com/leecannon"
-        }
-      ]
-    },
-    {
-      "title": "kirha-ai/opensas",
-      "url": "https://github.com/kirha-ai/opensas",
-      "description": "An open-source interpreter for the SAS® 9.4 language. A standalone binary that runs SAS everywhere for you or your coding agents.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "41",
-      "forks": "9",
-      "addStars": "14",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/312890?s=40&v=4",
-          "name": "grey220022",
-          "url": "https://github.com/grey220022"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9346418?s=40&v=4",
-          "name": "serband",
-          "url": "https://github.com/serband"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15421103?s=40&v=4",
-          "name": "Haypierre",
-          "url": "https://github.com/Haypierre"
         }
       ]
     },

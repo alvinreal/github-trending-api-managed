@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "Genymobile/scrcpy",
@@ -10,8 +10,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "159,460",
-      "forks": "14,580",
+      "stars": "159,475",
+      "forks": "14,582",
       "addStars": "3,716",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "143,171",
-      "forks": "8,813",
+      "stars": "143,179",
+      "forks": "8,814",
       "addStars": "2,006",
       "contributors": [
         {
@@ -85,7 +85,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "17,306",
-      "forks": "3,276",
+      "forks": "3,277",
       "addStars": "266",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,335",
-      "forks": "392",
+      "stars": "4,378",
+      "forks": "394",
       "addStars": "2,643",
       "contributors": [
         {
@@ -158,7 +158,7 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,467",
+      "stars": "7,468",
       "forks": "2,970",
       "addStars": "216",
       "contributors": [
@@ -195,8 +195,8 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,778",
-      "forks": "442",
+      "stars": "1,780",
+      "forks": "443",
       "addStars": "267",
       "contributors": [
         {
@@ -232,8 +232,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,183",
-      "forks": "1,637",
+      "stars": "28,185",
+      "forks": "1,638",
       "addStars": "413",
       "contributors": [
         {
@@ -269,7 +269,7 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "65,001",
+      "stars": "65,004",
       "forks": "28,793",
       "addStars": "661",
       "contributors": [
@@ -306,7 +306,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "832",
+      "stars": "835",
       "forks": "119",
       "addStars": "269",
       "contributors": [
@@ -343,8 +343,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,177",
-      "forks": "332",
+      "stars": "2,186",
+      "forks": "337",
       "addStars": "758",
       "contributors": [
         {
@@ -380,8 +380,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,355",
-      "forks": "2,487",
+      "stars": "25,356",
+      "forks": "2,485",
       "addStars": "959",
       "contributors": [
         {
@@ -417,8 +417,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,942",
-      "forks": "13,841",
+      "stars": "29,944",
+      "forks": "13,840",
       "addStars": "607",
       "contributors": [
         {
@@ -454,7 +454,7 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,856",
+      "stars": "11,860",
       "forks": "653",
       "addStars": "688",
       "contributors": [
@@ -476,7 +476,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,620",
+      "stars": "25,621",
       "forks": "1,812",
       "addStars": "505",
       "contributors": [
@@ -513,7 +513,7 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,964",
+      "stars": "11,968",
       "forks": "675",
       "addStars": "613",
       "contributors": [

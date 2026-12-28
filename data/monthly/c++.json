@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Monthly Trending",
   "description": "Monthly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "jesdga95/basalt",
@@ -10,8 +10,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "10,709",
-      "forks": "1,861",
+      "stars": "10,759",
+      "forks": "1,868",
       "addStars": "8,194",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "92,581",
+      "stars": "92,584",
       "forks": "39,607",
       "addStars": "1,999",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,801",
-      "forks": "1,229",
+      "stars": "13,820",
+      "forks": "1,232",
       "addStars": "1,275",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,746",
+      "stars": "9,750",
       "forks": "830",
       "addStars": "780",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,208",
-      "forks": "581",
+      "stars": "5,221",
+      "forks": "583",
       "addStars": "2,202",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "Port of OpenAI's Whisper model in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "56,548",
-      "forks": "6,478",
+      "stars": "56,550",
+      "forks": "6,479",
       "addStars": "1,146",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,814",
-      "forks": "9,557",
+      "stars": "51,815",
+      "forks": "9,562",
       "addStars": "790",
       "contributors": [
         {
@@ -264,8 +264,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "70,850",
-      "forks": "7,953",
+      "stars": "70,936",
+      "forks": "7,963",
       "addStars": "22,038",
       "contributors": [
         {
@@ -301,7 +301,7 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "18,048",
+      "stars": "18,050",
       "forks": "3,319",
       "addStars": "551",
       "contributors": [
@@ -375,8 +375,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "141,067",
-      "forks": "28,039",
+      "stars": "141,095",
+      "forks": "28,044",
       "addStars": "5,243",
       "contributors": [
         {
@@ -412,7 +412,7 @@
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "15,048",
+      "stars": "15,050",
       "forks": "1,642",
       "addStars": "6,376",
       "contributors": [
@@ -449,8 +449,8 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "16,426",
-      "forks": "2,790",
+      "stars": "16,511",
+      "forks": "2,798",
       "addStars": "1,405",
       "contributors": [
         {
@@ -486,7 +486,7 @@
       "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,383",
+      "stars": "9,384",
       "forks": "698",
       "addStars": "1,309",
       "contributors": [
@@ -523,8 +523,8 @@
       "description": "Telegram Desktop messaging app",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "34,063",
-      "forks": "8,024",
+      "stars": "34,065",
+      "forks": "8,030",
       "addStars": "459",
       "contributors": [
         {
@@ -560,8 +560,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "123,088",
-      "forks": "28,178",
+      "stars": "123,099",
+      "forks": "28,179",
       "addStars": "2,533",
       "contributors": [
         {
@@ -597,8 +597,8 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,704",
-      "forks": "537",
+      "stars": "5,717",
+      "forks": "540",
       "addStars": "765",
       "contributors": [
         {
@@ -671,8 +671,8 @@
       "description": "Self-hosted game stream host for Moonlight.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "45,596",
-      "forks": "2,640",
+      "stars": "45,601",
+      "forks": "2,641",
       "addStars": "1,696",
       "contributors": [
         {
@@ -698,8 +698,8 @@
       "description": "Private, fast, and honest web browser",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "24,410",
-      "forks": "804",
+      "stars": "24,418",
+      "forks": "805",
       "addStars": "1,397",
       "contributors": [
         {
@@ -735,8 +735,8 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "16,955",
-      "forks": "2,091",
+      "stars": "16,956",
+      "forks": "2,092",
       "addStars": "680",
       "contributors": [
         {
@@ -772,7 +772,7 @@
       "description": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "17,117",
+      "stars": "17,120",
       "forks": "3,792",
       "addStars": "461",
       "contributors": [

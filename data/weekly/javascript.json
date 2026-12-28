@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "mrdoob/three.js",
@@ -10,7 +10,7 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "123,206",
+      "stars": "123,227",
       "forks": "37,590",
       "addStars": "1,218",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "90,511",
-      "forks": "5,468",
+      "stars": "90,518",
+      "forks": "5,472",
       "addStars": "390",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "11,637",
+      "stars": "11,664",
       "forks": "724",
       "addStars": "3,060",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "99,605",
-      "forks": "32,464",
+      "stars": "99,609",
+      "forks": "32,467",
       "addStars": "105",
       "contributors": [
         {
@@ -165,8 +165,8 @@
       "description": "Simple HTML5 Charts using the <canvas> tag",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "67,928",
-      "forks": "12,076",
+      "stars": "67,930",
+      "forks": "12,078",
       "addStars": "71",
       "contributors": [
         {
@@ -202,8 +202,8 @@
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "175,698",
-      "forks": "78,568",
+      "stars": "175,699",
+      "forks": "78,567",
       "addStars": "540",
       "contributors": [
         {
@@ -234,8 +234,8 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "16,015",
-      "forks": "1,587",
+      "stars": "16,073",
+      "forks": "1,595",
       "addStars": "4,455",
       "contributors": [
         {
@@ -266,8 +266,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "1,429",
-      "forks": "482",
+      "stars": "1,430",
+      "forks": "483",
       "addStars": "765",
       "contributors": [
         {
@@ -303,7 +303,7 @@
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,260",
+      "stars": "33,266",
       "forks": "2,715",
       "addStars": "566",
       "contributors": [
@@ -325,8 +325,8 @@
       "description": "The React Framework",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "144,152",
-      "forks": "32,185",
+      "stars": "144,160",
+      "forks": "32,188",
       "addStars": "291",
       "contributors": [
         {
@@ -362,7 +362,7 @@
       "description": "Fast and low overhead web framework, for Node.js",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "37,577",
+      "stars": "37,579",
       "forks": "3,133",
       "addStars": "65",
       "contributors": [
@@ -431,7 +431,7 @@
       "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,680",
+      "stars": "12,686",
       "forks": "949",
       "addStars": "240",
       "contributors": [
@@ -463,8 +463,8 @@
       "description": "Promise based HTTP client for the browser and node.js",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "109,628",
-      "forks": "12,162",
+      "stars": "109,630",
+      "forks": "12,164",
       "addStars": "183",
       "contributors": [
         {

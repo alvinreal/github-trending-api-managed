@@ -2,7 +2,7 @@
   "title": "GitHub Gdscript Languages Monthly Trending",
   "description": "Monthly Trending of Gdscript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "RodZill4/material-maker",
@@ -10,8 +10,8 @@
       "description": "A procedural textures authoring and 3D model painting tool based on the Godot game engine",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "6,831",
-      "forks": "510",
+      "stars": "6,837",
+      "forks": "511",
       "addStars": "463",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Demonstration and Template Projects",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "10,050",
+      "stars": "10,051",
       "forks": "2,347",
       "addStars": "221",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "4,413",
+      "stars": "4,419",
       "forks": "246",
       "addStars": "687",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize your pixel-perfect dreams with a vast toolbox of features. Available on Windows, Linux, macOS and the Web!",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "11,619",
+      "stars": "11,620",
       "forks": "655",
       "addStars": "413",
       "contributors": [
@@ -212,7 +212,7 @@
       "description": "A Camera addon for Godot 4. Inspired by Cinemachine.",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "3,746",
+      "stars": "3,747",
       "forks": "163",
       "addStars": "70",
       "contributors": [

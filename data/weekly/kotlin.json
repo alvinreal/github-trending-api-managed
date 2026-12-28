@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "andreknieriem/open-headunit",
@@ -10,8 +10,8 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,056",
-      "forks": "429",
+      "stars": "4,059",
+      "forks": "430",
       "addStars": "187",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,916",
-      "forks": "598",
+      "stars": "11,921",
+      "forks": "599",
       "addStars": "208",
       "contributors": [
         {
@@ -106,7 +106,7 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,428",
+      "stars": "1,431",
       "forks": "163",
       "addStars": "213",
       "contributors": [
@@ -180,8 +180,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,866",
-      "forks": "410",
+      "stars": "11,919",
+      "forks": "411",
       "addStars": "2,171",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "6,323",
-      "forks": "1,137",
+      "stars": "6,326",
+      "forks": "1,138",
       "addStars": "177",
       "contributors": [
         {
@@ -245,7 +245,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "5,026",
-      "forks": "1,951",
+      "forks": "1,952",
       "addStars": "27",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "The Magic Mask for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "65,189",
-      "forks": "20,019",
+      "stars": "65,192",
+      "forks": "20,024",
       "addStars": "228",
       "contributors": [
         {
@@ -318,7 +318,7 @@
       "description": "Auto-battle app for F/GO Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,545",
+      "stars": "2,546",
       "forks": "404",
       "addStars": "33",
       "contributors": [
@@ -345,8 +345,8 @@
       "description": "A de-metaified Meta Glasses client for Android, iOS, Windows, macOS and Linux.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "391",
-      "forks": "95",
+      "stars": "395",
+      "forks": "97",
       "addStars": "66",
       "contributors": [
         {
@@ -378,7 +378,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "53,718",
-      "forks": "6,538",
+      "forks": "6,541",
       "addStars": "53",
       "contributors": [
         {
@@ -414,7 +414,7 @@
       "description": "An open-source reimplementation of the phone side of Android Auto",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,005",
+      "stars": "1,008",
       "forks": "109",
       "addStars": "171",
       "contributors": [
@@ -451,7 +451,7 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "32,102",
+      "stars": "32,103",
       "forks": "1,694",
       "addStars": "303",
       "contributors": [
@@ -488,7 +488,7 @@
       "description": "Multiplatform music player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "475",
+      "stars": "476",
       "forks": "116",
       "addStars": "38",
       "contributors": [

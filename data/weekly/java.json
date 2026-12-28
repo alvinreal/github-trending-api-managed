@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "apache/kafka",
@@ -10,8 +10,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,569",
-      "forks": "15,820",
+      "stars": "34,571",
+      "forks": "15,823",
       "addStars": "220",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "38,791",
-      "forks": "9,458",
+      "forks": "9,459",
       "addStars": "321",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "82,159",
+      "stars": "82,160",
       "forks": "41,979",
       "addStars": "197",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "772",
-      "forks": "141",
+      "stars": "774",
+      "forks": "140",
       "addStars": "190",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "Quarkus: Supersonic Subatomic Java.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,071",
-      "forks": "3,472",
+      "stars": "16,072",
+      "forks": "3,473",
       "addStars": "33",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "9,918",
+      "stars": "9,920",
       "forks": "2,529",
       "addStars": "26",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "An AI-powered next-generation open source real-time observability system.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "7,682",
+      "stars": "7,689",
       "forks": "1,406",
       "addStars": "151",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "APM, Application Performance Monitoring System",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "25,053",
+      "stars": "25,054",
       "forks": "6,640",
       "addStars": "12",
       "contributors": [
@@ -407,8 +407,8 @@
       "description": "Graphs for Everyone",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "17,640",
-      "forks": "2,767",
+      "stars": "17,641",
+      "forks": "2,766",
       "addStars": "64",
       "contributors": [
         {
@@ -444,7 +444,7 @@
       "description": "Desktop/Android/HTML5/iOS Java game development framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "25,698",
+      "stars": "25,699",
       "forks": "6,552",
       "addStars": "65",
       "contributors": [
@@ -481,7 +481,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,220",
+      "stars": "1,221",
       "forks": "165",
       "addStars": "154",
       "contributors": [
@@ -513,7 +513,7 @@
       "description": "Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "9,701",
+      "stars": "9,702",
       "forks": "4,532",
       "addStars": "15",
       "contributors": [
@@ -545,7 +545,7 @@
       "description": "Apache Pulsar - distributed pub-sub messaging system",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "15,429",
+      "stars": "15,431",
       "forks": "3,830",
       "addStars": "33",
       "contributors": [
@@ -582,8 +582,8 @@
       "description": "Apache Druid: a high performance real-time analytics database.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "14,111",
-      "forks": "3,862",
+      "stars": "14,112",
+      "forks": "3,863",
       "addStars": "5",
       "contributors": [
         {
@@ -619,7 +619,7 @@
       "description": "morphe patches for twitter and instagram",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,499",
+      "stars": "6,504",
       "forks": "335",
       "addStars": "133",
       "contributors": [
@@ -656,7 +656,7 @@
       "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,814",
+      "stars": "30,815",
       "forks": "2,950",
       "addStars": "132",
       "contributors": [

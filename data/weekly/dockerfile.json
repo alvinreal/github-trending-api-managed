@@ -2,7 +2,7 @@
   "title": "GitHub Dockerfile Languages Weekly Trending",
   "description": "Weekly Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 19:18:25 GMT",
+  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
   "items": [
     {
       "title": "anthropics/oss-scanner",
@@ -10,7 +10,7 @@
       "description": "",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "2,186",
+      "stars": "2,192",
       "forks": "1,463",
       "addStars": "152",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "21,695",
+      "stars": "21,696",
       "forks": "4,838",
       "addStars": "61",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Autoware - the world's leading open-source software project for autonomous driving",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "12,361",
+      "stars": "12,362",
       "forks": "3,755",
       "addStars": "33",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "23,908",
+      "stars": "23,909",
       "forks": "1,184",
       "addStars": "67",
       "contributors": [
@@ -367,8 +367,8 @@
       "description": "This repository contains the notes and code snippets of the CKA 2025 YouTube Playlist. The content is based on the latest 2025 curriculum and includes hands-on demos, assignments, and exam-based scenarios. I will be covering everything from the basics to the advanced level.",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "1,247",
-      "forks": "2,059",
+      "stars": "1,248",
+      "forks": "2,058",
       "addStars": "3",
       "contributors": [
         {
@@ -490,7 +490,7 @@
       "description": "✅ The Node.js best practices list (July 2026)",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "105,816",
+      "stars": "105,818",
       "forks": "10,679",
       "addStars": "38",
       "contributors": [
