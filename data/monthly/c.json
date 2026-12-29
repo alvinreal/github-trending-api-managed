@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
+  "pubDate": "Tue, 29 Dec 2026 01:18:42 GMT",
   "items": [
     {
       "title": "Genymobile/scrcpy",
@@ -10,9 +10,9 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "159,475",
+      "stars": "159,485",
       "forks": "14,582",
-      "addStars": "3,716",
+      "addStars": "3,747",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/543275?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "143,179",
-      "forks": "8,814",
-      "addStars": "2,006",
+      "stars": "143,180",
+      "forks": "8,813",
+      "addStars": "2,048",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1462282?s=40&v=4",
@@ -86,7 +86,7 @@
       "languageColor": "#555555",
       "stars": "17,306",
       "forks": "3,277",
-      "addStars": "266",
+      "addStars": "263",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2100061?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,378",
-      "forks": "394",
-      "addStars": "2,643",
+      "stars": "4,395",
+      "forks": "395",
+      "addStars": "2,784",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
@@ -160,7 +160,7 @@
       "languageColor": "#555555",
       "stars": "7,468",
       "forks": "2,970",
-      "addStars": "216",
+      "addStars": "210",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/240717?s=40&v=4",
@@ -197,7 +197,7 @@
       "languageColor": "#555555",
       "stars": "1,780",
       "forks": "443",
-      "addStars": "267",
+      "addStars": "269",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/15661096?s=40&v=4",
@@ -234,7 +234,7 @@
       "languageColor": "#555555",
       "stars": "28,185",
       "forks": "1,638",
-      "addStars": "413",
+      "addStars": "404",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
@@ -269,9 +269,9 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "65,004",
+      "stars": "65,006",
       "forks": "28,793",
-      "addStars": "661",
+      "addStars": "664",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/54884?s=40&v=4",
@@ -306,9 +306,9 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "835",
+      "stars": "838",
       "forks": "119",
-      "addStars": "269",
+      "addStars": "293",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/43535027?s=40&v=4",
@@ -343,9 +343,9 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,186",
+      "stars": "2,189",
       "forks": "337",
-      "addStars": "758",
+      "addStars": "795",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1311964?s=40&v=4",
@@ -368,9 +368,9 @@
           "url": "https://github.com/zodoczi"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/52002510?s=40&v=4",
-          "name": "LakerNetman",
-          "url": "https://github.com/LakerNetman"
+          "avatar": "https://avatars.githubusercontent.com/u/5267490?s=40&v=4",
+          "name": "iamzoumao",
+          "url": "https://github.com/iamzoumao"
         }
       ]
     },
@@ -382,7 +382,7 @@
       "languageColor": "#555555",
       "stars": "25,356",
       "forks": "2,485",
-      "addStars": "959",
+      "addStars": "955",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
@@ -417,9 +417,9 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,944",
-      "forks": "13,840",
-      "addStars": "607",
+      "stars": "29,946",
+      "forks": "13,841",
+      "addStars": "616",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/19352056?s=40&v=4",
@@ -456,7 +456,7 @@
       "languageColor": "#555555",
       "stars": "11,860",
       "forks": "653",
-      "addStars": "688",
+      "addStars": "706",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/56485584?s=40&v=4",
@@ -476,9 +476,9 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,621",
-      "forks": "1,812",
-      "addStars": "505",
+      "stars": "25,625",
+      "forks": "1,813",
+      "addStars": "522",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/628593?s=40&v=4",
@@ -513,9 +513,9 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,968",
+      "stars": "11,969",
       "forks": "675",
-      "addStars": "613",
+      "addStars": "620",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3902025?s=40&v=4",

@@ -3,7 +3,7 @@
     <title>GitHub Shell Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Shell Languages in GitHub</description>
-    <pubDate>Mon, 28 Dec 2026 23:21:09 GMT</pubDate>
+    <pubDate>Tue, 29 Dec 2026 01:18:42 GMT</pubDate>
     <item>
       <title>wondelai/skills</title>
       <link>https://github.com/wondelai/skills</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/wondelai/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>4,471</stars>
-      <forks>424</forks>
-      <addStars>1,411</addStars>
+      <stars>4,486</stars>
+      <forks>423</forks>
+      <addStars>1,585</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/8319586?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/obsidianmd/obsidian-skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>60,156</stars>
-      <forks>4,169</forks>
-      <addStars>5,962</addStars>
+      <stars>60,162</stars>
+      <forks>4,170</forks>
+      <addStars>5,738</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/10565871?s=40&amp;v=4</avatar>
@@ -82,9 +82,9 @@
       <guid>https://github.com/obra/superpowers</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>345,056</stars>
-      <forks>30,578</forks>
-      <addStars>18,680</addStars>
+      <stars>345,093</stars>
+      <forks>30,584</forks>
+      <addStars>18,337</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/45416?s=40&amp;v=4</avatar>
@@ -120,9 +120,9 @@
       <guid>https://github.com/mattpocock/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>359,392</stars>
-      <forks>30,415</forks>
-      <addStars>25,490</addStars>
+      <stars>359,475</stars>
+      <forks>30,426</forks>
+      <addStars>25,753</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/28293365?s=40&amp;v=4</avatar>
@@ -139,11 +139,6 @@
           <name>joelhooks</name>
           <url>https://github.com/joelhooks</url>
         </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/119880?s=40&amp;v=4</avatar>
-          <name>cazador481</name>
-          <url>https://github.com/cazador481</url>
-        </contributor>
       </contributors>
     </item>
     <item>
@@ -153,9 +148,9 @@
       <guid>https://github.com/rawfilejson/awesome-osint-arsenal</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>4,906</stars>
+      <stars>4,908</stars>
       <forks>804</forks>
-      <addStars>829</addStars>
+      <addStars>803</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/68239032?s=40&amp;v=4</avatar>
@@ -188,7 +183,7 @@
       <languageColor>#89e051</languageColor>
       <stars>3,808</stars>
       <forks>410</forks>
-      <addStars>341</addStars>
+      <addStars>317</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1221592?s=40&amp;v=4</avatar>
@@ -226,7 +221,7 @@
       <languageColor>#89e051</languageColor>
       <stars>6,270</stars>
       <forks>403</forks>
-      <addStars>229</addStars>
+      <addStars>234</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/86404480?s=40&amp;v=4</avatar>
@@ -248,8 +243,8 @@
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
       <stars>3,376</stars>
-      <forks>288</forks>
-      <addStars>244</addStars>
+      <forks>287</forks>
+      <addStars>238</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/110953?s=40&amp;v=4</avatar>
@@ -318,9 +313,9 @@
       <guid>https://github.com/VoltAgent/awesome-claude-code-subagents</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>27,582</stars>
+      <stars>27,583</stars>
       <forks>3,171</forks>
-      <addStars>809</addStars>
+      <addStars>822</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/18739364?s=40&amp;v=4</avatar>
@@ -356,9 +351,9 @@
       <guid>https://github.com/dockur/macos</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>22,190</stars>
+      <stars>22,191</stars>
       <forks>1,165</forks>
-      <addStars>462</addStars>
+      <addStars>466</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/5763256?s=40&amp;v=4</avatar>
@@ -384,9 +379,9 @@
       <guid>https://github.com/hq450/fancyss</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>13,918</stars>
+      <stars>13,919</stars>
       <forks>3,236</forks>
-      <addStars>117</addStars>
+      <addStars>122</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/42712715?s=40&amp;v=4</avatar>
@@ -417,9 +412,9 @@
       <guid>https://github.com/msitarzewski/agency-agents</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>178,668</stars>
-      <forks>29,213</forks>
-      <addStars>8,292</addStars>
+      <stars>178,688</stars>
+      <forks>29,217</forks>
+      <addStars>8,273</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1972242?s=40&amp;v=4</avatar>
@@ -457,7 +452,7 @@
       <languageColor>#89e051</languageColor>
       <stars>7,602</stars>
       <forks>299</forks>
-      <addStars>309</addStars>
+      <addStars>316</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/96324692?s=40&amp;v=4</avatar>
@@ -493,9 +488,9 @@
       <guid>https://github.com/a2aproject/A2A</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>27,105</stars>
+      <stars>27,107</stars>
       <forks>2,789</forks>
-      <addStars>414</addStars>
+      <addStars>408</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/13262395?s=40&amp;v=4</avatar>
@@ -523,7 +518,7 @@
       <languageColor>#89e051</languageColor>
       <stars>8,057</stars>
       <forks>646</forks>
-      <addStars>592</addStars>
+      <addStars>604</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1384633?s=40&amp;v=4</avatar>

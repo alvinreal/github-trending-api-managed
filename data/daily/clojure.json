@@ -2,7 +2,7 @@
   "title": "GitHub Clojure Languages Daily Trending",
   "description": "Daily Trending of Clojure Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
+  "pubDate": "Tue, 29 Dec 2026 01:18:42 GMT",
   "items": [
     {
       "title": "penpot/penpot",
@@ -10,9 +10,9 @@
       "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "63,874",
+      "stars": "63,882",
       "forks": "4,617",
-      "addStars": "43",
+      "addStars": "44",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/843689?s=40&v=4",
@@ -48,8 +48,8 @@
       "language": "Clojure",
       "languageColor": "#db5855",
       "stars": "46,114",
-      "forks": "2,943",
-      "addStars": "21",
+      "forks": "2,944",
+      "addStars": "13",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/479169?s=40&v=4",
@@ -86,7 +86,7 @@
       "languageColor": "#db5855",
       "stars": "3,128",
       "forks": "203",
-      "addStars": "1",
+      "addStars": "0",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/336964?s=40&v=4",
@@ -158,9 +158,9 @@
       "description": "Native, fast starting Clojure interpreter for scripting",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "4,670",
+      "stars": "4,671",
       "forks": "291",
-      "addStars": "0",
+      "addStars": "1",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/284934?s=40&v=4",
@@ -196,8 +196,8 @@
       "language": "Clojure",
       "languageColor": "#db5855",
       "stars": "82,262",
-      "forks": "3,189",
-      "addStars": "6",
+      "forks": "3,188",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/285292?s=40&v=4",
@@ -232,9 +232,9 @@
       "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data 📊",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "51,171",
+      "stars": "51,172",
       "forks": "7,184",
-      "addStars": "18",
+      "addStars": "22",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1455846?s=40&v=4",
@@ -271,7 +271,7 @@
       "languageColor": "#db5855",
       "stars": "993",
       "forks": "427",
-      "addStars": "0",
+      "addStars": "1",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/603677?s=40&v=4",

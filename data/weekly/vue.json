@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Weekly Trending",
   "description": "Weekly Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
+  "pubDate": "Tue, 29 Dec 2026 01:18:42 GMT",
   "items": [
     {
       "title": "RikkaApps/websites",
@@ -11,8 +11,8 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "500",
-      "forks": "84,006",
-      "addStars": "6",
+      "forks": "84,016",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/12999176?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "一款开源简洁高颜值的酷狗第三方客户端 An open-source, concise, and aesthetically pleasing third-party client for KuGou that supports Windows / macOS / Linux / Web",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "7,491",
+      "stars": "7,492",
       "forks": "482",
-      "addStars": "55",
+      "addStars": "58",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32321958?s=40&v=4",
@@ -79,7 +79,7 @@
       "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "27,313",
+      "stars": "27,314",
       "forks": "1,999",
       "addStars": "71",
       "contributors": [
@@ -148,9 +148,9 @@
       "description": "Mainsail is the popular web interface for managing and controlling 3D printers with Klipper.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "2,272",
+      "stars": "2,271",
       "forks": "641",
-      "addStars": "8",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8167632?s=40&v=4",
@@ -214,7 +214,7 @@
       "languageColor": "#41b883",
       "stars": "4,087",
       "forks": "628",
-      "addStars": "41",
+      "addStars": "38",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3392129?s=40&v=4",
@@ -288,7 +288,7 @@
       "languageColor": "#41b883",
       "stars": "3,567",
       "forks": "1,075",
-      "addStars": "14",
+      "addStars": "12",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65544983?s=40&v=4",
@@ -323,9 +323,9 @@
       "description": "Collection of handy online tools for developers, with great UX.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "41,619",
+      "stars": "41,620",
       "forks": "5,672",
-      "addStars": "102",
+      "addStars": "105",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25065347?s=40&v=4",
@@ -357,7 +357,7 @@
       "languageColor": "#41b883",
       "stars": "23,729",
       "forks": "4,029",
-      "addStars": "3",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5370542?s=40&v=4",
@@ -394,7 +394,7 @@
       "languageColor": "#41b883",
       "stars": "14,445",
       "forks": "1,793",
-      "addStars": "7",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32294991?s=40&v=4",
@@ -458,7 +458,7 @@
       "languageColor": "#41b883",
       "stars": "53,933",
       "forks": "14,312",
-      "addStars": "5",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10095631?s=40&v=4",
@@ -493,7 +493,7 @@
       "description": "🌈 An enterprise-class UI components based on Ant Design and Vue. 🐜",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "21,760",
+      "stars": "21,761",
       "forks": "3,880",
       "addStars": "10",
       "contributors": [
@@ -525,9 +525,9 @@
       "description": "Mobile application for Audiobookshelf",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "2,897",
+      "stars": "2,898",
       "forks": "544",
-      "addStars": "16",
+      "addStars": "14",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/67830747?s=40&v=4",
@@ -596,7 +596,7 @@
       "languageColor": "#41b883",
       "stars": "1,824",
       "forks": "351",
-      "addStars": "4",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7017290?s=40&v=4",
@@ -690,9 +690,9 @@
       "description": "🎉 A magical vue admin https://panjiachen.github.io/vue-element-admin",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "90,014",
+      "stars": "90,013",
       "forks": "30,058",
-      "addStars": "12",
+      "addStars": "13",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8121621?s=40&v=4",
@@ -759,9 +759,9 @@
       "description": "开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "25,666",
+      "stars": "25,668",
       "forks": "3,107",
-      "addStars": "106",
+      "addStars": "116",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1527893?s=40&v=4",

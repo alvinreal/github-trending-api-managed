@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Monthly Trending",
   "description": "Monthly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
+  "pubDate": "Tue, 29 Dec 2026 01:18:42 GMT",
   "items": [
     {
       "title": "beamivalice/sushi",
@@ -12,7 +12,7 @@
       "languageColor": "#ec915c",
       "stars": "787",
       "forks": "93",
-      "addStars": "250",
+      "addStars": "251",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/197176783?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,388",
-      "forks": "3,056",
-      "addStars": "452",
+      "stars": "43,389",
+      "forks": "3,057",
+      "addStars": "436",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/106511?s=40&v=4",
@@ -86,7 +86,7 @@
       "languageColor": "#ec915c",
       "stars": "4,435",
       "forks": "524",
-      "addStars": "405",
+      "addStars": "399",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/221089582?s=40&v=4",
@@ -123,7 +123,7 @@
       "languageColor": "#ec915c",
       "stars": "17,678",
       "forks": "964",
-      "addStars": "309",
+      "addStars": "296",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/461112?s=40&v=4",
@@ -160,7 +160,7 @@
       "languageColor": "#ec915c",
       "stars": "4,561",
       "forks": "226",
-      "addStars": "218",
+      "addStars": "217",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1839807?s=40&v=4",
@@ -196,8 +196,8 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "2,897",
-      "forks": "624",
-      "addStars": "406",
+      "forks": "625",
+      "addStars": "396",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/71890694?s=40&v=4",
@@ -227,9 +227,9 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,526",
+      "stars": "65,529",
       "forks": "4,134",
-      "addStars": "1,259",
+      "addStars": "1,239",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1299?s=40&v=4",
@@ -254,9 +254,9 @@
       "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "6,392",
+      "stars": "6,393",
       "forks": "442",
-      "addStars": "185",
+      "addStars": "189",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1094080?s=40&v=4",
@@ -291,9 +291,9 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "3,031",
+      "stars": "3,032",
       "forks": "342",
-      "addStars": "395",
+      "addStars": "382",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/869085?s=40&v=4",
@@ -324,7 +324,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "2,963",
-      "forks": "171",
+      "forks": "172",
       "addStars": "84",
       "contributors": [
         {
@@ -357,7 +357,7 @@
       "languageColor": "#ec915c",
       "stars": "1,346",
       "forks": "126",
-      "addStars": "64",
+      "addStars": "60",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/40698010?s=40&v=4",
@@ -394,7 +394,7 @@
       "languageColor": "#ec915c",
       "stars": "3,817",
       "forks": "254",
-      "addStars": "54",
+      "addStars": "55",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/43880493?s=40&v=4",
@@ -431,7 +431,7 @@
       "languageColor": "#ec915c",
       "stars": "5,444",
       "forks": "491",
-      "addStars": "165",
+      "addStars": "160",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/19954306?s=40&v=4",
@@ -468,7 +468,7 @@
       "languageColor": "#ec915c",
       "stars": "1,127",
       "forks": "76",
-      "addStars": "121",
+      "addStars": "117",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/54503978?s=40&v=4",

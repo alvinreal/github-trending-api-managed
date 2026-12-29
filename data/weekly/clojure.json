@@ -2,7 +2,7 @@
   "title": "GitHub Clojure Languages Weekly Trending",
   "description": "Weekly Trending of Clojure Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
+  "pubDate": "Tue, 29 Dec 2026 01:18:42 GMT",
   "items": [
     {
       "title": "logseq/logseq",
@@ -11,8 +11,8 @@
       "language": "Clojure",
       "languageColor": "#db5855",
       "stars": "46,114",
-      "forks": "2,943",
-      "addStars": "163",
+      "forks": "2,944",
+      "addStars": "165",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/479169?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data 📊",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "51,171",
+      "stars": "51,172",
       "forks": "7,184",
-      "addStars": "142",
+      "addStars": "147",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1455846?s=40&v=4",
@@ -122,8 +122,8 @@
       "language": "Clojure",
       "languageColor": "#db5855",
       "stars": "82,262",
-      "forks": "3,189",
-      "addStars": "36",
+      "forks": "3,188",
+      "addStars": "32",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/285292?s=40&v=4",
@@ -158,9 +158,9 @@
       "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "63,874",
+      "stars": "63,882",
       "forks": "4,617",
-      "addStars": "235",
+      "addStars": "251",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/843689?s=40&v=4",

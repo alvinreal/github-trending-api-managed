@@ -2,7 +2,7 @@
   "title": "GitHub Dockerfile Languages Daily Trending",
   "description": "Daily Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 23:21:09 GMT",
+  "pubDate": "Tue, 29 Dec 2026 01:18:42 GMT",
   "items": [
     {
       "title": "mikeroyal/Self-Hosting-Guide",
@@ -11,8 +11,8 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "23,909",
-      "forks": "1,184",
-      "addStars": "15",
+      "forks": "1,185",
+      "addStars": "9",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/45159366?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "21,696",
+      "stars": "21,697",
       "forks": "4,838",
-      "addStars": "10",
+      "addStars": "12",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5711185?s=40&v=4",
