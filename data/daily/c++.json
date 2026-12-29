@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:18:26 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:18:38 GMT",
   "items": [
     {
       "title": "google/or-tools",
@@ -10,8 +10,8 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "16,723",
-      "forks": "2,802",
+      "stars": "16,756",
+      "forks": "2,804",
       "addStars": "605",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Tool for automatic PS5 executables porting to Linux and Windows",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "64,098",
+      "stars": "64,099",
       "forks": "6,217",
       "addStars": "32",
       "contributors": [
@@ -121,8 +121,8 @@
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "43,232",
-      "forks": "5,137",
+      "stars": "43,234",
+      "forks": "5,138",
       "addStars": "55",
       "contributors": [
         {
@@ -158,7 +158,7 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,835",
+      "stars": "13,836",
       "forks": "1,237",
       "addStars": "79",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "21,421",
+      "stars": "21,424",
       "forks": "2,388",
       "addStars": "193",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. With its beautiful interface and powerful skinning engine, it's available for Android, BSD, Linux, macOS, iOS, tvOS and Windows.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "21,699",
+      "stars": "21,701",
       "forks": "6,778",
       "addStars": "12",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit FNV-1a hashes in flash, binary-searched. UDP DNS sinkhole + web dashboard. https://youtube.com/shorts/RaxszOUMi8E?feature=share",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,010",
+      "stars": "4,013",
       "forks": "463",
       "addStars": "82",
       "contributors": [
@@ -338,7 +338,7 @@
       "description": "Universal Scene Description",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "7,837",
+      "stars": "7,838",
       "forks": "1,509",
       "addStars": "36",
       "contributors": [
@@ -375,8 +375,8 @@
       "description": "ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,176",
-      "forks": "328",
+      "stars": "3,179",
+      "forks": "329",
       "addStars": "11",
       "contributors": [
         {
@@ -412,7 +412,7 @@
       "description": "This repo contains code to run natively on BMWs iDrive6 and the J29 Toyota Supra.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "684",
+      "stars": "685",
       "forks": "160",
       "addStars": "10",
       "contributors": [
@@ -449,8 +449,8 @@
       "description": "An open source re-implementation of RollerCoaster Tycoon 2 🎢",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "16,738",
-      "forks": "2,001",
+      "stars": "16,739",
+      "forks": "2,002",
       "addStars": "6",
       "contributors": [
         {
@@ -487,7 +487,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "17,123",
-      "forks": "3,796",
+      "forks": "3,798",
       "addStars": "31",
       "contributors": [
         {
@@ -523,8 +523,8 @@
       "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "35,313",
-      "forks": "8,696",
+      "stars": "35,320",
+      "forks": "8,697",
       "addStars": "78",
       "contributors": [
         {
@@ -634,8 +634,8 @@
       "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "37,117",
-      "forks": "6,705",
+      "stars": "37,122",
+      "forks": "6,704",
       "addStars": "52",
       "contributors": [
         {

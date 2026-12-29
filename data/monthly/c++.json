@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Monthly Trending",
   "description": "Monthly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:18:26 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:18:38 GMT",
   "items": [
     {
       "title": "jesdga95/basalt",
@@ -10,7 +10,7 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "10,846",
+      "stars": "10,858",
       "forks": "1,884",
       "addStars": "8,430",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,835",
+      "stars": "13,836",
       "forks": "1,237",
       "addStars": "1,323",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,757",
+      "stars": "9,758",
       "forks": "832",
       "addStars": "789",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,823",
+      "stars": "51,824",
       "forks": "9,565",
       "addStars": "787",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "71,086",
+      "stars": "71,115",
       "forks": "7,980",
       "addStars": "22,305",
       "contributors": [
@@ -338,8 +338,8 @@
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "43,232",
-      "forks": "5,137",
+      "stars": "43,234",
+      "forks": "5,138",
       "addStars": "1,293",
       "contributors": [
         {
@@ -375,8 +375,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "141,121",
-      "forks": "28,060",
+      "stars": "141,126",
+      "forks": "28,063",
       "addStars": "5,200",
       "contributors": [
         {
@@ -412,7 +412,7 @@
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "15,070",
+      "stars": "15,074",
       "forks": "1,643",
       "addStars": "6,315",
       "contributors": [
@@ -449,8 +449,8 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "16,723",
-      "forks": "2,802",
+      "stars": "16,756",
+      "forks": "2,804",
       "addStars": "1,860",
       "contributors": [
         {
@@ -486,7 +486,7 @@
       "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,397",
+      "stars": "9,399",
       "forks": "699",
       "addStars": "1,326",
       "contributors": [
@@ -523,7 +523,7 @@
       "description": "Telegram Desktop messaging app",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "34,067",
+      "stars": "34,068",
       "forks": "8,032",
       "addStars": "453",
       "contributors": [
@@ -560,8 +560,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "123,122",
-      "forks": "28,185",
+      "stars": "123,126",
+      "forks": "28,187",
       "addStars": "2,503",
       "contributors": [
         {
@@ -597,7 +597,7 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,736",
+      "stars": "5,738",
       "forks": "543",
       "addStars": "827",
       "contributors": [
@@ -634,7 +634,7 @@
       "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "2,049",
+      "stars": "2,050",
       "forks": "583",
       "addStars": "577",
       "contributors": [
@@ -671,7 +671,7 @@
       "description": "Self-hosted game stream host for Moonlight.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "45,612",
+      "stars": "45,614",
       "forks": "2,646",
       "addStars": "1,705",
       "contributors": [
@@ -698,7 +698,7 @@
       "description": "Private, fast, and honest web browser",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "24,431",
+      "stars": "24,433",
       "forks": "805",
       "addStars": "1,405",
       "contributors": [
@@ -735,7 +735,7 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "16,970",
+      "stars": "16,973",
       "forks": "2,094",
       "addStars": "689",
       "contributors": [
@@ -773,7 +773,7 @@
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "17,123",
-      "forks": "3,796",
+      "forks": "3,798",
       "addStars": "465",
       "contributors": [
         {

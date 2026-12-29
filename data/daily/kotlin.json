@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Daily Trending",
   "description": "Daily Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:18:26 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:18:38 GMT",
   "items": [
     {
       "title": "SimonSchubert/omalauncher",
@@ -47,7 +47,7 @@
       "description": "Jetpack Compose components with iOS-style motion, G2 continuous corners and an AGSL liquid glass.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "474",
+      "stars": "476",
       "forks": "42",
       "addStars": "35",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,797",
+      "stars": "11,798",
       "forks": "1,342",
       "addStars": "20",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "Spotify ui的第三方音乐客户端，支持网易云、酷狗、QQ 音乐账号，逐字歌词，适用于 Android / Windows / Linux / macOS",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "730",
-      "forks": "41",
+      "stars": "732",
+      "forks": "42",
       "addStars": "8",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,604",
+      "stars": "12,605",
       "forks": "584",
       "addStars": "21",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "22,796",
-      "forks": "5,837",
+      "stars": "22,798",
+      "forks": "5,841",
       "addStars": "60",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,184",
+      "stars": "12,185",
       "forks": "356",
       "addStars": "40",
       "contributors": [
@@ -366,7 +366,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "2,532",
-      "forks": "860",
+      "forks": "861",
       "addStars": "5",
       "contributors": [
         {
@@ -402,8 +402,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "38,185",
-      "forks": "4,217",
+      "stars": "38,188",
+      "forks": "4,218",
       "addStars": "109",
       "contributors": [
         {

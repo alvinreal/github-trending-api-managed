@@ -3,7 +3,7 @@
     <title>GitHub C++ Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of C++ Languages in GitHub</description>
-    <pubDate>Tue, 29 Dec 2026 07:18:26 GMT</pubDate>
+    <pubDate>Tue, 29 Dec 2026 08:18:38 GMT</pubDate>
     <item>
       <title>deepseek-ai/3FS</title>
       <link>https://github.com/deepseek-ai/3FS</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/deepseek-ai/3FS</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,067</stars>
+      <stars>13,070</stars>
       <forks>1,370</forks>
       <addStars>1,672</addStars>
       <contributors>
@@ -49,8 +49,8 @@
       <guid>https://github.com/google/or-tools</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>16,723</stars>
-      <forks>2,802</forks>
+      <stars>16,756</stars>
+      <forks>2,804</forks>
       <addStars>1,609</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/godotengine/godot</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>123,122</stars>
-      <forks>28,185</forks>
+      <stars>123,126</stars>
+      <forks>28,187</forks>
       <addStars>664</addStars>
       <contributors>
         <contributor>
@@ -201,7 +201,7 @@
       <guid>https://github.com/jrouwe/JoltPhysics</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,835</stars>
+      <stars>13,836</stars>
       <forks>1,237</forks>
       <addStars>412</addStars>
       <contributors>
@@ -235,7 +235,7 @@
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
       <stars>5,205</stars>
-      <forks>703</forks>
+      <forks>705</forks>
       <addStars>247</addStars>
       <contributors>
         <contributor>
@@ -272,7 +272,7 @@
       <guid>https://github.com/ClickHouse/ClickHouse</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>51,823</stars>
+      <stars>51,824</stars>
       <forks>9,565</forks>
       <addStars>185</addStars>
       <contributors>
@@ -386,7 +386,7 @@
       <guid>https://github.com/google/filament</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>21,421</stars>
+      <stars>21,424</stars>
       <forks>2,388</forks>
       <addStars>429</addStars>
       <contributors>
@@ -462,7 +462,7 @@
       <guid>https://github.com/microsoft/onnxruntime</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>345</stars>
+      <stars>346</stars>
       <forks>229</forks>
       <addStars>103</addStars>
       <contributors>
@@ -571,8 +571,8 @@
       <guid>https://github.com/tensorflow/tensorflow</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>200,434</stars>
-      <forks>76,826</forks>
+      <stars>200,436</stars>
+      <forks>76,827</forks>
       <addStars>348</addStars>
       <contributors>
         <contributor>
@@ -609,7 +609,7 @@
       <guid>https://github.com/grpc/grpc</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>45,566</stars>
+      <stars>45,567</stars>
       <forks>11,347</forks>
       <addStars>70</addStars>
       <contributors>

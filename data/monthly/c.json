@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:18:26 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:18:38 GMT",
   "items": [
     {
       "title": "Genymobile/scrcpy",
@@ -10,8 +10,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "159,507",
-      "forks": "14,584",
+      "stars": "159,512",
+      "forks": "14,583",
       "addStars": "3,747",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "143,196",
-      "forks": "8,811",
+      "stars": "143,201",
+      "forks": "8,812",
       "addStars": "2,048",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,429",
+      "stars": "4,438",
       "forks": "396",
       "addStars": "2,784",
       "contributors": [
@@ -232,7 +232,7 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,186",
+      "stars": "28,187",
       "forks": "1,639",
       "addStars": "404",
       "contributors": [
@@ -269,7 +269,7 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "65,009",
+      "stars": "65,020",
       "forks": "28,795",
       "addStars": "664",
       "contributors": [
@@ -343,7 +343,7 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,203",
+      "stars": "2,206",
       "forks": "339",
       "addStars": "795",
       "contributors": [
@@ -380,7 +380,7 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,358",
+      "stars": "25,357",
       "forks": "2,485",
       "addStars": "955",
       "contributors": [
@@ -417,7 +417,7 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,947",
+      "stars": "29,949",
       "forks": "13,844",
       "addStars": "616",
       "contributors": [
@@ -454,7 +454,7 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,865",
+      "stars": "11,867",
       "forks": "653",
       "addStars": "706",
       "contributors": [
@@ -508,7 +508,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,632",
+      "stars": "25,635",
       "forks": "1,813",
       "addStars": "522",
       "contributors": [
@@ -545,7 +545,7 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,973",
+      "stars": "11,974",
       "forks": "674",
       "addStars": "620",
       "contributors": [

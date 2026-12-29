@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Weekly Trending",
   "description": "Weekly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:18:26 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:18:38 GMT",
   "items": [
     {
       "title": "kubernetes/kubernetes",
@@ -11,7 +11,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "127,999",
-      "forks": "44,649",
+      "forks": "44,650",
       "addStars": "329",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "The world’s fastest framework for building websites.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "91,105",
+      "stars": "91,106",
       "forks": "8,495",
       "addStars": "328",
       "contributors": [
@@ -74,8 +74,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "62,292",
-      "forks": "4,827",
+      "stars": "62,300",
+      "forks": "4,829",
       "addStars": "2,562",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,440",
+      "stars": "2,444",
       "forks": "277",
       "addStars": "800",
       "contributors": [
@@ -148,8 +148,8 @@
       "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "89,881",
-      "forks": "8,918",
+      "stars": "89,882",
+      "forks": "8,920",
       "addStars": "142",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,201",
-      "forks": "222",
+      "stars": "1,206",
+      "forks": "223",
       "addStars": "576",
       "contributors": [
         {
@@ -218,7 +218,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "33,643",
-      "forks": "3,554",
+      "forks": "3,555",
       "addStars": "102",
       "contributors": [
         {
@@ -360,7 +360,7 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,059",
+      "stars": "3,068",
       "forks": "176",
       "addStars": "1,428",
       "contributors": [
@@ -434,7 +434,7 @@
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,485",
+      "stars": "2,488",
       "forks": "603",
       "addStars": "314",
       "contributors": [
@@ -471,8 +471,8 @@
       "description": "The Go programming language",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "138,718",
-      "forks": "19,619",
+      "stars": "138,719",
+      "forks": "19,620",
       "addStars": "488",
       "contributors": [
         {
@@ -540,7 +540,7 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "66,239",
+      "stars": "66,240",
       "forks": "6,447",
       "addStars": "177",
       "contributors": [
@@ -577,8 +577,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "191,780",
-      "forks": "19,980",
+      "stars": "191,783",
+      "forks": "19,981",
       "addStars": "939",
       "contributors": [
         {
@@ -614,8 +614,8 @@
       "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "10,578",
-      "forks": "1,560",
+      "stars": "10,581",
+      "forks": "1,561",
       "addStars": "414",
       "contributors": [
         {
@@ -742,8 +742,8 @@
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "62,023",
-      "forks": "5,969",
+      "stars": "62,026",
+      "forks": "5,970",
       "addStars": "202",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Daily Trending",
   "description": "Daily Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:18:26 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:18:38 GMT",
   "items": [
     {
       "title": "jgm/pandoc",
@@ -10,7 +10,7 @@
       "description": "Universal markup converter",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "47,434",
+      "stars": "47,436",
       "forks": "4,097",
       "addStars": "25",
       "contributors": [
@@ -158,7 +158,7 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "40,628",
+      "stars": "40,631",
       "forks": "2,011",
       "addStars": "15",
       "contributors": [
@@ -467,7 +467,7 @@
       "language": "Haskell",
       "languageColor": "#5e5086",
       "stars": "19,972",
-      "forks": "1,292",
+      "forks": "1,293",
       "addStars": "6",
       "contributors": [
         {

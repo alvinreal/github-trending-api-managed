@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:18:26 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:18:38 GMT",
   "items": [
     {
       "title": "rails/rails",
@@ -111,7 +111,7 @@
       "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "13,927",
+      "stars": "13,928",
       "forks": "5,607",
       "addStars": "77",
       "contributors": [
@@ -286,8 +286,8 @@
       "description": "A platform for community discussion. Free, open, simple.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "48,237",
-      "forks": "9,067",
+      "stars": "48,236",
+      "forks": "9,068",
       "addStars": "36",
       "contributors": [
         {
@@ -318,7 +318,7 @@
       "description": "🌐 Jekyll is a blog-aware static site generator in Ruby",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "51,852",
+      "stars": "51,851",
       "forks": "10,322",
       "addStars": "25",
       "contributors": [
@@ -504,7 +504,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "22,371",
-      "forks": "12,331",
+      "forks": "12,332",
       "addStars": "21",
       "contributors": [
         {
@@ -678,7 +678,7 @@
       "description": "The Rails application that powers OpenStreetMap",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "2,934",
+      "stars": "2,935",
       "forks": "1,154",
       "addStars": "8",
       "contributors": [
@@ -811,7 +811,7 @@
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,651",
+      "stars": "18,652",
       "forks": "4,031",
       "addStars": "139",
       "contributors": [

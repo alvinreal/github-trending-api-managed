@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:18:26 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:18:38 GMT",
   "items": [
     {
       "title": "Thysrael/Horizon",
@@ -10,7 +10,7 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,041",
+      "stars": "23,093",
       "forks": "2,994",
       "addStars": "6,163",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,188",
-      "forks": "1,030",
+      "stars": "11,212",
+      "forks": "1,031",
       "addStars": "5,340",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,910",
-      "forks": "1,403",
+      "stars": "14,949",
+      "forks": "1,406",
       "addStars": "7,825",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "44,704",
-      "forks": "6,984",
+      "stars": "44,719",
+      "forks": "6,986",
       "addStars": "3,228",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "103,050",
-      "forks": "14,943",
+      "stars": "103,073",
+      "forks": "14,945",
       "addStars": "2,978",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,811",
+      "stars": "30,819",
       "forks": "6,877",
       "addStars": "1,426",
       "contributors": [
@@ -217,8 +217,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,550",
-      "forks": "963",
+      "stars": "11,679",
+      "forks": "972",
       "addStars": "3,153",
       "contributors": [
         {
@@ -239,8 +239,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "175,112",
-      "forks": "18,128",
+      "stars": "175,174",
+      "forks": "18,130",
       "addStars": "8,272",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "55,834",
-      "forks": "7,987",
+      "stars": "55,851",
+      "forks": "7,989",
       "addStars": "2,473",
       "contributors": [
         {
@@ -308,8 +308,8 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,684",
-      "forks": "1,990",
+      "stars": "13,691",
+      "forks": "1,991",
       "addStars": "2,314",
       "contributors": [
         {
@@ -340,8 +340,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "88,679",
-      "forks": "7,176",
+      "stars": "88,740",
+      "forks": "7,182",
       "addStars": "2,587",
       "contributors": [
         {
@@ -372,8 +372,8 @@
       "description": "Data validation using Python type hints",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,537",
-      "forks": "3,447",
+      "stars": "30,539",
+      "forks": "3,448",
       "addStars": "554",
       "contributors": [
         {
@@ -404,8 +404,8 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,170",
-      "forks": "1,206",
+      "stars": "9,211",
+      "forks": "1,207",
       "addStars": "1,953",
       "contributors": [
         {
@@ -431,7 +431,7 @@
       "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,502",
+      "stars": "1,503",
       "forks": "493",
       "addStars": "256",
       "contributors": [
@@ -468,8 +468,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "28,834",
-      "forks": "5,070",
+      "stars": "28,931",
+      "forks": "5,087",
       "addStars": "5,795",
       "contributors": [
         {
@@ -500,8 +500,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "129,210",
-      "forks": "11,633",
+      "stars": "129,315",
+      "forks": "11,634",
       "addStars": "5,726",
       "contributors": [
         {
@@ -537,7 +537,7 @@
       "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,744",
+      "stars": "3,747",
       "forks": "394",
       "addStars": "549",
       "contributors": [
@@ -574,8 +574,8 @@
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,845",
-      "forks": "875",
+      "stars": "8,870",
+      "forks": "876",
       "addStars": "981",
       "contributors": [
         {
@@ -611,7 +611,7 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,919",
+      "stars": "27,920",
       "forks": "2,320",
       "addStars": "1,474",
       "contributors": [
@@ -648,8 +648,8 @@
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "106,542",
-      "forks": "30,411",
+      "stars": "106,544",
+      "forks": "30,412",
       "addStars": "398",
       "contributors": [
         {
@@ -685,7 +685,7 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "33,950",
+      "stars": "33,957",
       "forks": "3,323",
       "addStars": "2,301",
       "contributors": [

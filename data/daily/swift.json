@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:18:26 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:18:38 GMT",
   "items": [
     {
       "title": "LiveContainer/LiveContainer",
@@ -10,8 +10,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "16,137",
-      "forks": "1,550",
+      "stars": "16,139",
+      "forks": "1,551",
       "addStars": "83",
       "contributors": [
         {
@@ -85,7 +85,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "15,408",
-      "forks": "2,013",
+      "forks": "2,014",
       "addStars": "26",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "44,314",
-      "forks": "1,739",
+      "stars": "44,315",
+      "forks": "1,740",
       "addStars": "34",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "An iOS port of iLoader, but fully on-device on iOS 27",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,332",
+      "stars": "3,333",
       "forks": "265",
       "addStars": "34",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "13,876",
+      "stars": "13,880",
       "forks": "1,078",
       "addStars": "29",
       "contributors": [
@@ -338,8 +338,8 @@
       "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "11,157",
-      "forks": "1,307",
+      "stars": "11,162",
+      "forks": "1,308",
       "addStars": "61",
       "contributors": [
         {
@@ -375,7 +375,7 @@
       "description": "小浣熊阅读｜免费开源的 iOS / iPadOS 小说与电子书阅读器（Legado / 开源阅读 iOS 版），兼容阅读书源，支持快速搜书、本地 TXT / EPUB、离线听书与多人朗读、有声书、漫画与 WebDAV 同步，支持 TestFlight / IPA / 巨魔安装。Open-source iOS novel & ebook reader compatible with Legado book sources.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "553",
+      "stars": "555",
       "forks": "129",
       "addStars": "12",
       "contributors": [
@@ -407,8 +407,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "122,007",
-      "forks": "12,031",
+      "stars": "122,009",
+      "forks": "12,033",
       "addStars": "85",
       "contributors": [
         {
@@ -439,7 +439,7 @@
       "description": "Dynamic Island for macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "5,557",
+      "stars": "5,558",
       "forks": "437",
       "addStars": "8",
       "contributors": [

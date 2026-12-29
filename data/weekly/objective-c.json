@@ -2,7 +2,7 @@
   "title": "GitHub Objective-c Languages Weekly Trending",
   "description": "Weekly Trending of Objective-c Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:18:26 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:18:38 GMT",
   "items": [
     {
       "title": "darlinghq/darling",
@@ -10,7 +10,7 @@
       "description": "Darwin/macOS emulation layer for Linux",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "14,126",
+      "stars": "14,128",
       "forks": "613",
       "addStars": "54",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "A software update framework for macOS",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "10,127",
+      "stars": "10,129",
       "forks": "1,166",
       "addStars": "41",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "869",
+      "stars": "868",
       "forks": "108",
       "addStars": "309",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "这是一个Mac/Windows聚合App，聚合常见电视/视频/音乐/小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，红果、河马短剧，bilibili、美剧、韩剧、日剧、网易云音乐、腾讯音乐、酷狗音乐、喜马拉雅、起点、七猫、有声小说等",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "6,599",
+      "stars": "6,601",
       "forks": "747",
       "addStars": "79",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications.",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "2,368",
+      "stars": "2,369",
       "forks": "252",
       "addStars": "69",
       "contributors": [

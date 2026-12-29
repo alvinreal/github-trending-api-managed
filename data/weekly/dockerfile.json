@@ -2,7 +2,7 @@
   "title": "GitHub Dockerfile Languages Weekly Trending",
   "description": "Weekly Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:18:26 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:18:38 GMT",
   "items": [
     {
       "title": "anthropics/oss-scanner",
@@ -10,7 +10,7 @@
       "description": "",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "2,193",
+      "stars": "2,194",
       "forks": "1,463",
       "addStars": "163",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "21,699",
+      "stars": "21,702",
       "forks": "4,837",
       "addStars": "69",
       "contributors": [
@@ -490,7 +490,7 @@
       "description": "✅ The Node.js best practices list (July 2026)",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "105,820",
+      "stars": "105,821",
       "forks": "10,679",
       "addStars": "39",
       "contributors": [

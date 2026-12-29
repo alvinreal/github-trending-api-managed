@@ -2,7 +2,7 @@
   "title": "GitHub Markdown Languages Weekly Trending",
   "description": "Weekly Trending of Markdown Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:18:26 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:18:38 GMT",
   "items": [
     {
       "title": "tldr-pages/tldr",
@@ -47,8 +47,8 @@
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "571,889",
-      "forks": "53,275",
+      "stars": "571,901",
+      "forks": "53,277",
       "addStars": "1,728",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Skills for Designers and Engineers.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "69,043",
-      "forks": "4,223",
+      "stars": "69,053",
+      "forks": "4,224",
       "addStars": "1,878",
       "contributors": [
         {

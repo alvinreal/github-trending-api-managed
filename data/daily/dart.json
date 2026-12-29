@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Daily Trending",
   "description": "Daily Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:18:26 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:18:38 GMT",
   "items": [
     {
       "title": "InlitX/GymMane",
@@ -10,7 +10,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,758",
+      "stars": "2,761",
       "forks": "328",
       "addStars": "43",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,887",
-      "forks": "2,019",
+      "stars": "22,895",
+      "forks": "2,020",
       "addStars": "58",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "17,399",
+      "stars": "17,401",
       "forks": "11,036",
       "addStars": "21",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,536",
-      "forks": "3,395",
+      "stars": "35,538",
+      "forks": "3,397",
       "addStars": "41",
       "contributors": [
         {
@@ -297,7 +297,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "1,276",
-      "forks": "299",
+      "forks": "301",
       "addStars": "6",
       "contributors": [
         {
@@ -535,7 +535,7 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,491",
+      "stars": "1,492",
       "forks": "302",
       "addStars": "10",
       "contributors": [
@@ -573,7 +573,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "4,933",
-      "forks": "907",
+      "forks": "908",
       "addStars": "5",
       "contributors": [
         {
@@ -631,7 +631,7 @@
       "description": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "47,213",
+      "stars": "47,216",
       "forks": "1,640",
       "addStars": "64",
       "contributors": [

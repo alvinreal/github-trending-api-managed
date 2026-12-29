@@ -3,7 +3,7 @@
     <title>GitHub Mlir Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Mlir Languages in GitHub</description>
-    <pubDate>Tue, 29 Dec 2026 07:18:26 GMT</pubDate>
+    <pubDate>Tue, 29 Dec 2026 08:18:38 GMT</pubDate>
     <item>
       <title>triton-lang/triton</title>
       <link>https://github.com/triton-lang/triton</link>
@@ -201,7 +201,7 @@
       <guid>https://github.com/intel/intel-xpu-backend-for-triton</guid>
       <language>MLIR</language>
       <languageColor>#5EC8DB</languageColor>
-      <stars>282</stars>
+      <stars>283</stars>
       <forks>124</forks>
       <addStars>1</addStars>
       <contributors>
