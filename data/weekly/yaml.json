@@ -2,7 +2,7 @@
   "title": "GitHub Yaml Languages Weekly Trending",
   "description": "Weekly Trending of Yaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 08:18:38 GMT",
+  "pubDate": "Tue, 29 Dec 2026 13:18:32 GMT",
   "items": [
     {
       "title": "GTFOBins/GTFOBins.github.io",
@@ -79,6 +79,33 @@
       ]
     },
     {
+      "title": "joryirving/home-ops",
+      "url": "https://github.com/joryirving/home-ops",
+      "description": "Wife tolerated HomeOps driven by Kubernetes, and Gitops via Flux.",
+      "language": "YAML",
+      "languageColor": "#cb171e",
+      "stars": "235",
+      "forks": "11",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46251616?s=40&v=4",
+          "name": "joryirving",
+          "url": "https://github.com/joryirving"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/263493777?s=40&v=4",
+          "name": "itsmiso-ai",
+          "url": "https://github.com/itsmiso-ai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/213795?s=40&v=4",
+          "name": "onedr0p",
+          "url": "https://github.com/onedr0p"
+        }
+      ]
+    },
+    {
       "title": "KSP-CKAN/NetKAN",
       "url": "https://github.com/KSP-CKAN/NetKAN",
       "description": "Metadata files used by the NetKAN/CKAN indexer for KSP",
@@ -116,6 +143,33 @@
       ]
     },
     {
+      "title": "aquaproj/aqua-registry",
+      "url": "https://github.com/aquaproj/aqua-registry",
+      "description": "aqua's Standard Registry",
+      "language": "YAML",
+      "languageColor": "#cb171e",
+      "stars": "448",
+      "forks": "501",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13323303?s=40&v=4",
+          "name": "suzuki-shunsuke",
+          "url": "https://github.com/suzuki-shunsuke"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
+          "name": "renovate-bot",
+          "url": "https://github.com/renovate-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29038315?s=40&v=4",
+          "name": "ponkio-o",
+          "url": "https://github.com/ponkio-o"
+        }
+      ]
+    },
+    {
       "title": "web-platform-dx/web-features",
       "url": "https://github.com/web-platform-dx/web-features",
       "description": "Exploring how to present Web platform features adoptability",
@@ -139,70 +193,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1152698?s=40&v=4",
           "name": "captainbrosset",
           "url": "https://github.com/captainbrosset"
-        }
-      ]
-    },
-    {
-      "title": "aquaproj/aqua-registry",
-      "url": "https://github.com/aquaproj/aqua-registry",
-      "description": "aqua's Standard Registry",
-      "language": "YAML",
-      "languageColor": "#cb171e",
-      "stars": "448",
-      "forks": "500",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13323303?s=40&v=4",
-          "name": "suzuki-shunsuke",
-          "url": "https://github.com/suzuki-shunsuke"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
-          "name": "renovate-bot",
-          "url": "https://github.com/renovate-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29038315?s=40&v=4",
-          "name": "ponkio-o",
-          "url": "https://github.com/ponkio-o"
-        }
-      ]
-    },
-    {
-      "title": "kubeflow/community-distribution",
-      "url": "https://github.com/kubeflow/community-distribution",
-      "description": "Kubeflow Community Distribution",
-      "language": "YAML",
-      "languageColor": "#cb171e",
-      "stars": "1,053",
-      "forks": "1,082",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45896133?s=40&v=4",
-          "name": "juliusvonkohout",
-          "url": "https://github.com/juliusvonkohout"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/777219?s=40&v=4",
-          "name": "jlewi",
-          "url": "https://github.com/jlewi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11134742?s=40&v=4",
-          "name": "kimwnasptd",
-          "url": "https://github.com/kimwnasptd"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/133037056?s=40&v=4",
-          "name": "danish9039",
-          "url": "https://github.com/danish9039"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4957653?s=40&v=4",
-          "name": "Bobgy",
-          "url": "https://github.com/Bobgy"
         }
       ]
     }
