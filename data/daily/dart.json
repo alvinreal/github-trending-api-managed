@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Daily Trending",
   "description": "Daily Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "jameskokoska/Cashew",
@@ -32,7 +32,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,782",
+      "stars": "2,783",
       "forks": "329",
       "addStars": "45",
       "contributors": [
@@ -69,7 +69,7 @@
       "description": "Clash Mihomo for iOS/MacOS/Android/Windows/Linux",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,518",
+      "stars": "11,519",
       "forks": "708",
       "addStars": "32",
       "contributors": [
@@ -106,7 +106,7 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,495",
+      "stars": "1,496",
       "forks": "308",
       "addStars": "12",
       "contributors": [
@@ -207,7 +207,7 @@
       "description": "哔咔漫画(PicACG/Bika/Pica)第三方跨平台客户端，清爽无广告",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,966",
+      "stars": "1,967",
       "forks": "56",
       "addStars": "10",
       "contributors": [
@@ -309,7 +309,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "81,069",
-      "forks": "6,552",
+      "forks": "6,553",
       "addStars": "57",
       "contributors": [
         {
@@ -346,7 +346,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "2,706",
-      "forks": "311",
+      "forks": "312",
       "addStars": "7",
       "contributors": [
         {
@@ -414,7 +414,7 @@
       "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,115",
+      "stars": "2,116",
       "forks": "466",
       "addStars": "8",
       "contributors": [
@@ -446,7 +446,7 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,558",
+      "stars": "35,559",
       "forks": "3,401",
       "addStars": "44",
       "contributors": [

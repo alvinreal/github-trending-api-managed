@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "LiveContainer/LiveContainer",
@@ -10,8 +10,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "16,181",
-      "forks": "1,554",
+      "stars": "16,184",
+      "forks": "1,555",
       "addStars": "81",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,417",
-      "forks": "2,035",
+      "stars": "15,416",
+      "forks": "2,036",
       "addStars": "21",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,898",
+      "stars": "3,903",
       "forks": "176",
       "addStars": "22",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,518",
+      "stars": "6,519",
       "forks": "894",
       "addStars": "24",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,511",
+      "stars": "8,514",
       "forks": "485",
       "addStars": "21",
       "contributors": [
@@ -370,8 +370,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "122,038",
-      "forks": "12,061",
+      "stars": "122,042",
+      "forks": "12,063",
       "addStars": "84",
       "contributors": [
         {

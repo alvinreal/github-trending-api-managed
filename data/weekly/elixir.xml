@@ -3,7 +3,7 @@
     <title>GitHub Elixir Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Elixir Languages in GitHub</description>
-    <pubDate>Tue, 29 Dec 2026 19:18:18 GMT</pubDate>
+    <pubDate>Tue, 29 Dec 2026 20:46:19 GMT</pubDate>
     <item>
       <title>elixir-lang/elixir</title>
       <link>https://github.com/elixir-lang/elixir</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/elixir-lang/elixir</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>26,839</stars>
+      <stars>26,837</stars>
       <forks>3,569</forks>
       <addStars>59</addStars>
       <contributors>
@@ -82,7 +82,7 @@
       <guid>https://github.com/livebook-dev/livebook</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>6,138</stars>
+      <stars>6,139</stars>
       <forks>553</forks>
       <addStars>85</addStars>
       <contributors>
@@ -120,7 +120,7 @@
       <guid>https://github.com/teslamate-org/teslamate</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>9,464</stars>
+      <stars>9,465</stars>
       <forks>1,067</forks>
       <addStars>37</addStars>
       <contributors>
@@ -192,7 +192,7 @@
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
       <stars>9,233</stars>
-      <forks>473</forks>
+      <forks>472</forks>
       <addStars>12</addStars>
       <contributors>
         <contributor>
@@ -290,7 +290,7 @@
       <guid>https://github.com/phoenixframework/phoenix</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>23,244</stars>
+      <stars>23,245</stars>
       <forks>3,153</forks>
       <addStars>3</addStars>
       <contributors>

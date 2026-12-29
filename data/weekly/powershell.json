@@ -2,7 +2,7 @@
   "title": "GitHub Powershell Languages Weekly Trending",
   "description": "Weekly Trending of Powershell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "ChrisTitusTech/winutil",
@@ -10,7 +10,7 @@
       "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "69,360",
+      "stars": "69,366",
       "forks": "4,026",
       "addStars": "885",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstalled apps, disable telemetry, get rid of ads and suggestions, and much more.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "67,308",
+      "stars": "67,319",
       "forks": "3,002",
       "addStars": "794",
       "contributors": [
@@ -324,7 +324,7 @@
       "language": "PowerShell",
       "languageColor": "#012456",
       "stars": "23",
-      "forks": "160",
+      "forks": "161",
       "addStars": "2",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Weekly Trending",
   "description": "Weekly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "apache/apisix",
@@ -85,7 +85,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "2,472",
-      "forks": "722",
+      "forks": "723",
       "addStars": "73",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "🦍 The API and AI Gateway",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "44,577",
-      "forks": "5,265",
+      "stars": "44,578",
+      "forks": "5,264",
       "addStars": "51",
       "contributors": [
         {
@@ -232,7 +232,7 @@
       "description": "Nvim Treesitter configurations and abstraction layer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,735",
+      "stars": "14,734",
       "forks": "1,458",
       "addStars": "40",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "💤 A modern plugin manager for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "21,938",
+      "stars": "21,939",
       "forks": "682",
       "addStars": "54",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,468",
+      "stars": "38,469",
       "forks": "2,818",
       "addStars": "331",
       "contributors": [

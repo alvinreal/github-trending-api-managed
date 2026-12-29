@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Weekly Trending",
   "description": "Weekly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "alibaba/open-code-review",
@@ -47,8 +47,8 @@
       "description": "Production-Grade Container Scheduling and Management",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "128,006",
-      "forks": "44,652",
+      "stars": "128,010",
+      "forks": "44,653",
       "addStars": "329",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,473",
-      "forks": "281",
+      "stars": "2,478",
+      "forks": "282",
       "addStars": "800",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,112",
-      "forks": "178",
+      "stars": "3,117",
+      "forks": "179",
       "addStars": "1,428",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "The world’s fastest framework for building websites.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "91,105",
+      "stars": "91,104",
       "forks": "8,498",
       "addStars": "328",
       "contributors": [
@@ -217,8 +217,8 @@
       "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "59,911",
-      "forks": "7,600",
+      "stars": "59,909",
+      "forks": "7,601",
       "addStars": "165",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,239",
-      "forks": "228",
+      "stars": "1,240",
+      "forks": "230",
       "addStars": "576",
       "contributors": [
         {
@@ -329,7 +329,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "50,669",
-      "forks": "10,607",
+      "forks": "10,608",
       "addStars": "166",
       "contributors": [
         {
@@ -365,8 +365,8 @@
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "52,898",
-      "forks": "10,715",
+      "stars": "52,897",
+      "forks": "10,716",
       "addStars": "119",
       "contributors": [
         {
@@ -439,8 +439,8 @@
       "description": "The Go programming language",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "138,726",
-      "forks": "19,616",
+      "stars": "138,725",
+      "forks": "19,619",
       "addStars": "488",
       "contributors": [
         {
@@ -513,7 +513,7 @@
       "description": "CNCF Jaeger, a Distributed Tracing Platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "23,586",
+      "stars": "23,585",
       "forks": "3,437",
       "addStars": "70",
       "contributors": [
@@ -614,7 +614,7 @@
       "description": "Podman: A tool for managing OCI containers and pods.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "33,638",
+      "stars": "33,634",
       "forks": "3,548",
       "addStars": "102",
       "contributors": [
@@ -683,7 +683,7 @@
       "description": "Pulumi - Infrastructure as Code in any programming language 🚀",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "26,058",
+      "stars": "26,054",
       "forks": "1,561",
       "addStars": "55",
       "contributors": [
@@ -715,8 +715,8 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "66,239",
-      "forks": "6,446",
+      "stars": "66,237",
+      "forks": "6,447",
       "addStars": "177",
       "contributors": [
         {

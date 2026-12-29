@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "rails/rails",
@@ -10,8 +10,8 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,298",
-      "forks": "22,389",
+      "stars": "59,297",
+      "forks": "22,388",
       "addStars": "175",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "11,295",
+      "stars": "11,297",
       "forks": "460",
       "addStars": "96",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,949",
+      "stars": "50,950",
       "forks": "4,412",
       "addStars": "107",
       "contributors": [
@@ -250,7 +250,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "42,731",
-      "forks": "6,094",
+      "forks": "6,093",
       "addStars": "41",
       "contributors": [
         {
@@ -429,8 +429,8 @@
       "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "22,371",
-      "forks": "12,332",
+      "stars": "22,372",
+      "forks": "12,333",
       "addStars": "21",
       "contributors": [
         {
@@ -651,7 +651,7 @@
       "description": "Deploy web apps anywhere.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "14,834",
+      "stars": "14,835",
       "forks": "788",
       "addStars": "12",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Daily Trending",
   "description": "Daily Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "caelestia-dots/shell",
@@ -10,7 +10,7 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,933",
+      "stars": "13,935",
       "forks": "1,086",
       "addStars": "20",
       "contributors": [
@@ -117,7 +117,7 @@
       "language": "QML",
       "languageColor": "#44a51c",
       "stars": "4,109",
-      "forks": "283",
+      "forks": "284",
       "addStars": "4",
       "contributors": [
         {

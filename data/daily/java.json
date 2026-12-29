@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Daily Trending",
   "description": "Daily Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "floci-io/floci",
@@ -10,7 +10,7 @@
       "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "32,759",
+      "stars": "32,761",
       "forks": "3,695",
       "addStars": "18",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Apache Fineract",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,780",
+      "stars": "2,781",
       "forks": "3,199",
       "addStars": "3",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "Jenkins automation server",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "26,880",
-      "forks": "9,902",
+      "stars": "26,878",
+      "forks": "9,903",
       "addStars": "6",
       "contributors": [
         {
@@ -223,7 +223,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "67,670",
-      "forks": "21,586",
+      "forks": "21,585",
       "addStars": "10",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "13,578",
+      "stars": "13,579",
       "forks": "2,808",
       "addStars": "7",
       "contributors": [
@@ -461,7 +461,7 @@
       "description": "Run Android on iOS. Natively or Emulated.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "3,927",
+      "stars": "3,926",
       "forks": "312",
       "addStars": "23",
       "contributors": [
@@ -557,7 +557,7 @@
       "description": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "33,619",
+      "stars": "33,620",
       "forks": "13,279",
       "addStars": "9",
       "contributors": [
@@ -631,7 +631,7 @@
       "description": "morphe patches for twitter and instagram",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,515",
+      "stars": "6,516",
       "forks": "336",
       "addStars": "18",
       "contributors": [

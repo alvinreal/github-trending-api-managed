@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Monthly Trending",
   "description": "Monthly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "ruby/ruby",
@@ -47,8 +47,8 @@
       "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "22,371",
-      "forks": "12,332",
+      "stars": "22,372",
+      "forks": "12,333",
       "addStars": "70",
       "contributors": [
         {
@@ -232,7 +232,7 @@
       "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,949",
+      "stars": "50,950",
       "forks": "4,412",
       "addStars": "336",
       "contributors": [
@@ -265,7 +265,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "42,731",
-      "forks": "6,094",
+      "forks": "6,093",
       "addStars": "214",
       "contributors": [
         {
@@ -360,8 +360,8 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,298",
-      "forks": "22,389",
+      "stars": "59,297",
+      "forks": "22,388",
       "addStars": "532",
       "contributors": [
         {
@@ -397,8 +397,8 @@
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,090",
-      "forks": "10,276",
+      "stars": "42,092",
+      "forks": "10,277",
       "addStars": "1,411",
       "contributors": [
         {
@@ -540,7 +540,7 @@
       "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "11,295",
+      "stars": "11,297",
       "forks": "460",
       "addStars": "250",
       "contributors": [
@@ -701,7 +701,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "9,057",
-      "forks": "4,971",
+      "forks": "4,972",
       "addStars": "107",
       "contributors": [
         {

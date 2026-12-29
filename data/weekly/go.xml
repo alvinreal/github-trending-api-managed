@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Go Languages in GitHub</description>
-    <pubDate>Tue, 29 Dec 2026 19:18:18 GMT</pubDate>
+    <pubDate>Tue, 29 Dec 2026 20:46:19 GMT</pubDate>
     <item>
       <title>alibaba/open-code-review</title>
       <link>https://github.com/alibaba/open-code-review</link>
@@ -49,8 +49,8 @@
       <guid>https://github.com/kubernetes/kubernetes</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>128,006</stars>
-      <forks>44,652</forks>
+      <stars>128,010</stars>
+      <forks>44,653</forks>
       <addStars>329</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/HuskerMinion/techo5</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,473</stars>
-      <forks>281</forks>
+      <stars>2,478</stars>
+      <forks>282</forks>
       <addStars>800</addStars>
       <contributors>
         <contributor>
@@ -120,8 +120,8 @@
       <guid>https://github.com/armanlife/arman-vpn-client</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,112</stars>
-      <forks>178</forks>
+      <stars>3,117</stars>
+      <forks>179</forks>
       <addStars>1,428</addStars>
       <contributors>
         <contributor>
@@ -191,7 +191,7 @@
       <guid>https://github.com/gohugoio/hugo</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>91,105</stars>
+      <stars>91,104</stars>
       <forks>8,498</forks>
       <addStars>328</addStars>
       <contributors>
@@ -224,8 +224,8 @@
       <guid>https://github.com/go-gitea/gitea</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>59,911</stars>
-      <forks>7,600</forks>
+      <stars>59,909</stars>
+      <forks>7,601</forks>
       <addStars>165</addStars>
       <contributors>
         <contributor>
@@ -300,8 +300,8 @@
       <guid>https://github.com/margbug01/OpenBar</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>1,239</stars>
-      <forks>228</forks>
+      <stars>1,240</stars>
+      <forks>230</forks>
       <addStars>576</addStars>
       <contributors>
         <contributor>
@@ -339,7 +339,7 @@
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
       <stars>50,669</stars>
-      <forks>10,607</forks>
+      <forks>10,608</forks>
       <addStars>166</addStars>
       <contributors>
         <contributor>
@@ -376,8 +376,8 @@
       <guid>https://github.com/etcd-io/etcd</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>52,898</stars>
-      <forks>10,715</forks>
+      <stars>52,897</stars>
+      <forks>10,716</forks>
       <addStars>119</addStars>
       <contributors>
         <contributor>
@@ -452,8 +452,8 @@
       <guid>https://github.com/golang/go</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>138,726</stars>
-      <forks>19,616</forks>
+      <stars>138,725</stars>
+      <forks>19,619</forks>
       <addStars>488</addStars>
       <contributors>
         <contributor>
@@ -528,7 +528,7 @@
       <guid>https://github.com/jaegertracing/jaeger</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>23,586</stars>
+      <stars>23,585</stars>
       <forks>3,437</forks>
       <addStars>70</addStars>
       <contributors>
@@ -632,7 +632,7 @@
       <guid>https://github.com/podman-container-tools/podman</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>33,638</stars>
+      <stars>33,634</stars>
       <forks>3,548</forks>
       <addStars>102</addStars>
       <contributors>
@@ -703,7 +703,7 @@
       <guid>https://github.com/pulumi/pulumi</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>26,058</stars>
+      <stars>26,054</stars>
       <forks>1,561</forks>
       <addStars>55</addStars>
       <contributors>
@@ -736,8 +736,8 @@
       <guid>https://github.com/traefik/traefik</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>66,239</stars>
-      <forks>6,446</forks>
+      <stars>66,237</stars>
+      <forks>6,447</forks>
       <addStars>177</addStars>
       <contributors>
         <contributor>

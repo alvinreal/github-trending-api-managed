@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Monthly Trending",
   "description": "Monthly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "beamivalice/sushi",
@@ -10,7 +10,7 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "798",
+      "stars": "800",
       "forks": "97",
       "addStars": "251",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,382",
+      "stars": "43,381",
       "forks": "3,050",
       "addStars": "436",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,438",
+      "stars": "4,439",
       "forks": "522",
       "addStars": "399",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,684",
+      "stars": "17,685",
       "forks": "964",
       "addStars": "296",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "3,040",
-      "forks": "343",
+      "stars": "3,041",
+      "forks": "344",
       "addStars": "382",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,906",
+      "stars": "2,908",
       "forks": "629",
       "addStars": "396",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,562",
+      "stars": "65,566",
       "forks": "4,137",
       "addStars": "1,239",
       "contributors": [
@@ -250,7 +250,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "4,562",
-      "forks": "226",
+      "forks": "227",
       "addStars": "217",
       "contributors": [
         {
@@ -323,7 +323,7 @@
       "description": "A CLI tool to switch and manage Codex accounts",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,964",
+      "stars": "2,965",
       "forks": "172",
       "addStars": "84",
       "contributors": [
@@ -503,7 +503,7 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "44,030",
+      "stars": "44,033",
       "forks": "2,268",
       "addStars": "1,452",
       "contributors": [

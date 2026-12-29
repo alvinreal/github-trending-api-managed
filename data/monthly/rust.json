@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "rustdesk/rustdesk",
@@ -10,8 +10,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "138,411",
-      "forks": "22,897",
+      "stars": "138,418",
+      "forks": "22,896",
       "addStars": "6,630",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,800",
-      "forks": "14,260",
+      "stars": "110,810",
+      "forks": "14,261",
       "addStars": "5,656",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,309",
-      "forks": "803",
+      "stars": "6,312",
+      "forks": "804",
       "addStars": "3,044",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "43,467",
-      "forks": "1,389",
+      "stars": "43,511",
+      "forks": "1,391",
       "addStars": "38,386",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,069",
-      "forks": "2,227",
+      "stars": "26,081",
+      "forks": "2,230",
       "addStars": "16,846",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,259",
+      "stars": "24,258",
       "forks": "2,839",
       "addStars": "2,235",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "50,986",
+      "stars": "50,987",
       "forks": "5,287",
       "addStars": "972",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,209",
+      "stars": "9,213",
       "forks": "646",
       "addStars": "6,514",
       "contributors": [
@@ -328,8 +328,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,320",
-      "forks": "1,113",
+      "stars": "15,328",
+      "forks": "1,115",
       "addStars": "5,138",
       "contributors": [
         {
@@ -360,7 +360,7 @@
       "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,830",
+      "stars": "21,831",
       "forks": "2,279",
       "addStars": "533",
       "contributors": [
@@ -397,7 +397,7 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,834",
+      "stars": "7,856",
       "forks": "419",
       "addStars": "5,222",
       "contributors": [
@@ -435,7 +435,7 @@
       "language": "Rust",
       "languageColor": "#dea584",
       "stars": "24,291",
-      "forks": "3,418",
+      "forks": "3,419",
       "addStars": "4,711",
       "contributors": [
         {
@@ -508,7 +508,7 @@
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "168,717",
+      "stars": "168,718",
       "forks": "12,028",
       "addStars": "7,771",
       "contributors": [

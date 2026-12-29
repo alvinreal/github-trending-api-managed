@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Weekly Trending",
   "description": "Weekly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "nvm-sh/nvm",
@@ -10,8 +10,8 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "96,822",
-      "forks": "10,716",
+      "stars": "96,819",
+      "forks": "10,717",
       "addStars": "348",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "4,627",
+      "stars": "4,633",
       "forks": "427",
       "addStars": "795",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Bring data to life with SVG, Canvas and HTML. 📊📈🎉",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "114,280",
+      "stars": "114,281",
       "forks": "22,633",
       "addStars": "131",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "45,040",
+      "stars": "45,049",
       "forks": "6,017",
       "addStars": "1,022",
       "contributors": [
@@ -170,8 +170,8 @@
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "191,809",
-      "forks": "26,465",
+      "stars": "191,810",
+      "forks": "26,467",
       "addStars": "408",
       "contributors": [
         {
@@ -202,7 +202,7 @@
       "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "6,273",
+      "stars": "6,274",
       "forks": "403",
       "addStars": "92",
       "contributors": [
@@ -225,7 +225,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "1,412",
-      "forks": "187",
+      "forks": "188",
       "addStars": "74",
       "contributors": [
         {
@@ -256,7 +256,7 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "7,609",
+      "stars": "7,611",
       "forks": "299",
       "addStars": "87",
       "contributors": [
@@ -293,7 +293,7 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "49,196",
+      "stars": "49,199",
       "forks": "6,880",
       "addStars": "363",
       "contributors": [
@@ -330,8 +330,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "360,559",
-      "forks": "30,516",
+      "stars": "360,626",
+      "forks": "30,521",
       "addStars": "5,058",
       "contributors": [
         {
@@ -394,7 +394,7 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "17,697",
+      "stars": "17,700",
       "forks": "4,680",
       "addStars": "57",
       "contributors": [

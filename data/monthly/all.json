@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Monthly Trending",
   "description": "Monthly Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "BitterSecurity/Decepticon",
@@ -10,8 +10,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "29,986",
-      "forks": "5,287",
+      "stars": "30,099",
+      "forks": "5,304",
       "addStars": "20,027",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "11,862",
-      "forks": "738",
+      "stars": "11,873",
+      "forks": "739",
       "addStars": "9,950",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "10,962",
-      "forks": "1,910",
+      "stars": "10,983",
+      "forks": "1,913",
       "addStars": "8,430",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "57,914",
-      "forks": "20,753",
+      "stars": "58,017",
+      "forks": "20,804",
       "addStars": "32,080",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "222,707",
-      "forks": "14,545",
+      "stars": "222,767",
+      "forks": "14,551",
       "addStars": "76,969",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,879",
+      "stars": "27,885",
       "forks": "2,626",
       "addStars": "8,515",
       "contributors": [
@@ -222,8 +222,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "13,541",
-      "forks": "1,573",
+      "stars": "13,545",
+      "forks": "1,575",
       "addStars": "5,116",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
       "languageColor": "",
-      "stars": "148,680",
+      "stars": "148,700",
       "forks": "15,757",
       "addStars": "18,612",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,650",
+      "stars": "8,653",
       "forks": "843",
       "addStars": "3,743",
       "contributors": [
@@ -328,7 +328,7 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "45,183",
+      "stars": "45,191",
       "forks": "2,971",
       "addStars": "10,685",
       "contributors": [
@@ -360,8 +360,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "50,337",
-      "forks": "11,574",
+      "stars": "50,345",
+      "forks": "11,577",
       "addStars": "6,892",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "84,644",
+      "stars": "84,673",
       "forks": "3,504",
       "addStars": "51,425",
       "contributors": [
@@ -424,7 +424,7 @@
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "14,599",
+      "stars": "14,604",
       "forks": "1,489",
       "addStars": "5,983",
       "contributors": [
@@ -451,8 +451,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,608",
-      "forks": "3,057",
+      "stars": "23,647",
+      "forks": "3,060",
       "addStars": "7,322",
       "contributors": [
         {
@@ -488,7 +488,7 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "28,414",
+      "stars": "28,422",
       "forks": "1,836",
       "addStars": "12,373",
       "contributors": [
@@ -525,7 +525,7 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "4,626",
+      "stars": "4,631",
       "forks": "427",
       "addStars": "1,585",
       "contributors": [
@@ -557,8 +557,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "76,891",
-      "forks": "7,393",
+      "stars": "76,897",
+      "forks": "7,394",
       "addStars": "7,323",
       "contributors": [
         {
@@ -589,8 +589,8 @@
       "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,231",
-      "forks": "702",
+      "stars": "8,245",
+      "forks": "705",
       "addStars": "5,075",
       "contributors": [
         {
@@ -626,8 +626,8 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,430",
-      "forks": "3,084",
+      "stars": "21,443",
+      "forks": "3,085",
       "addStars": "2,261",
       "contributors": [
         {
@@ -663,8 +663,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "30,112",
-      "forks": "3,222",
+      "stars": "30,173",
+      "forks": "3,226",
       "addStars": "8,325",
       "contributors": [
         {
@@ -700,8 +700,8 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "85,727",
-      "forks": "8,051",
+      "stars": "85,738",
+      "forks": "8,050",
       "addStars": "5,373",
       "contributors": [
         {
@@ -732,8 +732,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "88,699",
-      "forks": "7,878",
+      "stars": "88,712",
+      "forks": "7,879",
       "addStars": "12,086",
       "contributors": [
         {
@@ -764,8 +764,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,738",
-      "forks": "1,056",
+      "stars": "12,817",
+      "forks": "1,062",
       "addStars": "4,310",
       "contributors": [
         {

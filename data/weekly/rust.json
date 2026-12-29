@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "fastrepl/anarlog",
@@ -10,8 +10,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,320",
-      "forks": "1,113",
+      "stars": "15,328",
+      "forks": "1,115",
       "addStars": "2,923",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "43,467",
-      "forks": "1,389",
+      "stars": "43,511",
+      "forks": "1,391",
       "addStars": "10,904",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "122,451",
+      "stars": "122,455",
       "forks": "16,272",
       "addStars": "717",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,967",
+      "stars": "32,968",
       "forks": "4,601",
       "addStars": "426",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,045",
-      "forks": "2,100",
+      "stars": "5,060",
+      "forks": "2,103",
       "addStars": "2,478",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "36,818",
+      "stars": "36,819",
       "forks": "1,343",
       "addStars": "367",
       "contributors": [
@@ -259,8 +259,8 @@
       "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,495",
-      "forks": "436",
+      "stars": "4,497",
+      "forks": "437",
       "addStars": "152",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "A fast, free and open-source GIS in pure Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,795",
+      "stars": "3,798",
       "forks": "580",
       "addStars": "371",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "Fast, disk space efficient package manager",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "37,391",
+      "stars": "37,390",
       "forks": "2,072",
       "addStars": "109",
       "contributors": [
@@ -370,8 +370,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,800",
-      "forks": "14,260",
+      "stars": "110,810",
+      "forks": "14,261",
       "addStars": "2,819",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "97,648",
+      "stars": "97,649",
       "forks": "5,303",
       "addStars": "289",
       "contributors": [
@@ -466,8 +466,8 @@
       "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "39,259",
-      "forks": "4,021",
+      "stars": "39,261",
+      "forks": "4,022",
       "addStars": "192",
       "contributors": [
         {

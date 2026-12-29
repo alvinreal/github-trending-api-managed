@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Weekly Trending",
   "description": "Weekly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,7 +10,7 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "107,185",
+      "stars": "107,196",
       "forks": "6,324",
       "addStars": "1,668",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "84,647",
+      "stars": "84,674",
       "forks": "3,504",
       "addStars": "15,338",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,487",
+      "stars": "9,489",
       "forks": "630",
       "addStars": "165",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "181,906",
-      "forks": "31,536",
+      "stars": "181,905",
+      "forks": "31,538",
       "addStars": "315",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,917",
+      "stars": "22,918",
       "forks": "2,020",
       "addStars": "497",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,454",
+      "stars": "31,452",
       "forks": "2,048",
       "addStars": "220",
       "contributors": [
@@ -259,8 +259,8 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,255",
-      "forks": "798",
+      "stars": "23,257",
+      "forks": "799",
       "addStars": "327",
       "contributors": [
         {
@@ -414,7 +414,7 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,558",
+      "stars": "35,559",
       "forks": "3,401",
       "addStars": "292",
       "contributors": [

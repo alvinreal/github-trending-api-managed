@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Monthly Trending",
   "description": "Monthly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 19:18:18 GMT",
+  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
   "items": [
     {
       "title": "aws/aws-lc",
@@ -79,7 +79,7 @@
       "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,270",
+      "stars": "3,271",
       "forks": "1,095",
       "addStars": "59",
       "contributors": [
@@ -181,7 +181,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "6,598",
-      "forks": "510",
+      "forks": "511",
       "addStars": "66",
       "contributors": [
         {
@@ -477,7 +477,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "552",
-      "forks": "1,776",
+      "forks": "1,777",
       "addStars": "5",
       "contributors": [
         {
