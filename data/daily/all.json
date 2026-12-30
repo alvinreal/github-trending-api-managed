@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 13:18:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
   "items": [
     {
       "title": "cursor/plugins",
@@ -10,8 +10,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "31,740",
-      "forks": "3,370",
+      "stars": "32,578",
+      "forks": "3,443",
       "addStars": "2,631",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,340",
-      "forks": "1,151",
+      "stars": "14,726",
+      "forks": "1,187",
       "addStars": "2,252",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "361,780",
-      "forks": "30,600",
+      "stars": "362,334",
+      "forks": "30,635",
       "addStars": "1,703",
       "contributors": [
         {
@@ -111,9 +111,9 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "46,389",
-      "forks": "5,255",
-      "addStars": "864",
+      "stars": "46,662",
+      "forks": "5,282",
+      "addStars": "487",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/63361337?s=40&v=4",
@@ -148,8 +148,8 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "133,564",
-      "forks": "8,177",
+      "stars": "133,964",
+      "forks": "8,201",
       "addStars": "1,077",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "31,368",
-      "forks": "5,503",
+      "stars": "32,023",
+      "forks": "5,632",
       "addStars": "2,028",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "97,025",
-      "forks": "11,894",
+      "stars": "97,188",
+      "forks": "11,915",
       "addStars": "626",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "Paused. Updates: thisnick.me/updates",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "5,709",
-      "forks": "2,302",
+      "stars": "5,772",
+      "forks": "2,331",
       "addStars": "978",
       "contributors": [
         {
@@ -281,9 +281,9 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "69,632",
-      "forks": "10,447",
-      "addStars": "375",
+      "stars": "69,899",
+      "forks": "10,481",
+      "addStars": "409",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/34802794?s=40&v=4",
@@ -318,9 +318,9 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "89,339",
-      "forks": "7,206",
-      "addStars": "1,025",
+      "stars": "89,675",
+      "forks": "7,226",
+      "addStars": "487",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/11393164?s=40&v=4",
@@ -350,8 +350,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "225,854",
-      "forks": "11,780",
+      "stars": "226,348",
+      "forks": "11,802",
       "addStars": "504",
       "contributors": [
         {
@@ -382,9 +382,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "345,852",
-      "forks": "30,645",
-      "addStars": "584",
+      "stars": "346,087",
+      "forks": "30,663",
+      "addStars": "580",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
@@ -416,12 +416,12 @@
     {
       "title": "physicsdolphin/nv-uefi-unlocker",
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,190",
-      "forks": "419",
-      "addStars": "541",
+      "stars": "5,790",
+      "forks": "450",
+      "addStars": "1,217",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/93106514?s=40&v=4",
@@ -456,9 +456,9 @@
       "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,560",
-      "forks": "406",
-      "addStars": "480",
+      "stars": "2,794",
+      "forks": "425",
+      "addStars": "600",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/117440161?s=40&v=4",
@@ -493,8 +493,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "277,911",
-      "forks": "63,895",
+      "stars": "278,187",
+      "forks": "63,946",
       "addStars": "779",
       "contributors": [
         {
@@ -530,8 +530,8 @@
       "description": "LIST OF ALL MY JAILBREAKS",
       "language": "",
       "languageColor": "",
-      "stars": "32,343",
-      "forks": "6,718",
+      "stars": "32,893",
+      "forks": "6,804",
       "addStars": "1,158",
       "contributors": [
         {

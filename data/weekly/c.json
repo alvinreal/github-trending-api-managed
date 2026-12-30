@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 13:18:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,8 +10,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,615",
-      "forks": "416",
+      "stars": "4,692",
+      "forks": "422",
       "addStars": "1,641",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "13,883",
-      "forks": "1,577",
+      "stars": "13,890",
+      "forks": "1,578",
       "addStars": "140",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,114",
-      "forks": "524",
+      "stars": "2,126",
+      "forks": "529",
       "addStars": "308",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,252",
-      "forks": "347",
+      "stars": "2,267",
+      "forks": "348",
       "addStars": "332",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,569",
-      "forks": "891",
+      "stars": "3,579",
+      "forks": "898",
       "addStars": "163",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,794",
-      "forks": "6,658",
+      "stars": "7,813",
+      "forks": "6,661",
       "addStars": "113",
       "contributors": [
         {
@@ -223,7 +223,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "4,191",
-      "forks": "1,869",
+      "forks": "1,870",
       "addStars": "8",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "10,165",
+      "stars": "10,167",
       "forks": "448",
       "addStars": "122",
       "contributors": [
@@ -296,8 +296,8 @@
       "description": "mGBA Game Boy Advance Emulator",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,765",
-      "forks": "1,240",
+      "stars": "7,766",
+      "forks": "1,241",
       "addStars": "65",
       "contributors": [
         {
@@ -334,7 +334,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "27,425",
-      "forks": "4,067",
+      "forks": "4,068",
       "addStars": "30",
       "contributors": [
         {
@@ -370,7 +370,7 @@
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,182",
+      "stars": "1,186",
       "forks": "111",
       "addStars": "107",
       "contributors": [
@@ -407,8 +407,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,968",
-      "forks": "13,861",
+      "stars": "29,979",
+      "forks": "13,869",
       "addStars": "158",
       "contributors": [
         {

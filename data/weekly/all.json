@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 13:18:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
   "items": [
     {
       "title": "Thysrael/Horizon",
@@ -10,8 +10,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,388",
-      "forks": "3,144",
+      "stars": "24,547",
+      "forks": "3,162",
       "addStars": "7,285",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,340",
-      "forks": "1,151",
+      "stars": "14,725",
+      "forks": "1,187",
       "addStars": "5,225",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,781",
-      "forks": "1,472",
+      "stars": "16,069",
+      "forks": "1,490",
       "addStars": "8,120",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,797",
-      "forks": "1,335",
+      "stars": "14,957",
+      "forks": "1,362",
       "addStars": "7,007",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "176,290",
-      "forks": "18,222",
+      "stars": "176,609",
+      "forks": "18,246",
       "addStars": "8,920",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "131,016",
-      "forks": "11,746",
+      "stars": "131,232",
+      "forks": "11,766",
       "addStars": "6,938",
       "contributors": [
         {
@@ -232,8 +232,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "89,340",
-      "forks": "7,206",
+      "stars": "89,673",
+      "forks": "7,225",
       "addStars": "3,455",
       "contributors": [
         {
@@ -264,8 +264,8 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,522",
-      "forks": "1,221",
+      "stars": "9,605",
+      "forks": "1,230",
       "addStars": "2,594",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "103,449",
-      "forks": "14,986",
+      "stars": "103,544",
+      "forks": "14,989",
       "addStars": "2,906",
       "contributors": [
         {
@@ -328,8 +328,8 @@
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "13,272",
-      "forks": "3,380",
+      "stars": "13,368",
+      "forks": "3,393",
       "addStars": "2,195",
       "contributors": [
         {
@@ -365,8 +365,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,615",
-      "forks": "416",
+      "stars": "4,691",
+      "forks": "422",
       "addStars": "1,641",
       "contributors": [
         {
@@ -402,8 +402,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "31,368",
-      "forks": "5,503",
+      "stars": "32,020",
+      "forks": "5,632",
       "addStars": "7,201",
       "contributors": [
         {
@@ -434,8 +434,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,147",
-      "forks": "1,038",
+      "stars": "16,351",
+      "forks": "1,051",
       "addStars": "5,743",
       "contributors": [
         {

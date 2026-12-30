@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 13:18:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
   "items": [
     {
       "title": "github-linguist/linguist",
@@ -10,8 +10,8 @@
       "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "13,929",
-      "forks": "5,611",
+      "stars": "13,933",
+      "forks": "5,613",
       "addStars": "76",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,293",
-      "forks": "22,382",
+      "stars": "59,302",
+      "forks": "22,380",
       "addStars": "163",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,951",
-      "forks": "4,416",
+      "stars": "50,952",
+      "forks": "4,418",
       "addStars": "105",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "11,310",
-      "forks": "461",
+      "stars": "11,316",
+      "forks": "462",
       "addStars": "111",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,973",
+      "stars": "50,980",
       "forks": "7,591",
       "addStars": "187",
       "contributors": [
@@ -175,8 +175,8 @@
       "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,731",
-      "forks": "6,096",
+      "stars": "42,732",
+      "forks": "6,097",
       "addStars": "43",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "The Ruby Programming Language",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "23,945",
-      "forks": "5,753",
+      "stars": "23,948",
+      "forks": "5,754",
       "addStars": "33",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "Metasploit Framework",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "39,945",
-      "forks": "15,140",
+      "stars": "39,947",
+      "forks": "15,139",
       "addStars": "82",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "15,915",
-      "forks": "5,345",
+      "stars": "15,916",
+      "forks": "5,344",
       "addStars": "18",
       "contributors": [
         {
@@ -324,7 +324,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "48,238",
-      "forks": "9,067",
+      "forks": "9,066",
       "addStars": "34",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "15,744",
+      "stars": "15,750",
       "forks": "14,035",
       "addStars": "12",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "Library packaging and distribution for Ruby.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "4,007",
+      "stars": "4,008",
       "forks": "1,998",
       "addStars": "5",
       "contributors": [
@@ -466,7 +466,7 @@
       "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "22,373",
+      "stars": "22,374",
       "forks": "12,331",
       "addStars": "19",
       "contributors": [
@@ -503,8 +503,8 @@
       "description": "🌐 Jekyll is a blog-aware static site generator in Ruby",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "51,847",
-      "forks": "10,324",
+      "stars": "51,849",
+      "forks": "10,321",
       "addStars": "24",
       "contributors": [
         {
@@ -541,7 +541,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "12,934",
-      "forks": "3,202",
+      "forks": "3,204",
       "addStars": "4",
       "contributors": [
         {
@@ -577,8 +577,8 @@
       "description": "Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "9,056",
-      "forks": "4,975",
+      "stars": "9,060",
+      "forks": "4,976",
       "addStars": "29",
       "contributors": [
         {
@@ -651,7 +651,7 @@
       "description": "🛒 Solidus, the open-source eCommerce framework for industry trailblazers.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "5,356",
+      "stars": "5,355",
       "forks": "1,410",
       "addStars": "3",
       "contributors": [
@@ -763,7 +763,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "1,087",
-      "forks": "270",
+      "forks": "271",
       "addStars": "4",
       "contributors": [
         {

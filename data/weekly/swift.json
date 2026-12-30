@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 13:18:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
   "items": [
     {
       "title": "LiveContainer/LiveContainer",
@@ -10,8 +10,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "16,223",
-      "forks": "1,563",
+      "stars": "16,245",
+      "forks": "1,564",
       "addStars": "427",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "307",
+      "stars": "309",
       "forks": "422",
       "addStars": "57",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,438",
-      "forks": "2,051",
+      "stars": "15,448",
+      "forks": "2,055",
       "addStars": "110",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,048",
+      "stars": "9,060",
       "forks": "518",
       "addStars": "305",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "122,095",
-      "forks": "12,106",
+      "stars": "122,120",
+      "forks": "12,131",
       "addStars": "596",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,779",
-      "forks": "3,697",
+      "stars": "9,784",
+      "forks": "3,699",
       "addStars": "105",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way you remember it.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "801",
-      "forks": "85",
+      "stars": "802",
+      "forks": "86",
       "addStars": "108",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "13,911",
-      "forks": "1,080",
+      "stars": "13,920",
+      "forks": "1,082",
       "addStars": "177",
       "contributors": [
         {
@@ -328,8 +328,8 @@
       "description": "Virtual machines for iOS and macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "37,692",
-      "forks": "1,963",
+      "stars": "37,700",
+      "forks": "1,965",
       "addStars": "260",
       "contributors": [
         {
@@ -365,8 +365,8 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "44,341",
-      "forks": "1,744",
+      "stars": "44,352",
+      "forks": "1,747",
       "addStars": "179",
       "contributors": [
         {

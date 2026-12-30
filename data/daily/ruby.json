@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Daily Trending",
   "description": "Daily Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 13:18:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
   "items": [
     {
       "title": "community/community",
@@ -10,9 +10,9 @@
       "description": "Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "9,056",
-      "forks": "4,975",
-      "addStars": "3",
+      "stars": "9,060",
+      "forks": "4,976",
+      "addStars": "7",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/92824518?s=40&v=4",
@@ -47,7 +47,7 @@
       "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "22,373",
+      "stars": "22,374",
       "forks": "12,331",
       "addStars": "3",
       "contributors": [
@@ -84,9 +84,9 @@
       "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "11,310",
-      "forks": "461",
-      "addStars": "23",
+      "stars": "11,316",
+      "forks": "462",
+      "addStars": "15",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3738638?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,293",
-      "forks": "22,382",
-      "addStars": "8",
+      "stars": "59,302",
+      "forks": "22,380",
+      "addStars": "13",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/47848?s=40&v=4",
@@ -148,50 +148,13 @@
       ]
     },
     {
-      "title": "antiwork/gumroad",
-      "url": "https://github.com/antiwork/gumroad",
-      "description": "See what sticks",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": "10,346",
-      "forks": "2,156",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/265388744?s=40&v=4",
-          "name": "gumclaw",
-          "url": "https://github.com/gumclaw"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52470719?s=40&v=4",
-          "name": "gianfrancopiana",
-          "url": "https://github.com/gianfrancopiana"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/106525?s=40&v=4",
-          "name": "ershad",
-          "url": "https://github.com/ershad"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/73281575?s=40&v=4",
-          "name": "nyomanjyotisa",
-          "url": "https://github.com/nyomanjyotisa"
-        }
-      ]
-    },
-    {
       "title": "discourse/discourse",
       "url": "https://github.com/discourse/discourse",
       "description": "A platform for community discussion. Free, open, simple.",
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "48,238",
-      "forks": "9,067",
+      "forks": "9,066",
       "addStars": "6",
       "contributors": [
         {
@@ -223,7 +186,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "1,087",
-      "forks": "270",
+      "forks": "271",
       "addStars": "0",
       "contributors": [
         {
@@ -260,7 +223,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "13,748",
-      "forks": "646",
+      "forks": "648",
       "addStars": "1",
       "contributors": [
         {
@@ -333,7 +296,7 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,973",
+      "stars": "50,980",
       "forks": "7,591",
       "addStars": "13",
       "contributors": [
@@ -361,7 +324,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "359",
-      "forks": "5,246",
+      "forks": "5,247",
       "addStars": "1",
       "contributors": [
         {
@@ -392,9 +355,9 @@
       "description": "A heavily modified RPG Maker XP game project that makes the game play like a Pokémon game. Not a full project in itself; this repo is to be added into an existing RMXP game project.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "402",
+      "stars": "403",
       "forks": "751",
-      "addStars": "1",
+      "addStars": "2",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20192187?s=40&v=4",
@@ -429,8 +392,8 @@
       "description": "The Ruby Programming Language",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "23,945",
-      "forks": "5,753",
+      "stars": "23,948",
+      "forks": "5,754",
       "addStars": "3",
       "contributors": [
         {
@@ -466,9 +429,9 @@
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "19,820",
-      "forks": "1,790",
-      "addStars": "27",
+      "stars": "19,828",
+      "forks": "1,793",
+      "addStars": "11",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/187772?s=40&v=4",
@@ -498,8 +461,8 @@
       "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,731",
-      "forks": "6,096",
+      "stars": "42,732",
+      "forks": "6,097",
       "addStars": "8",
       "contributors": [
         {
@@ -536,7 +499,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "12,934",
-      "forks": "3,202",
+      "forks": "3,204",
       "addStars": "1",
       "contributors": [
         {

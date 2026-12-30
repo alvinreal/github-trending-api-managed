@@ -3,7 +3,7 @@
     <title>GitHub C Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of C Languages in GitHub</description>
-    <pubDate>Wed, 30 Dec 2026 13:18:19 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 23:28:20 GMT</pubDate>
     <item>
       <title>Genymobile/scrcpy</title>
       <link>https://github.com/Genymobile/scrcpy</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Genymobile/scrcpy</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>159,661</stars>
-      <forks>14,594</forks>
+      <stars>159,725</stars>
+      <forks>14,601</forks>
       <addStars>3,755</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/antirez/ds4</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>25,379</stars>
-      <forks>2,485</forks>
+      <stars>25,387</stars>
+      <forks>2,487</forks>
       <addStars>967</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/libsdl-org/SDL</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>17,326</stars>
-      <forks>3,282</forks>
+      <stars>17,330</stars>
+      <forks>3,284</forks>
       <addStars>265</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/Gamer92000/echo-dot-assist</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>4,615</stars>
-      <forks>416</forks>
+      <stars>4,692</stars>
+      <forks>422</forks>
       <addStars>2,954</addStars>
       <contributors>
         <contributor>
@@ -163,8 +163,8 @@
       <guid>https://github.com/microsoft/PowerToys</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>143,265</stars>
-      <forks>8,811</forks>
+      <stars>143,291</stars>
+      <forks>8,812</forks>
       <addStars>2,077</addStars>
       <contributors>
         <contributor>
@@ -201,8 +201,8 @@
       <guid>https://github.com/valkey-io/valkey</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>28,195</stars>
-      <forks>1,643</forks>
+      <stars>28,205</stars>
+      <forks>1,646</forks>
       <addStars>413</addStars>
       <contributors>
         <contributor>
@@ -239,8 +239,8 @@
       <guid>https://github.com/VirtualBox/virtualbox</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>1,782</stars>
-      <forks>445</forks>
+      <stars>1,783</stars>
+      <forks>446</forks>
       <addStars>272</addStars>
       <contributors>
         <contributor>
@@ -277,8 +277,8 @@
       <guid>https://github.com/ESPARGOS/esp-sdr</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>2,252</stars>
-      <forks>347</forks>
+      <stars>2,267</stars>
+      <forks>348</forks>
       <addStars>844</addStars>
       <contributors>
         <contributor>
@@ -315,8 +315,8 @@
       <guid>https://github.com/madler/zlib</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>7,475</stars>
-      <forks>2,971</forks>
+      <stars>7,477</stars>
+      <forks>2,974</forks>
       <addStars>208</addStars>
       <contributors>
         <contributor>
@@ -353,7 +353,7 @@
       <guid>https://github.com/git/git</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>65,032</stars>
+      <stars>65,044</stars>
       <forks>28,804</forks>
       <addStars>670</addStars>
       <contributors>
@@ -391,7 +391,7 @@
       <guid>https://github.com/luka-dev/mib2q-carplay-rgi</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>860</stars>
+      <stars>863</stars>
       <forks>120</forks>
       <addStars>312</addStars>
       <contributors>
@@ -429,8 +429,8 @@
       <guid>https://github.com/openwrt/openwrt</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>29,968</stars>
-      <forks>13,861</forks>
+      <stars>29,979</stars>
+      <forks>13,869</forks>
       <addStars>613</addStars>
       <contributors>
         <contributor>
@@ -468,7 +468,7 @@
       <language>C</language>
       <languageColor>#555555</languageColor>
       <stars>27,425</stars>
-      <forks>4,067</forks>
+      <forks>4,068</forks>
       <addStars>80</addStars>
       <contributors>
         <contributor>
@@ -505,8 +505,8 @@
       <guid>https://github.com/tr4m0ryp/tr4mpass</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>2,114</stars>
-      <forks>524</forks>
+      <stars>2,126</stars>
+      <forks>529</forks>
       <addStars>520</addStars>
       <contributors>
         <contributor>
@@ -533,7 +533,7 @@
       <guid>https://github.com/Dr-TSNG/ZygiskNext</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>11,923</stars>
+      <stars>11,929</stars>
       <forks>654</forks>
       <addStars>732</addStars>
       <contributors>
@@ -556,8 +556,8 @@
       <guid>https://github.com/meta/zstd</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>28,602</stars>
-      <forks>2,801</forks>
+      <stars>28,603</stars>
+      <forks>2,802</forks>
       <addStars>338</addStars>
       <contributors>
         <contributor>
@@ -594,8 +594,8 @@
       <guid>https://github.com/HandBrake/HandBrake</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>25,656</stars>
-      <forks>1,814</forks>
+      <stars>25,663</stars>
+      <forks>1,818</forks>
       <addStars>534</addStars>
       <contributors>
         <contributor>

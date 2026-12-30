@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 13:18:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
   "items": [
     {
       "title": "leanprover-community/mathlib4",
@@ -10,8 +10,8 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,949",
-      "forks": "2,155",
+      "stars": "4,955",
+      "forks": "2,158",
       "addStars": "242",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,303",
-      "forks": "1,259",
+      "stars": "11,312",
+      "forks": "1,264",
       "addStars": "774",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,618",
-      "forks": "312",
+      "stars": "2,620",
+      "forks": "313",
       "addStars": "1,487",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,591",
-      "forks": "1,003",
+      "stars": "1,592",
+      "forks": "1,004",
       "addStars": "158",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,005",
-      "forks": "310",
+      "stars": "1,010",
+      "forks": "312",
       "addStars": "103",
       "contributors": [
         {
@@ -232,7 +232,7 @@
       "description": "Intuitive, type-safe expression quotations for Lean 4.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "116",
+      "stars": "115",
       "forks": "28",
       "addStars": "1",
       "contributors": [
@@ -343,7 +343,7 @@
       "description": "The \"batteries included\" extended library for the Lean programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "453",
+      "stars": "452",
       "forks": "185",
       "addStars": "10",
       "contributors": [
@@ -528,8 +528,8 @@
       "description": "The Lean Computer Science Library (CSLib)",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "936",
-      "forks": "266",
+      "stars": "937",
+      "forks": "268",
       "addStars": "75",
       "contributors": [
         {

@@ -3,7 +3,7 @@
     <title>GitHub Vim-script Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Vim-script Languages in GitHub</description>
-    <pubDate>Wed, 30 Dec 2026 13:18:19 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 23:28:20 GMT</pubDate>
     <item>
       <title>vim/vim</title>
       <link>https://github.com/vim/vim</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/vim/vim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>41,639</stars>
-      <forks>6,272</forks>
+      <stars>41,648</stars>
+      <forks>6,271</forks>
       <addStars>188</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/neovim/neovim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>104,663</stars>
-      <forks>7,412</forks>
+      <stars>104,684</stars>
+      <forks>7,413</forks>
       <addStars>328</addStars>
       <contributors>
         <contributor>
@@ -125,7 +125,7 @@
       <guid>https://github.com/preservim/nerdtree</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>20,091</stars>
+      <stars>20,090</stars>
       <forks>1,433</forks>
       <addStars>4</addStars>
       <contributors>
@@ -277,7 +277,7 @@
       <guid>https://github.com/github/copilot.vim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>11,736</stars>
+      <stars>11,737</stars>
       <forks>857</forks>
       <addStars>5</addStars>
       <contributors>

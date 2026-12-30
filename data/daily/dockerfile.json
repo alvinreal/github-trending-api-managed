@@ -2,7 +2,7 @@
   "title": "GitHub Dockerfile Languages Daily Trending",
   "description": "Daily Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 13:18:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
   "items": [
     {
       "title": "goldbergyoni/nodebestpractices",
@@ -10,9 +10,9 @@
       "description": "✅ The Node.js best practices list (July 2026)",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "105,823",
-      "forks": "10,677",
-      "addStars": "9",
+      "stars": "105,824",
+      "forks": "10,676",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8571500?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "21,720",
-      "forks": "4,842",
-      "addStars": "15",
+      "stars": "21,724",
+      "forks": "4,843",
+      "addStars": "16",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5711185?s=40&v=4",
@@ -134,7 +134,7 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "301",
-      "forks": "2,222",
+      "forks": "2,224",
       "addStars": "0",
       "contributors": [
         {
@@ -166,7 +166,7 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "321",
-      "forks": "75",
+      "forks": "76",
       "addStars": "0",
       "contributors": [
         {
@@ -193,7 +193,7 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "433",
-      "forks": "773",
+      "forks": "774",
       "addStars": "1",
       "contributors": [
         {
@@ -230,7 +230,7 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "30",
-      "forks": "4,214",
+      "forks": "4,218",
       "addStars": "0",
       "contributors": [
         {
@@ -247,7 +247,7 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "46",
-      "forks": "1,252",
+      "forks": "1,253",
       "addStars": "0",
       "contributors": [
         {
@@ -337,7 +337,7 @@
       "description": "Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "23,925",
+      "stars": "23,927",
       "forks": "1,185",
       "addStars": "13",
       "contributors": [

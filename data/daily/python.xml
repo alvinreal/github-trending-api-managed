@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Python Languages in GitHub</description>
-    <pubDate>Wed, 30 Dec 2026 13:18:19 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 23:28:20 GMT</pubDate>
     <item>
       <title>0x0funky/agent-sprite-forge</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/0x0funky/agent-sprite-forge</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>14,354</stars>
-      <forks>1,154</forks>
+      <stars>14,731</stars>
+      <forks>1,188</forks>
       <addStars>2,252</addStars>
       <contributors>
         <contributor>
@@ -49,9 +49,9 @@
       <guid>https://github.com/OpenBMB/VoxCPM</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>46,395</stars>
-      <forks>5,256</forks>
-      <addStars>864</addStars>
+      <stars>46,668</stars>
+      <forks>5,282</forks>
+      <addStars>487</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/63361337?s=40&amp;v=4</avatar>
@@ -87,8 +87,8 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>31,386</stars>
-      <forks>5,504</forks>
+      <stars>32,031</stars>
+      <forks>5,633</forks>
       <addStars>2,028</addStars>
       <contributors>
         <contributor>
@@ -120,9 +120,9 @@
       <guid>https://github.com/opendatalab/MinerU</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>89,351</stars>
-      <forks>7,207</forks>
-      <addStars>1,025</addStars>
+      <stars>89,684</stars>
+      <forks>7,226</forks>
+      <addStars>487</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/11393164?s=40&amp;v=4</avatar>
@@ -153,9 +153,9 @@
       <guid>https://github.com/yushui2022/Moltskin-Browser</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>2,564</stars>
-      <forks>406</forks>
-      <addStars>480</addStars>
+      <stars>2,796</stars>
+      <forks>425</forks>
+      <addStars>600</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/117440161?s=40&amp;v=4</avatar>
@@ -191,8 +191,8 @@
       <guid>https://github.com/NousResearch/hermes-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>277,914</stars>
-      <forks>63,895</forks>
+      <stars>278,194</stars>
+      <forks>63,948</forks>
       <addStars>779</addStars>
       <contributors>
         <contributor>
@@ -229,9 +229,9 @@
       <guid>https://github.com/bytedance/deer-flow</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>87,661</stars>
-      <forks>12,557</forks>
-      <addStars>401</addStars>
+      <stars>87,815</stars>
+      <forks>12,580</forks>
+      <addStars>335</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/219644?s=40&amp;v=4</avatar>
@@ -267,9 +267,9 @@
       <guid>https://github.com/0x4m4/hexstrike-ai</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>17,416</stars>
-      <forks>3,517</forks>
-      <addStars>161</addStars>
+      <stars>17,502</stars>
+      <forks>3,541</forks>
+      <addStars>201</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/127080303?s=40&amp;v=4</avatar>
@@ -290,8 +290,8 @@
       <guid>https://github.com/Panniantong/Agent-Reach</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>131,021</stars>
-      <forks>11,747</forks>
+      <stars>131,233</stars>
+      <forks>11,767</forks>
       <addStars>1,464</addStars>
       <contributors>
         <contributor>
@@ -328,8 +328,8 @@
       <guid>https://github.com/tradermonty/claude-trading-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>11,451</stars>
-      <forks>1,599</forks>
+      <stars>11,475</stars>
+      <forks>1,602</forks>
       <addStars>67</addStars>
       <contributors>
         <contributor>
@@ -355,52 +355,14 @@
       </contributors>
     </item>
     <item>
-      <title>DenisSergeevitch/ex-ussr-kinship-research</title>
-      <link>https://github.com/DenisSergeevitch/ex-ussr-kinship-research</link>
-      <description>Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.</description>
-      <guid>https://github.com/DenisSergeevitch/ex-ussr-kinship-research</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>3,893</stars>
-      <forks>407</forks>
-      <addStars>126</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2140110?s=40&amp;v=4</avatar>
-          <name>DenisSergeevitch</name>
-          <url>https://github.com/DenisSergeevitch</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20667257?s=40&amp;v=4</avatar>
-          <name>RomanSytnyk</name>
-          <url>https://github.com/RomanSytnyk</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3796512?s=40&amp;v=4</avatar>
-          <name>sergey-nechaev</name>
-          <url>https://github.com/sergey-nechaev</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/333687654?s=40&amp;v=4</avatar>
-          <name>vagnerjz-droid</name>
-          <url>https://github.com/vagnerjz-droid</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>unslothai/unsloth</title>
       <link>https://github.com/unslothai/unsloth</link>
       <description>Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.</description>
       <guid>https://github.com/unslothai/unsloth</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>85,830</stars>
-      <forks>8,064</forks>
+      <stars>85,995</stars>
+      <forks>8,076</forks>
       <addStars>154</addStars>
       <contributors>
         <contributor>
@@ -432,8 +394,8 @@
       <guid>https://github.com/earthtojake/text-to-cad</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>29,610</stars>
-      <forks>2,837</forks>
+      <stars>29,630</stars>
+      <forks>2,840</forks>
       <addStars>73</addStars>
       <contributors>
         <contributor>
@@ -460,9 +422,9 @@
       <guid>https://github.com/psf/black</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>42,363</stars>
-      <forks>3,174</forks>
-      <addStars>8</addStars>
+      <stars>42,370</stars>
+      <forks>3,178</forks>
+      <addStars>7</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/55281?s=40&amp;v=4</avatar>
@@ -493,8 +455,8 @@
       <guid>https://github.com/NVIDIA/SkillSpector</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>31,217</stars>
-      <forks>2,877</forks>
+      <stars>31,255</stars>
+      <forks>2,883</forks>
       <addStars>121</addStars>
       <contributors>
         <contributor>
@@ -526,8 +488,8 @@
       <guid>https://github.com/rlaope/oh-my-hermes</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>6,959</stars>
-      <forks>598</forks>
+      <stars>6,978</stars>
+      <forks>599</forks>
       <addStars>25</addStars>
       <contributors>
         <contributor>

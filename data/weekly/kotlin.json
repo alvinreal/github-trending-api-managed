@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 13:18:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
   "items": [
     {
       "title": "andreknieriem/open-headunit",
@@ -10,8 +10,8 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,098",
-      "forks": "435",
+      "stars": "4,111",
+      "forks": "436",
       "addStars": "188",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,948",
-      "forks": "601",
+      "stars": "11,958",
+      "forks": "604",
       "addStars": "233",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,339",
-      "forks": "426",
+      "stars": "12,465",
+      "forks": "429",
       "addStars": "2,251",
       "contributors": [
         {
@@ -106,13 +106,35 @@
       ]
     },
     {
+      "title": "cx342662/CatTV",
+      "url": "https://github.com/cx342662/CatTV",
+      "description": "",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "942",
+      "forks": "89",
+      "addStars": "275",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/173689563?s=40&v=4",
+          "name": "XiaochangXu",
+          "url": "https://github.com/XiaochangXu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/97395177?s=40&v=4",
+          "name": "cx342662",
+          "url": "https://github.com/cx342662"
+        }
+      ]
+    },
+    {
       "title": "fw867/hypercar",
       "url": "https://github.com/fw867/hypercar",
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "644",
-      "forks": "104",
+      "stars": "652",
+      "forks": "107",
       "addStars": "153",
       "contributors": [
         {
@@ -148,8 +170,8 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,818",
-      "forks": "1,350",
+      "stars": "11,825",
+      "forks": "1,352",
       "addStars": "113",
       "contributors": [
         {
@@ -185,8 +207,8 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,219",
-      "forks": "204",
+      "stars": "1,323",
+      "forks": "212",
       "addStars": "163",
       "contributors": [
         {
@@ -222,8 +244,8 @@
       "description": "Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U and Stalker portals, EPG, catch-up TV, profiles and downloads.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,163",
-      "forks": "258",
+      "stars": "1,170",
+      "forks": "261",
       "addStars": "175",
       "contributors": [
         {
@@ -254,7 +276,7 @@
       "description": "An open-source reimplementation of the phone side of Android Auto",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,023",
+      "stars": "1,026",
       "forks": "110",
       "addStars": "181",
       "contributors": [
@@ -291,8 +313,8 @@
       "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "15,117",
-      "forks": "1,952",
+      "stars": "15,124",
+      "forks": "1,951",
       "addStars": "234",
       "contributors": [
         {
@@ -328,7 +350,7 @@
       "description": "Auto-battle app for F/GO Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,550",
+      "stars": "2,551",
       "forks": "405",
       "addStars": "35",
       "contributors": [
@@ -355,8 +377,8 @@
       "description": "The Magic Mask for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "65,229",
-      "forks": "20,047",
+      "stars": "65,243",
+      "forks": "20,051",
       "addStars": "230",
       "contributors": [
         {
@@ -392,8 +414,8 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "6,327",
-      "forks": "1,137",
+      "stars": "6,329",
+      "forks": "1,138",
       "addStars": "155",
       "contributors": [
         {
@@ -419,8 +441,8 @@
       "description": "Source code of extensions in https://github.com/keiyoushi/extensions",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,032",
-      "forks": "1,955",
+      "stars": "5,035",
+      "forks": "1,956",
       "addStars": "28",
       "contributors": [
         {
