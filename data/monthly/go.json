@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Monthly Trending",
   "description": "Monthly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "BaaRai/ARTEX",
@@ -10,8 +10,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "58,673",
-      "forks": "21,072",
+      "stars": "58,723",
+      "forks": "21,089",
       "addStars": "32,580",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "66,250",
+      "stars": "66,251",
       "forks": "6,446",
       "addStars": "733",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "202,797",
-      "forks": "13,921",
+      "stars": "202,801",
+      "forks": "13,923",
       "addStars": "6,567",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "42,040",
+      "stars": "42,041",
       "forks": "3,798",
       "addStars": "2,463",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "62,371",
+      "stars": "62,375",
       "forks": "8,192",
       "addStars": "4,127",
       "contributors": [
@@ -259,8 +259,8 @@
       "description": "Open Source Continuous File Synchronization",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "92,320",
-      "forks": "5,731",
+      "stars": "92,322",
+      "forks": "5,733",
       "addStars": "1,676",
       "contributors": [
         {
@@ -334,7 +334,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "4,595",
-      "forks": "2,641",
+      "forks": "2,642",
       "addStars": "1,834",
       "contributors": [
         {
@@ -407,7 +407,7 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "41,503",
+      "stars": "41,504",
       "forks": "1,150",
       "addStars": "1,701",
       "contributors": [
@@ -440,7 +440,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "62,043",
-      "forks": "5,976",
+      "forks": "5,975",
       "addStars": "858",
       "contributors": [
         {
@@ -476,8 +476,8 @@
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "30,670",
-      "forks": "2,010",
+      "stars": "30,673",
+      "forks": "2,011",
       "addStars": "2,621",
       "contributors": [
         {
@@ -545,7 +545,7 @@
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,544",
+      "stars": "47,545",
       "forks": "2,703",
       "addStars": "1,402",
       "contributors": [
@@ -572,7 +572,7 @@
       "description": "Fast, secure, efficient backup program",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "38,372",
+      "stars": "38,374",
       "forks": "2,083",
       "addStars": "950",
       "contributors": [
@@ -631,7 +631,7 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "191,902",
+      "stars": "191,903",
       "forks": "20,013",
       "addStars": "4,139",
       "contributors": [
@@ -668,8 +668,8 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "96,865",
-      "forks": "11,878",
+      "stars": "96,880",
+      "forks": "11,880",
       "addStars": "1,815",
       "contributors": [
         {
@@ -705,7 +705,7 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,909",
+      "stars": "47,911",
       "forks": "9,507",
       "addStars": "905",
       "contributors": [
@@ -806,7 +806,7 @@
       "description": "The Prometheus monitoring system and time series database.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "68,533",
+      "stars": "68,535",
       "forks": "11,235",
       "addStars": "1,032",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Daily Trending",
   "description": "Daily Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -111,7 +111,7 @@
       "description": "The Cloud-Native API Gateway and AI Gateway",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "17,492",
+      "stars": "17,493",
       "forks": "3,057",
       "addStars": "3",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "Improve viewing Markdown in Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,367",
+      "stars": "5,368",
       "forks": "166",
       "addStars": "4",
       "contributors": [

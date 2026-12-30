@@ -2,7 +2,7 @@
   "title": "GitHub Yaml Languages Monthly Trending",
   "description": "Monthly Trending of Yaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "aquaproj/aqua-registry",
@@ -37,8 +37,8 @@
       "description": "GTFOBins is a curated list of Unix-like executables that can be used to bypass local security restrictions in misconfigured systems.",
       "language": "YAML",
       "languageColor": "#cb171e",
-      "stars": "14,045",
-      "forks": "1,756",
+      "stars": "14,046",
+      "forks": "1,757",
       "addStars": "138",
       "contributors": [
         {

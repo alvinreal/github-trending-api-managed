@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "fastrepl/anarlog",
@@ -10,7 +10,7 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,396",
+      "stars": "15,398",
       "forks": "1,117",
       "addStars": "2,379",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,514",
+      "stars": "10,515",
       "forks": "634",
       "addStars": "1,132",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "44,284",
-      "forks": "1,410",
+      "stars": "44,345",
+      "forks": "1,411",
       "addStars": "10,896",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "122,503",
+      "stars": "122,504",
       "forks": "16,273",
       "addStars": "702",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,983",
+      "stars": "32,984",
       "forks": "4,602",
       "addStars": "432",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,521",
-      "forks": "2,230",
+      "stars": "5,566",
+      "forks": "2,233",
       "addStars": "4,352",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "36,846",
-      "forks": "1,346",
+      "stars": "36,850",
+      "forks": "1,347",
       "addStars": "364",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,502",
-      "forks": "438",
+      "stars": "4,503",
+      "forks": "439",
       "addStars": "100",
       "contributors": [
         {
@@ -370,8 +370,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,397",
-      "forks": "734",
+      "stars": "15,398",
+      "forks": "735",
       "addStars": "1,424",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,841",
+      "stars": "110,843",
       "forks": "14,261",
       "addStars": "1,485",
       "contributors": [

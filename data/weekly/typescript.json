@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Weekly Trending",
   "description": "Weekly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "Leonxlnx/cinetic",
@@ -10,8 +10,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,972",
-      "forks": "1,022",
+      "stars": "16,000",
+      "forks": "1,023",
       "addStars": "5,743",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,782",
+      "stars": "8,786",
       "forks": "783",
       "addStars": "1,075",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,635",
+      "stars": "6,637",
       "forks": "989",
       "addStars": "1,899",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "13,160",
-      "forks": "3,363",
+      "stars": "13,166",
+      "forks": "3,365",
       "addStars": "2,195",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "124,784",
-      "forks": "8,141",
+      "stars": "124,787",
+      "forks": "8,140",
       "addStars": "1,230",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "130,575",
-      "forks": "17,023",
+      "stars": "130,582",
+      "forks": "17,026",
       "addStars": "2,224",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "An enterprise-class UI design language and React UI library",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "100,834",
+      "stars": "100,836",
       "forks": "54,652",
       "addStars": "141",
       "contributors": [
@@ -334,7 +334,7 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": "49,401",
-      "forks": "5,297",
+      "forks": "5,298",
       "addStars": "147",
       "contributors": [
         {
@@ -503,8 +503,8 @@
       "description": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,808",
-      "forks": "242",
+      "stars": "8,820",
+      "forks": "243",
       "addStars": "2,001",
       "contributors": [
         {
@@ -541,7 +541,7 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": "52,899",
-      "forks": "13,301",
+      "forks": "13,302",
       "addStars": "43",
       "contributors": [
         {
@@ -572,13 +572,50 @@
       ]
     },
     {
+      "title": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "9,840",
+      "forks": "1,486",
+      "addStars": "1,025",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12794925?s=40&v=4",
+          "name": "agegr",
+          "url": "https://github.com/agegr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/190373053?s=40&v=4",
+          "name": "shani-singh1",
+          "url": "https://github.com/shani-singh1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/143140385?s=40&v=4",
+          "name": "Zhangs-11",
+          "url": "https://github.com/Zhangs-11"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ]
+    },
+    {
       "title": "chakra-ui/chakra-ui",
       "url": "https://github.com/chakra-ui/chakra-ui",
       "description": "Chakra UI is a component system for building SaaS products with speed ⚡️",
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": "40,843",
-      "forks": "3,682",
+      "forks": "3,681",
       "addStars": "27",
       "contributors": [
         {
@@ -609,8 +646,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "224,159",
-      "forks": "14,660",
+      "stars": "224,280",
+      "forks": "14,663",
       "addStars": "18,635",
       "contributors": [
         {
@@ -646,8 +683,8 @@
       "description": "Web framework built on Web Standards",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,722",
-      "forks": "1,669",
+      "stars": "33,723",
+      "forks": "1,670",
       "addStars": "166",
       "contributors": [
         {

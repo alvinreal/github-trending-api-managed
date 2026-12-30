@@ -2,7 +2,7 @@
   "title": "GitHub C# Languages Monthly Trending",
   "description": "Monthly Trending of C# Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "JustVugg/colibri",
@@ -47,7 +47,7 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,557",
+      "stars": "3,558",
       "forks": "270",
       "addStars": "64",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "43,936",
-      "forks": "7,626",
+      "stars": "43,937",
+      "forks": "7,625",
       "addStars": "14",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "🩷 💘C × SDL3 × OpenGL — Three Mysterious Forces, United as One! Bong~ Bongocat!!!Don't be shy, Join Here🧸: https://discord.gg/vf8jqnattk",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,463",
+      "stars": "4,467",
       "forks": "135",
       "addStars": "30",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,007",
+      "stars": "3,008",
       "forks": "514",
       "addStars": "33",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "6,339",
+      "stars": "6,340",
       "forks": "371",
       "addStars": "28",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "Playstation 4/5 DNS proxy server",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "939",
+      "stars": "940",
       "forks": "45",
       "addStars": "21",
       "contributors": [

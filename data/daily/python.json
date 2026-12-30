@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "0x0funky/agent-sprite-forge",
@@ -10,8 +10,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,795",
-      "forks": "1,120",
+      "stars": "13,875",
+      "forks": "1,123",
       "addStars": "2,086",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,915",
-      "forks": "5,438",
+      "stars": "30,979",
+      "forks": "5,446",
       "addStars": "2,508",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,170",
-      "forks": "3,115",
+      "stars": "24,205",
+      "forks": "3,117",
       "addStars": "1,197",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "130,736",
-      "forks": "11,725",
+      "stars": "130,776",
+      "forks": "11,726",
       "addStars": "1,676",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "277,739",
-      "forks": "63,867",
+      "stars": "277,753",
+      "forks": "63,868",
       "addStars": "390",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "87,588",
-      "forks": "12,543",
+      "stars": "87,595",
+      "forks": "12,544",
       "addStars": "401",
       "contributors": [
         {
@@ -227,7 +227,7 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "82,816",
+      "stars": "82,821",
       "forks": "12,794",
       "addStars": "216",
       "contributors": [
@@ -259,8 +259,8 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "46,270",
-      "forks": "5,242",
+      "stars": "46,274",
+      "forks": "5,244",
       "addStars": "864",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "40,122",
+      "stars": "40,124",
       "forks": "2,849",
       "addStars": "103",
       "contributors": [
@@ -328,7 +328,7 @@
       "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "83,336",
+      "stars": "83,345",
       "forks": "9,888",
       "addStars": "268",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,394",
+      "stars": "2,418",
       "forks": "386",
       "addStars": "480",
       "contributors": [
@@ -397,8 +397,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "89,174",
-      "forks": "7,204",
+      "stars": "89,194",
+      "forks": "7,205",
       "addStars": "1,025",
       "contributors": [
         {
@@ -429,7 +429,7 @@
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "82,486",
+      "stars": "82,489",
       "forks": "10,655",
       "addStars": "62",
       "contributors": [
@@ -466,8 +466,8 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "17,361",
-      "forks": "3,506",
+      "stars": "17,369",
+      "forks": "3,507",
       "addStars": "161",
       "contributors": [
         {
@@ -489,7 +489,7 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": "249",
-      "forks": "73",
+      "forks": "74",
       "addStars": "24",
       "contributors": [
         {

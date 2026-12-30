@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Rust Languages in GitHub</description>
-    <pubDate>Wed, 30 Dec 2026 07:18:23 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 07:53:19 GMT</pubDate>
     <item>
       <title>fastrepl/anarlog</title>
       <link>https://github.com/fastrepl/anarlog</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,396</stars>
+      <stars>15,398</stars>
       <forks>1,117</forks>
       <addStars>2,379</addStars>
       <contributors>
@@ -44,7 +44,7 @@
       <guid>https://github.com/pydantic/monty</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>10,514</stars>
+      <stars>10,515</stars>
       <forks>634</forks>
       <addStars>1,132</addStars>
       <contributors>
@@ -82,8 +82,8 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>44,284</stars>
-      <forks>1,410</forks>
+      <stars>44,345</stars>
+      <forks>1,411</forks>
       <addStars>10,896</addStars>
       <contributors>
         <contributor>
@@ -120,7 +120,7 @@
       <guid>https://github.com/rust-lang/rust</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>122,503</stars>
+      <stars>122,504</stars>
       <forks>16,273</forks>
       <addStars>702</addStars>
       <contributors>
@@ -158,7 +158,7 @@
       <guid>https://github.com/nautechsystems/nautilus_trader</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>32,983</stars>
+      <stars>32,984</stars>
       <forks>4,602</forks>
       <addStars>432</addStars>
       <contributors>
@@ -196,8 +196,8 @@
       <guid>https://github.com/thisnick/agent-wechat</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,521</stars>
-      <forks>2,230</forks>
+      <stars>5,566</stars>
+      <forks>2,233</forks>
       <addStars>4,352</addStars>
       <contributors>
         <contributor>
@@ -229,8 +229,8 @@
       <guid>https://github.com/qarmin/czkawka</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>36,846</stars>
-      <forks>1,346</forks>
+      <stars>36,850</stars>
+      <forks>1,347</forks>
       <addStars>364</addStars>
       <contributors>
         <contributor>
@@ -267,8 +267,8 @@
       <guid>https://github.com/NVIDIA/cuda-rust</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>4,502</stars>
-      <forks>438</forks>
+      <stars>4,503</stars>
+      <forks>439</forks>
       <addStars>100</addStars>
       <contributors>
         <contributor>
@@ -381,8 +381,8 @@
       <guid>https://github.com/anomalyco/rune</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,397</stars>
-      <forks>734</forks>
+      <stars>15,398</stars>
+      <forks>735</forks>
       <addStars>1,424</addStars>
       <contributors>
         <contributor>
@@ -414,7 +414,7 @@
       <guid>https://github.com/ruvnet/RuView</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>110,841</stars>
+      <stars>110,843</stars>
       <forks>14,261</forks>
       <addStars>1,485</addStars>
       <contributors>

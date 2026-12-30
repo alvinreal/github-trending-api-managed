@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "Genymobile/scrcpy",
@@ -10,8 +10,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "159,631",
-      "forks": "14,592",
+      "stars": "159,633",
+      "forks": "14,593",
       "addStars": "3,755",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "143,246",
+      "stars": "143,250",
       "forks": "8,811",
       "addStars": "2,077",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,588",
+      "stars": "4,591",
       "forks": "413",
       "addStars": "2,954",
       "contributors": [
@@ -306,8 +306,8 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "65,031",
-      "forks": "28,803",
+      "stars": "65,032",
+      "forks": "28,804",
       "addStars": "670",
       "contributors": [
         {
@@ -381,7 +381,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "29,966",
-      "forks": "13,857",
+      "forks": "13,856",
       "addStars": "613",
       "contributors": [
         {
@@ -444,7 +444,7 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,912",
+      "stars": "11,913",
       "forks": "654",
       "addStars": "732",
       "contributors": [
@@ -457,43 +457,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/52071314?s=40&v=4",
           "name": "Dr-TSNG",
           "url": "https://github.com/Dr-TSNG"
-        }
-      ]
-    },
-    {
-      "title": "bol-van/zapret2",
-      "url": "https://github.com/bol-van/zapret2",
-      "description": "anti-dpi software",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "7,133",
-      "forks": "354",
-      "addStars": "663",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9076680?s=40&v=4",
-          "name": "bol-van",
-          "url": "https://github.com/bol-van"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/50713272?s=40&v=4",
-          "name": "Pavel4e5",
-          "url": "https://github.com/Pavel4e5"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/164490047?s=40&v=4",
-          "name": "sasha-spb-ru",
-          "url": "https://github.com/sasha-spb-ru"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/162756409?s=40&v=4",
-          "name": "goodrussian666",
-          "url": "https://github.com/goodrussian666"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20772987?s=40&v=4",
-          "name": "maxsupermanhd",
-          "url": "https://github.com/maxsupermanhd"
         }
       ]
     },
@@ -540,7 +503,7 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,653",
+      "stars": "25,652",
       "forks": "1,814",
       "addStars": "534",
       "contributors": [
@@ -609,7 +572,7 @@
       "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,989",
+      "stars": "11,988",
       "forks": "672",
       "addStars": "629",
       "contributors": [

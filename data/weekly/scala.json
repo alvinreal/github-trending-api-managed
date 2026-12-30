@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Weekly Trending",
   "description": "Weekly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "NVIDIA/cudf-spark",
@@ -48,7 +48,7 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "7,502",
-      "forks": "1,022",
+      "forks": "1,023",
       "addStars": "11",
       "contributors": [
         {
@@ -370,7 +370,7 @@
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "19,229",
+      "stars": "19,230",
       "forks": "2,887",
       "addStars": "44",
       "contributors": [
@@ -656,7 +656,7 @@
       "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "74,163",
+      "stars": "74,162",
       "forks": "13,194",
       "addStars": "41",
       "contributors": [

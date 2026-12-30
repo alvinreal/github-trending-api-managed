@@ -3,7 +3,7 @@
     <title>GitHub Vim-script Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Vim-script Languages in GitHub</description>
-    <pubDate>Wed, 30 Dec 2026 07:18:23 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 07:53:19 GMT</pubDate>
     <item>
       <title>neovim/neovim</title>
       <link>https://github.com/neovim/neovim</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/neovim/neovim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>104,652</stars>
+      <stars>104,653</stars>
       <forks>7,412</forks>
       <addStars>1,410</addStars>
       <contributors>
@@ -49,7 +49,7 @@
       <guid>https://github.com/vim/vim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>41,639</stars>
+      <stars>41,640</stars>
       <forks>6,272</forks>
       <addStars>516</addStars>
       <contributors>
@@ -126,7 +126,7 @@
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
       <stars>35,787</stars>
-      <forks>1,928</forks>
+      <forks>1,927</forks>
       <addStars>41</addStars>
       <contributors>
         <contributor>
@@ -556,7 +556,7 @@
       <guid>https://github.com/morhetz/gruvbox</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>15,883</stars>
+      <stars>15,882</stars>
       <forks>1,118</forks>
       <addStars>65</addStars>
       <contributors>

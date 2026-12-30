@@ -3,7 +3,7 @@
     <title>GitHub Java Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Java Languages in GitHub</description>
-    <pubDate>Wed, 30 Dec 2026 07:18:23 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 07:53:19 GMT</pubDate>
     <item>
       <title>apache/kafka</title>
       <link>https://github.com/apache/kafka</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/apache/kafka</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>34,569</stars>
+      <stars>34,570</stars>
       <forks>15,828</forks>
       <addStars>193</addStars>
       <contributors>
@@ -87,7 +87,7 @@
       <guid>https://github.com/keycloak/keycloak</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>38,810</stars>
+      <stars>38,811</stars>
       <forks>9,462</forks>
       <addStars>295</addStars>
       <contributors>
@@ -121,7 +121,7 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>14,377</stars>
-      <forks>1,994</forks>
+      <forks>1,995</forks>
       <addStars>142</addStars>
       <contributors>
         <contributor>
@@ -196,7 +196,7 @@
       <guid>https://github.com/quarkusio/quarkus</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>16,063</stars>
+      <stars>16,064</stars>
       <forks>3,467</forks>
       <addStars>19</addStars>
       <contributors>
@@ -268,7 +268,7 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>60,389</stars>
-      <forks>39,896</forks>
+      <forks>39,913</forks>
       <addStars>32</addStars>
       <contributors>
         <contributor>
@@ -382,7 +382,7 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>9,705</stars>
-      <forks>4,542</forks>
+      <forks>4,541</forks>
       <addStars>13</addStars>
       <contributors>
         <contributor>
@@ -567,7 +567,7 @@
       <language>Java</language>
       <languageColor>#b07219</languageColor>
       <stars>3,480</stars>
-      <forks>1,492</forks>
+      <forks>1,493</forks>
       <addStars>4</addStars>
       <contributors>
         <contributor>

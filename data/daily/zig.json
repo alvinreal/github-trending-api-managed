@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Daily Trending",
   "description": "Daily Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,7 +10,7 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "44,085",
+      "stars": "44,084",
       "forks": "2,275",
       "addStars": "51",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,686",
+      "stars": "17,687",
       "forks": "964",
       "addStars": "8",
       "contributors": [
@@ -328,7 +328,7 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,914",
+      "stars": "2,915",
       "forks": "632",
       "addStars": "11",
       "contributors": [

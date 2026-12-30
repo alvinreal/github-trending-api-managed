@@ -2,7 +2,7 @@
   "title": "GitHub Emacs-lisp Languages Monthly Trending",
   "description": "Monthly Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "emacs-lsp/lsp-mode",
@@ -196,7 +196,7 @@
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
       "stars": "40,005",
-      "forks": "12,895",
+      "forks": "12,894",
       "addStars": "159",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "A machine learning accelerator core designed for energy-efficient AI at the edge.",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "2,788",
+      "stars": "2,789",
       "forks": "403",
       "addStars": "64",
       "contributors": [

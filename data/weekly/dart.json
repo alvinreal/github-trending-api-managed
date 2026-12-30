@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Weekly Trending",
   "description": "Weekly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,7 +10,7 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "107,300",
+      "stars": "107,307",
       "forks": "6,330",
       "addStars": "1,679",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "85,150",
+      "stars": "85,213",
       "forks": "3,525",
       "addStars": "15,216",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "22,939",
+      "stars": "22,940",
       "forks": "2,022",
       "addStars": "523",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,464",
+      "stars": "31,465",
       "forks": "2,051",
       "addStars": "225",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,275",
+      "stars": "23,277",
       "forks": "801",
       "addStars": "335",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Featuring powerful AI capabilities and supporting various e-book formats, it makes reading smarter and more focused.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,556",
+      "stars": "9,557",
       "forks": "719",
       "addStars": "68",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "3,193",
+      "stars": "3,194",
       "forks": "450",
       "addStars": "84",
       "contributors": [
@@ -414,7 +414,7 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,573",
+      "stars": "35,572",
       "forks": "3,401",
       "addStars": "298",
       "contributors": [

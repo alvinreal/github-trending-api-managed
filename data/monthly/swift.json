@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "jaywcjlove/awesome-mac",
@@ -10,8 +10,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "122,074",
-      "forks": "12,093",
+      "stars": "122,079",
+      "forks": "12,095",
       "addStars": "2,472",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,760",
+      "stars": "70,759",
       "forks": "10,965",
       "addStars": "251",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,033",
-      "forks": "516",
+      "stars": "9,035",
+      "forks": "517",
       "addStars": "1,039",
       "contributors": [
         {
@@ -291,7 +291,7 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "20,134",
+      "stars": "20,141",
       "forks": "1,476",
       "addStars": "4,013",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "16,205",
+      "stars": "16,207",
       "forks": "1,561",
       "addStars": "1,403",
       "contributors": [
@@ -439,7 +439,7 @@
       "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,491",
+      "stars": "3,492",
       "forks": "594",
       "addStars": "157",
       "contributors": [
@@ -476,7 +476,7 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "30,588",
+      "stars": "30,589",
       "forks": "1,087",
       "addStars": "267",
       "contributors": [
@@ -513,7 +513,7 @@
       "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "54,471",
+      "stars": "54,472",
       "forks": "7,034",
       "addStars": "380",
       "contributors": [
@@ -550,7 +550,7 @@
       "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,360",
+      "stars": "8,361",
       "forks": "518",
       "addStars": "167",
       "contributors": [

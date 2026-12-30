@@ -2,7 +2,7 @@
   "title": "GitHub Common-lisp Languages Weekly Trending",
   "description": "Weekly Trending of Common-lisp Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "open-goal/jak-project",
@@ -10,7 +10,7 @@
       "description": "Reviving the language that brought us the Jak & Daxter Series",
       "language": "Common Lisp",
       "languageColor": "#3fb68b",
-      "stars": "3,715",
+      "stars": "3,716",
       "forks": "282",
       "addStars": "13",
       "contributors": [

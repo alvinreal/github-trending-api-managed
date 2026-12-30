@@ -3,7 +3,7 @@
     <title>GitHub Typescript Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Typescript Languages in GitHub</description>
-    <pubDate>Wed, 30 Dec 2026 07:18:23 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 07:53:19 GMT</pubDate>
     <item>
       <title>shinyobjectz/raea</title>
       <link>https://github.com/shinyobjectz/raea</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/shinyobjectz/raea</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>8,359</stars>
-      <forks>623</forks>
+      <stars>8,410</stars>
+      <forks>624</forks>
       <addStars>295</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/lusor-ai/lusor</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>3,131</stars>
-      <forks>445</forks>
+      <stars>3,137</stars>
+      <forks>446</forks>
       <addStars>662</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/anhao/ai-pose-gallery-zh</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>13,160</stars>
-      <forks>3,363</forks>
+      <stars>13,166</stars>
+      <forks>3,365</forks>
       <addStars>377</addStars>
       <contributors>
         <contributor>
@@ -125,7 +125,7 @@
       <guid>https://github.com/MiniMax-AI/minimax-code</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>4,501</stars>
+      <stars>4,502</stars>
       <forks>489</forks>
       <addStars>89</addStars>
       <contributors>
@@ -163,8 +163,8 @@
       <guid>https://github.com/EthanYoQ/Pagekin</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>3,985</stars>
-      <forks>455</forks>
+      <stars>3,989</stars>
+      <forks>456</forks>
       <addStars>128</addStars>
       <contributors>
         <contributor>
@@ -201,7 +201,7 @@
       <guid>https://github.com/Bennettxai/FounderOS</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>2,946</stars>
+      <stars>2,947</stars>
       <forks>677</forks>
       <addStars>179</addStars>
       <contributors>
@@ -239,8 +239,8 @@
       <guid>https://github.com/heygen-com/hyperframes</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>116,559</stars>
-      <forks>11,303</forks>
+      <stars>116,574</stars>
+      <forks>11,306</forks>
       <addStars>722</addStars>
       <contributors>
         <contributor>
@@ -277,7 +277,7 @@
       <guid>https://github.com/remotion-dev/remotion</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>82,409</stars>
+      <stars>82,418</stars>
       <forks>7,360</forks>
       <addStars>220</addStars>
       <contributors>
@@ -315,7 +315,7 @@
       <guid>https://github.com/BytePioneer-AI/codex-host</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>4,686</stars>
+      <stars>4,689</stars>
       <forks>502</forks>
       <addStars>77</addStars>
       <contributors>
@@ -353,8 +353,8 @@
       <guid>https://github.com/thesysdev/openui</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>28,572</stars>
-      <forks>1,845</forks>
+      <stars>28,583</stars>
+      <forks>1,846</forks>
       <addStars>409</addStars>
       <contributors>
         <contributor>
@@ -391,8 +391,8 @@
       <guid>https://github.com/tashfeenahmed/freellmapi</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>70,575</stars>
-      <forks>10,966</forks>
+      <stars>70,585</stars>
+      <forks>10,970</forks>
       <addStars>393</addStars>
       <contributors>
         <contributor>
@@ -429,7 +429,7 @@
       <guid>https://github.com/ruvnet/ruflo</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>85,656</stars>
+      <stars>85,659</stars>
       <forks>10,068</forks>
       <addStars>94</addStars>
       <contributors>
@@ -462,7 +462,7 @@
       <guid>https://github.com/langfuse/langfuse</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>39,207</stars>
+      <stars>39,210</stars>
       <forks>4,558</forks>
       <addStars>43</addStars>
       <contributors>
@@ -500,7 +500,7 @@
       <guid>https://github.com/tobi/qmd</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>32,419</stars>
+      <stars>32,420</stars>
       <forks>2,056</forks>
       <addStars>38</addStars>
       <contributors>
@@ -528,6 +528,44 @@
           <avatar>https://avatars.githubusercontent.com/u/26392883?s=40&amp;v=4</avatar>
           <name>brettdavies</name>
           <url>https://github.com/brettdavies</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>agegr/pi-web</title>
+      <link>https://github.com/agegr/pi-web</link>
+      <description>Web UI for the pi coding agent</description>
+      <guid>https://github.com/agegr/pi-web</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>9,840</stars>
+      <forks>1,486</forks>
+      <addStars>88</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12794925?s=40&amp;v=4</avatar>
+          <name>agegr</name>
+          <url>https://github.com/agegr</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/190373053?s=40&amp;v=4</avatar>
+          <name>shani-singh1</name>
+          <url>https://github.com/shani-singh1</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/143140385?s=40&amp;v=4</avatar>
+          <name>Zhangs-11</name>
+          <url>https://github.com/Zhangs-11</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
+          <name>cursoragent</name>
+          <url>https://github.com/cursoragent</url>
         </contributor>
       </contributors>
     </item>
@@ -571,8 +609,8 @@
       <guid>https://github.com/pingdotgg/t3code</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>117,507</stars>
-      <forks>19,160</forks>
+      <stars>117,538</stars>
+      <forks>19,164</forks>
       <addStars>1,526</addStars>
       <contributors>
         <contributor>

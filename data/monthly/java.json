@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "apache/kafka",
@@ -10,7 +10,7 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,569",
+      "stars": "34,570",
       "forks": "15,828",
       "addStars": "449",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,810",
+      "stars": "38,811",
       "forks": "9,462",
       "addStars": "761",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,864",
-      "forks": "11,289",
+      "stars": "30,865",
+      "forks": "11,291",
       "addStars": "460",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "68,213",
-      "forks": "8,916",
+      "stars": "68,214",
+      "forks": "8,917",
       "addStars": "2,390",
       "contributors": [
         {
@@ -434,7 +434,7 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,497",
+      "stars": "4,499",
       "forks": "821",
       "addStars": "910",
       "contributors": [
@@ -583,7 +583,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "60,389",
-      "forks": "39,896",
+      "forks": "39,913",
       "addStars": "159",
       "contributors": [
         {
@@ -619,7 +619,7 @@
       "description": "Quarkus: Supersonic Subatomic Java.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,063",
+      "stars": "16,064",
       "forks": "3,467",
       "addStars": "101",
       "contributors": [
@@ -689,7 +689,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "1,256",
-      "forks": "168",
+      "forks": "167",
       "addStars": "524",
       "contributors": [
         {

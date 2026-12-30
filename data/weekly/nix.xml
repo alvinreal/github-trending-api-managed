@@ -3,7 +3,7 @@
     <title>GitHub Nix Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Nix Languages in GitHub</description>
-    <pubDate>Wed, 30 Dec 2026 07:18:23 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 07:53:19 GMT</pubDate>
     <item>
       <title>NixOS/nixpkgs</title>
       <link>https://github.com/NixOS/nixpkgs</link>
@@ -88,7 +88,7 @@
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
       <stars>3,401</stars>
-      <forks>1,026</forks>
+      <forks>1,027</forks>
       <addStars>8</addStars>
       <contributors>
         <contributor>

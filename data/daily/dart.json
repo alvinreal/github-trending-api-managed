@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Daily Trending",
   "description": "Daily Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "jameskokoska/Cashew",
@@ -32,7 +32,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,797",
+      "stars": "2,798",
       "forks": "329",
       "addStars": "47",
       "contributors": [
@@ -234,7 +234,7 @@
       "description": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "3,193",
+      "stars": "3,194",
       "forks": "450",
       "addStars": "15",
       "contributors": [
@@ -308,7 +308,7 @@
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "81,079",
+      "stars": "81,080",
       "forks": "6,557",
       "addStars": "54",
       "contributors": [
@@ -382,7 +382,7 @@
       "description": "Modern cross-platform media server client built with Flutter",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,513",
+      "stars": "4,514",
       "forks": "590",
       "addStars": "14",
       "contributors": [
@@ -446,7 +446,7 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,573",
+      "stars": "35,572",
       "forks": "3,401",
       "addStars": "43",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "microsoft/ai-agents-for-beginners",
@@ -79,7 +79,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,884",
+      "stars": "2,886",
       "forks": "605",
       "addStars": "473",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "57,021",
-      "forks": "7,021",
+      "stars": "57,023",
+      "forks": "7,022",
       "addStars": "1,692",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "41,062",
+      "stars": "41,063",
       "forks": "4,620",
       "addStars": "1,124",
       "contributors": [
@@ -346,7 +346,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "110,762",
-      "forks": "17,139",
+      "forks": "17,138",
       "addStars": "1,668",
       "contributors": [
         {
@@ -419,7 +419,7 @@
       "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,049",
+      "stars": "8,050",
       "forks": "689",
       "addStars": "422",
       "contributors": [
@@ -616,7 +616,7 @@
       "description": "The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "20,449",
+      "stars": "20,450",
       "forks": "2,641",
       "addStars": "212",
       "contributors": [

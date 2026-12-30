@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Daily Trending",
   "description": "Daily Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "mbbill/undotree",
@@ -84,7 +84,7 @@
       "description": "The official Vim repository",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "41,639",
+      "stars": "41,640",
       "forks": "6,272",
       "addStars": "11",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "104,652",
+      "stars": "104,653",
       "forks": "7,412",
       "addStars": "31",
       "contributors": [
@@ -430,7 +430,7 @@
       "language": "Vim Script",
       "languageColor": "#199f4b",
       "stars": "35,787",
-      "forks": "1,928",
+      "forks": "1,927",
       "addStars": "2",
       "contributors": [
         {

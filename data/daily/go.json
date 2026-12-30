@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "infiniflow/ragflow",
@@ -10,8 +10,8 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "96,865",
-      "forks": "11,878",
+      "stars": "96,880",
+      "forks": "11,880",
       "addStars": "280",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "58,673",
-      "forks": "21,072",
+      "stars": "58,723",
+      "forks": "21,089",
       "addStars": "1,666",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "13,780",
+      "stars": "13,781",
       "forks": "1,293",
       "addStars": "9",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "37,239",
+      "stars": "37,241",
       "forks": "6,232",
       "addStars": "92",
       "contributors": [
@@ -159,7 +159,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "4,595",
-      "forks": "2,641",
+      "forks": "2,642",
       "addStars": "71",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,089",
+      "stars": "6,109",
       "forks": "576",
       "addStars": "151",
       "contributors": [
@@ -265,7 +265,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "3,909",
-      "forks": "292",
+      "forks": "293",
       "addStars": "12",
       "contributors": [
         {
@@ -296,8 +296,8 @@
       "description": "Meshery, the cloud native manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,785",
-      "forks": "4,716",
+      "stars": "12,786",
+      "forks": "4,717",
       "addStars": "43",
       "contributors": [
         {
@@ -333,7 +333,7 @@
       "description": "Send push notifications to your phone or desktop using PUT/POST",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "36,442",
+      "stars": "36,443",
       "forks": "1,854",
       "addStars": "37",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "simple terminal UI for git commands",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "84,829",
+      "stars": "84,830",
       "forks": "3,262",
       "addStars": "35",
       "contributors": [
@@ -402,8 +402,8 @@
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,277",
-      "forks": "5,815",
+      "stars": "40,282",
+      "forks": "5,816",
       "addStars": "54",
       "contributors": [
         {
@@ -439,8 +439,8 @@
       "description": "Beads - A memory upgrade for your coding agent",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "29,956",
-      "forks": "2,023",
+      "stars": "29,957",
+      "forks": "2,024",
       "addStars": "28",
       "contributors": [
         {
@@ -508,8 +508,8 @@
       "description": "Easily and securely send things from one computer to another 🐊 📦",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "41,300",
-      "forks": "1,700",
+      "stars": "41,301",
+      "forks": "1,701",
       "addStars": "5",
       "contributors": [
         {
@@ -535,7 +535,7 @@
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "32,349",
+      "stars": "32,350",
       "forks": "1,994",
       "addStars": "45",
       "contributors": [
@@ -572,7 +572,7 @@
       "description": "Develop desktop apps with native UI or web frontend in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "9,100",
+      "stars": "9,103",
       "forks": "688",
       "addStars": "65",
       "contributors": [

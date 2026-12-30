@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:18:23 GMT",
+  "pubDate": "Wed, 30 Dec 2026 07:53:19 GMT",
   "items": [
     {
       "title": "apache/kafka",
@@ -10,7 +10,7 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,569",
+      "stars": "34,570",
       "forks": "15,828",
       "addStars": "193",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,810",
+      "stars": "38,811",
       "forks": "9,462",
       "addStars": "295",
       "contributors": [
@@ -117,7 +117,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "14,377",
-      "forks": "1,994",
+      "forks": "1,995",
       "addStars": "142",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Quarkus: Supersonic Subatomic Java.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,063",
+      "stars": "16,064",
       "forks": "3,467",
       "addStars": "19",
       "contributors": [
@@ -260,7 +260,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "60,389",
-      "forks": "39,896",
+      "forks": "39,913",
       "addStars": "32",
       "contributors": [
         {
@@ -371,7 +371,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "9,705",
-      "forks": "4,542",
+      "forks": "4,541",
       "addStars": "13",
       "contributors": [
         {
@@ -551,7 +551,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "3,480",
-      "forks": "1,492",
+      "forks": "1,493",
       "addStars": "4",
       "contributors": [
         {

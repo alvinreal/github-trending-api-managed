@@ -3,7 +3,7 @@
     <title>GitHub Typescript Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Typescript Languages in GitHub</description>
-    <pubDate>Wed, 30 Dec 2026 07:18:23 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 07:53:19 GMT</pubDate>
     <item>
       <title>Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>15,972</stars>
-      <forks>1,022</forks>
+      <stars>16,000</stars>
+      <forks>1,023</forks>
       <addStars>5,743</addStars>
       <contributors>
         <contributor>
@@ -44,7 +44,7 @@
       <guid>https://github.com/anthropics/sandbox-runtime</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>8,782</stars>
+      <stars>8,786</stars>
       <forks>783</forks>
       <addStars>1,075</addStars>
       <contributors>
@@ -82,7 +82,7 @@
       <guid>https://github.com/openhackai/OpenHack</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>6,635</stars>
+      <stars>6,637</stars>
       <forks>989</forks>
       <addStars>1,899</addStars>
       <contributors>
@@ -120,8 +120,8 @@
       <guid>https://github.com/anhao/ai-pose-gallery-zh</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>13,160</stars>
-      <forks>3,363</forks>
+      <stars>13,166</stars>
+      <forks>3,365</forks>
       <addStars>2,195</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/immich-app/immich</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>124,784</stars>
-      <forks>8,141</forks>
+      <stars>124,787</stars>
+      <forks>8,140</forks>
       <addStars>1,230</addStars>
       <contributors>
         <contributor>
@@ -191,8 +191,8 @@
       <guid>https://github.com/earendil-works/pi</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>130,575</stars>
-      <forks>17,023</forks>
+      <stars>130,582</stars>
+      <forks>17,026</forks>
       <addStars>2,224</addStars>
       <contributors>
         <contributor>
@@ -267,7 +267,7 @@
       <guid>https://github.com/ant-design/ant-design</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>100,834</stars>
+      <stars>100,836</stars>
       <forks>54,652</forks>
       <addStars>141</addStars>
       <contributors>
@@ -344,7 +344,7 @@
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
       <stars>49,401</stars>
-      <forks>5,297</forks>
+      <forks>5,298</forks>
       <addStars>147</addStars>
       <contributors>
         <contributor>
@@ -518,8 +518,8 @@
       <guid>https://github.com/Ikaleio/dubias</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>8,808</stars>
-      <forks>242</forks>
+      <stars>8,820</stars>
+      <forks>243</forks>
       <addStars>2,001</addStars>
       <contributors>
         <contributor>
@@ -557,7 +557,7 @@
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
       <stars>52,899</stars>
-      <forks>13,301</forks>
+      <forks>13,302</forks>
       <addStars>43</addStars>
       <contributors>
         <contributor>
@@ -588,6 +588,44 @@
       </contributors>
     </item>
     <item>
+      <title>agegr/pi-web</title>
+      <link>https://github.com/agegr/pi-web</link>
+      <description>Web UI for the pi coding agent</description>
+      <guid>https://github.com/agegr/pi-web</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>9,840</stars>
+      <forks>1,486</forks>
+      <addStars>1,025</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12794925?s=40&amp;v=4</avatar>
+          <name>agegr</name>
+          <url>https://github.com/agegr</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/190373053?s=40&amp;v=4</avatar>
+          <name>shani-singh1</name>
+          <url>https://github.com/shani-singh1</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/143140385?s=40&amp;v=4</avatar>
+          <name>Zhangs-11</name>
+          <url>https://github.com/Zhangs-11</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
+          <name>cursoragent</name>
+          <url>https://github.com/cursoragent</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>chakra-ui/chakra-ui</title>
       <link>https://github.com/chakra-ui/chakra-ui</link>
       <description>Chakra UI is a component system for building SaaS products with speed ⚡️</description>
@@ -595,7 +633,7 @@
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
       <stars>40,843</stars>
-      <forks>3,682</forks>
+      <forks>3,681</forks>
       <addStars>27</addStars>
       <contributors>
         <contributor>
@@ -627,8 +665,8 @@
       <guid>https://github.com/stablyai/orca</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>224,159</stars>
-      <forks>14,660</forks>
+      <stars>224,280</stars>
+      <forks>14,663</forks>
       <addStars>18,635</addStars>
       <contributors>
         <contributor>
@@ -665,8 +703,8 @@
       <guid>https://github.com/honojs/hono</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>33,722</stars>
-      <forks>1,669</forks>
+      <stars>33,723</stars>
+      <forks>1,670</forks>
       <addStars>166</addStars>
       <contributors>
         <contributor>
