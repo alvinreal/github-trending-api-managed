@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 01:18:14 GMT",
   "items": [
     {
       "title": "rustdesk/rustdesk",
@@ -10,9 +10,9 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "138,418",
-      "forks": "22,896",
-      "addStars": "6,630",
+      "stars": "138,456",
+      "forks": "22,906",
+      "addStars": "6,753",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/71636191?s=40&v=4",
@@ -42,14 +42,46 @@
       ]
     },
     {
+      "title": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "15,353",
+      "forks": "730",
+      "addStars": "6,659",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
+          "name": "Hona",
+          "url": "https://github.com/Hona"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7587245?s=40&v=4",
+          "name": "kitlangton",
+          "url": "https://github.com/kitlangton"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/826656?s=40&v=4",
+          "name": "thdxr",
+          "url": "https://github.com/thdxr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/335157?s=40&v=4",
+          "name": "kommander",
+          "url": "https://github.com/kommander"
+        }
+      ]
+    },
+    {
       "title": "ruvnet/RuView",
       "url": "https://github.com/ruvnet/RuView",
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,810",
-      "forks": "14,261",
-      "addStars": "5,656",
+      "stars": "110,818",
+      "forks": "14,263",
+      "addStars": "5,671",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&v=4",
@@ -79,9 +111,9 @@
       "description": "Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,312",
-      "forks": "804",
-      "addStars": "3,044",
+      "stars": "6,326",
+      "forks": "806",
+      "addStars": "3,045",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&v=4",
@@ -116,9 +148,9 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,934",
+      "stars": "5,946",
       "forks": "521",
-      "addStars": "2,147",
+      "addStars": "2,287",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
@@ -153,9 +185,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "43,511",
-      "forks": "1,391",
-      "addStars": "38,386",
+      "stars": "43,713",
+      "forks": "1,397",
+      "addStars": "40,045",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
@@ -190,9 +222,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,081",
-      "forks": "2,230",
-      "addStars": "16,846",
+      "stars": "26,106",
+      "forks": "2,231",
+      "addStars": "16,987",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -222,9 +254,9 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,258",
-      "forks": "2,839",
-      "addStars": "2,235",
+      "stars": "24,265",
+      "forks": "2,844",
+      "addStars": "2,259",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
@@ -254,9 +286,9 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "50,987",
-      "forks": "5,287",
-      "addStars": "972",
+      "stars": "50,995",
+      "forks": "5,286",
+      "addStars": "998",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2694663?s=40&v=4",
@@ -291,9 +323,9 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,213",
-      "forks": "646",
-      "addStars": "6,514",
+      "stars": "9,227",
+      "forks": "649",
+      "addStars": "6,550",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&v=4",
@@ -328,9 +360,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,328",
+      "stars": "15,353",
       "forks": "1,115",
-      "addStars": "5,138",
+      "addStars": "5,334",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
@@ -360,9 +392,9 @@
       "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,831",
-      "forks": "2,279",
-      "addStars": "533",
+      "stars": "21,833",
+      "forks": "2,280",
+      "addStars": "547",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/323320?s=40&v=4",
@@ -397,9 +429,9 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,856",
-      "forks": "419",
-      "addStars": "5,222",
+      "stars": "7,898",
+      "forks": "420",
+      "addStars": "5,282",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/102880056?s=40&v=4",
@@ -434,9 +466,9 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,291",
-      "forks": "3,419",
-      "addStars": "4,711",
+      "stars": "24,292",
+      "forks": "3,418",
+      "addStars": "4,719",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
@@ -471,7 +503,7 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,504",
+      "stars": "10,509",
       "forks": "633",
       "addStars": "1,351",
       "contributors": [
@@ -508,9 +540,9 @@
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "168,718",
-      "forks": "12,028",
-      "addStars": "7,771",
+      "stars": "168,757",
+      "forks": "12,031",
+      "addStars": "7,789",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/77394545?s=40&v=4",

@@ -2,7 +2,7 @@
   "title": "GitHub Smt Languages Monthly Trending",
   "description": "Monthly Trending of Smt Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 20:46:19 GMT",
+  "pubDate": "Wed, 30 Dec 2026 01:18:14 GMT",
   "items": [
     {
       "title": "cvc5/cvc5",
@@ -12,7 +12,7 @@
       "languageColor": "#ccc",
       "stars": "1,433",
       "forks": "325",
-      "addStars": "27",
+      "addStars": "25",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2973467?s=40&v=4",
