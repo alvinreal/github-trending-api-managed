@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Monthly Trending",
   "description": "Monthly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 19:18:17 GMT",
+  "pubDate": "Thu, 31 Dec 2026 20:31:01 GMT",
   "items": [
     {
       "title": "sudiptacmd/homedroid",
@@ -10,8 +10,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,629",
-      "forks": "545",
+      "stars": "5,631",
+      "forks": "546",
       "addStars": "5,372",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,681",
-      "forks": "435",
+      "stars": "12,689",
+      "forks": "436",
       "addStars": "9,599",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "38,454",
+      "stars": "38,453",
       "forks": "4,247",
       "addStars": "3,493",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,791",
-      "forks": "159",
+      "stars": "1,793",
+      "forks": "160",
       "addStars": "1,273",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,879",
-      "forks": "302",
+      "stars": "1,881",
+      "forks": "303",
       "addStars": "1,142",
       "contributors": [
         {
@@ -232,8 +232,8 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,615",
-      "forks": "173",
+      "stars": "4,620",
+      "forks": "175",
       "addStars": "2,006",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,976",
+      "stars": "11,977",
       "forks": "605",
       "addStars": "648",
       "contributors": [
@@ -328,7 +328,7 @@
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,641",
+      "stars": "12,642",
       "forks": "480",
       "addStars": "513",
       "contributors": [
@@ -398,7 +398,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "15,399",
-      "forks": "930",
+      "forks": "931",
       "addStars": "1,425",
       "contributors": [
         {
@@ -508,8 +508,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "22,909",
-      "forks": "5,884",
+      "stars": "22,910",
+      "forks": "5,886",
       "addStars": "1,752",
       "contributors": [
         {
@@ -546,7 +546,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "32,186",
-      "forks": "1,703",
+      "forks": "1,705",
       "addStars": "1,153",
       "contributors": [
         {
@@ -582,7 +582,7 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "673",
+      "stars": "674",
       "forks": "109",
       "addStars": "507",
       "contributors": [
@@ -619,7 +619,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,293",
+      "stars": "12,295",
       "forks": "361",
       "addStars": "1,324",
       "contributors": [
@@ -656,8 +656,8 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,840",
-      "forks": "1,357",
+      "stars": "11,842",
+      "forks": "1,358",
       "addStars": "413",
       "contributors": [
         {

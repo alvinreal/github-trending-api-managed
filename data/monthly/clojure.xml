@@ -3,7 +3,7 @@
     <title>GitHub Clojure Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Clojure Languages in GitHub</description>
-    <pubDate>Thu, 31 Dec 2026 19:18:17 GMT</pubDate>
+    <pubDate>Thu, 31 Dec 2026 20:31:01 GMT</pubDate>
     <item>
       <title>logseq/logseq</title>
       <link>https://github.com/logseq/logseq</link>
@@ -125,7 +125,7 @@
       <guid>https://github.com/status-im/status-legacy</guid>
       <language>Clojure</language>
       <languageColor>#db5855</languageColor>
-      <stars>4,019</stars>
+      <stars>4,020</stars>
       <forks>983</forks>
       <addStars>4</addStars>
       <contributors>

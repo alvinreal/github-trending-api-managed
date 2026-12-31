@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 19:18:17 GMT",
+  "pubDate": "Thu, 31 Dec 2026 20:31:01 GMT",
   "items": [
     {
       "title": "onehumanbeing/esp32-iphone-agent",
@@ -10,8 +10,8 @@
       "description": "Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,672",
-      "forks": "918",
+      "stars": "6,676",
+      "forks": "919",
       "addStars": "106",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "15,461",
-      "forks": "2,072",
+      "forks": "2,073",
       "addStars": "20",
       "contributors": [
         {
@@ -106,7 +106,7 @@
       "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,825",
+      "stars": "4,826",
       "forks": "356",
       "addStars": "17",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "DogSC — Smooth screen capture and lightweight editing for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "1,351",
+      "stars": "1,353",
       "forks": "157",
       "addStars": "38",
       "contributors": [

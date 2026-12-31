@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 19:18:17 GMT",
+  "pubDate": "Thu, 31 Dec 2026 20:31:01 GMT",
   "items": [
     {
       "title": "physicsdolphin/nv-uefi-unlocker",
@@ -10,8 +10,8 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,549",
-      "forks": "540",
+      "stars": "7,615",
+      "forks": "545",
       "addStars": "1,777",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "73,314",
+      "stars": "73,317",
       "forks": "3,545",
       "addStars": "265",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "134,616",
-      "forks": "8,244",
+      "stars": "134,638",
+      "forks": "8,246",
       "addStars": "980",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,152",
+      "stars": "6,154",
       "forks": "541",
       "addStars": "96",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "31,106",
-      "forks": "3,789",
+      "stars": "31,112",
+      "forks": "3,790",
       "addStars": "425",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,564",
+      "stars": "11,569",
       "forks": "889",
       "addStars": "128",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,646",
+      "stars": "8,647",
       "forks": "361",
       "addStars": "220",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,304",
+      "stars": "8,308",
       "forks": "547",
       "addStars": "163",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,527",
+      "stars": "8,528",
       "forks": "3,902",
       "addStars": "34",
       "contributors": [

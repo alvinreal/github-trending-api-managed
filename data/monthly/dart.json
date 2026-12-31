@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 19:18:17 GMT",
+  "pubDate": "Thu, 31 Dec 2026 20:31:01 GMT",
   "items": [
     {
       "title": "ccch1mneyyy/dsh-Go",
@@ -10,8 +10,8 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "87,225",
-      "forks": "3,594",
+      "stars": "87,251",
+      "forks": "3,596",
       "addStars": "53,636",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "107,602",
+      "stars": "107,607",
       "forks": "6,346",
       "addStars": "6,288",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,348",
+      "stars": "23,349",
       "forks": "808",
       "addStars": "1,341",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,019",
-      "forks": "2,026",
+      "stars": "23,022",
+      "forks": "2,027",
       "addStars": "1,566",
       "contributors": [
         {
@@ -259,7 +259,7 @@
       "description": "💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,509",
+      "stars": "9,508",
       "forks": "635",
       "addStars": "442",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,290",
+      "stars": "1,291",
       "forks": "249",
       "addStars": "298",
       "contributors": [
@@ -462,7 +462,7 @@
       "language": "Dart",
       "languageColor": "#00B4AB",
       "stars": "11,561",
-      "forks": "711",
+      "forks": "712",
       "addStars": "753",
       "contributors": [
         {

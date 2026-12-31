@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Monthly Trending",
   "description": "Monthly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 19:18:17 GMT",
+  "pubDate": "Thu, 31 Dec 2026 20:31:01 GMT",
   "items": [
     {
       "title": "wondelai/skills",
@@ -10,8 +10,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "4,917",
-      "forks": "446",
+      "stars": "4,924",
+      "forks": "447",
       "addStars": "1,922",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "60,357",
-      "forks": "4,184",
+      "stars": "60,358",
+      "forks": "4,185",
       "addStars": "5,475",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "363,459",
-      "forks": "30,733",
+      "stars": "363,490",
+      "forks": "30,736",
       "addStars": "28,011",
       "contributors": [
         {
@@ -197,7 +197,7 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,830",
+      "stars": "3,831",
       "forks": "411",
       "addStars": "320",
       "contributors": [
@@ -234,8 +234,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "346,537",
-      "forks": "30,697",
+      "stars": "346,542",
+      "forks": "30,698",
       "addStars": "18,717",
       "contributors": [
         {
@@ -271,7 +271,7 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "17,723",
+      "stars": "17,721",
       "forks": "4,686",
       "addStars": "272",
       "contributors": [
@@ -431,7 +431,7 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "63,201",
+      "stars": "63,204",
       "forks": "3,447",
       "addStars": "1,017",
       "contributors": [
@@ -501,7 +501,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "114,293",
-      "forks": "22,633",
+      "forks": "22,634",
       "addStars": "383",
       "contributors": [
         {

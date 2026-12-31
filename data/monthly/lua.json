@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 19:18:17 GMT",
+  "pubDate": "Thu, 31 Dec 2026 20:31:01 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,7 +10,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,540",
+      "stars": "38,541",
       "forks": "2,823",
       "addStars": "2,041",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,484",
+      "stars": "2,485",
       "forks": "732",
       "addStars": "536",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "💤 A modern plugin manager for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "21,948",
+      "stars": "21,950",
       "forks": "684",
       "addStars": "295",
       "contributors": [
@@ -313,7 +313,7 @@
       "description": "Neovim config for the lazy",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "28,127",
+      "stars": "28,128",
       "forks": "1,838",
       "addStars": "247",
       "contributors": [
@@ -569,7 +569,7 @@
       "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,523",
+      "stars": "5,522",
       "forks": "192",
       "addStars": "321",
       "contributors": [
@@ -708,7 +708,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "31,792",
-      "forks": "45,938",
+      "forks": "45,939",
       "addStars": "137",
       "contributors": [
         {

@@ -3,7 +3,7 @@
     <title>GitHub Haskell Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Haskell Languages in GitHub</description>
-    <pubDate>Thu, 31 Dec 2026 19:18:17 GMT</pubDate>
+    <pubDate>Thu, 31 Dec 2026 20:31:01 GMT</pubDate>
     <item>
       <title>simplex-chat/simplex-chat</title>
       <link>https://github.com/simplex-chat/simplex-chat</link>
@@ -49,7 +49,7 @@
       <guid>https://github.com/hadolint/hadolint</guid>
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
-      <stars>12,627</stars>
+      <stars>12,629</stars>
       <forks>535</forks>
       <addStars>86</addStars>
       <contributors>
@@ -82,7 +82,7 @@
       <guid>https://github.com/koalaman/shellcheck</guid>
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
-      <stars>40,684</stars>
+      <stars>40,685</stars>
       <forks>2,015</forks>
       <addStars>308</addStars>
       <contributors>
@@ -219,8 +219,8 @@
       <guid>https://github.com/jgm/pandoc</guid>
       <language>Haskell</language>
       <languageColor>#5e5086</languageColor>
-      <stars>47,460</stars>
-      <forks>4,102</forks>
+      <stars>47,461</stars>
+      <forks>4,104</forks>
       <addStars>529</addStars>
       <contributors>
         <contributor>

@@ -2,7 +2,7 @@
   "title": "GitHub Vue Languages Weekly Trending",
   "description": "Weekly Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 19:18:17 GMT",
+  "pubDate": "Thu, 31 Dec 2026 20:31:01 GMT",
   "items": [
     {
       "title": "CorentinTh/it-tools",
@@ -43,7 +43,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "504",
-      "forks": "84,731",
+      "forks": "84,739",
       "addStars": "13",
       "contributors": [
         {
@@ -717,7 +717,7 @@
       "description": "Open public JSON dataset of 800+ exercises, schema validated, linted, and structured for easy integration, complete with a demo explorable web frontend",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "2,324",
+      "stars": "2,325",
       "forks": "563",
       "addStars": "33",
       "contributors": [

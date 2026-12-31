@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 19:18:17 GMT",
+  "pubDate": "Thu, 31 Dec 2026 20:31:01 GMT",
   "items": [
     {
       "title": "LiveContainer/LiveContainer",
@@ -10,8 +10,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "16,289",
-      "forks": "1,570",
+      "stars": "16,290",
+      "forks": "1,571",
       "addStars": "438",
       "contributors": [
         {
@@ -42,45 +42,13 @@
       ]
     },
     {
-      "title": "wuwangzhang1216/congcong-school",
-      "url": "https://github.com/wuwangzhang1216/congcong-school",
-      "description": "给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "2,066",
-      "forks": "531",
-      "addStars": "297",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/60851473?s=40&v=4",
-          "name": "wuwangzhang1216",
-          "url": "https://github.com/wuwangzhang1216"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26051252?s=40&v=4",
-          "name": "sanmashu",
-          "url": "https://github.com/sanmashu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/241543113?s=40&v=4",
-          "name": "tanle-mtr",
-          "url": "https://github.com/tanle-mtr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/321772445?s=40&v=4",
-          "name": "fengms2019",
-          "url": "https://github.com/fengms2019"
-        }
-      ]
-    },
-    {
       "title": "altstoreio/AltStore",
       "url": "https://github.com/altstoreio/AltStore",
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "15,461",
-      "forks": "2,072",
+      "forks": "2,073",
       "addStars": "136",
       "contributors": [
         {
@@ -153,7 +121,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,092",
+      "stars": "9,091",
       "forks": "520",
       "addStars": "313",
       "contributors": [
@@ -259,7 +227,7 @@
       "description": "Scrolling tiling window manager for macOS, inspired by Niri and PaperWM. Free, native, keeps SIP on.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "502",
+      "stars": "503",
       "forks": "42",
       "addStars": "112",
       "contributors": [
@@ -355,7 +323,7 @@
       "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,825",
+      "stars": "4,826",
       "forks": "356",
       "addStars": "178",
       "contributors": [
@@ -424,7 +392,7 @@
       "description": "macOS video editor built for AI",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "14,964",
+      "stars": "14,965",
       "forks": "1,177",
       "addStars": "82",
       "contributors": [

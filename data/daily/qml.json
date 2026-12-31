@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Daily Trending",
   "description": "Daily Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 19:18:17 GMT",
+  "pubDate": "Thu, 31 Dec 2026 20:31:01 GMT",
   "items": [
     {
       "title": "caelestia-dots/shell",
@@ -10,7 +10,7 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,957",
+      "stars": "13,956",
       "forks": "1,090",
       "addStars": "12",
       "contributors": [
@@ -33,6 +33,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/5213174?s=40&v=4",
           "name": "PixelKhaos",
           "url": "https://github.com/PixelKhaos"
+        }
+      ]
+    },
+    {
+      "title": "t4lentles5/minflair",
+      "url": "https://github.com/t4lentles5/minflair",
+      "description": "Minimal by design. Beautiful in every detail.",
+      "language": "QML",
+      "languageColor": "#44a51c",
+      "stars": "319",
+      "forks": "22",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/117399623?s=40&v=4",
+          "name": "t4lentles5",
+          "url": "https://github.com/t4lentles5"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/357297358?s=40&v=4",
+          "name": "emtt03",
+          "url": "https://github.com/emtt03"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/69667637?s=40&v=4",
+          "name": "AkihikoSaburo",
+          "url": "https://github.com/AkihikoSaburo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/343904068?s=40&v=4",
+          "name": "noodletag-ops",
+          "url": "https://github.com/noodletag-ops"
         }
       ]
     },
@@ -79,7 +111,7 @@
       "description": "Usability-first dotfiles",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "16,978",
+      "stars": "16,979",
       "forks": "1,463",
       "addStars": "14",
       "contributors": [

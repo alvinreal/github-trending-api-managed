@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Weekly Trending",
   "description": "Weekly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 19:18:17 GMT",
+  "pubDate": "Thu, 31 Dec 2026 20:31:01 GMT",
   "items": [
     {
       "title": "apache/apisix",
@@ -121,7 +121,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,484",
+      "stars": "2,485",
       "forks": "732",
       "addStars": "78",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,540",
+      "stars": "38,541",
       "forks": "2,823",
       "addStars": "356",
       "contributors": [
@@ -301,7 +301,7 @@
       "description": "💤 A modern plugin manager for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "21,948",
+      "stars": "21,950",
       "forks": "684",
       "addStars": "56",
       "contributors": [

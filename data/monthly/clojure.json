@@ -2,7 +2,7 @@
   "title": "GitHub Clojure Languages Monthly Trending",
   "description": "Monthly Trending of Clojure Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 19:18:17 GMT",
+  "pubDate": "Thu, 31 Dec 2026 20:31:01 GMT",
   "items": [
     {
       "title": "logseq/logseq",
@@ -121,7 +121,7 @@
       "description": "a free (libre) open source, mobile OS for Ethereum",
       "language": "Clojure",
       "languageColor": "#db5855",
-      "stars": "4,019",
+      "stars": "4,020",
       "forks": "983",
       "addStars": "4",
       "contributors": [

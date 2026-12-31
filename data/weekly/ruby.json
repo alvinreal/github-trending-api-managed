@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 19:18:17 GMT",
+  "pubDate": "Thu, 31 Dec 2026 20:31:01 GMT",
   "items": [
     {
       "title": "github-linguist/linguist",
@@ -10,8 +10,8 @@
       "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "13,931",
-      "forks": "5,614",
+      "stars": "13,932",
+      "forks": "5,615",
       "addStars": "43",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,302",
+      "stars": "59,304",
       "forks": "22,378",
       "addStars": "161",
       "contributors": [
@@ -85,7 +85,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "50,980",
-      "forks": "7,592",
+      "forks": "7,593",
       "addStars": "183",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "The Ruby Programming Language",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "23,946",
+      "stars": "23,947",
       "forks": "5,758",
       "addStars": "31",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,961",
+      "stars": "50,962",
       "forks": "4,420",
       "addStars": "89",
       "contributors": [
@@ -181,7 +181,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "11,319",
-      "forks": "464",
+      "forks": "465",
       "addStars": "98",
       "contributors": [
         {
@@ -361,7 +361,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "15,917",
-      "forks": "5,343",
+      "forks": "5,344",
       "addStars": "18",
       "contributors": [
         {
@@ -397,8 +397,8 @@
       "description": "🍺 The Package Manager for Everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,691",
-      "forks": "11,480",
+      "stars": "50,693",
+      "forks": "11,479",
       "addStars": "79",
       "contributors": [
         {
@@ -646,7 +646,7 @@
       "description": "Library packaging and distribution for Ruby.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "4,008",
+      "stars": "4,006",
       "forks": "1,998",
       "addStars": "5",
       "contributors": [
@@ -715,8 +715,8 @@
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,155",
-      "forks": "10,295",
+      "stars": "42,156",
+      "forks": "10,296",
       "addStars": "278",
       "contributors": [
         {

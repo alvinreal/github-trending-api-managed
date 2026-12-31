@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 19:18:17 GMT",
+  "pubDate": "Thu, 31 Dec 2026 20:31:01 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,7 +10,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,804",
+      "stars": "4,806",
       "forks": "429",
       "addStars": "3,088",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "159,815",
-      "forks": "14,614",
+      "stars": "159,819",
+      "forks": "14,615",
       "addStars": "3,898",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,395",
-      "forks": "2,490",
+      "stars": "25,396",
+      "forks": "2,491",
       "addStars": "984",
       "contributors": [
         {
@@ -159,7 +159,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "28,211",
-      "forks": "1,654",
+      "forks": "1,655",
       "addStars": "424",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,283",
-      "forks": "351",
+      "stars": "2,285",
+      "forks": "352",
       "addStars": "880",
       "contributors": [
         {
@@ -269,8 +269,8 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "907",
-      "forks": "128",
+      "stars": "909",
+      "forks": "127",
       "addStars": "325",
       "contributors": [
         {
@@ -343,7 +343,7 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,993",
+      "stars": "29,994",
       "forks": "13,876",
       "addStars": "634",
       "contributors": [
@@ -380,7 +380,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "143,351",
+      "stars": "143,353",
       "forks": "8,816",
       "addStars": "2,154",
       "contributors": [
@@ -578,7 +578,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "25,696",
-      "forks": "1,822",
+      "forks": "1,821",
       "addStars": "553",
       "contributors": [
         {
