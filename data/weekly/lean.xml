@@ -3,7 +3,7 @@
     <title>GitHub Lean Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Lean Languages in GitHub</description>
-    <pubDate>Wed, 30 Dec 2026 23:28:20 GMT</pubDate>
+    <pubDate>Thu, 31 Dec 2026 01:18:20 GMT</pubDate>
     <item>
       <title>leanprover-community/mathlib4</title>
       <link>https://github.com/leanprover-community/mathlib4</link>
@@ -13,7 +13,7 @@
       <languageColor>#3d6ac9</languageColor>
       <stars>4,955</stars>
       <forks>2,158</forks>
-      <addStars>46</addStars>
+      <addStars>56</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
@@ -51,7 +51,7 @@
       <languageColor>#3d6ac9</languageColor>
       <stars>121</stars>
       <forks>97</forks>
-      <addStars>17</addStars>
+      <addStars>14</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/10200200?s=40&amp;v=4</avatar>
@@ -127,7 +127,7 @@
       <languageColor>#3d6ac9</languageColor>
       <stars>165</stars>
       <forks>14</forks>
-      <addStars>15</addStars>
+      <addStars>14</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -165,7 +165,7 @@
       <languageColor>#3d6ac9</languageColor>
       <stars>446</stars>
       <forks>137</forks>
-      <addStars>8</addStars>
+      <addStars>4</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/115330?s=40&amp;v=4</avatar>
@@ -198,7 +198,7 @@
       <languageColor>#3d6ac9</languageColor>
       <stars>11,312</stars>
       <forks>1,264</forks>
-      <addStars>139</addStars>
+      <addStars>145</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2778936?s=40&amp;v=4</avatar>
@@ -236,17 +236,17 @@
       <languageColor>#3d6ac9</languageColor>
       <stars>48</stars>
       <forks>18</forks>
-      <addStars>2</addStars>
+      <addStars>3</addStars>
       <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/27324530?s=40&amp;v=4</avatar>
-          <name>maorbenshahar</name>
-          <url>https://github.com/maorbenshahar</url>
-        </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/27324530?s=40&amp;v=4</avatar>
+          <name>maorbenshahar</name>
+          <url>https://github.com/maorbenshahar</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/23095021?s=40&amp;v=4</avatar>
@@ -274,7 +274,7 @@
       <languageColor>#3d6ac9</languageColor>
       <stars>28</stars>
       <forks>12</forks>
-      <addStars>4</addStars>
+      <addStars>0</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/50111876?s=40&amp;v=4</avatar>
@@ -307,7 +307,7 @@
       <languageColor>#3d6ac9</languageColor>
       <stars>166</stars>
       <forks>62</forks>
-      <addStars>2</addStars>
+      <addStars>1</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/17322558?s=40&amp;v=4</avatar>
@@ -340,7 +340,7 @@
       <languageColor>#3d6ac9</languageColor>
       <stars>80</stars>
       <forks>80</forks>
-      <addStars>6</addStars>
+      <addStars>4</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/148037?s=40&amp;v=4</avatar>

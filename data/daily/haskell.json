@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Daily Trending",
   "description": "Daily Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
+  "pubDate": "Thu, 31 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "hadolint/hadolint",
@@ -12,7 +12,7 @@
       "languageColor": "#5e5086",
       "stars": "12,622",
       "forks": "531",
-      "addStars": "9",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/37621?s=40&v=4",
@@ -79,7 +79,7 @@
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "19,978",
+      "stars": "19,980",
       "forks": "1,293",
       "addStars": "6",
       "contributors": [
@@ -153,9 +153,9 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "40,663",
+      "stars": "40,664",
       "forks": "2,014",
-      "addStars": "21",
+      "addStars": "23",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2818758?s=40&v=4",
@@ -192,7 +192,7 @@
       "languageColor": "#5e5086",
       "stars": "47,453",
       "forks": "4,100",
-      "addStars": "12",
+      "addStars": "16",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3044?s=40&v=4",
@@ -227,7 +227,7 @@
       "description": "REST API for any Postgres database",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "27,808",
+      "stars": "27,809",
       "forks": "1,250",
       "addStars": "1",
       "contributors": [

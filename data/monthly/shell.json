@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Monthly Trending",
   "description": "Monthly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
+  "pubDate": "Thu, 31 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "wondelai/skills",
@@ -10,9 +10,9 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "4,802",
-      "forks": "438",
-      "addStars": "1,782",
+      "stars": "4,812",
+      "forks": "440",
+      "addStars": "1,922",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8319586?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "60,303",
+      "stars": "60,307",
       "forks": "4,180",
-      "addStars": "5,418",
+      "addStars": "5,475",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10565871?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "362,346",
-      "forks": "30,636",
-      "addStars": "26,360",
+      "stars": "362,434",
+      "forks": "30,644",
+      "addStars": "28,011",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
@@ -106,9 +106,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "346,098",
-      "forks": "30,663",
-      "addStars": "18,136",
+      "stars": "346,152",
+      "forks": "30,664",
+      "addStars": "18,717",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
@@ -145,7 +145,7 @@
       "languageColor": "#89e051",
       "stars": "3,824",
       "forks": "411",
-      "addStars": "315",
+      "addStars": "320",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1221592?s=40&v=4",
@@ -182,7 +182,7 @@
       "languageColor": "#89e051",
       "stars": "6,281",
       "forks": "404",
-      "addStars": "234",
+      "addStars": "242",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/86404480?s=40&v=4",
@@ -204,7 +204,7 @@
       "languageColor": "#89e051",
       "stars": "27,615",
       "forks": "3,174",
-      "addStars": "811",
+      "addStars": "834",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
@@ -241,7 +241,7 @@
       "languageColor": "#89e051",
       "stars": "425",
       "forks": "106",
-      "addStars": "134",
+      "addStars": "141",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -271,9 +271,9 @@
       "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "17,712",
+      "stars": "17,711",
       "forks": "4,684",
-      "addStars": "262",
+      "addStars": "272",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/99250145?s=40&v=4",
@@ -310,7 +310,7 @@
       "languageColor": "#89e051",
       "stars": "3,384",
       "forks": "287",
-      "addStars": "240",
+      "addStars": "245",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/110953?s=40&v=4",
@@ -342,7 +342,7 @@
       "languageColor": "#89e051",
       "stars": "22,198",
       "forks": "1,166",
-      "addStars": "470",
+      "addStars": "477",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5763256?s=40&v=4",
@@ -369,7 +369,7 @@
       "languageColor": "#89e051",
       "stars": "27,132",
       "forks": "2,800",
-      "addStars": "410",
+      "addStars": "424",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/13262395?s=40&v=4",
@@ -396,7 +396,7 @@
       "languageColor": "#89e051",
       "stars": "7,621",
       "forks": "300",
-      "addStars": "312",
+      "addStars": "323",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/96324692?s=40&v=4",
@@ -431,9 +431,9 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "63,186",
+      "stars": "63,187",
       "forks": "3,446",
-      "addStars": "990",
+      "addStars": "1,017",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1998970?s=40&v=4",
@@ -470,7 +470,7 @@
       "languageColor": "#89e051",
       "stars": "13,931",
       "forks": "3,239",
-      "addStars": "127",
+      "addStars": "137",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42712715?s=40&v=4",
@@ -500,9 +500,9 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "179,155",
-      "forks": "29,268",
-      "addStars": "7,779",
+      "stars": "179,166",
+      "forks": "29,267",
+      "addStars": "7,992",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1972242?s=40&v=4",
@@ -539,7 +539,7 @@
       "languageColor": "#89e051",
       "stars": "5,636",
       "forks": "3,350",
-      "addStars": "74",
+      "addStars": "80",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6281704?s=40&v=4",

@@ -2,7 +2,7 @@
   "title": "GitHub Dockerfile Languages Daily Trending",
   "description": "Daily Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
+  "pubDate": "Thu, 31 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "goldbergyoni/nodebestpractices",
@@ -12,7 +12,7 @@
       "languageColor": "#384d54",
       "stars": "105,824",
       "forks": "10,676",
-      "addStars": "5",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8571500?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "21,724",
-      "forks": "4,843",
-      "addStars": "16",
+      "stars": "21,726",
+      "forks": "4,844",
+      "addStars": "15",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5711185?s=40&v=4",
@@ -194,7 +194,7 @@
       "languageColor": "#384d54",
       "stars": "433",
       "forks": "774",
-      "addStars": "1",
+      "addStars": "0",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4319401?s=40&v=4",
@@ -310,9 +310,9 @@
       "description": "𝙏𝙃𝙀 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇 𝘾𝙔𝙋𝙃𝙀𝙍 𝙓 𝙍𝙀𝙋𝙊𝙎𝙄𝙏𝙊𝙍𝙔.",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "2,981",
-      "forks": "7,845",
-      "addStars": "0",
+      "stars": "2,982",
+      "forks": "7,846",
+      "addStars": "1",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/185170039?s=40&v=4",
@@ -337,7 +337,7 @@
       "description": "Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "23,927",
+      "stars": "23,928",
       "forks": "1,185",
       "addStars": "13",
       "contributors": [

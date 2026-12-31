@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
+  "pubDate": "Thu, 31 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "jpmorganchase/python-training",
@@ -10,9 +10,9 @@
       "description": "Python training for business analysts and traders",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "14,804",
-      "forks": "2,354",
-      "addStars": "50",
+      "stars": "14,807",
+      "forks": "2,353",
+      "addStars": "19",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3105306?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,796",
+      "stars": "110,800",
       "forks": "17,145",
-      "addStars": "78",
+      "addStars": "63",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5618407?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python using Scikit-Learn, PyTorch, and Hugging Face libraries.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,398",
+      "stars": "2,399",
       "forks": "740",
-      "addStars": "9",
+      "addStars": "7",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/76661?s=40&v=4",
@@ -118,7 +118,7 @@
       "languageColor": "#DA5B0B",
       "stars": "814",
       "forks": "212",
-      "addStars": "7",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/13775567?s=40&v=4",
@@ -144,8 +144,8 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "188,261",
-      "forks": "55,515",
-      "addStars": "26",
+      "forks": "55,513",
+      "addStars": "22",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7474657?s=40&v=4",
@@ -180,9 +180,9 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,888",
+      "stars": "26,891",
       "forks": "3,888",
-      "addStars": "37",
+      "addStars": "27",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/241138?s=40&v=4",
@@ -204,7 +204,7 @@
       "languageColor": "#DA5B0B",
       "stars": "47,687",
       "forks": "9,188",
-      "addStars": "24",
+      "addStars": "23",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/875246?s=40&v=4",
@@ -241,7 +241,7 @@
       "languageColor": "#DA5B0B",
       "stars": "25,446",
       "forks": "4,240",
-      "addStars": "18",
+      "addStars": "13",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28316913?s=40&v=4",
@@ -276,9 +276,9 @@
       "description": "21 Lessons, Get Started Building with Generative AI",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "126,290",
+      "stars": "126,293",
       "forks": "68,301",
-      "addStars": "70",
+      "addStars": "61",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/99078115?s=40&v=4",
@@ -310,7 +310,7 @@
       "languageColor": "#DA5B0B",
       "stars": "214",
       "forks": "587",
-      "addStars": "6",
+      "addStars": "3",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/96339824?s=40&v=4",
@@ -345,7 +345,7 @@
       "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,029",
+      "stars": "8,030",
       "forks": "1,490",
       "addStars": "11",
       "contributors": [
@@ -382,9 +382,9 @@
       "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Models\"",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,816",
+      "stars": "30,817",
       "forks": "6,962",
-      "addStars": "15",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25746895?s=40&v=4",
@@ -419,9 +419,9 @@
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "84,484",
-      "forks": "27,716",
-      "addStars": "121",
+      "stars": "84,492",
+      "forks": "27,718",
+      "addStars": "132",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/99078115?s=40&v=4",
@@ -453,7 +453,7 @@
       "languageColor": "#DA5B0B",
       "stars": "6,875",
       "forks": "5,972",
-      "addStars": "11",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/96339824?s=40&v=4",
@@ -490,7 +490,7 @@
       "languageColor": "#DA5B0B",
       "stars": "21,880",
       "forks": "3,094",
-      "addStars": "8",
+      "addStars": "3",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31713746?s=40&v=4",
@@ -527,7 +527,7 @@
       "languageColor": "#DA5B0B",
       "stars": "29,863",
       "forks": "86,850",
-      "addStars": "2",
+      "addStars": "0",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/16237870?s=40&v=4",
@@ -554,7 +554,7 @@
       "languageColor": "#DA5B0B",
       "stars": "8,415",
       "forks": "8,068",
-      "addStars": "12",
+      "addStars": "17",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/96339824?s=40&v=4",
@@ -586,7 +586,7 @@
       "languageColor": "#DA5B0B",
       "stars": "15,135",
       "forks": "3,346",
-      "addStars": "6",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/875246?s=40&v=4",
@@ -621,7 +621,7 @@
       "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "93,135",
+      "stars": "93,136",
       "forks": "23,172",
       "addStars": "23",
       "contributors": [
@@ -653,9 +653,9 @@
       "description": "A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python using Scikit-Learn, Keras and TensorFlow 2.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "14,764",
+      "stars": "14,765",
       "forks": "5,451",
-      "addStars": "10",
+      "addStars": "9",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/76661?s=40&v=4",
@@ -690,9 +690,9 @@
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "72,343",
+      "stars": "72,344",
       "forks": "14,198",
-      "addStars": "35",
+      "addStars": "26",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2511341?s=40&v=4",
@@ -728,8 +728,8 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "25,967",
-      "forks": "3,880",
-      "addStars": "6",
+      "forks": "3,882",
+      "addStars": "3",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3740613?s=40&v=4",

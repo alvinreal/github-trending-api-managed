@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
+  "pubDate": "Thu, 31 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "github-linguist/linguist",
@@ -11,8 +11,8 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "13,933",
-      "forks": "5,613",
-      "addStars": "76",
+      "forks": "5,614",
+      "addStars": "43",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4483?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,302",
-      "forks": "22,380",
-      "addStars": "163",
+      "stars": "59,301",
+      "forks": "22,381",
+      "addStars": "161",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/47848?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,952",
-      "forks": "4,418",
-      "addStars": "105",
+      "stars": "50,953",
+      "forks": "4,419",
+      "addStars": "89",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10236?s=40&v=4",
@@ -118,7 +118,7 @@
       "languageColor": "#701516",
       "stars": "11,316",
       "forks": "462",
-      "addStars": "111",
+      "addStars": "98",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3738638?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,980",
+      "stars": "50,981",
       "forks": "7,591",
-      "addStars": "187",
+      "addStars": "183",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/184731?s=40&v=4",
@@ -177,7 +177,7 @@
       "languageColor": "#701516",
       "stars": "42,732",
       "forks": "6,097",
-      "addStars": "43",
+      "addStars": "41",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/869950?s=40&v=4",
@@ -212,9 +212,9 @@
       "description": "The Ruby Programming Language",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "23,948",
-      "forks": "5,754",
-      "addStars": "33",
+      "stars": "23,947",
+      "forks": "5,755",
+      "addStars": "31",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/16700?s=40&v=4",
@@ -250,8 +250,8 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "39,947",
-      "forks": "15,139",
-      "addStars": "82",
+      "forks": "15,138",
+      "addStars": "87",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1170914?s=40&v=4",
@@ -323,9 +323,9 @@
       "description": "A platform for community discussion. Free, open, simple.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "48,238",
-      "forks": "9,066",
-      "addStars": "34",
+      "stars": "48,239",
+      "forks": "9,068",
+      "addStars": "33",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5213?s=40&v=4",
@@ -394,7 +394,7 @@
       "languageColor": "#701516",
       "stars": "15,750",
       "forks": "14,035",
-      "addStars": "12",
+      "addStars": "20",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1589480?s=40&v=4",
@@ -466,9 +466,9 @@
       "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "22,374",
-      "forks": "12,331",
-      "addStars": "19",
+      "stars": "22,375",
+      "forks": "12,332",
+      "addStars": "21",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1589480?s=40&v=4",
@@ -503,9 +503,9 @@
       "description": "🌐 Jekyll is a blog-aware static site generator in Ruby",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "51,849",
+      "stars": "51,848",
       "forks": "10,321",
-      "addStars": "24",
+      "addStars": "26",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/237985?s=40&v=4",
@@ -579,7 +579,7 @@
       "languageColor": "#701516",
       "stars": "9,060",
       "forks": "4,976",
-      "addStars": "29",
+      "addStars": "30",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/92824518?s=40&v=4",
@@ -653,7 +653,7 @@
       "languageColor": "#701516",
       "stars": "5,355",
       "forks": "1,410",
-      "addStars": "3",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2687?s=40&v=4",
@@ -688,7 +688,7 @@
       "description": "Fluentd: Unified Logging Layer (project under CNCF)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "13,655",
+      "stars": "13,656",
       "forks": "1,452",
       "addStars": "5",
       "contributors": [
@@ -727,7 +727,7 @@
       "languageColor": "#701516",
       "stars": "13,578",
       "forks": "2,476",
-      "addStars": "6",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2911?s=40&v=4",

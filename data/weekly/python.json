@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 23:28:20 GMT",
+  "pubDate": "Thu, 31 Dec 2026 01:18:20 GMT",
   "items": [
     {
       "title": "Thysrael/Horizon",
@@ -10,9 +10,9 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,556",
-      "forks": "3,162",
-      "addStars": "7,285",
+      "stars": "24,582",
+      "forks": "3,166",
+      "addStars": "8,288",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/72613958?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,731",
-      "forks": "1,188",
-      "addStars": "5,225",
+      "stars": "14,818",
+      "forks": "1,191",
+      "addStars": "7,338",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
@@ -62,19 +62,19 @@
           "url": "https://github.com/claude"
         },
         {
+          "avatar": "https://avatars.githubusercontent.com/u/219405606?s=40&v=4",
+          "name": "hwl668",
+          "url": "https://github.com/hwl668"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4084411?s=40&v=4",
+          "name": "freespace8",
+          "url": "https://github.com/freespace8"
+        },
+        {
           "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
           "name": "rudycelekli",
           "url": "https://github.com/rudycelekli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/111489906?s=40&v=4",
-          "name": "AUMANSH",
-          "url": "https://github.com/AUMANSH"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/141454284?s=40&v=4",
-          "name": "KaustubhRai-89",
-          "url": "https://github.com/KaustubhRai-89"
         }
       ]
     },
@@ -84,9 +84,9 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,079",
-      "forks": "1,491",
-      "addStars": "8,120",
+      "stars": "16,123",
+      "forks": "1,493",
+      "addStars": "7,506",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,958",
-      "forks": "1,362",
-      "addStars": "7,007",
+      "stars": "14,981",
+      "forks": "1,364",
+      "addStars": "4,788",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/145064993?s=40&v=4",
@@ -158,9 +158,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "176,614",
-      "forks": "18,249",
-      "addStars": "8,920",
+      "stars": "176,673",
+      "forks": "18,252",
+      "addStars": "8,594",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -195,9 +195,9 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "131,233",
-      "forks": "11,767",
-      "addStars": "6,938",
+      "stars": "131,267",
+      "forks": "11,770",
+      "addStars": "8,092",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/73925474?s=40&v=4",
@@ -232,9 +232,9 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "89,684",
-      "forks": "7,226",
-      "addStars": "3,455",
+      "stars": "89,770",
+      "forks": "7,231",
+      "addStars": "3,770",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/11393164?s=40&v=4",
@@ -264,9 +264,9 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,605",
+      "stars": "9,623",
       "forks": "1,230",
-      "addStars": "2,594",
+      "addStars": "2,790",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -291,9 +291,9 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "103,545",
+      "stars": "103,566",
       "forks": "14,990",
-      "addStars": "2,906",
+      "addStars": "2,399",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1267200?s=40&v=4",
@@ -328,9 +328,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "32,031",
-      "forks": "5,633",
-      "addStars": "7,201",
+      "stars": "32,145",
+      "forks": "5,658",
+      "addStars": "8,483",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
@@ -360,9 +360,9 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,628",
+      "stars": "11,640",
       "forks": "1,074",
-      "addStars": "3,589",
+      "addStars": "2,832",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1136795?s=40&v=4",
@@ -397,9 +397,9 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "44,992",
-      "forks": "7,001",
-      "addStars": "2,686",
+      "stars": "45,004",
+      "forks": "7,003",
+      "addStars": "2,138",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
@@ -429,9 +429,9 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,911",
+      "stars": "30,913",
       "forks": "6,874",
-      "addStars": "1,505",
+      "addStars": "1,579",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/17039389?s=40&v=4",
@@ -456,9 +456,9 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "87,815",
-      "forks": "12,580",
-      "addStars": "958",
+      "stars": "87,843",
+      "forks": "12,584",
+      "addStars": "998",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/219644?s=40&v=4",
@@ -493,9 +493,9 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "46,668",
-      "forks": "5,282",
-      "addStars": "1,866",
+      "stars": "46,736",
+      "forks": "5,291",
+      "addStars": "1,958",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/63361337?s=40&v=4",
@@ -530,9 +530,9 @@
       "description": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "56,032",
-      "forks": "8,042",
-      "addStars": "1,800",
+      "stars": "56,039",
+      "forks": "8,044",
+      "addStars": "1,472",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
@@ -562,9 +562,9 @@
       "description": "Linux firmware for the Echo Dot 2nd to 5th gen, the Echo 2nd and 4th gen, the Echo Input and the Echo Pop: no Fire OS, no Alexa. A local Home Assistant voice satellite with on-device wake word, Bluetooth speaker mode and signed A/B updates.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "787",
-      "forks": "77",
-      "addStars": "220",
+      "stars": "788",
+      "forks": "78",
+      "addStars": "224",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&v=4",
@@ -599,9 +599,9 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "28,008",
-      "forks": "2,324",
-      "addStars": "1,349",
+      "stars": "28,014",
+      "forks": "2,325",
+      "addStars": "1,005",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/277152880?s=40&v=4",
@@ -636,9 +636,9 @@
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,993",
+      "stars": "8,994",
       "forks": "889",
-      "addStars": "1,438",
+      "addStars": "1,497",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/97630937?s=40&v=4",
@@ -673,9 +673,9 @@
       "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,637",
-      "forks": "3,249",
-      "addStars": "1,441",
+      "stars": "12,649",
+      "forks": "3,250",
+      "addStars": "1,444",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
