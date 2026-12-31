@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Weekly Trending",
   "description": "Weekly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "ROCm/rocm-libraries",
@@ -693,7 +693,7 @@
       "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "927",
+      "stars": "928",
       "forks": "268",
       "addStars": "13",
       "contributors": [

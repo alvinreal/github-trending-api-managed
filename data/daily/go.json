@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "infiniflow/ragflow",
@@ -10,8 +10,8 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "97,367",
-      "forks": "11,927",
+      "stars": "97,383",
+      "forks": "11,930",
       "addStars": "635",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "60,187",
-      "forks": "21,673",
+      "stars": "60,219",
+      "forks": "21,687",
       "addStars": "1,678",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,941",
-      "forks": "299",
+      "stars": "3,942",
+      "forks": "300",
       "addStars": "30",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "7,392",
-      "forks": "1,076",
+      "stars": "7,397",
+      "forks": "1,077",
       "addStars": "48",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Develop desktop apps with native UI or web frontend in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "9,164",
+      "stars": "9,165",
       "forks": "696",
       "addStars": "57",
       "contributors": [
@@ -217,8 +217,8 @@
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "4,661",
-      "forks": "2,681",
+      "stars": "4,667",
+      "forks": "2,684",
       "addStars": "75",
       "contributors": [
         {
@@ -388,7 +388,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "7,049",
-      "forks": "4,950",
+      "forks": "4,951",
       "addStars": "82",
       "contributors": [
         {
@@ -424,8 +424,8 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "62,538",
-      "forks": "8,209",
+      "stars": "62,544",
+      "forks": "8,210",
       "addStars": "213",
       "contributors": [
         {
@@ -461,7 +461,7 @@
       "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "65,401",
+      "stars": "65,403",
       "forks": "5,152",
       "addStars": "25",
       "contributors": [
@@ -493,8 +493,8 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "129,660",
-      "forks": "7,610",
+      "stars": "129,667",
+      "forks": "7,611",
       "addStars": "197",
       "contributors": [
         {
@@ -594,7 +594,7 @@
       "description": "Beads - A memory upgrade for your coding agent",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "29,974",
+      "stars": "29,975",
       "forks": "2,028",
       "addStars": "32",
       "contributors": [

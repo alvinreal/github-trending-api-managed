@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Daily Trending",
   "description": "Daily Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "ROCm/rocm-libraries",
@@ -74,7 +74,7 @@
       "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "927",
+      "stars": "928",
       "forks": "268",
       "addStars": "8",
       "contributors": [
@@ -175,7 +175,7 @@
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,890",
+      "stars": "3,891",
       "forks": "145",
       "addStars": "3",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "77,794",
+      "stars": "77,796",
       "forks": "8,362",
       "addStars": "16",
       "contributors": [

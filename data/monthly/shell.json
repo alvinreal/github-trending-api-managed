@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Monthly Trending",
   "description": "Monthly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "wondelai/skills",
@@ -10,7 +10,7 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "4,845",
+      "stars": "4,846",
       "forks": "441",
       "addStars": "1,922",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "60,322",
+      "stars": "60,326",
       "forks": "4,184",
       "addStars": "5,475",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "362,808",
-      "forks": "30,676",
+      "stars": "362,850",
+      "forks": "30,679",
       "addStars": "28,011",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "346,319",
-      "forks": "30,679",
+      "stars": "346,337",
+      "forks": "30,678",
       "addStars": "18,717",
       "contributors": [
         {
@@ -240,7 +240,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "425",
-      "forks": "106",
+      "forks": "107",
       "addStars": "141",
       "contributors": [
         {
@@ -431,7 +431,7 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "63,188",
+      "stars": "63,189",
       "forks": "3,445",
       "addStars": "1,017",
       "contributors": [
@@ -469,7 +469,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "13,931",
-      "forks": "3,240",
+      "forks": "3,241",
       "addStars": "137",
       "contributors": [
         {
@@ -500,8 +500,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "179,221",
-      "forks": "29,279",
+      "stars": "179,226",
+      "forks": "29,278",
       "addStars": "7,992",
       "contributors": [
         {

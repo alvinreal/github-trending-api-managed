@@ -2,7 +2,7 @@
   "title": "GitHub Hlsl Languages Daily Trending",
   "description": "Daily Trending of Hlsl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "clshortfuse/renodx",
@@ -47,7 +47,7 @@
       "description": "A general-purpose window upscaler for Windows 10/11.",
       "language": "HLSL",
       "languageColor": "#aace60",
-      "stars": "17,113",
+      "stars": "17,112",
       "forks": "867",
       "addStars": "14",
       "contributors": [

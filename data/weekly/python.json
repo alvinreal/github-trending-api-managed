@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "Thysrael/Horizon",
@@ -10,8 +10,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,715",
-      "forks": "3,182",
+      "stars": "24,733",
+      "forks": "3,183",
       "addStars": "8,288",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,197",
-      "forks": "1,217",
+      "stars": "15,246",
+      "forks": "1,224",
       "addStars": "7,338",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,309",
-      "forks": "1,505",
+      "stars": "16,382",
+      "forks": "1,514",
       "addStars": "7,506",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,071",
-      "forks": "1,371",
+      "stars": "15,085",
+      "forks": "1,374",
       "addStars": "4,788",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "176,889",
-      "forks": "18,269",
+      "stars": "176,911",
+      "forks": "18,272",
       "addStars": "8,594",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "131,452",
-      "forks": "11,788",
+      "stars": "131,475",
+      "forks": "11,789",
       "addStars": "8,092",
       "contributors": [
         {
@@ -232,8 +232,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "90,046",
-      "forks": "7,243",
+      "stars": "90,071",
+      "forks": "7,245",
       "addStars": "3,770",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,663",
+      "stars": "9,670",
       "forks": "1,233",
       "addStars": "2,790",
       "contributors": [
@@ -291,8 +291,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "103,629",
-      "forks": "14,993",
+      "stars": "103,636",
+      "forks": "14,994",
       "addStars": "2,399",
       "contributors": [
         {
@@ -328,8 +328,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "32,491",
-      "forks": "5,714",
+      "stars": "32,525",
+      "forks": "5,719",
       "addStars": "8,483",
       "contributors": [
         {
@@ -360,8 +360,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,698",
-      "forks": "1,077",
+      "stars": "11,701",
+      "forks": "1,079",
       "addStars": "2,832",
       "contributors": [
         {
@@ -397,8 +397,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "45,038",
-      "forks": "7,008",
+      "stars": "45,040",
+      "forks": "7,009",
       "addStars": "2,138",
       "contributors": [
         {
@@ -429,8 +429,8 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,914",
-      "forks": "6,875",
+      "stars": "30,915",
+      "forks": "6,877",
       "addStars": "1,579",
       "contributors": [
         {
@@ -456,7 +456,7 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "87,936",
+      "stars": "87,946",
       "forks": "12,606",
       "addStars": "998",
       "contributors": [
@@ -493,8 +493,8 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "46,950",
-      "forks": "5,303",
+      "stars": "46,978",
+      "forks": "5,306",
       "addStars": "1,958",
       "contributors": [
         {
@@ -530,7 +530,7 @@
       "description": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "56,084",
+      "stars": "56,087",
       "forks": "8,044",
       "addStars": "1,472",
       "contributors": [
@@ -599,7 +599,7 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "28,022",
+      "stars": "28,023",
       "forks": "2,326",
       "addStars": "1,005",
       "contributors": [
@@ -674,7 +674,7 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": "12,690",
-      "forks": "3,264",
+      "forks": "3,265",
       "addStars": "1,444",
       "contributors": [
         {

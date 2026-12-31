@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "apache/kafka",
@@ -47,8 +47,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,826",
-      "forks": "9,469",
+      "stars": "38,827",
+      "forks": "9,470",
       "addStars": "776",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "68,295",
-      "forks": "8,935",
+      "stars": "68,296",
+      "forks": "8,934",
       "addStars": "2,447",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,981",
-      "forks": "569",
+      "stars": "5,982",
+      "forks": "571",
       "addStars": "756",
       "contributors": [
         {
@@ -333,7 +333,7 @@
       "description": "Free implementation of Play Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "16,063",
+      "stars": "16,062",
       "forks": "3,529",
       "addStars": "583",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,728",
+      "stars": "41,729",
       "forks": "4,181",
       "addStars": "817",
       "contributors": [
@@ -444,7 +444,7 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,503",
+      "stars": "4,504",
       "forks": "822",
       "addStars": "919",
       "contributors": [
@@ -593,7 +593,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "60,388",
-      "forks": "39,923",
+      "forks": "39,922",
       "addStars": "165",
       "contributors": [
         {
@@ -629,7 +629,7 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "812",
+      "stars": "814",
       "forks": "149",
       "addStars": "455",
       "contributors": [

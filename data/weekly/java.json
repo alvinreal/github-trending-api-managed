@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Weekly Trending",
   "description": "Weekly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "apache/hertzbeat",
@@ -47,7 +47,7 @@
       "description": "No clever tagline needed.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "14,384",
+      "stars": "14,386",
       "forks": "2,004",
       "addStars": "136",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "812",
+      "stars": "814",
       "forks": "149",
       "addStars": "205",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,728",
+      "stars": "41,729",
       "forks": "4,181",
       "addStars": "170",
       "contributors": [
@@ -597,8 +597,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,826",
-      "forks": "9,469",
+      "stars": "38,827",
+      "forks": "9,470",
       "addStars": "286",
       "contributors": [
         {

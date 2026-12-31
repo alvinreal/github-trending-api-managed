@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Daily Trending",
   "description": "Daily Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "InlitX/GymMane",
@@ -10,7 +10,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,842",
+      "stars": "2,843",
       "forks": "334",
       "addStars": "41",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "💸 An app created to help users manage a budget and purchases",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,950",
+      "stars": "4,951",
       "forks": "908",
       "addStars": "8",
       "contributors": [
@@ -175,7 +175,7 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,596",
+      "stars": "35,597",
       "forks": "3,409",
       "addStars": "45",
       "contributors": [
@@ -244,8 +244,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "107,506",
-      "forks": "6,341",
+      "stars": "107,511",
+      "forks": "6,343",
       "addStars": "242",
       "contributors": [
         {
@@ -350,7 +350,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,320",
+      "stars": "23,321",
       "forks": "803",
       "addStars": "50",
       "contributors": [
@@ -409,7 +409,7 @@
       "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "16,899",
+      "stars": "16,900",
       "forks": "1,413",
       "addStars": "17",
       "contributors": [
@@ -478,7 +478,7 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,514",
+      "stars": "1,515",
       "forks": "311",
       "addStars": "11",
       "contributors": [
@@ -589,7 +589,7 @@
       "description": "Clash Mihomo for iOS/MacOS/Android/Windows/Linux",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,549",
+      "stars": "11,550",
       "forks": "710",
       "addStars": "27",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Daily Trending",
   "description": "Daily Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "Akshayykadam/PixelBoard",
@@ -74,8 +74,8 @@
       "description": "A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,370",
-      "forks": "217",
+      "stars": "5,371",
+      "forks": "218",
       "addStars": "27",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,363",
+      "stars": "1,366",
       "forks": "221",
       "addStars": "101",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "7,762",
+      "stars": "7,765",
       "forks": "1,197",
       "addStars": "21",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "A modded Slay the Spire I/II experience on Android.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "734",
+      "stars": "735",
       "forks": "19",
       "addStars": "26",
       "contributors": [

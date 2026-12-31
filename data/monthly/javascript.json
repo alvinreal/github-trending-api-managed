@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Monthly Trending",
   "description": "Monthly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "google-gemini/demolab",
@@ -10,7 +10,7 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,161",
+      "stars": "12,162",
       "forks": "753",
       "addStars": "9,640",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "13,688",
+      "stars": "13,692",
       "forks": "1,584",
       "addStars": "5,336",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "45,388",
+      "stars": "45,391",
       "forks": "2,983",
       "addStars": "11,002",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "123,573",
-      "forks": "37,653",
+      "stars": "123,577",
+      "forks": "37,654",
       "addStars": "3,973",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "34,776",
-      "forks": "4,620",
+      "stars": "34,782",
+      "forks": "4,621",
       "addStars": "12,110",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "116,065",
+      "stars": "116,078",
       "forks": "7,973",
       "addStars": "14,886",
       "contributors": [
@@ -218,7 +218,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": "33,989",
-      "forks": "3,328",
+      "forks": "3,327",
       "addStars": "2,715",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "70,158",
-      "forks": "10,503",
+      "stars": "70,185",
+      "forks": "10,505",
       "addStars": "6,625",
       "contributors": [
         {
@@ -291,7 +291,7 @@
       "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "35,745",
+      "stars": "35,759",
       "forks": "2,415",
       "addStars": "12,287",
       "contributors": [
@@ -328,8 +328,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "332,378",
-      "forks": "48,344",
+      "stars": "332,391",
+      "forks": "48,345",
       "addStars": "20,591",
       "contributors": [
         {
@@ -365,8 +365,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "222,866",
-      "forks": "13,291",
+      "stars": "222,891",
+      "forks": "13,294",
       "addStars": "22,112",
       "contributors": [
         {
@@ -402,8 +402,8 @@
       "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "3,963",
-      "forks": "492",
+      "stars": "3,965",
+      "forks": "493",
       "addStars": "1,576",
       "contributors": [
         {
@@ -429,8 +429,8 @@
       "description": "Prettier is an opinionated code formatter.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "52,871",
-      "forks": "5,120",
+      "stars": "52,872",
+      "forks": "5,122",
       "addStars": "511",
       "contributors": [
         {
@@ -456,7 +456,7 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "30,706",
+      "stars": "30,709",
       "forks": "1,731",
       "addStars": "5,864",
       "contributors": [
@@ -494,7 +494,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": "27,830",
-      "forks": "5,254",
+      "forks": "5,255",
       "addStars": "267",
       "contributors": [
         {
@@ -530,7 +530,7 @@
       "description": "VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "781",
+      "stars": "782",
       "forks": "182",
       "addStars": "634",
       "contributors": [

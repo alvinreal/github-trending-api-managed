@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Monthly Trending",
   "description": "Monthly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "nextcloud/server",
@@ -434,8 +434,8 @@
       "description": "Free, open-source church management software for people, families, groups, events, attendance, giving, volunteers, and more. No subscription. Your data is yours.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "1,036",
-      "forks": "734",
+      "stars": "1,037",
+      "forks": "735",
       "addStars": "35",
       "contributors": [
         {
@@ -525,7 +525,7 @@
       "description": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "6,229",
+      "stars": "6,230",
       "forks": "1,183",
       "addStars": "277",
       "contributors": [

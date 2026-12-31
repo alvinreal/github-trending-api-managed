@@ -2,7 +2,7 @@
   "title": "GitHub Powershell Languages Monthly Trending",
   "description": "Monthly Trending of Powershell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "Raphire/Win11Debloat",
@@ -10,7 +10,7 @@
       "description": "A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstalled apps, disable telemetry, get rid of ads and suggestions, and much more.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "67,789",
+      "stars": "67,800",
       "forks": "3,026",
       "addStars": "3,971",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "69,432",
+      "stars": "69,430",
       "forks": "4,029",
       "addStars": "2,739",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentesting and security research skill pack.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "675",
+      "stars": "677",
       "forks": "118",
       "addStars": "315",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "An open and lightweight modification to Windows, designed to optimise performance, privacy and usability.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "22,979",
+      "stars": "22,980",
       "forks": "821",
       "addStars": "729",
       "contributors": [

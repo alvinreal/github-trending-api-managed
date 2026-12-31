@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Monthly Trending",
   "description": "Monthly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "BitterSecurity/Decepticon",
@@ -10,8 +10,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "32,491",
-      "forks": "5,714",
+      "stars": "32,525",
+      "forks": "5,719",
       "addStars": "24,528",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "28,182",
+      "stars": "28,188",
       "forks": "2,651",
       "addStars": "8,916",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,715",
-      "forks": "3,182",
+      "stars": "24,733",
+      "forks": "3,183",
       "addStars": "9,290",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,197",
-      "forks": "1,217",
+      "stars": "15,246",
+      "forks": "1,224",
       "addStars": "8,223",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,309",
-      "forks": "1,505",
+      "stars": "16,382",
+      "forks": "1,514",
       "addStars": "11,142",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "86,101",
-      "forks": "8,088",
+      "stars": "86,105",
+      "forks": "8,089",
       "addStars": "5,623",
       "contributors": [
         {
@@ -254,7 +254,7 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,697",
+      "stars": "21,702",
       "forks": "3,107",
       "addStars": "2,611",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "56,084",
+      "stars": "56,087",
       "forks": "8,044",
       "addStars": "5,614",
       "contributors": [
@@ -323,8 +323,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "176,889",
-      "forks": "18,269",
+      "stars": "176,911",
+      "forks": "18,272",
       "addStars": "21,336",
       "contributors": [
         {
@@ -360,7 +360,7 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "50,471",
+      "stars": "50,472",
       "forks": "11,662",
       "addStars": "6,825",
       "contributors": [
@@ -392,8 +392,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "89,081",
-      "forks": "7,935",
+      "stars": "89,084",
+      "forks": "7,936",
       "addStars": "12,117",
       "contributors": [
         {
@@ -425,7 +425,7 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": "13,803",
-      "forks": "2,031",
+      "forks": "2,032",
       "addStars": "3,583",
       "contributors": [
         {
@@ -456,8 +456,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "45,038",
-      "forks": "7,008",
+      "stars": "45,040",
+      "forks": "7,009",
       "addStars": "5,889",
       "contributors": [
         {
@@ -488,8 +488,8 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "26,612",
-      "forks": "2,585",
+      "stars": "26,613",
+      "forks": "2,586",
       "addStars": "2,612",
       "contributors": [
         {
@@ -526,7 +526,7 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "stars": "66,979",
-      "forks": "11,756",
+      "forks": "11,757",
       "addStars": "2,818",
       "contributors": [
         {
@@ -562,8 +562,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "278,400",
-      "forks": "63,978",
+      "stars": "278,408",
+      "forks": "63,983",
       "addStars": "12,407",
       "contributors": [
         {
@@ -599,7 +599,7 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,307",
+      "stars": "13,308",
       "forks": "2,648",
       "addStars": "5,730",
       "contributors": [
@@ -636,8 +636,8 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "17,536",
-      "forks": "3,556",
+      "stars": "17,539",
+      "forks": "3,557",
       "addStars": "3,525",
       "contributors": [
         {
@@ -658,8 +658,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "103,629",
-      "forks": "14,993",
+      "stars": "103,636",
+      "forks": "14,994",
       "addStars": "4,777",
       "contributors": [
         {
@@ -695,8 +695,8 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "213,865",
-      "forks": "24,955",
+      "stars": "213,875",
+      "forks": "24,957",
       "addStars": "12,194",
       "contributors": [
         {

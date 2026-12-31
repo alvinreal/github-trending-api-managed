@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Daily Trending",
   "description": "Daily Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "community/community",
@@ -48,7 +48,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "22,375",
-      "forks": "12,332",
+      "forks": "12,333",
       "addStars": "3",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "A platform for community discussion. Free, open, simple.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "48,241",
+      "stars": "48,242",
       "forks": "9,066",
       "addStars": "4",
       "contributors": [
@@ -333,7 +333,7 @@
       "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,979",
+      "stars": "50,978",
       "forks": "7,591",
       "addStars": "16",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "The Ruby Programming Language",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "23,947",
+      "stars": "23,946",
       "forks": "5,756",
       "addStars": "5",
       "contributors": [
@@ -498,7 +498,7 @@
       "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,733",
+      "stars": "42,736",
       "forks": "6,097",
       "addStars": "4",
       "contributors": [

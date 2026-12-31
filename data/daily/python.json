@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "0x0funky/agent-sprite-forge",
@@ -10,8 +10,8 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,197",
-      "forks": "1,217",
+      "stars": "15,246",
+      "forks": "1,224",
       "addStars": "2,326",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "46,950",
-      "forks": "5,303",
+      "stars": "46,978",
+      "forks": "5,306",
       "addStars": "495",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "32,491",
-      "forks": "5,714",
+      "stars": "32,525",
+      "forks": "5,719",
       "addStars": "2,052",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "90,046",
-      "forks": "7,243",
+      "stars": "90,071",
+      "forks": "7,245",
       "addStars": "403",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,979",
-      "forks": "440",
+      "stars": "2,998",
+      "forks": "443",
       "addStars": "520",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "278,400",
-      "forks": "63,978",
+      "stars": "278,408",
+      "forks": "63,983",
       "addStars": "776",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "87,936",
+      "stars": "87,946",
       "forks": "12,606",
       "addStars": "329",
       "contributors": [
@@ -259,8 +259,8 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "17,536",
-      "forks": "3,556",
+      "stars": "17,539",
+      "forks": "3,557",
       "addStars": "201",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "131,452",
-      "forks": "11,788",
+      "stars": "131,475",
+      "forks": "11,789",
       "addStars": "1,318",
       "contributors": [
         {
@@ -350,8 +350,8 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "86,100",
-      "forks": "8,088",
+      "stars": "86,105",
+      "forks": "8,089",
       "addStars": "175",
       "contributors": [
         {
@@ -382,7 +382,7 @@
       "description": "Design physical products with AI",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "29,647",
+      "stars": "29,648",
       "forks": "2,843",
       "addStars": "68",
       "contributors": [
@@ -441,8 +441,8 @@
       "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "31,289",
-      "forks": "2,888",
+      "stars": "31,297",
+      "forks": "2,890",
       "addStars": "125",
       "contributors": [
         {

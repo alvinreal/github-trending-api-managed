@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "google-gemini/demolab",
@@ -10,7 +10,7 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,161",
+      "stars": "12,162",
       "forks": "753",
       "addStars": "3,561",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "18,983",
-      "forks": "1,798",
+      "stars": "19,000",
+      "forks": "1,801",
       "addStars": "7,508",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,743",
+      "stars": "12,745",
       "forks": "957",
       "addStars": "230",
       "contributors": [
@@ -106,8 +106,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "123,573",
-      "forks": "37,653",
+      "stars": "123,577",
+      "forks": "37,654",
       "addStars": "1,331",
       "contributors": [
         {
@@ -212,7 +212,7 @@
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "8,626",
+      "stars": "8,629",
       "forks": "733",
       "addStars": "944",
       "contributors": [
@@ -249,8 +249,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "332,378",
-      "forks": "48,344",
+      "stars": "332,391",
+      "forks": "48,345",
       "addStars": "5,160",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "160,100",
-      "forks": "46,018",
+      "stars": "160,103",
+      "forks": "46,019",
       "addStars": "190",
       "contributors": [
         {
@@ -323,7 +323,7 @@
       "description": "Take control of your rooted LG webOS TV. A lightweight, privacy-focused toolkit with custom launchers and screensavers, ad and telemetry blocking, remote remapping, IPTV, system monitoring and deep Home Assistant integration. Runs directly on the TV.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "3,145",
+      "stars": "3,146",
       "forks": "258",
       "addStars": "315",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "Open-source web graphics engine built on WebGPU and WebGL2",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "17,666",
+      "stars": "17,667",
       "forks": "2,133",
       "addStars": "105",
       "contributors": [

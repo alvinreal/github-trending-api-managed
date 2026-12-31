@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:18:14 GMT",
+  "pubDate": "Thu, 31 Dec 2026 07:56:15 GMT",
   "items": [
     {
       "title": "78/xiaozhi-esp32",
@@ -10,8 +10,8 @@
       "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "35,480",
-      "forks": "8,752",
+      "stars": "35,482",
+      "forks": "8,753",
       "addStars": "81",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,832",
-      "forks": "567",
+      "stars": "5,834",
+      "forks": "569",
       "addStars": "47",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,968",
-      "forks": "1,269",
+      "stars": "13,970",
+      "forks": "1,273",
       "addStars": "80",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Super Repository for Coding Interview Preperation",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,492",
+      "stars": "5,494",
       "forks": "2,198",
       "addStars": "9",
       "contributors": [
@@ -165,7 +165,7 @@
       "description": "Tool for automatic PS5 executables porting to Linux and Windows",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "64,132",
+      "stars": "64,131",
       "forks": "6,215",
       "addStars": "36",
       "contributors": [
