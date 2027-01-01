@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Monthly Trending",
   "description": "Monthly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "beamivalice/sushi",
@@ -10,8 +10,8 @@
       "description": "Sushi engine runs very high quality STQ quant Local AI model in Apple Silicon with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "836",
-      "forks": "100",
+      "stars": "838",
+      "forks": "101",
       "addStars": "280",
       "contributors": [
         {
@@ -154,7 +154,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "4,459",
-      "forks": "523",
+      "forks": "524",
       "addStars": "401",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,928",
+      "stars": "2,930",
       "forks": "637",
       "addStars": "397",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "Keep the people you love connected — a tiny self-hosted Telegram proxy that hides in plain HTTPS",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,164",
+      "stars": "2,167",
       "forks": "74",
       "addStars": "209",
       "contributors": [
@@ -345,7 +345,7 @@
       "description": "Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "13,171",
+      "stars": "13,172",
       "forks": "398",
       "addStars": "95",
       "contributors": [
@@ -419,8 +419,8 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "44,165",
-      "forks": "2,278",
+      "stars": "44,166",
+      "forks": "2,279",
       "addStars": "1,532",
       "contributors": [
         {

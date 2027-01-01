@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Monthly Trending",
   "description": "Monthly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "apache/spark",
@@ -10,8 +10,8 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "44,883",
-      "forks": "29,596",
+      "stars": "44,885",
+      "forks": "29,597",
       "addStars": "320",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "19,253",
+      "stars": "19,252",
       "forks": "2,896",
       "addStars": "218",
       "contributors": [
@@ -560,8 +560,8 @@
       "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "74,163",
-      "forks": "13,191",
+      "stars": "74,164",
+      "forks": "13,190",
       "addStars": "143",
       "contributors": [
         {

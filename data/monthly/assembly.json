@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Monthly Trending",
   "description": "Monthly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "aws/aws-lc",
@@ -85,7 +85,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "435",
-      "forks": "235",
+      "forks": "236",
       "addStars": "12",
       "contributors": [
         {
@@ -471,7 +471,7 @@
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,893",
+      "stars": "3,895",
       "forks": "146",
       "addStars": "193",
       "contributors": [

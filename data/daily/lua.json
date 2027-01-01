@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Daily Trending",
   "description": "Daily Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "bryanthaboi/gen1recomp",
@@ -12,7 +12,7 @@
       "languageColor": "#000080",
       "stars": "4,332",
       "forks": "392",
-      "addStars": "9",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/116906279?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "32,220",
+      "stars": "32,221",
       "forks": "2,169",
-      "addStars": "23",
+      "addStars": "22",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/670302?s=40&v=4",
@@ -79,7 +79,7 @@
       "description": "针对GPT 6.0,workbuddyV4.1flash的破甲实验项目",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "1,565",
+      "stars": "1,566",
       "forks": "344",
       "addStars": "3",
       "contributors": [
@@ -103,7 +103,7 @@
       "languageColor": "#000080",
       "stars": "44,599",
       "forks": "5,269",
-      "addStars": "12",
+      "addStars": "6",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1125431?s=40&v=4",
@@ -140,7 +140,7 @@
       "languageColor": "#000080",
       "stars": "17,500",
       "forks": "3,059",
-      "addStars": "7",
+      "addStars": "1",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4161644?s=40&v=4",
@@ -175,9 +175,9 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,567",
-      "forks": "2,825",
-      "addStars": "37",
+      "stars": "38,570",
+      "forks": "2,826",
+      "addStars": "30",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/50780822?s=40&v=4",
@@ -212,7 +212,7 @@
       "description": "A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map changes without inline diff noise.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "528",
+      "stars": "531",
       "forks": "21",
       "addStars": "114",
       "contributors": [
@@ -431,7 +431,7 @@
       "languageColor": "#000080",
       "stars": "12,430",
       "forks": "981",
-      "addStars": "5",
+      "addStars": "6",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/151335?s=40&v=4",
@@ -468,7 +468,7 @@
       "languageColor": "#000080",
       "stars": "400",
       "forks": "41",
-      "addStars": "5",
+      "addStars": "3",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/83970636?s=40&v=4",

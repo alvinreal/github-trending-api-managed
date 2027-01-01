@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,567",
-      "forks": "2,825",
+      "stars": "38,570",
+      "forks": "2,826",
       "addStars": "2,022",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "32,220",
+      "stars": "32,221",
       "forks": "2,169",
       "addStars": "796",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,492",
-      "forks": "742",
+      "stars": "2,494",
+      "forks": "743",
       "addStars": "539",
       "contributors": [
         {
@@ -223,7 +223,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "8,291",
-      "forks": "551",
+      "forks": "552",
       "addStars": "68",
       "contributors": [
         {
@@ -281,7 +281,7 @@
       "description": "🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "8,371",
+      "stars": "8,372",
       "forks": "560",
       "addStars": "156",
       "contributors": [

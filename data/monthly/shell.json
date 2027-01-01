@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Monthly Trending",
   "description": "Monthly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "wondelai/skills",
@@ -10,7 +10,7 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "5,060",
+      "stars": "5,079",
       "forks": "453",
       "addStars": "2,060",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "60,418",
-      "forks": "4,186",
+      "stars": "60,422",
+      "forks": "4,187",
       "addStars": "5,234",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "364,529",
-      "forks": "30,830",
+      "stars": "364,612",
+      "forks": "30,832",
       "addStars": "28,415",
       "contributors": [
         {
@@ -106,7 +106,7 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "27,651",
+      "stars": "27,652",
       "forks": "3,177",
       "addStars": "839",
       "contributors": [
@@ -239,7 +239,7 @@
       "description": "macOS inside a Docker container.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "22,201",
+      "stars": "22,202",
       "forks": "1,165",
       "addStars": "478",
       "contributors": [
@@ -266,7 +266,7 @@
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,833",
+      "stars": "3,834",
       "forks": "411",
       "addStars": "303",
       "contributors": [
@@ -303,7 +303,7 @@
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "7,631",
+      "stars": "7,633",
       "forks": "301",
       "addStars": "322",
       "contributors": [
@@ -340,8 +340,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "346,910",
-      "forks": "30,749",
+      "stars": "346,943",
+      "forks": "30,752",
       "addStars": "18,255",
       "contributors": [
         {
@@ -431,7 +431,7 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "63,221",
+      "stars": "63,223",
       "forks": "3,450",
       "addStars": "1,017",
       "contributors": [

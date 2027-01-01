@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "leanprover-community/mathlib4",
@@ -10,7 +10,7 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,972",
+      "stars": "4,974",
       "forks": "2,165",
       "addStars": "259",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,352",
+      "stars": "11,353",
       "forks": "1,271",
       "addStars": "790",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,633",
+      "stars": "2,634",
       "forks": "314",
       "addStars": "1,430",
       "contributors": [
@@ -565,7 +565,7 @@
       "description": "C11 tiny glTF 2.0/2.1 library",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,568",
+      "stars": "2,569",
       "forks": "512",
       "addStars": "14",
       "contributors": [

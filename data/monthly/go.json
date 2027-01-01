@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Monthly Trending",
   "description": "Monthly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "BaaRai/ARTEX",
@@ -10,8 +10,8 @@
       "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "61,702",
-      "forks": "22,296",
+      "stars": "61,746",
+      "forks": "22,313",
       "addStars": "34,539",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "97,522",
-      "forks": "11,970",
+      "stars": "97,521",
+      "forks": "11,971",
       "addStars": "2,731",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "203,368",
-      "forks": "13,931",
+      "stars": "203,385",
+      "forks": "13,932",
       "addStars": "6,883",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "66,308",
+      "stars": "66,310",
       "forks": "6,455",
       "addStars": "752",
       "contributors": [
@@ -159,7 +159,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "41,263",
-      "forks": "2,238",
+      "forks": "2,239",
       "addStars": "1,097",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,604",
-      "forks": "309",
+      "stars": "2,606",
+      "forks": "310",
       "addStars": "1,625",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "Meshery, the cloud native manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,845",
-      "forks": "4,763",
+      "stars": "12,846",
+      "forks": "4,764",
       "addStars": "495",
       "contributors": [
         {
@@ -264,8 +264,8 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "42,220",
-      "forks": "3,821",
+      "stars": "42,224",
+      "forks": "3,823",
       "addStars": "2,547",
       "contributors": [
         {
@@ -301,7 +301,7 @@
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "30,803",
+      "stars": "30,805",
       "forks": "2,025",
       "addStars": "2,614",
       "contributors": [
@@ -333,8 +333,8 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "78,717",
-      "forks": "15,158",
+      "stars": "78,718",
+      "forks": "15,159",
       "addStars": "808",
       "contributors": [
         {
@@ -365,8 +365,8 @@
       "description": "Open Source Continuous File Synchronization",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "92,427",
-      "forks": "5,733",
+      "stars": "92,432",
+      "forks": "5,734",
       "addStars": "1,718",
       "contributors": [
         {
@@ -472,7 +472,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "41,548",
-      "forks": "1,160",
+      "forks": "1,162",
       "addStars": "1,707",
       "contributors": [
         {
@@ -503,7 +503,7 @@
       "description": "Complete container management platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "26,505",
+      "stars": "26,504",
       "forks": "3,273",
       "addStars": "478",
       "contributors": [
@@ -540,8 +540,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "192,138",
-      "forks": "20,065",
+      "stars": "192,141",
+      "forks": "20,066",
       "addStars": "4,227",
       "contributors": [
         {
@@ -577,7 +577,7 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "62,653",
+      "stars": "62,659",
       "forks": "8,215",
       "addStars": "4,345",
       "contributors": [
@@ -651,8 +651,8 @@
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "4,720",
-      "forks": "2,722",
+      "stars": "4,722",
+      "forks": "2,724",
       "addStars": "1,928",
       "contributors": [
         {
@@ -688,7 +688,7 @@
       "description": "An open, programmable decision layer for models and compute.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "7,100",
+      "stars": "7,101",
       "forks": "1,314",
       "addStars": "505",
       "contributors": [

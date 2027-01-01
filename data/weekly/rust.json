@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "Ray-lea/Argus",
@@ -10,8 +10,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "47,407",
-      "forks": "1,512",
+      "stars": "47,454",
+      "forks": "1,514",
       "addStars": "10,673",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,219",
-      "forks": "625",
+      "stars": "9,302",
+      "forks": "632",
       "addStars": "3,749",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "39,340",
+      "stars": "39,341",
       "forks": "4,034",
       "addStars": "192",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "36,986",
+      "stars": "36,987",
       "forks": "1,351",
       "addStars": "419",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "135,039",
-      "forks": "8,282",
+      "stars": "135,067",
+      "forks": "8,284",
       "addStars": "4,241",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Turn your coding agents into research agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,920",
+      "stars": "9,929",
       "forks": "730",
       "addStars": "807",
       "contributors": [

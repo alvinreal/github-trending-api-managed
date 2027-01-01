@@ -2,7 +2,7 @@
   "title": "GitHub Ocaml Languages Daily Trending",
   "description": "Daily Trending of Ocaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "caffeinelabs/motoko",
@@ -42,7 +42,7 @@
       "description": "magic-trace collects and displays high-resolution traces of what a process is doing",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "6,646",
+      "stars": "6,647",
       "forks": "276",
       "addStars": "17",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "Hardcaml is an OCaml library for designing hardware.",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "1,312",
+      "stars": "1,313",
       "forks": "88",
       "addStars": "8",
       "contributors": [

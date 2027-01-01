@@ -2,16 +2,16 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,600",
-      "forks": "1,346",
+      "stars": "16,640",
+      "forks": "1,347",
       "addStars": "8,531",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,229",
-      "forks": "3,234",
+      "stars": "25,245",
+      "forks": "3,236",
       "addStars": "8,402",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "90,968",
-      "forks": "7,302",
+      "stars": "90,980",
+      "forks": "7,305",
       "addStars": "4,706",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "18,147",
-      "forks": "1,662",
+      "stars": "18,226",
+      "forks": "1,673",
       "addStars": "7,424",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "33,953",
-      "forks": "6,012",
+      "stars": "34,027",
+      "forks": "6,027",
       "addStars": "9,499",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "132,127",
-      "forks": "11,864",
+      "stars": "132,151",
+      "forks": "11,865",
       "addStars": "8,475",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "177,858",
-      "forks": "18,358",
+      "stars": "177,904",
+      "forks": "18,361",
       "addStars": "8,164",
       "contributors": [
         {
@@ -264,8 +264,8 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,926",
-      "forks": "1,244",
+      "stars": "9,941",
+      "forks": "1,245",
       "addStars": "2,947",
       "contributors": [
         {
@@ -291,7 +291,7 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "47,232",
+      "stars": "47,241",
       "forks": "5,332",
       "addStars": "2,554",
       "contributors": [
@@ -328,8 +328,8 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "88,570",
-      "forks": "12,696",
+      "stars": "88,583",
+      "forks": "12,697",
       "addStars": "1,368",
       "contributors": [
         {
@@ -365,8 +365,8 @@
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,059",
-      "forks": "893",
+      "stars": "9,066",
+      "forks": "897",
       "addStars": "1,529",
       "contributors": [
         {
@@ -402,8 +402,8 @@
       "description": "Python toolkit for quantitative finance",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,593",
-      "forks": "2,217",
+      "stars": "15,602",
+      "forks": "2,218",
       "addStars": "670",
       "contributors": [
         {
@@ -476,7 +476,7 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "103,692",
+      "stars": "103,695",
       "forks": "15,004",
       "addStars": "2,134",
       "contributors": [
@@ -513,7 +513,7 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "45,139",
+      "stars": "45,146",
       "forks": "7,028",
       "addStars": "1,809",
       "contributors": [
@@ -545,7 +545,7 @@
       "description": "Linux firmware for the Echo Dot 2nd to 5th gen, the Echo 2nd and 4th gen, the Echo Input and the Echo Pop: no Fire OS, no Alexa. A local Home Assistant voice satellite with on-device wake word, Bluetooth speaker mode and signed A/B updates.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "823",
+      "stars": "826",
       "forks": "81",
       "addStars": "194",
       "contributors": [
@@ -582,8 +582,8 @@
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "117,251",
-      "forks": "14,284",
+      "stars": "117,258",
+      "forks": "14,286",
       "addStars": "1,734",
       "contributors": [
         {
@@ -619,8 +619,8 @@
       "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,914",
-      "forks": "3,308",
+      "stars": "12,931",
+      "forks": "3,311",
       "addStars": "1,369",
       "contributors": [
         {
@@ -641,8 +641,8 @@
       "description": "Build voice agents with open-source models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,642",
-      "forks": "1,803",
+      "stars": "14,685",
+      "forks": "1,804",
       "addStars": "426",
       "contributors": [
         {
@@ -678,7 +678,7 @@
       "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "40,179",
+      "stars": "40,183",
       "forks": "2,865",
       "addStars": "418",
       "contributors": [

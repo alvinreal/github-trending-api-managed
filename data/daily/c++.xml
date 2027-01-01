@@ -3,7 +3,7 @@
     <title>GitHub C++ Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of C++ Languages in GitHub</description>
-    <pubDate>Fri, 01 Jan 2027 19:18:15 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 20:51:09 GMT</pubDate>
     <item>
       <title>islandmed/SculptForge</title>
       <link>https://github.com/islandmed/SculptForge</link>
@@ -44,7 +44,7 @@
       <guid>https://github.com/zeux/meshoptimizer</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>9,831</stars>
+      <stars>9,834</stars>
       <forks>852</forks>
       <addStars>25</addStars>
       <contributors>
@@ -82,8 +82,8 @@
       <guid>https://github.com/Niko1221/Strata</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>72,768</stars>
-      <forks>8,192</forks>
+      <stars>72,806</stars>
+      <forks>8,197</forks>
       <addStars>386</addStars>
       <contributors>
         <contributor>
@@ -114,6 +114,44 @@
       </contributors>
     </item>
     <item>
+      <title>saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond</title>
+      <link>https://github.com/saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond</link>
+      <description>Dungeons of Infinity in HD-2D, with a new dungeon every run. One app for many systems with multiplayer support.</description>
+      <guid>https://github.com/saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond</guid>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>195</stars>
+      <forks>19</forks>
+      <addStars>51</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2778161?s=40&amp;v=4</avatar>
+          <name>saschb2b</name>
+          <url>https://github.com/saschb2b</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4</avatar>
+          <name>codex</name>
+          <url>https://github.com/codex</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9954199?s=40&amp;v=4</avatar>
+          <name>cameronnewell</name>
+          <url>https://github.com/cameronnewell</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/46506059?s=40&amp;v=4</avatar>
+          <name>cfranyota</name>
+          <url>https://github.com/cfranyota</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/115148362?s=40&amp;v=4</avatar>
+          <name>drorlazar</name>
+          <url>https://github.com/drorlazar</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>78/xiaozhi-esp32</title>
       <link>https://github.com/78/xiaozhi-esp32</link>
       <description>XiaoZhi AI · Real-time voice &amp; multimodal AI interaction system for smart hardware — open-source ESP32 implementation &amp; open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）</description>
@@ -121,7 +159,7 @@
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
       <stars>35,572</stars>
-      <forks>8,778</forks>
+      <forks>8,779</forks>
       <addStars>52</addStars>
       <contributors>
         <contributor>
@@ -158,7 +196,7 @@
       <guid>https://github.com/k2-fsa/sherpa-onnx</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>17,090</stars>
+      <stars>17,091</stars>
       <forks>2,125</forks>
       <addStars>25</addStars>
       <contributors>
@@ -196,7 +234,7 @@
       <guid>https://github.com/mw00/MayaEngine</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>4,633</stars>
+      <stars>4,635</stars>
       <forks>722</forks>
       <addStars>14</addStars>
       <contributors>
@@ -235,7 +273,7 @@
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
       <stars>6,872</stars>
-      <forks>761</forks>
+      <forks>762</forks>
       <addStars>18</addStars>
       <contributors>
         <contributor>
@@ -310,7 +348,7 @@
       <guid>https://github.com/colmap/colmap</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,601</stars>
+      <stars>13,602</stars>
       <forks>2,294</forks>
       <addStars>3</addStars>
       <contributors>

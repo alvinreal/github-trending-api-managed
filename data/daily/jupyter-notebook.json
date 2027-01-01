@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Daily Trending",
   "description": "Daily Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "microsoft/ai-agents-for-beginners",
@@ -10,8 +10,8 @@
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "84,644",
-      "forks": "27,781",
+      "stars": "84,648",
+      "forks": "27,788",
       "addStars": "99",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,044",
+      "stars": "8,046",
       "forks": "1,495",
       "addStars": "7",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,905",
+      "stars": "110,911",
       "forks": "17,169",
       "addStars": "56",
       "contributors": [
@@ -228,7 +228,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "220",
-      "forks": "599",
+      "forks": "600",
       "addStars": "3",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,937",
+      "stars": "26,938",
       "forks": "3,889",
       "addStars": "14",
       "contributors": [
@@ -318,7 +318,7 @@
       "description": "Learn ML engineering for free in 4 months! Register here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "15,146",
+      "stars": "15,148",
       "forks": "3,344",
       "addStars": "7",
       "contributors": [
@@ -392,7 +392,7 @@
       "description": "Python training for business analysts and traders",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "14,848",
+      "stars": "14,851",
       "forks": "2,357",
       "addStars": "16",
       "contributors": [
@@ -424,7 +424,7 @@
       "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "93,162",
+      "stars": "93,165",
       "forks": "23,179",
       "addStars": "15",
       "contributors": [
@@ -457,7 +457,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "42,576",
-      "forks": "6,774",
+      "forks": "6,772",
       "addStars": "10",
       "contributors": [
         {
@@ -493,7 +493,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,942",
+      "stars": "2,943",
       "forks": "613",
       "addStars": "14",
       "contributors": [
@@ -525,7 +525,7 @@
       "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,708",
+      "stars": "47,710",
       "forks": "9,198",
       "addStars": "18",
       "contributors": [
@@ -594,7 +594,7 @@
       "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "30,872",
+      "stars": "30,873",
       "forks": "5,536",
       "addStars": "9",
       "contributors": [
@@ -621,8 +621,8 @@
       "description": "A tiny scalar-valued autograd engine and a neural net library on top of it with PyTorch-like API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "19,651",
-      "forks": "3,134",
+      "stars": "19,653",
+      "forks": "3,135",
       "addStars": "15",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Daily Trending",
   "description": "Daily Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "mattpocock/skills",
@@ -10,8 +10,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "364,529",
-      "forks": "30,830",
+      "stars": "364,612",
+      "forks": "30,832",
       "addStars": "1,052",
       "contributors": [
         {
@@ -37,8 +37,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "346,910",
-      "forks": "30,749",
+      "stars": "346,943",
+      "forks": "30,752",
       "addStars": "528",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "2,311",
+      "stars": "2,313",
       "forks": "272",
       "addStars": "11",
       "contributors": [
@@ -202,7 +202,7 @@
       "description": "n8n skillset for Claude Code to build flawless n8n workflows",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "6,900",
+      "stars": "6,901",
       "forks": "1,124",
       "addStars": "11",
       "contributors": [
@@ -239,7 +239,7 @@
       "description": "Bypass MDM Setup for MacOS, up to MacOS Golden Gate.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "2,850",
+      "stars": "2,852",
       "forks": "646",
       "addStars": "18",
       "contributors": [
@@ -352,7 +352,7 @@
       "description": "Talk to one agent. Ship with a crew.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "9,887",
+      "stars": "9,889",
       "forks": "2,935",
       "addStars": "15",
       "contributors": [
@@ -389,7 +389,7 @@
       "description": "Discover the best mac apps",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,117",
+      "stars": "3,118",
       "forks": "412",
       "addStars": "22",
       "contributors": [

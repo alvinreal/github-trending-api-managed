@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Weekly Trending",
   "description": "Weekly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "ccch1mneyyy/dsh-Go",
@@ -10,8 +10,8 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "88,661",
-      "forks": "3,631",
+      "stars": "88,706",
+      "forks": "3,633",
       "addStars": "13,294",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "107,821",
-      "forks": "6,359",
+      "stars": "107,835",
+      "forks": "6,360",
       "addStars": "1,647",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,396",
+      "stars": "23,398",
       "forks": "810",
       "addStars": "357",
       "contributors": [
@@ -281,7 +281,7 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,070",
+      "stars": "23,072",
       "forks": "2,030",
       "addStars": "473",
       "contributors": [
@@ -318,8 +318,8 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,522",
-      "forks": "312",
+      "stars": "1,523",
+      "forks": "314",
       "addStars": "68",
       "contributors": [
         {
@@ -355,7 +355,7 @@
       "description": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,719",
+      "stars": "2,720",
       "forks": "314",
       "addStars": "44",
       "contributors": [
@@ -466,7 +466,7 @@
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,267",
+      "stars": "5,268",
       "forks": "629",
       "addStars": "89",
       "contributors": [
@@ -540,7 +540,7 @@
       "description": "Aves is a gallery and metadata explorer app, built for Android with Flutter.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,743",
+      "stars": "5,744",
       "forks": "293",
       "addStars": "39",
       "contributors": [

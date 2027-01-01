@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Python Languages in GitHub</description>
-    <pubDate>Fri, 01 Jan 2027 19:18:15 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 20:51:09 GMT</pubDate>
     <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>33,953</stars>
-      <forks>6,012</forks>
+      <stars>34,027</stars>
+      <forks>6,027</forks>
       <addStars>26,025</addStars>
       <contributors>
         <contributor>
@@ -45,12 +45,12 @@
     <item>
       <title>0x0funky/agent-sprite-forge</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <description>Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.</description>
+      <description>Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.</description>
       <guid>https://github.com/0x0funky/agent-sprite-forge</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>16,600</stars>
-      <forks>1,346</forks>
+      <stars>16,640</stars>
+      <forks>1,347</forks>
       <addStars>9,413</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/langbot-app/LangBot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>28,424</stars>
-      <forks>2,661</forks>
+      <stars>28,434</stars>
+      <forks>2,662</forks>
       <addStars>9,119</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/Thysrael/Horizon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>25,229</stars>
-      <forks>3,234</forks>
+      <stars>25,245</stars>
+      <forks>3,236</forks>
       <addStars>9,553</addStars>
       <contributors>
         <contributor>
@@ -163,8 +163,8 @@
       <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>18,147</stars>
-      <forks>1,662</forks>
+      <stars>18,226</stars>
+      <forks>1,673</forks>
       <addStars>12,054</addStars>
       <contributors>
         <contributor>
@@ -201,7 +201,7 @@
       <guid>https://github.com/google-gemini/gemini-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>8,960</stars>
+      <stars>8,970</stars>
       <forks>864</forks>
       <addStars>3,932</addStars>
       <contributors>
@@ -234,8 +234,8 @@
       <guid>https://github.com/unslothai/unsloth</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>86,508</stars>
-      <forks>8,120</forks>
+      <stars>86,532</stars>
+      <forks>8,124</forks>
       <addStars>5,869</addStars>
       <contributors>
         <contributor>
@@ -267,7 +267,7 @@
       <guid>https://github.com/Wan-Video/Wan2.2</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>21,901</stars>
+      <stars>21,915</stars>
       <forks>3,131</forks>
       <addStars>2,760</addStars>
       <contributors>
@@ -299,47 +299,14 @@
       </contributors>
     </item>
     <item>
-      <title>sickn33/agentic-awesome-skills</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <description>4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
-      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>56,244</stars>
-      <forks>8,073</forks>
-      <addStars>5,710</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/184072420?s=40&amp;v=4</avatar>
-          <name>sickn33</name>
-          <url>https://github.com/sickn33</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/188885273?s=40&amp;v=4</avatar>
-          <name>sck000</name>
-          <url>https://github.com/sck000</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/84014263?s=40&amp;v=4</avatar>
-          <name>WHOISABHISHEKADHIKARI</name>
-          <url>https://github.com/WHOISABHISHEKADHIKARI</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
       <description>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
       <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>177,858</stars>
-      <forks>18,358</forks>
+      <stars>177,904</stars>
+      <forks>18,361</forks>
       <addStars>21,694</addStars>
       <contributors>
         <contributor>
@@ -377,7 +344,7 @@
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
       <stars>26,677</stars>
-      <forks>2,595</forks>
+      <forks>2,597</forks>
       <addStars>2,633</addStars>
       <contributors>
         <contributor>
@@ -414,7 +381,7 @@
       <guid>https://github.com/NVIDIA/garak</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>13,851</stars>
+      <stars>13,852</stars>
       <forks>2,047</forks>
       <addStars>3,609</addStars>
       <contributors>
@@ -447,7 +414,7 @@
       <guid>https://github.com/HKUDS/Vibe-Trading</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>45,139</stars>
+      <stars>45,146</stars>
       <forks>7,028</forks>
       <addStars>5,926</addStars>
       <contributors>
@@ -518,8 +485,8 @@
       <guid>https://github.com/NousResearch/hermes-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>278,750</stars>
-      <forks>64,110</forks>
+      <stars>278,767</stars>
+      <forks>64,118</forks>
       <addStars>12,708</addStars>
       <contributors>
         <contributor>
@@ -556,7 +523,7 @@
       <guid>https://github.com/hacksider/Deep-Live-Cam</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>103,692</stars>
+      <stars>103,695</stars>
       <forks>15,004</forks>
       <addStars>4,941</addStars>
       <contributors>
@@ -594,8 +561,8 @@
       <guid>https://github.com/0x4m4/hexstrike-ai</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>17,640</stars>
-      <forks>3,584</forks>
+      <stars>17,649</stars>
+      <forks>3,585</forks>
       <addStars>3,614</addStars>
       <contributors>
         <contributor>
@@ -617,8 +584,8 @@
       <guid>https://github.com/opendatalab/MinerU</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>90,968</stars>
-      <forks>7,302</forks>
+      <stars>90,980</stars>
+      <forks>7,305</forks>
       <addStars>6,554</addStars>
       <contributors>
         <contributor>
@@ -650,8 +617,8 @@
       <guid>https://github.com/Panniantong/Agent-Reach</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>132,127</stars>
-      <forks>11,864</forks>
+      <stars>132,151</stars>
+      <forks>11,865</forks>
       <addStars>16,162</addStars>
       <contributors>
         <contributor>
@@ -688,7 +655,7 @@
       <guid>https://github.com/openai/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>30,953</stars>
+      <stars>30,954</stars>
       <forks>2,238</forks>
       <addStars>1,828</addStars>
       <contributors>
@@ -726,8 +693,8 @@
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>89,317</stars>
-      <forks>7,975</forks>
+      <stars>89,329</stars>
+      <forks>7,977</forks>
       <addStars>11,549</addStars>
       <contributors>
         <contributor>
@@ -759,7 +726,7 @@
       <guid>https://github.com/MervinPraison/PraisonAI</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,675</stars>
+      <stars>10,676</stars>
       <forks>1,794</forks>
       <addStars>881</addStars>
       <contributors>

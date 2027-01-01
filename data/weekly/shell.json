@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Weekly Trending",
   "description": "Weekly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "wondelai/skills",
@@ -10,7 +10,7 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "5,060",
+      "stars": "5,079",
       "forks": "453",
       "addStars": "1,096",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "45,420",
-      "forks": "6,087",
+      "stars": "45,426",
+      "forks": "6,089",
       "addStars": "1,060",
       "contributors": [
         {
@@ -64,8 +64,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "364,529",
-      "forks": "30,830",
+      "stars": "364,612",
+      "forks": "30,832",
       "addStars": "6,994",
       "contributors": [
         {
@@ -91,7 +91,7 @@
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "96,899",
+      "stars": "96,903",
       "forks": "10,725",
       "addStars": "260",
       "contributors": [
@@ -128,7 +128,7 @@
       "description": "",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "2,311",
+      "stars": "2,313",
       "forks": "272",
       "addStars": "59",
       "contributors": [
@@ -161,7 +161,7 @@
       "language": "Shell",
       "languageColor": "#89e051",
       "stars": "1,439",
-      "forks": "190",
+      "forks": "191",
       "addStars": "81",
       "contributors": [
         {
@@ -256,7 +256,7 @@
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "63,221",
+      "stars": "63,223",
       "forks": "3,450",
       "addStars": "211",
       "contributors": [
@@ -315,8 +315,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "346,910",
-      "forks": "30,749",
+      "stars": "346,943",
+      "forks": "30,752",
       "addStars": "3,526",
       "contributors": [
         {

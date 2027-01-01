@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Weekly Trending",
   "description": "Weekly Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "hadolint/hadolint",
@@ -10,7 +10,7 @@
       "description": "Dockerfile linter, validate inline bash, written in Haskell",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "12,637",
+      "stars": "12,638",
       "forks": "536",
       "addStars": "33",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "40,695",
+      "stars": "40,696",
       "forks": "2,019",
       "addStars": "129",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "2,334",
+      "stars": "2,335",
       "forks": "97",
       "addStars": "49",
       "contributors": [
@@ -425,7 +425,7 @@
       "language": "Haskell",
       "languageColor": "#5e5086",
       "stars": "4,089",
-      "forks": "857",
+      "forks": "856",
       "addStars": "1",
       "contributors": [
         {
@@ -461,7 +461,7 @@
       "description": "💥💻💥 A data-parallel functional programming language",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "2,846",
+      "stars": "2,847",
       "forks": "222",
       "addStars": "9",
       "contributors": [

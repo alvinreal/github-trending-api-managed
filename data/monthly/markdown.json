@@ -2,7 +2,7 @@
   "title": "GitHub Markdown Languages Monthly Trending",
   "description": "Monthly Trending of Markdown Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "mdn/content",
@@ -121,8 +121,8 @@
       "description": "Skills for Designers and Engineers.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "69,906",
-      "forks": "4,281",
+      "stars": "69,922",
+      "forks": "4,283",
       "addStars": "8,447",
       "contributors": [
         {
@@ -159,7 +159,7 @@
       "language": "Markdown",
       "languageColor": "#083fa1",
       "stars": "2,061",
-      "forks": "8,344",
+      "forks": "8,345",
       "addStars": "14",
       "contributors": [
         {
@@ -232,8 +232,8 @@
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "572,825",
-      "forks": "53,364",
+      "stars": "572,847",
+      "forks": "53,365",
       "addStars": "7,276",
       "contributors": [
         {
@@ -370,7 +370,7 @@
       "description": "Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "1,912",
+      "stars": "1,916",
       "forks": "90",
       "addStars": "727",
       "contributors": [
@@ -407,7 +407,7 @@
       "description": "A collection of agent skills that help you build great interfaces.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "14,859",
+      "stars": "14,863",
       "forks": "602",
       "addStars": "1,755",
       "contributors": [
@@ -493,7 +493,7 @@
       "description": "RFCs for changes to Rust",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "6,659",
+      "stars": "6,660",
       "forks": "1,713",
       "addStars": "22",
       "contributors": [
@@ -530,7 +530,7 @@
       "description": "Free domain registration and practical DNS learning resources for everyone.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "213,032",
+      "stars": "213,037",
       "forks": "4,768",
       "addStars": "4,145",
       "contributors": [
@@ -552,7 +552,7 @@
       "description": "Code documentation written as code! How novel and totally my idea!",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "12,409",
+      "stars": "12,408",
       "forks": "3,732",
       "addStars": "32",
       "contributors": [

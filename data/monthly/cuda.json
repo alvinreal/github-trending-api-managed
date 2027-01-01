@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Monthly Trending",
   "description": "Monthly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
   "items": [
     {
       "title": "karpathy/llm.c",
@@ -10,7 +10,7 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "31,834",
+      "stars": "31,836",
       "forks": "3,883",
       "addStars": "284",
       "contributors": [
@@ -48,7 +48,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "7,212",
-      "forks": "2,095",
+      "forks": "2,097",
       "addStars": "177",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "GPU accelerated decision optimization",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "1,229",
+      "stars": "1,230",
       "forks": "290",
       "addStars": "92",
       "contributors": [
@@ -196,7 +196,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "4,064",
-      "forks": "593",
+      "forks": "594",
       "addStars": "38",
       "contributors": [
         {
