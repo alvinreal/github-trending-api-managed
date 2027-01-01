@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:18:12 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:13:05 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,8 +10,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,855",
-      "forks": "431",
+      "stars": "4,857",
+      "forks": "432",
       "addStars": "1,532",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "27,425",
+      "stars": "27,426",
       "forks": "4,072",
       "addStars": "31",
       "contributors": [
@@ -296,7 +296,7 @@
       "description": "Playstation 4/5 DNS proxy server",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "962",
+      "stars": "964",
       "forks": "45",
       "addStars": "191",
       "contributors": [

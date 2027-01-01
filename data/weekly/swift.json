@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:18:12 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:13:05 GMT",
   "items": [
     {
       "title": "LiveContainer/LiveContainer",
@@ -79,8 +79,8 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,470",
-      "forks": "2,076",
+      "stars": "15,472",
+      "forks": "2,078",
       "addStars": "138",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,093",
+      "stars": "9,095",
       "forks": "521",
       "addStars": "314",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "44,382",
+      "stars": "44,384",
       "forks": "1,748",
       "addStars": "188",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "Scrolling tiling window manager for macOS, inspired by Niri and PaperWM. Free, native, keeps SIP on.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "506",
+      "stars": "507",
       "forks": "42",
       "addStars": "114",
       "contributors": [
@@ -355,7 +355,7 @@
       "description": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scroll capture, beautify, and more. No Electron, no subscription.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,835",
+      "stars": "4,836",
       "forks": "356",
       "addStars": "177",
       "contributors": [

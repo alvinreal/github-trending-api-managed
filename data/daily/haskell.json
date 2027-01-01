@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Daily Trending",
   "description": "Daily Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:18:12 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:13:05 GMT",
   "items": [
     {
       "title": "hadolint/hadolint",
@@ -79,7 +79,7 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "40,688",
+      "stars": "40,687",
       "forks": "2,017",
       "addStars": "22",
       "contributors": [

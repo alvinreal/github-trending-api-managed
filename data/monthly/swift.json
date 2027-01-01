@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:18:12 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:13:05 GMT",
   "items": [
     {
       "title": "jaywcjlove/awesome-mac",
@@ -10,8 +10,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "122,199",
-      "forks": "12,196",
+      "stars": "122,200",
+      "forks": "12,195",
       "addStars": "2,533",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,093",
+      "stars": "9,095",
       "forks": "521",
       "addStars": "1,107",
       "contributors": [
@@ -291,8 +291,8 @@
       "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,470",
-      "forks": "2,076",
+      "stars": "15,472",
+      "forks": "2,078",
       "addStars": "392",
       "contributors": [
         {
@@ -365,7 +365,7 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "20,273",
+      "stars": "20,277",
       "forks": "1,485",
       "addStars": "4,120",
       "contributors": [
@@ -440,7 +440,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "814",
-      "forks": "84",
+      "forks": "83",
       "addStars": "327",
       "contributors": [
         {

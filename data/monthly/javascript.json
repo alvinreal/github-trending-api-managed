@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Monthly Trending",
   "description": "Monthly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:18:12 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:13:05 GMT",
   "items": [
     {
       "title": "google-gemini/demolab",
@@ -10,7 +10,7 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,323",
+      "stars": "12,332",
       "forks": "760",
       "addStars": "8,854",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "13,773",
+      "stars": "13,774",
       "forks": "1,591",
       "addStars": "5,392",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "45,484",
-      "forks": "2,991",
+      "stars": "45,487",
+      "forks": "2,992",
       "addStars": "11,107",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "123,730",
-      "forks": "37,690",
+      "stars": "123,738",
+      "forks": "37,693",
       "addStars": "3,997",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "34,007",
+      "stars": "34,006",
       "forks": "3,331",
       "addStars": "2,616",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "116,407",
+      "stars": "116,424",
       "forks": "7,996",
       "addStars": "14,972",
       "contributors": [
@@ -217,8 +217,8 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "70,440",
-      "forks": "10,545",
+      "stars": "70,444",
+      "forks": "10,546",
       "addStars": "7,003",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "36,067",
-      "forks": "2,436",
+      "stars": "36,090",
+      "forks": "2,437",
       "addStars": "11,971",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "4,008",
-      "forks": "497",
+      "stars": "4,010",
+      "forks": "498",
       "addStars": "1,561",
       "contributors": [
         {
@@ -318,8 +318,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "332,812",
-      "forks": "48,413",
+      "stars": "332,823",
+      "forks": "48,415",
       "addStars": "20,391",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "223,374",
-      "forks": "13,350",
+      "stars": "223,398",
+      "forks": "13,352",
       "addStars": "21,882",
       "contributors": [
         {
@@ -419,8 +419,8 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "30,828",
-      "forks": "1,737",
+      "stars": "30,835",
+      "forks": "1,738",
       "addStars": "5,784",
       "contributors": [
         {
@@ -456,8 +456,8 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "19,372",
-      "forks": "1,838",
+      "stars": "19,383",
+      "forks": "1,839",
       "addStars": "9,268",
       "contributors": [
         {
@@ -488,8 +488,8 @@
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,520",
-      "forks": "2,727",
+      "stars": "33,521",
+      "forks": "2,728",
       "addStars": "2,044",
       "contributors": [
         {
@@ -511,7 +511,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": "52,738",
-      "forks": "4,097",
+      "forks": "4,098",
       "addStars": "1,199",
       "contributors": [
         {
@@ -547,8 +547,8 @@
       "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "13,647",
-      "forks": "3,914",
+      "stars": "13,648",
+      "forks": "3,915",
       "addStars": "226",
       "contributors": [
         {

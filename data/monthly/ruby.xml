@@ -3,7 +3,7 @@
     <title>GitHub Ruby Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Ruby Languages in GitHub</description>
-    <pubDate>Fri, 01 Jan 2027 07:18:12 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 08:13:05 GMT</pubDate>
     <item>
       <title>ruby/ruby</title>
       <link>https://github.com/ruby/ruby</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/ruby/ruby</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>23,950</stars>
+      <stars>23,951</stars>
       <forks>5,761</forks>
       <addStars>139</addStars>
       <contributors>
@@ -87,7 +87,7 @@
       <guid>https://github.com/Homebrew/homebrew-core</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>15,756</stars>
+      <stars>15,757</stars>
       <forks>14,042</forks>
       <addStars>81</addStars>
       <contributors>
@@ -239,8 +239,8 @@
       <guid>https://github.com/huginn/huginn</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>50,965</stars>
-      <forks>4,422</forks>
+      <stars>50,967</stars>
+      <forks>4,423</forks>
       <addStars>347</addStars>
       <contributors>
         <contributor>
@@ -311,7 +311,7 @@
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
       <stars>50,987</stars>
-      <forks>7,594</forks>
+      <forks>7,595</forks>
       <addStars>587</addStars>
       <contributors>
         <contributor>
@@ -338,7 +338,7 @@
       <guid>https://github.com/rails/rails</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>59,316</stars>
+      <stars>59,317</stars>
       <forks>22,381</forks>
       <addStars>509</addStars>
       <contributors>
@@ -665,7 +665,7 @@
       <guid>https://github.com/docusealco/docuseal</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>19,444</stars>
+      <stars>19,445</stars>
       <forks>2,036</forks>
       <addStars>282</addStars>
       <contributors>
@@ -764,7 +764,7 @@
       <guid>https://github.com/openstreetmap/openstreetmap-website</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>2,938</stars>
+      <stars>2,939</stars>
       <forks>1,158</forks>
       <addStars>41</addStars>
       <contributors>

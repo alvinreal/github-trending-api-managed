@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Weekly Trending",
   "description": "Weekly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:18:12 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:13:05 GMT",
   "items": [
     {
       "title": "caelestia-dots/shell",
@@ -244,7 +244,7 @@
       "description": "A cozy collection of sddm-themes & quickshell lockscreen setups.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "3,408",
+      "stars": "3,409",
       "forks": "145",
       "addStars": "22",
       "contributors": [
@@ -414,7 +414,7 @@
       "description": "a material 3 expressive shell for hyprland based on illogical-impulse",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "371",
+      "stars": "372",
       "forks": "64",
       "addStars": "18",
       "contributors": [

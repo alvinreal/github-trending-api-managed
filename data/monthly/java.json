@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:18:12 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:13:05 GMT",
   "items": [
     {
       "title": "apache/kafka",
@@ -79,7 +79,7 @@
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,907",
+      "stars": "30,908",
       "forks": "11,339",
       "addStars": "499",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "68,358",
-      "forks": "8,956",
+      "stars": "68,361",
+      "forks": "8,958",
       "addStars": "2,475",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "8,511",
+      "stars": "8,512",
       "forks": "3,599",
       "addStars": "312",
       "contributors": [
@@ -249,7 +249,7 @@
       "description": "Magic tool for pentest from your android device!",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,622",
+      "stars": "2,623",
       "forks": "391",
       "addStars": "437",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "6,013",
+      "stars": "6,015",
       "forks": "577",
       "addStars": "768",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,748",
+      "stars": "41,749",
       "forks": "4,187",
       "addStars": "828",
       "contributors": [
@@ -503,7 +503,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,283",
+      "stars": "1,284",
       "forks": "174",
       "addStars": "550",
       "contributors": [
@@ -646,7 +646,7 @@
       "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "868",
+      "stars": "871",
       "forks": "151",
       "addStars": "472",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:18:12 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:13:05 GMT",
   "items": [
     {
       "title": "github-linguist/linguist",
@@ -47,7 +47,7 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,316",
+      "stars": "59,317",
       "forks": "22,381",
       "addStars": "131",
       "contributors": [
@@ -85,7 +85,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "50,987",
-      "forks": "7,594",
+      "forks": "7,595",
       "addStars": "145",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "The Ruby Programming Language",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "23,950",
+      "stars": "23,951",
       "forks": "5,761",
       "addStars": "30",
       "contributors": [
@@ -148,8 +148,8 @@
       "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,965",
-      "forks": "4,422",
+      "stars": "50,967",
+      "forks": "4,423",
       "addStars": "81",
       "contributors": [
         {
@@ -249,7 +249,7 @@
       "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "15,756",
+      "stars": "15,757",
       "forks": "14,042",
       "addStars": "20",
       "contributors": [
@@ -397,7 +397,7 @@
       "description": "🍺 The Package Manager for Everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,703",
+      "stars": "50,704",
       "forks": "11,478",
       "addStars": "86",
       "contributors": [

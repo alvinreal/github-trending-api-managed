@@ -3,7 +3,7 @@
     <title>GitHub C# Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of C# Languages in GitHub</description>
-    <pubDate>Fri, 01 Jan 2027 07:18:12 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 08:13:05 GMT</pubDate>
     <item>
       <title>FreeRTOS/FreeRTOS-Kernel</title>
       <link>https://github.com/FreeRTOS/FreeRTOS-Kernel</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/FreeRTOS/FreeRTOS-Kernel</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>4,768</stars>
+      <stars>4,769</stars>
       <forks>1,688</forks>
       <addStars>1</addStars>
       <contributors>
@@ -50,7 +50,7 @@
       <language>C</language>
       <languageColor>#555555</languageColor>
       <stars>28,211</stars>
-      <forks>1,656</forks>
+      <forks>1,657</forks>
       <addStars>15</addStars>
       <contributors>
         <contributor>
@@ -125,7 +125,7 @@
       <guid>https://github.com/obsproject/obs-studio</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>82,085</stars>
+      <stars>82,090</stars>
       <forks>11,790</forks>
       <addStars>82</addStars>
       <contributors>
@@ -277,8 +277,8 @@
       <guid>https://github.com/redis/redis</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>78,247</stars>
-      <forks>25,013</forks>
+      <stars>78,248</stars>
+      <forks>25,014</forks>
       <addStars>31</addStars>
       <contributors>
         <contributor>
@@ -353,8 +353,8 @@
       <guid>https://github.com/Genymobile/scrcpy</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>159,859</stars>
-      <forks>14,621</forks>
+      <stars>159,863</stars>
+      <forks>14,622</forks>
       <addStars>142</addStars>
       <contributors>
         <contributor>

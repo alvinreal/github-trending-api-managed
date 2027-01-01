@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Daily Trending",
   "description": "Daily Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:18:12 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:13:05 GMT",
   "items": [
     {
       "title": "fahadalijaved/OneOS",
@@ -10,8 +10,8 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,461",
-      "forks": "229",
+      "stars": "1,465",
+      "forks": "231",
       "addStars": "161",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Remove ads and bloat from Android TV and Google TV. Free Mac, Windows and Linux app with an ad-free launcher you can set up from your computer or the TV.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,203",
+      "stars": "1,204",
       "forks": "85",
       "addStars": "14",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,638",
+      "stars": "4,641",
       "forks": "178",
       "addStars": "98",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Android GUI proxy utility (Empowered by sing-box)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,576",
+      "stars": "1,577",
       "forks": "129",
       "addStars": "12",
       "contributors": [
@@ -281,8 +281,8 @@
       "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "15,960",
-      "forks": "1,366",
+      "stars": "15,965",
+      "forks": "1,367",
       "addStars": "149",
       "contributors": [
         {

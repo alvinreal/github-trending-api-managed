@@ -2,7 +2,7 @@
   "title": "GitHub Powershell Languages Weekly Trending",
   "description": "Weekly Trending of Powershell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:18:12 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:13:05 GMT",
   "items": [
     {
       "title": "Raphire/Win11Debloat",
@@ -10,7 +10,7 @@
       "description": "A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstalled apps, disable telemetry, get rid of ads and suggestions, and much more.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "67,972",
+      "stars": "67,973",
       "forks": "3,034",
       "addStars": "1,410",
       "contributors": [
@@ -42,7 +42,7 @@
       "description": "📦 The Extras bucket for Scoop.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "2,200",
+      "stars": "2,199",
       "forks": "2,000",
       "addStars": "3",
       "contributors": [
@@ -74,7 +74,7 @@
       "description": "Force Remove Copilot, Recall and More in Windows 11",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "13,723",
+      "stars": "13,724",
       "forks": "489",
       "addStars": "73",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "📦 The default bucket for Scoop.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "1,900",
+      "stars": "1,899",
       "forks": "1,225",
       "addStars": "3",
       "contributors": [

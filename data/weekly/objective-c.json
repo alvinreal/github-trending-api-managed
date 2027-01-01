@@ -2,7 +2,7 @@
   "title": "GitHub Objective-c Languages Weekly Trending",
   "description": "Weekly Trending of Objective-c Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:18:12 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:13:05 GMT",
   "items": [
     {
       "title": "darlinghq/darling",
@@ -148,7 +148,7 @@
       "description": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "907",
+      "stars": "908",
       "forks": "111",
       "addStars": "362",
       "contributors": [
@@ -218,7 +218,7 @@
       "language": "Objective-C",
       "languageColor": "#438eff",
       "stars": "913",
-      "forks": "3,458",
+      "forks": "3,459",
       "addStars": "13",
       "contributors": [
         {
@@ -365,8 +365,8 @@
       "description": "Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "18,371",
-      "forks": "3,392",
+      "stars": "18,373",
+      "forks": "3,393",
       "addStars": "277",
       "contributors": [
         {

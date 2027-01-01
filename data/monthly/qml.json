@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Monthly Trending",
   "description": "Monthly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:18:12 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:13:05 GMT",
   "items": [
     {
       "title": "Sn3akyy1/lucid",
@@ -153,7 +153,7 @@
       "description": "A cozy collection of sddm-themes & quickshell lockscreen setups.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "3,408",
+      "stars": "3,409",
       "forks": "145",
       "addStars": "221",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "693",
+      "stars": "694",
       "forks": "112",
       "addStars": "84",
       "contributors": [
@@ -370,7 +370,7 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "8,172",
+      "stars": "8,171",
       "forks": "413",
       "addStars": "364",
       "contributors": [

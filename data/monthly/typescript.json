@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Monthly Trending",
   "description": "Monthly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:18:12 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:13:05 GMT",
   "items": [
     {
       "title": "Leonxlnx/cinetic",
@@ -10,8 +10,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,062",
-      "forks": "1,105",
+      "stars": "17,082",
+      "forks": "1,109",
       "addStars": "15,206",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "228,724",
-      "forks": "14,976",
+      "stars": "228,796",
+      "forks": "14,985",
       "addStars": "82,420",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "34,059",
-      "forks": "3,630",
+      "stars": "34,074",
+      "forks": "3,633",
       "addStars": "13,327",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "29,252",
+      "stars": "29,261",
       "forks": "1,885",
       "addStars": "13,544",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "117,759",
-      "forks": "11,537",
+      "stars": "117,779",
+      "forks": "11,544",
       "addStars": "24,932",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "96,687",
+      "stars": "96,691",
       "forks": "14,820",
       "addStars": "5,622",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "124,981",
+      "stars": "124,982",
       "forks": "8,171",
       "addStars": "4,784",
       "contributors": [
@@ -254,8 +254,8 @@
       "description": "Web framework built on Web Standards",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,774",
-      "forks": "1,673",
+      "stars": "33,776",
+      "forks": "1,674",
       "addStars": "886",
       "contributors": [
         {
@@ -286,7 +286,7 @@
       "description": "A modern animation library for React and JavaScript",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "38,026",
+      "stars": "38,029",
       "forks": "1,878",
       "addStars": "2,233",
       "contributors": [
@@ -318,8 +318,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "119,766",
-      "forks": "19,447",
+      "stars": "119,796",
+      "forks": "19,449",
       "addStars": "35,426",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "56,118",
-      "forks": "6,624",
+      "stars": "56,132",
+      "forks": "6,625",
       "addStars": "3,533",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "49,865",
+      "stars": "49,866",
       "forks": "7,641",
       "addStars": "4,829",
       "contributors": [
@@ -429,8 +429,8 @@
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "27,149",
-      "forks": "3,407",
+      "stars": "27,150",
+      "forks": "3,408",
       "addStars": "1,326",
       "contributors": [
         {
@@ -466,7 +466,7 @@
       "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "41,174",
+      "stars": "41,175",
       "forks": "1,831",
       "addStars": "569",
       "contributors": [
@@ -488,8 +488,8 @@
       "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "55,034",
-      "forks": "5,517",
+      "stars": "55,037",
+      "forks": "5,519",
       "addStars": "1,263",
       "contributors": [
         {
@@ -525,7 +525,7 @@
       "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,302",
+      "stars": "15,303",
       "forks": "1,686",
       "addStars": "986",
       "contributors": [
@@ -594,7 +594,7 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "45,992",
+      "stars": "45,996",
       "forks": "4,249",
       "addStars": "4,629",
       "contributors": [
@@ -626,7 +626,7 @@
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "7,680",
+      "stars": "7,681",
       "forks": "1,329",
       "addStars": "1,370",
       "contributors": [
@@ -700,7 +700,7 @@
       "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "30,441",
+      "stars": "30,443",
       "forks": "2,382",
       "addStars": "1,307",
       "contributors": [

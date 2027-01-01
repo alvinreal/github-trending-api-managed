@@ -3,7 +3,7 @@
     <title>GitHub Ruby Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Ruby Languages in GitHub</description>
-    <pubDate>Fri, 01 Jan 2027 07:18:12 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 08:13:05 GMT</pubDate>
     <item>
       <title>Homebrew/brew</title>
       <link>https://github.com/Homebrew/brew</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/Homebrew/brew</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>50,703</stars>
+      <stars>50,704</stars>
       <forks>11,478</forks>
       <addStars>15</addStars>
       <contributors>
@@ -191,8 +191,8 @@
       <guid>https://github.com/huginn/huginn</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>50,965</stars>
-      <forks>4,422</forks>
+      <stars>50,967</stars>
+      <forks>4,423</forks>
       <addStars>10</addStars>
       <contributors>
         <contributor>
@@ -257,7 +257,7 @@
       <guid>https://github.com/Homebrew/homebrew-core</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>15,756</stars>
+      <stars>15,757</stars>
       <forks>14,042</forks>
       <addStars>6</addStars>
       <contributors>
@@ -371,7 +371,7 @@
       <guid>https://github.com/ruby/ruby</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>23,950</stars>
+      <stars>23,951</stars>
       <forks>5,761</forks>
       <addStars>2</addStars>
       <contributors>
@@ -409,7 +409,7 @@
       <guid>https://github.com/docusealco/docuseal</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>19,444</stars>
+      <stars>19,445</stars>
       <forks>2,036</forks>
       <addStars>7</addStars>
       <contributors>
@@ -589,7 +589,7 @@
       <guid>https://github.com/rails/rails</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>59,316</stars>
+      <stars>59,317</stars>
       <forks>22,381</forks>
       <addStars>7</addStars>
       <contributors>
