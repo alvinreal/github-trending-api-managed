@@ -3,7 +3,7 @@
     <title>GitHub Nim Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Nim Languages in GitHub</description>
-    <pubDate>Fri, 01 Jan 2027 08:13:05 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 13:18:38 GMT</pubDate>
     <item>
       <title>nim-lang/Nim</title>
       <link>https://github.com/nim-lang/Nim</link>
@@ -152,6 +152,44 @@
       </contributors>
     </item>
     <item>
+      <title>nim-lang/nimony</title>
+      <link>https://github.com/nim-lang/nimony</link>
+      <description>Nimony is a new Nim implementation that is in heavy development.</description>
+      <guid>https://github.com/nim-lang/nimony</guid>
+      <language>Nim</language>
+      <languageColor>#ffc200</languageColor>
+      <stars>518</stars>
+      <forks>77</forks>
+      <addStars>9</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/287816?s=40&amp;v=4</avatar>
+          <name>Araq</name>
+          <url>https://github.com/Araq</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/43617260?s=40&amp;v=4</avatar>
+          <name>planetis-m</name>
+          <url>https://github.com/planetis-m</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/43030857?s=40&amp;v=4</avatar>
+          <name>ringabout</name>
+          <url>https://github.com/ringabout</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10591326?s=40&amp;v=4</avatar>
+          <name>metagn</name>
+          <url>https://github.com/metagn</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>nim-lang/packages</title>
       <link>https://github.com/nim-lang/packages</link>
       <description>List of packages for Nimble</description>
@@ -186,44 +224,6 @@
           <avatar>https://avatars.githubusercontent.com/u/5777580?s=40&amp;v=4</avatar>
           <name>Yepoleb</name>
           <url>https://github.com/Yepoleb</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>nim-lang/nimony</title>
-      <link>https://github.com/nim-lang/nimony</link>
-      <description>Nimony is a new Nim implementation that is in heavy development.</description>
-      <guid>https://github.com/nim-lang/nimony</guid>
-      <language>Nim</language>
-      <languageColor>#ffc200</languageColor>
-      <stars>516</stars>
-      <forks>77</forks>
-      <addStars>9</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/287816?s=40&amp;v=4</avatar>
-          <name>Araq</name>
-          <url>https://github.com/Araq</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/43617260?s=40&amp;v=4</avatar>
-          <name>planetis-m</name>
-          <url>https://github.com/planetis-m</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/43030857?s=40&amp;v=4</avatar>
-          <name>ringabout</name>
-          <url>https://github.com/ringabout</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10591326?s=40&amp;v=4</avatar>
-          <name>metagn</name>
-          <url>https://github.com/metagn</url>
         </contributor>
       </contributors>
     </item>

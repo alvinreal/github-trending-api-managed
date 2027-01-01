@@ -2,7 +2,7 @@
   "title": "GitHub Nim Languages Weekly Trending",
   "description": "Weekly Trending of Nim Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 08:13:05 GMT",
+  "pubDate": "Fri, 01 Jan 2027 13:18:38 GMT",
   "items": [
     {
       "title": "nim-lang/Nim",
@@ -148,6 +148,43 @@
       ]
     },
     {
+      "title": "nim-lang/nimony",
+      "url": "https://github.com/nim-lang/nimony",
+      "description": "Nimony is a new Nim implementation that is in heavy development.",
+      "language": "Nim",
+      "languageColor": "#ffc200",
+      "stars": "518",
+      "forks": "77",
+      "addStars": "9",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/287816?s=40&v=4",
+          "name": "Araq",
+          "url": "https://github.com/Araq"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43617260?s=40&v=4",
+          "name": "planetis-m",
+          "url": "https://github.com/planetis-m"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43030857?s=40&v=4",
+          "name": "ringabout",
+          "url": "https://github.com/ringabout"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10591326?s=40&v=4",
+          "name": "metagn",
+          "url": "https://github.com/metagn"
+        }
+      ]
+    },
+    {
       "title": "nim-lang/packages",
       "url": "https://github.com/nim-lang/packages",
       "description": "List of packages for Nimble",
@@ -181,43 +218,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/5777580?s=40&v=4",
           "name": "Yepoleb",
           "url": "https://github.com/Yepoleb"
-        }
-      ]
-    },
-    {
-      "title": "nim-lang/nimony",
-      "url": "https://github.com/nim-lang/nimony",
-      "description": "Nimony is a new Nim implementation that is in heavy development.",
-      "language": "Nim",
-      "languageColor": "#ffc200",
-      "stars": "516",
-      "forks": "77",
-      "addStars": "9",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/287816?s=40&v=4",
-          "name": "Araq",
-          "url": "https://github.com/Araq"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43617260?s=40&v=4",
-          "name": "planetis-m",
-          "url": "https://github.com/planetis-m"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43030857?s=40&v=4",
-          "name": "ringabout",
-          "url": "https://github.com/ringabout"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10591326?s=40&v=4",
-          "name": "metagn",
-          "url": "https://github.com/metagn"
         }
       ]
     },
