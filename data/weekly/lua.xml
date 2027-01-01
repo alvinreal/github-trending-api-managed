@@ -3,7 +3,7 @@
     <title>GitHub Lua Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Lua Languages in GitHub</description>
-    <pubDate>Fri, 01 Jan 2027 01:18:12 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 07:18:12 GMT</pubDate>
     <item>
       <title>apache/apisix</title>
       <link>https://github.com/apache/apisix</link>
@@ -49,7 +49,7 @@
       <guid>https://github.com/koreader/koreader</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>32,205</stars>
+      <stars>32,212</stars>
       <forks>2,164</forks>
       <addStars>192</addStars>
       <contributors>
@@ -126,7 +126,7 @@
       <language>Lua</language>
       <languageColor>#000080</languageColor>
       <stars>2,488</stars>
-      <forks>734</forks>
+      <forks>736</forks>
       <addStars>71</addStars>
       <contributors>
         <contributor>
@@ -234,7 +234,7 @@
       <guid>https://github.com/xmake-io/xmake</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>12,425</stars>
+      <stars>12,427</stars>
       <forks>981</forks>
       <addStars>44</addStars>
       <contributors>
@@ -272,7 +272,7 @@
       <guid>https://github.com/Flowseal/zapret-discord-youtube</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>38,541</stars>
+      <stars>38,546</stars>
       <forks>2,824</forks>
       <addStars>348</addStars>
       <contributors>
@@ -338,8 +338,8 @@
       <guid>https://github.com/nvim-treesitter/nvim-treesitter</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>14,739</stars>
-      <forks>1,459</forks>
+      <stars>14,738</stars>
+      <forks>1,460</forks>
       <addStars>34</addStars>
       <contributors>
         <contributor>
@@ -503,6 +503,44 @@
           <avatar>https://avatars.githubusercontent.com/u/8104698?s=40&amp;v=4</avatar>
           <name>vuki656</name>
           <url>https://github.com/vuki656</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>MagicDuck/grug-far.nvim</title>
+      <link>https://github.com/MagicDuck/grug-far.nvim</link>
+      <description>Find And Replace plugin for neovim</description>
+      <guid>https://github.com/MagicDuck/grug-far.nvim</guid>
+      <language>Lua</language>
+      <languageColor>#000080</languageColor>
+      <stars>2,042</stars>
+      <forks>61</forks>
+      <addStars>4</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/95201?s=40&amp;v=4</avatar>
+          <name>MagicDuck</name>
+          <url>https://github.com/MagicDuck</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17808749?s=40&amp;v=4</avatar>
+          <name>jayeheffernan</name>
+          <url>https://github.com/jayeheffernan</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/292349?s=40&amp;v=4</avatar>
+          <name>folke</name>
+          <url>https://github.com/folke</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/182193220?s=40&amp;v=4</avatar>
+          <name>r4ppz</name>
+          <url>https://github.com/r4ppz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1591837?s=40&amp;v=4</avatar>
+          <name>mehalter</name>
+          <url>https://github.com/mehalter</url>
         </contributor>
       </contributors>
     </item>
