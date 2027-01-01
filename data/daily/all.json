@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 13:18:38 GMT",
+  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
   "items": [
     {
       "title": "physicsdolphin/nv-uefi-unlocker",
@@ -10,8 +10,8 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,563",
-      "forks": "596",
+      "stars": "9,202",
+      "forks": "624",
       "addStars": "1,568",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "364,161",
-      "forks": "30,809",
+      "stars": "364,515",
+      "forks": "30,830",
       "addStars": "1,052",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "227,840",
-      "forks": "11,894",
+      "stars": "228,134",
+      "forks": "11,913",
       "addStars": "912",
       "contributors": [
         {
@@ -106,9 +106,9 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,610",
-      "forks": "607",
-      "addStars": "271",
+      "stars": "6,814",
+      "forks": "621",
+      "addStars": "160",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/77960507?s=40&v=4",
@@ -143,8 +143,8 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "42,293",
-      "forks": "2,803",
+      "stars": "42,385",
+      "forks": "2,809",
       "addStars": "37",
       "contributors": [
         {
@@ -170,8 +170,8 @@
       "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "28,219",
-      "forks": "2,220",
+      "stars": "28,296",
+      "forks": "2,225",
       "addStars": "365",
       "contributors": [
         {
@@ -207,8 +207,8 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "56,216",
-      "forks": "6,630",
+      "stars": "56,336",
+      "forks": "6,646",
       "addStars": "450",
       "contributors": [
         {
@@ -244,8 +244,8 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,343",
-      "forks": "3,606",
+      "stars": "43,563",
+      "forks": "3,621",
       "addStars": "683",
       "contributors": [
         {
@@ -271,9 +271,9 @@
       "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,415",
-      "forks": "969",
-      "addStars": "358",
+      "stars": "12,534",
+      "forks": "972",
+      "addStars": "160",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3151613?s=40&v=4",
@@ -308,9 +308,9 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "73,422",
-      "forks": "3,554",
-      "addStars": "303",
+      "stars": "73,537",
+      "forks": "3,561",
+      "addStars": "168",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5954907?s=40&v=4",
@@ -345,9 +345,9 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "86,370",
-      "forks": "8,114",
-      "addStars": "336",
+      "stars": "86,502",
+      "forks": "8,120",
+      "addStars": "244",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
@@ -377,9 +377,9 @@
       "description": "Build voice agents with open-source models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,473",
-      "forks": "1,794",
-      "addStars": "258",
+      "stars": "14,635",
+      "forks": "1,802",
+      "addStars": "225",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/9143109?s=40&v=4",
@@ -414,8 +414,8 @@
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "8,929",
-      "forks": "609",
+      "stars": "9,052",
+      "forks": "615",
       "addStars": "313",
       "contributors": [
         {
@@ -446,8 +446,8 @@
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "5,466",
-      "forks": "490",
+      "stars": "5,677",
+      "forks": "503",
       "addStars": "153",
       "contributors": [
         {
@@ -483,8 +483,8 @@
       "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "56,191",
-      "forks": "2,934",
+      "stars": "56,464",
+      "forks": "2,950",
       "addStars": "374",
       "contributors": [
         {

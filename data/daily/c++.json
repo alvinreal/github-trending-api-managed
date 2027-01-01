@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 13:18:38 GMT",
+  "pubDate": "Fri, 01 Jan 2027 19:18:15 GMT",
   "items": [
     {
       "title": "islandmed/SculptForge",
@@ -10,7 +10,7 @@
       "description": "The open 3D sculpting studio. Millions of polygons with layers and micro detail, Booleans, quad remeshing, cloth simulation, posing, PBR painting, UVs and map baking, Gaussian splats, Python scripting and macros, straight to Blender and Unreal. No subscription, no account. Free on Windows, macOS and Linux. Now on Google Play. Coming to iPad.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "995",
+      "stars": "998",
       "forks": "135",
       "addStars": "38",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,827",
-      "forks": "851",
+      "stars": "9,831",
+      "forks": "852",
       "addStars": "25",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "72,653",
-      "forks": "8,175",
+      "stars": "72,768",
+      "forks": "8,192",
       "addStars": "386",
       "contributors": [
         {
@@ -111,50 +111,13 @@
       ]
     },
     {
-      "title": "saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond",
-      "url": "https://github.com/saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond",
-      "description": "Dungeons of Infinity in HD-2D, with a new dungeon every run. One app for many systems with multiplayer support.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "180",
-      "forks": "16",
-      "addStars": "51",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2778161?s=40&v=4",
-          "name": "saschb2b",
-          "url": "https://github.com/saschb2b"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
-          "name": "codex",
-          "url": "https://github.com/codex"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9954199?s=40&v=4",
-          "name": "cameronnewell",
-          "url": "https://github.com/cameronnewell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/46506059?s=40&v=4",
-          "name": "cfranyota",
-          "url": "https://github.com/cfranyota"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/115148362?s=40&v=4",
-          "name": "drorlazar",
-          "url": "https://github.com/drorlazar"
-        }
-      ]
-    },
-    {
       "title": "78/xiaozhi-esp32",
       "url": "https://github.com/78/xiaozhi-esp32",
       "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "35,553",
-      "forks": "8,771",
+      "stars": "35,572",
+      "forks": "8,778",
       "addStars": "52",
       "contributors": [
         {
@@ -190,8 +153,8 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "17,079",
-      "forks": "2,124",
+      "stars": "17,090",
+      "forks": "2,125",
       "addStars": "25",
       "contributors": [
         {
@@ -227,8 +190,8 @@
       "description": "An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,629",
-      "forks": "720",
+      "stars": "4,633",
+      "forks": "722",
       "addStars": "14",
       "contributors": [
         {
@@ -264,7 +227,7 @@
       "description": "Fast and local neural text-to-speech engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "6,867",
+      "stars": "6,872",
       "forks": "761",
       "addStars": "18",
       "contributors": [
@@ -301,7 +264,7 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,869",
+      "stars": "51,870",
       "forks": "9,576",
       "addStars": "23",
       "contributors": [
@@ -338,8 +301,8 @@
       "description": "COLMAP - Structure-from-Motion and Multi-View Stereo",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,596",
-      "forks": "2,293",
+      "stars": "13,601",
+      "forks": "2,294",
       "addStars": "3",
       "contributors": [
         {
