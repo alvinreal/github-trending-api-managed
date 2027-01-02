@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Monthly Trending",
   "description": "Monthly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "jesdga95/basalt",
@@ -10,8 +10,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "11,769",
-      "forks": "2,096",
+      "stars": "11,826",
+      "forks": "2,113",
       "addStars": "9,088",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "14,098",
-      "forks": "1,296",
+      "stars": "14,121",
+      "forks": "1,299",
       "addStars": "1,477",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "73,159",
-      "forks": "8,239",
+      "stars": "73,340",
+      "forks": "8,256",
       "addStars": "23,463",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,667",
-      "forks": "631",
+      "stars": "5,687",
+      "forks": "635",
       "addStars": "2,520",
       "contributors": [
         {
@@ -153,7 +153,7 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "92,613",
+      "stars": "92,616",
       "forks": "39,621",
       "addStars": "2,046",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "17,105",
-      "forks": "2,826",
+      "stars": "17,112",
+      "forks": "2,828",
       "addStars": "2,640",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,886",
-      "forks": "9,578",
+      "stars": "51,894",
+      "forks": "9,584",
       "addStars": "807",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "18,155",
+      "stars": "18,157",
       "forks": "3,339",
       "addStars": "606",
       "contributors": [
@@ -301,7 +301,7 @@
       "description": "Port of OpenAI's Whisper model in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "56,688",
+      "stars": "56,706",
       "forks": "6,495",
       "addStars": "1,133",
       "contributors": [
@@ -338,7 +338,7 @@
       "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,300",
+      "stars": "5,302",
       "forks": "730",
       "addStars": "746",
       "contributors": [
@@ -375,8 +375,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,127",
-      "forks": "1,388",
+      "stars": "13,131",
+      "forks": "1,387",
       "addStars": "2,626",
       "contributors": [
         {
@@ -412,8 +412,8 @@
       "description": "Self-hosted game stream host for Moonlight.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "45,807",
-      "forks": "2,670",
+      "stars": "45,819",
+      "forks": "2,672",
       "addStars": "1,750",
       "contributors": [
         {
@@ -439,8 +439,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "141,631",
-      "forks": "28,316",
+      "stars": "141,683",
+      "forks": "28,337",
       "addStars": "5,285",
       "contributors": [
         {
@@ -476,8 +476,8 @@
       "description": "PX4 Autopilot Software",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,388",
-      "forks": "16,473",
+      "stars": "13,390",
+      "forks": "16,474",
       "addStars": "285",
       "contributors": [
         {
@@ -513,8 +513,8 @@
       "description": "Industry-standard navigation-mesh toolset for games",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,139",
-      "forks": "2,029",
+      "stars": "9,152",
+      "forks": "2,031",
       "addStars": "803",
       "contributors": [
         {
@@ -550,7 +550,7 @@
       "description": "Fast diffusion model inference in pure C/C++, on any GPU, even with 4 GB VRAM or less. SD, FLUX, Wan, Qwen-Image, Z-Image, MiniMax-H3 and more.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,608",
+      "stars": "8,614",
       "forks": "1,127",
       "addStars": "460",
       "contributors": [
@@ -587,8 +587,8 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,856",
-      "forks": "856",
+      "stars": "9,869",
+      "forks": "860",
       "addStars": "839",
       "contributors": [
         {
@@ -624,8 +624,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "123,459",
-      "forks": "28,276",
+      "stars": "123,491",
+      "forks": "28,283",
       "addStars": "2,573",
       "contributors": [
         {
@@ -661,8 +661,8 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "17,101",
-      "forks": "2,128",
+      "stars": "17,104",
+      "forks": "2,130",
       "addStars": "755",
       "contributors": [
         {
@@ -698,8 +698,8 @@
       "description": "Telegram Desktop messaging app",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "34,119",
-      "forks": "8,069",
+      "stars": "34,128",
+      "forks": "8,075",
       "addStars": "467",
       "contributors": [
         {

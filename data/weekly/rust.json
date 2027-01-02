@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "alphaXiv/OpenResearch",
@@ -10,8 +10,8 @@
       "description": "Turn your coding agents into research agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,985",
-      "forks": "735",
+      "stars": "9,995",
+      "forks": "736",
       "addStars": "798",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "135,326",
-      "forks": "8,314",
+      "stars": "135,462",
+      "forks": "8,328",
       "addStars": "4,281",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,962",
-      "forks": "473",
+      "stars": "9,040",
+      "forks": "475",
       "addStars": "1,924",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "48,130",
-      "forks": "1,537",
+      "stars": "48,433",
+      "forks": "1,545",
       "addStars": "10,417",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,554",
-      "forks": "700",
+      "stars": "11,130",
+      "forks": "732",
       "addStars": "5,297",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "Property-based testing for web and terminal UIs",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,095",
-      "forks": "174",
+      "stars": "5,165",
+      "forks": "175",
       "addStars": "708",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "2D and 3D physics engines focused on performance.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,753",
-      "forks": "539",
+      "stars": "6,761",
+      "forks": "541",
       "addStars": "206",
       "contributors": [
         {
@@ -264,8 +264,8 @@
       "description": "Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server for Claude, Codex and Cursor, JSON output, and paper trading on live prices.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,417",
-      "forks": "177",
+      "stars": "1,434",
+      "forks": "176",
       "addStars": "209",
       "contributors": [
         {
@@ -301,8 +301,8 @@
       "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "37,015",
-      "forks": "1,352",
+      "stars": "37,034",
+      "forks": "1,354",
       "addStars": "423",
       "contributors": [
         {
@@ -338,7 +338,7 @@
       "description": "Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "28,575",
+      "stars": "28,583",
       "forks": "1,420",
       "addStars": "196",
       "contributors": [
@@ -375,8 +375,8 @@
       "description": "Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "804",
-      "forks": "255",
+      "stars": "809",
+      "forks": "256",
       "addStars": "499",
       "contributors": [
         {

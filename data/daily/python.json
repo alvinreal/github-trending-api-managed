@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "soxoj/maigret",
@@ -10,8 +10,8 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "44,151",
-      "forks": "3,653",
+      "stars": "44,393",
+      "forks": "3,672",
       "addStars": "832",
       "contributors": [
         {
@@ -37,8 +37,8 @@
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,238",
-      "forks": "539",
+      "stars": "6,436",
+      "forks": "552",
       "addStars": "783",
       "contributors": [
         {
@@ -74,9 +74,9 @@
       "description": "DSPy: The framework for programming—not prompting—language models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "40,257",
-      "forks": "3,731",
-      "addStars": "50",
+      "stars": "40,373",
+      "forks": "3,737",
+      "addStars": "364",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/963532?s=40&v=4",
@@ -111,8 +111,8 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "86,816",
-      "forks": "8,146",
+      "stars": "86,933",
+      "forks": "8,150",
       "addStars": "454",
       "contributors": [
         {
@@ -143,9 +143,9 @@
       "description": "The Context Platform for your Data and AI Stack",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,278",
-      "forks": "3,814",
-      "addStars": "33",
+      "stars": "13,290",
+      "forks": "3,815",
+      "addStars": "87",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/12566801?s=40&v=4",
@@ -180,8 +180,8 @@
       "description": "Build voice agents with open-source models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,977",
-      "forks": "1,823",
+      "stars": "14,999",
+      "forks": "1,827",
       "addStars": "533",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "36,694",
-      "forks": "3,132",
+      "stars": "36,705",
+      "forks": "3,133",
       "addStars": "169",
       "contributors": [
         {
@@ -249,7 +249,7 @@
       "description": "NVIDIA Federated Learning Application Runtime Environment",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,163",
+      "stars": "1,171",
       "forks": "356",
       "addStars": "38",
       "contributors": [
@@ -286,8 +286,8 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "79,386",
-      "forks": "9,631",
+      "stars": "79,599",
+      "forks": "9,663",
       "addStars": "780",
       "contributors": [
         {
@@ -323,7 +323,7 @@
       "description": "Quantization compiler and Apple Silicon (MLX/Swift) + NVIDIA CUDA runtimes for trellis-quantized LLMs, flash-split mobile models, Turbo4 speculative decoding, and local Sentinel monitors",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,676",
+      "stars": "1,684",
       "forks": "133",
       "addStars": "20",
       "contributors": [
@@ -360,8 +360,8 @@
       "description": "An omni-modal full-duplex model that can see, listen, and speak while thinking and acting.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "28,488",
-      "forks": "2,238",
+      "stars": "28,510",
+      "forks": "2,239",
       "addStars": "292",
       "contributors": [
         {
@@ -397,9 +397,9 @@
       "description": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,941",
-      "forks": "571",
-      "addStars": "45",
+      "stars": "4,944",
+      "forks": "572",
+      "addStars": "36",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/131846445?s=40&v=4",
@@ -429,8 +429,8 @@
       "description": "A comprehensive open-source 3A game-generation skill and asset framework.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,207",
-      "forks": "257",
+      "stars": "2,219",
+      "forks": "260",
       "addStars": "45",
       "contributors": [
         {
@@ -466,8 +466,8 @@
       "description": "A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,907",
-      "forks": "2,081",
+      "stars": "16,925",
+      "forks": "2,082",
       "addStars": "73",
       "contributors": [
         {
@@ -503,8 +503,8 @@
       "description": "3,485 agent awesome skills for Muse & other AI agents — 960 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,412",
-      "forks": "282",
+      "stars": "1,449",
+      "forks": "285",
       "addStars": "88",
       "contributors": [
         {

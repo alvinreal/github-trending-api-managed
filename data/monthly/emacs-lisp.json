@@ -2,7 +2,7 @@
   "title": "GitHub Emacs-lisp Languages Monthly Trending",
   "description": "Monthly Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "emacs-mirror/emacs",
@@ -158,7 +158,7 @@
       "description": "A community-driven Emacs distribution - The best editor is neither Emacs nor Vim, it's Emacs *and* Vim!",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "24,561",
+      "stars": "24,560",
       "forks": "4,801",
       "addStars": "17",
       "contributors": [
@@ -195,8 +195,8 @@
       "description": "An Emacs framework for the stubborn martian hacker",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "22,895",
-      "forks": "3,131",
+      "stars": "22,896",
+      "forks": "3,130",
       "addStars": "78",
       "contributors": [
         {
@@ -232,7 +232,7 @@
       "description": "It's Magit! A Git Porcelain inside Emacs.",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "7,272",
+      "stars": "7,273",
       "forks": "877",
       "addStars": "17",
       "contributors": [
@@ -269,8 +269,8 @@
       "description": "Brings your favorite AI agents to Emacs, keeping you at home: familiar buffers and bindings, no terminal emulation. Powered by ACP.",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "2,226",
-      "forks": "287",
+      "stars": "2,227",
+      "forks": "288",
       "addStars": "103",
       "contributors": [
         {
@@ -343,8 +343,8 @@
       "description": "Style guides for Google-originated open-source projects",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "40,010",
-      "forks": "12,894",
+      "stars": "40,011",
+      "forks": "12,893",
       "addStars": "164",
       "contributors": [
         {

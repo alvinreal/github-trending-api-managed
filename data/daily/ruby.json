@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Daily Trending",
   "description": "Daily Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "huginn/huginn",
@@ -10,7 +10,7 @@
       "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,980",
+      "stars": "50,984",
       "forks": "4,428",
       "addStars": "13",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "15,923",
-      "forks": "5,348",
+      "stars": "15,925",
+      "forks": "5,346",
       "addStars": "5",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "See what sticks",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "10,350",
+      "stars": "10,352",
       "forks": "2,157",
       "addStars": "3",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "The Ruby Programming Language",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "23,956",
+      "stars": "23,957",
       "forks": "5,767",
       "addStars": "6",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Project",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "2,504",
+      "stars": "2,505",
       "forks": "926",
       "addStars": "0",
       "contributors": [
@@ -190,8 +190,8 @@
       "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,750",
-      "forks": "6,102",
+      "stars": "42,756",
+      "forks": "6,105",
       "addStars": "8",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "22,378",
-      "forks": "12,339",
+      "stars": "22,379",
+      "forks": "12,338",
       "addStars": "3",
       "contributors": [
         {
@@ -338,8 +338,8 @@
       "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "15,761",
-      "forks": "14,046",
+      "stars": "15,763",
+      "forks": "14,047",
       "addStars": "4",
       "contributors": [
         {
@@ -412,8 +412,8 @@
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,241",
-      "forks": "10,321",
+      "stars": "42,244",
+      "forks": "10,320",
       "addStars": "73",
       "contributors": [
         {
@@ -476,8 +476,8 @@
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "19,883",
-      "forks": "1,817",
+      "stars": "19,886",
+      "forks": "1,821",
       "addStars": "24",
       "contributors": [
         {
@@ -540,7 +540,7 @@
       "description": "Kanban as it should be. Not as it has been.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "8,364",
+      "stars": "8,366",
       "forks": "1,208",
       "addStars": "11",
       "contributors": [
@@ -577,8 +577,8 @@
       "description": "🍺 The Package Manager for Everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,726",
-      "forks": "11,478",
+      "stars": "50,730",
+      "forks": "11,483",
       "addStars": "25",
       "contributors": [
         {
@@ -609,8 +609,8 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,328",
-      "forks": "22,382",
+      "stars": "59,330",
+      "forks": "22,381",
       "addStars": "18",
       "contributors": [
         {
@@ -678,6 +678,38 @@
       ]
     },
     {
+      "title": "github/explore",
+      "url": "https://github.com/github/explore",
+      "description": "Community-curated topic and collection pages on GitHub",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": "5,006",
+      "forks": "14,866",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56753?s=40&v=4",
+          "name": "ahpook",
+          "url": "https://github.com/ahpook"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/125011?s=40&v=4",
+          "name": "MikeMcQuaid",
+          "url": "https://github.com/MikeMcQuaid"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11225821?s=40&v=4",
+          "name": "shaedrich",
+          "url": "https://github.com/shaedrich"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17565?s=40&v=4",
+          "name": "smashwilson",
+          "url": "https://github.com/smashwilson"
+        }
+      ]
+    },
+    {
       "title": "dependabot/demo",
       "url": "https://github.com/dependabot/demo",
       "description": "🤖 Fork me to try out Dependabot",
@@ -715,7 +747,7 @@
       "description": "API Documentation Browser",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "39,767",
+      "stars": "39,769",
       "forks": "2,678",
       "addStars": "2",
       "contributors": [
@@ -747,7 +779,7 @@
       "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "12,937",
+      "stars": "12,938",
       "forks": "3,205",
       "addStars": "3",
       "contributors": [

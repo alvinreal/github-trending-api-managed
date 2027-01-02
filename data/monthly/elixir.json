@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Monthly Trending",
   "description": "Monthly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "elixir-lang/elixir",
@@ -10,7 +10,7 @@
       "description": "Simple from zero to scale",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "26,841",
+      "stars": "26,842",
       "forks": "3,567",
       "addStars": "196",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "30,297",
+      "stars": "30,300",
       "forks": "1,994",
       "addStars": "380",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,489",
+      "stars": "9,490",
       "forks": "1,073",
       "addStars": "161",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "Blazing-fast remote access",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,243",
+      "stars": "9,244",
       "forks": "472",
       "addStars": "55",
       "contributors": [
@@ -498,7 +498,7 @@
       "description": "The GraphQL toolkit for Elixir",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "4,403",
+      "stars": "4,404",
       "forks": "569",
       "addStars": "3",
       "contributors": [
@@ -567,7 +567,7 @@
       "description": "Your next YouTube media manager",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "5,526",
+      "stars": "5,525",
       "forks": "185",
       "addStars": "59",
       "contributors": [

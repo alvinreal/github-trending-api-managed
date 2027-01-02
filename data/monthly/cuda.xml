@@ -3,7 +3,7 @@
     <title>GitHub Cuda Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Cuda Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 18:56:23 GMT</pubDate>
     <item>
       <title>karpathy/llm.c</title>
       <link>https://github.com/karpathy/llm.c</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/karpathy/llm.c</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>31,846</stars>
+      <stars>31,849</stars>
       <forks>3,883</forks>
       <addStars>287</addStars>
       <contributors>
@@ -50,7 +50,7 @@
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
       <stars>7,219</stars>
-      <forks>2,101</forks>
+      <forks>2,103</forks>
       <addStars>178</addStars>
       <contributors>
         <contributor>
@@ -196,7 +196,7 @@
       <guid>https://github.com/deepseek-ai/DeepEP</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>10,568</stars>
+      <stars>10,570</stars>
       <forks>1,604</forks>
       <addStars>91</addStars>
       <contributors>
@@ -235,7 +235,7 @@
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
       <stars>9,309</stars>
-      <forks>1,637</forks>
+      <forks>1,638</forks>
       <addStars>80</addStars>
       <contributors>
         <contributor>

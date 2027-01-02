@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "physicsdolphin/nv-uefi-unlocker",
@@ -10,8 +10,8 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,527",
-      "forks": "696",
+      "stars": "11,106",
+      "forks": "731",
       "addStars": "1,978",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "44,140",
-      "forks": "3,653",
+      "stars": "44,382",
+      "forks": "3,672",
       "addStars": "832",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,227",
-      "forks": "538",
+      "stars": "6,427",
+      "forks": "551",
       "addStars": "783",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "228,919",
-      "forks": "11,954",
+      "stars": "229,205",
+      "forks": "11,978",
       "addStars": "1,120",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "9,315",
-      "forks": "631",
+      "stars": "9,396",
+      "forks": "634",
       "addStars": "403",
       "contributors": [
         {
@@ -175,8 +175,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "365,628",
-      "forks": "30,903",
+      "stars": "366,014",
+      "forks": "30,949",
       "addStars": "1,518",
       "contributors": [
         {
@@ -202,9 +202,9 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "10,607",
-      "forks": "751",
-      "addStars": "1,014",
+      "stars": "10,981",
+      "forks": "765",
+      "addStars": "616",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/198368214?s=40&v=4",
@@ -239,8 +239,8 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "73,798",
-      "forks": "3,565",
+      "stars": "73,900",
+      "forks": "3,570",
       "addStars": "399",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "42,666",
-      "forks": "2,821",
+      "stars": "42,767",
+      "forks": "2,833",
       "addStars": "385",
       "contributors": [
         {
@@ -303,8 +303,8 @@
       "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "29,302",
-      "forks": "2,368",
+      "stars": "29,588",
+      "forks": "2,385",
       "addStars": "383",
       "contributors": [
         {
@@ -335,8 +335,8 @@
       "description": "Craft Anything: understand how any software works, and craft your own.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "58,937",
-      "forks": "11,378",
+      "stars": "59,348",
+      "forks": "11,418",
       "addStars": "848",
       "contributors": [
         {
@@ -372,9 +372,9 @@
       "description": "DSPy: The framework for programming—not prompting—language models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "40,251",
-      "forks": "3,731",
-      "addStars": "50",
+      "stars": "40,368",
+      "forks": "3,737",
+      "addStars": "364",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/963532?s=40&v=4",
@@ -409,9 +409,9 @@
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "26,666",
-      "forks": "2,731",
-      "addStars": "149",
+      "stars": "26,927",
+      "forks": "2,747",
+      "addStars": "605",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61099?s=40&v=4",
@@ -446,8 +446,8 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "7,263",
-      "forks": "655",
+      "stars": "7,388",
+      "forks": "663",
       "addStars": "644",
       "contributors": [
         {
@@ -483,8 +483,8 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "86,812",
-      "forks": "8,147",
+      "stars": "86,929",
+      "forks": "8,150",
       "addStars": "454",
       "contributors": [
         {

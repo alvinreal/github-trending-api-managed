@@ -2,7 +2,7 @@
   "title": "GitHub Glsl Languages Monthly Trending",
   "description": "Monthly Trending of Glsl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "KhronosGroup/SPIRV-Cross",
@@ -10,7 +10,7 @@
       "description": "SPIRV-Cross is a practical tool and library for performing reflection on SPIR-V and disassembling SPIR-V back to high level languages.",
       "language": "GLSL",
       "languageColor": "#5686a5",
-      "stars": "2,583",
+      "stars": "2,584",
       "forks": "789",
       "addStars": "21",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "C++ examples for the Vulkan graphics API",
       "language": "GLSL",
       "languageColor": "#5686a5",
-      "stars": "12,267",
-      "forks": "2,244",
+      "stars": "12,268",
+      "forks": "2,243",
       "addStars": "52",
       "contributors": [
         {

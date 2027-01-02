@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Daily Trending",
   "description": "Daily Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "firecrawl/firecrawl",
@@ -10,8 +10,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "228,933",
-      "forks": "11,956",
+      "stars": "229,213",
+      "forks": "11,981",
       "addStars": "1,120",
       "contributors": [
         {
@@ -42,9 +42,9 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "10,634",
-      "forks": "752",
-      "addStars": "1,014",
+      "stars": "10,992",
+      "forks": "765",
+      "addStars": "616",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/198368214?s=40&v=4",
@@ -79,8 +79,8 @@
       "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "99,070",
-      "forks": "15,914",
+      "stars": "99,180",
+      "forks": "15,938",
       "addStars": "481",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "56,643",
-      "forks": "6,668",
+      "stars": "56,671",
+      "forks": "6,670",
       "addStars": "452",
       "contributors": [
         {
@@ -153,9 +153,9 @@
       "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,603",
-      "forks": "810",
-      "addStars": "197",
+      "stars": "3,641",
+      "forks": "815",
+      "addStars": "226",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/203468938?s=40&v=4",
@@ -190,7 +190,7 @@
       "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "30,431",
+      "stars": "30,435",
       "forks": "3,973",
       "addStars": "17",
       "contributors": [
@@ -227,8 +227,8 @@
       "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "29,191",
-      "forks": "3,269",
+      "stars": "29,222",
+      "forks": "3,273",
       "addStars": "73",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "OpenSpot is a free, open-source music app that lets you stream and download high-quality tracks across all your devices. With a sleek, intuitive UI built for a seamless experience, it supports Android, iOS, macOS, Windows, and Linux — so you can enjoy your favorite music anywhere, online or offline.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,594",
-      "forks": "262",
+      "stars": "3,604",
+      "forks": "263",
       "addStars": "99",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "52,847",
-      "forks": "5,350",
+      "stars": "52,862",
+      "forks": "5,354",
       "addStars": "99",
       "contributors": [
         {
@@ -323,9 +323,9 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "96,810",
-      "forks": "14,837",
-      "addStars": "97",
+      "stars": "96,832",
+      "forks": "14,839",
+      "addStars": "104",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/996596?s=40&v=4",
@@ -355,8 +355,8 @@
       "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack 等渠道智能推送。",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "65,376",
-      "forks": "25,093",
+      "stars": "65,390",
+      "forks": "25,098",
       "addStars": "149",
       "contributors": [
         {
@@ -392,8 +392,8 @@
       "description": "MapLibre GL JS - Interactive vector tile maps in the browser",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "12,552",
-      "forks": "1,488",
+      "stars": "12,572",
+      "forks": "1,490",
       "addStars": "75",
       "contributors": [
         {
@@ -424,7 +424,7 @@
       "description": "Fast math typesetting for the web.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "20,661",
+      "stars": "20,666",
       "forks": "1,410",
       "addStars": "5",
       "contributors": [
@@ -456,7 +456,7 @@
       "description": "A cross-platform private music playback service",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "5,825",
+      "stars": "5,842",
       "forks": "297",
       "addStars": "57",
       "contributors": [
@@ -493,8 +493,8 @@
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "397,301",
-      "forks": "83,377",
+      "stars": "397,318",
+      "forks": "83,379",
       "addStars": "125",
       "contributors": [
         {
@@ -530,7 +530,7 @@
       "description": "The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "24,264",
+      "stars": "24,268",
       "forks": "3,555",
       "addStars": "10",
       "contributors": [
@@ -562,7 +562,7 @@
       "description": "一个基于 Electron 的音乐软件",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "57,113",
+      "stars": "57,130",
       "forks": "7,267",
       "addStars": "69",
       "contributors": [
@@ -599,8 +599,8 @@
       "description": "A modern Jellyfin client built with Expo",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "5,509",
-      "forks": "351",
+      "stars": "5,518",
+      "forks": "353",
       "addStars": "32",
       "contributors": [
         {
@@ -631,8 +631,8 @@
       "description": "更自由的探索未至之境.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "1,388",
-      "forks": "305",
+      "stars": "1,408",
+      "forks": "308",
       "addStars": "55",
       "contributors": [
         {
@@ -668,8 +668,8 @@
       "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "31,776",
-      "forks": "3,712",
+      "stars": "31,780",
+      "forks": "3,715",
       "addStars": "31",
       "contributors": [
         {
@@ -705,8 +705,8 @@
       "description": "AIOStreams brings your Stremio addons, debrid services and Usenet together into one list, filtered, sorted and formatted your way, and plays it in Stremio or in its own apps for every screen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,626",
-      "forks": "1,076",
+      "stars": "3,627",
+      "forks": "1,079",
       "addStars": "14",
       "contributors": [
         {
@@ -737,8 +737,8 @@
       "description": "WebGL2 powered visualization framework",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,003",
-      "forks": "2,352",
+      "stars": "15,014",
+      "forks": "2,353",
       "addStars": "34",
       "contributors": [
         {

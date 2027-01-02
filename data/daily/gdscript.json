@@ -2,7 +2,7 @@
   "title": "GitHub Gdscript Languages Daily Trending",
   "description": "Daily Trending of Gdscript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "ramokz/phantom-camera",
@@ -48,7 +48,7 @@
       "language": "GDScript",
       "languageColor": "#355570",
       "stars": "280",
-      "forks": "34",
+      "forks": "35",
       "addStars": "1",
       "contributors": [
         {
@@ -85,7 +85,7 @@
       "language": "GDScript",
       "languageColor": "#355570",
       "stars": "1,024",
-      "forks": "84",
+      "forks": "85",
       "addStars": "3",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "4,525",
-      "forks": "253",
+      "stars": "4,533",
+      "forks": "254",
       "addStars": "17",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Godot Unit Test. Unit testing tool for Godot Game Engine.",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "2,841",
+      "stars": "2,842",
       "forks": "171",
       "addStars": "3",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "💬 Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Game!",
       "language": "GDScript",
       "languageColor": "#355570",
-      "stars": "6,294",
+      "stars": "6,297",
       "forks": "383",
       "addStars": "3",
       "contributors": [

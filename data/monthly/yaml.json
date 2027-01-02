@@ -2,7 +2,7 @@
   "title": "GitHub Yaml Languages Monthly Trending",
   "description": "Monthly Trending of Yaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "aquaproj/aqua-registry",
@@ -37,7 +37,7 @@
       "description": "GTFOBins is a curated list of Unix-like executables that can be used to bypass local security restrictions in misconfigured systems.",
       "language": "YAML",
       "languageColor": "#cb171e",
-      "stars": "14,055",
+      "stars": "14,056",
       "forks": "1,760",
       "addStars": "147",
       "contributors": [
@@ -198,6 +198,28 @@
           "avatar": "https://avatars.githubusercontent.com/u/71492720?s=40&v=4",
           "name": "jordywitteman",
           "url": "https://github.com/jordywitteman"
+        }
+      ]
+    },
+    {
+      "title": "onedr0p/home-ops",
+      "url": "https://github.com/onedr0p/home-ops",
+      "description": "Wife approved HomeOps driven by Kubernetes and GitOps using Flux",
+      "language": "YAML",
+      "languageColor": "#cb171e",
+      "stars": "2,953",
+      "forks": "221",
+      "addStars": "19",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/213795?s=40&v=4",
+          "name": "onedr0p",
+          "url": "https://github.com/onedr0p"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
+          "name": "renovate-bot",
+          "url": "https://github.com/renovate-bot"
         }
       ]
     }

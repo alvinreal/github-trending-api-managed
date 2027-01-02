@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Weekly Trending",
   "description": "Weekly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "shinyobjectz/raea",
@@ -10,8 +10,8 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "10,634",
-      "forks": "752",
+      "stars": "10,992",
+      "forks": "765",
       "addStars": "3,557",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "14,136",
-      "forks": "3,521",
+      "stars": "14,208",
+      "forks": "3,529",
       "addStars": "2,851",
       "contributors": [
         {
@@ -79,13 +79,50 @@
       ]
     },
     {
+      "title": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "10,013",
+      "forks": "1,502",
+      "addStars": "857",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12794925?s=40&v=4",
+          "name": "agegr",
+          "url": "https://github.com/agegr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/190373053?s=40&v=4",
+          "name": "shani-singh1",
+          "url": "https://github.com/shani-singh1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/143140385?s=40&v=4",
+          "name": "Zhangs-11",
+          "url": "https://github.com/Zhangs-11"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ]
+    },
+    {
       "title": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "99,070",
-      "forks": "15,914",
+      "stars": "99,180",
+      "forks": "15,938",
       "addStars": "2,527",
       "contributors": [
         {
@@ -121,8 +158,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,547",
-      "forks": "1,134",
+      "stars": "17,649",
+      "forks": "1,142",
       "addStars": "4,557",
       "contributors": [
         {
@@ -153,8 +190,8 @@
       "description": "User friendly sideloader",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,642",
-      "forks": "520",
+      "stars": "6,648",
+      "forks": "521",
       "addStars": "379",
       "contributors": [
         {
@@ -190,8 +227,8 @@
       "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,603",
-      "forks": "810",
+      "stars": "3,641",
+      "forks": "815",
       "addStars": "1,145",
       "contributors": [
         {
@@ -227,8 +264,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "34,718",
-      "forks": "3,698",
+      "stars": "34,842",
+      "forks": "3,712",
       "addStars": "6,667",
       "contributors": [
         {
@@ -264,8 +301,8 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "118,615",
-      "forks": "11,711",
+      "stars": "118,829",
+      "forks": "11,749",
       "addStars": "4,474",
       "contributors": [
         {
@@ -301,8 +338,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "228,933",
-      "forks": "11,956",
+      "stars": "229,213",
+      "forks": "11,981",
       "addStars": "4,902",
       "contributors": [
         {
@@ -333,7 +370,7 @@
       "description": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "4,218",
+      "stars": "4,220",
       "forks": "469",
       "addStars": "671",
       "contributors": [
@@ -370,7 +407,7 @@
       "description": "Open-source media request and discovery manager for Jellyfin, Plex, and Emby.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "13,721",
+      "stars": "13,726",
       "forks": "1,220",
       "addStars": "95",
       "contributors": [
@@ -402,8 +439,8 @@
       "description": "An open-source database of AI models.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,267",
-      "forks": "2,577",
+      "stars": "8,274",
+      "forks": "2,581",
       "addStars": "154",
       "contributors": [
         {
@@ -424,8 +461,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "121,066",
-      "forks": "19,598",
+      "stars": "121,384",
+      "forks": "19,630",
       "addStars": "8,571",
       "contributors": [
         {
@@ -461,7 +498,7 @@
       "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "2,365",
+      "stars": "2,371",
       "forks": "273",
       "addStars": "176",
       "contributors": [

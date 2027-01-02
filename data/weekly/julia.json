@@ -2,7 +2,7 @@
   "title": "GitHub Julia Languages Weekly Trending",
   "description": "Weekly Trending of Julia Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "JuliaLang/julia",
@@ -11,7 +11,7 @@
       "language": "Julia",
       "languageColor": "#a270ba",
       "stars": "49,360",
-      "forks": "5,940",
+      "forks": "5,941",
       "addStars": "36",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "🌊 Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs",
       "language": "Julia",
       "languageColor": "#a270ba",
-      "stars": "1,483",
+      "stars": "1,485",
       "forks": "325",
       "addStars": "5",
       "contributors": [

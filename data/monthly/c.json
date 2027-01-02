@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,8 +10,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "5,000",
-      "forks": "445",
+      "stars": "5,021",
+      "forks": "450",
       "addStars": "3,311",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "160,004",
-      "forks": "14,638",
+      "stars": "160,042",
+      "forks": "14,642",
       "addStars": "3,926",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,497",
-      "forks": "2,497",
+      "stars": "25,507",
+      "forks": "2,498",
       "addStars": "1,020",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,332",
-      "forks": "362",
+      "stars": "2,348",
+      "forks": "364",
       "addStars": "912",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,219",
-      "forks": "1,664",
+      "stars": "28,220",
+      "forks": "1,666",
       "addStars": "419",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,790",
+      "stars": "1,792",
       "forks": "451",
       "addStars": "274",
       "contributors": [
@@ -269,8 +269,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "30,022",
-      "forks": "13,900",
+      "stars": "30,023",
+      "forks": "13,908",
       "addStars": "645",
       "contributors": [
         {
@@ -306,8 +306,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "143,445",
-      "forks": "8,820",
+      "stars": "143,458",
+      "forks": "8,821",
       "addStars": "2,167",
       "contributors": [
         {
@@ -343,8 +343,8 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "65,083",
-      "forks": "28,807",
+      "stars": "65,091",
+      "forks": "28,808",
       "addStars": "700",
       "contributors": [
         {
@@ -380,8 +380,8 @@
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,153",
-      "forks": "533",
+      "stars": "2,159",
+      "forks": "532",
       "addStars": "550",
       "contributors": [
         {
@@ -407,8 +407,8 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,737",
-      "forks": "1,823",
+      "stars": "25,743",
+      "forks": "1,824",
       "addStars": "571",
       "contributors": [
         {
@@ -445,7 +445,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "4,285",
-      "forks": "2,293",
+      "forks": "2,296",
       "addStars": "169",
       "contributors": [
         {
@@ -481,8 +481,8 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,646",
-      "forks": "919",
+      "stars": "3,653",
+      "forks": "925",
       "addStars": "699",
       "contributors": [
         {

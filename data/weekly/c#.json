@@ -2,7 +2,7 @@
   "title": "GitHub C# Languages Weekly Trending",
   "description": "Weekly Trending of C# Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "antirez/ds4",
@@ -10,8 +10,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,497",
-      "forks": "2,497",
+      "stars": "25,507",
+      "forks": "2,498",
       "addStars": "85",
       "contributors": [
         {
@@ -47,9 +47,9 @@
       "description": "ehviewer，用爱发电，快乐前行",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "31,287",
+      "stars": "31,311",
       "forks": "837",
-      "addStars": "66",
+      "addStars": "77",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/49278135?s=40&v=4",
@@ -84,8 +84,8 @@
       "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,670",
-      "forks": "2,600",
+      "stars": "25,697",
+      "forks": "2,602",
       "addStars": "130",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "mimalloc is a compact general purpose allocator with excellent performance.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "13,687",
-      "forks": "1,254",
+      "stars": "13,688",
+      "forks": "1,256",
       "addStars": "7",
       "contributors": [
         {
@@ -159,7 +159,7 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "10,719",
-      "forks": "1,434",
+      "forks": "1,433",
       "addStars": "2",
       "contributors": [
         {
@@ -195,9 +195,9 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,616",
-      "forks": "2,806",
-      "addStars": "6",
+      "stars": "28,620",
+      "forks": "2,808",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/750081?s=40&v=4",
@@ -232,8 +232,8 @@
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "15,506",
-      "forks": "1,396",
+      "stars": "15,543",
+      "forks": "1,402",
       "addStars": "93",
       "contributors": [
         {
@@ -269,8 +269,8 @@
       "description": "A simple and easy-to-use library to enjoy videogames programming",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "36,231",
-      "forks": "3,470",
+      "stars": "36,236",
+      "forks": "3,471",
       "addStars": "21",
       "contributors": [
         {
@@ -301,8 +301,8 @@
       "description": "🎥 Command line media player",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "38,962",
-      "forks": "3,822",
+      "stars": "38,975",
+      "forks": "3,823",
       "addStars": "38",
       "contributors": [
         {
@@ -338,7 +338,7 @@
       "description": "The FreeBSD src tree publish-only repository. Experimenting with 'simple' pull requests....",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "9,561",
+      "stars": "9,562",
       "forks": "3,591",
       "addStars": "3",
       "contributors": [
@@ -375,9 +375,9 @@
       "description": "An advanced Kernel based root solution for Android",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "5,467",
-      "forks": "1,431",
-      "addStars": "33",
+      "stars": "5,468",
+      "forks": "1,433",
+      "addStars": "26",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4233744?s=40&v=4",
@@ -412,8 +412,8 @@
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "710",
-      "forks": "28",
+      "stars": "714",
+      "forks": "29",
       "addStars": "73",
       "contributors": [
         {
@@ -444,7 +444,7 @@
       "description": "AIO HEN payload",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "942",
+      "stars": "945",
       "forks": "84",
       "addStars": "16",
       "contributors": [

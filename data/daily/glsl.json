@@ -2,7 +2,7 @@
   "title": "GitHub Glsl Languages Daily Trending",
   "description": "Daily Trending of Glsl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "patriciogonzalezvivo/lygia",
@@ -10,7 +10,7 @@
       "description": "LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal, WGSL, WEGL and CUDA) shader library designed for performance and flexibility",
       "language": "GLSL",
       "languageColor": "#5686a5",
-      "stars": "3,812",
+      "stars": "3,817",
       "forks": "252",
       "addStars": "34",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Emby／Jellyfin 客户端：海报墙、新番时间表、MPV 播放器、弹幕和评论。支持 Windows、Mac、Android、iPhone／iPad 和 Apple TV。",
       "language": "GLSL",
       "languageColor": "#5686a5",
-      "stars": "390",
+      "stars": "393",
       "forks": "17",
       "addStars": "6",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "SPIRV-Cross is a practical tool and library for performing reflection on SPIR-V and disassembling SPIR-V back to high level languages.",
       "language": "GLSL",
       "languageColor": "#5686a5",
-      "stars": "2,583",
+      "stars": "2,584",
       "forks": "789",
       "addStars": "4",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "Enhanced OS for the TrimUI Smart Pro",
       "language": "GLSL",
       "languageColor": "#5686a5",
-      "stars": "1,026",
+      "stars": "1,025",
       "forks": "103",
       "addStars": "1",
       "contributors": [

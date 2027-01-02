@@ -2,7 +2,7 @@
   "title": "GitHub Openscad Languages Weekly Trending",
   "description": "Weekly Trending of Openscad Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "MicrosoftDocs/windows-driver-docs",
@@ -47,7 +47,7 @@
       "description": "Voron Community mods",
       "language": "OpenSCAD",
       "languageColor": "#e5cd45",
-      "stars": "3,359",
+      "stars": "3,360",
       "forks": "1,821",
       "addStars": "4",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "A fully modular 3D-printable rack-building system",
       "language": "OpenSCAD",
       "languageColor": "#e5cd45",
-      "stars": "578",
+      "stars": "579",
       "forks": "40",
       "addStars": "4",
       "contributors": [

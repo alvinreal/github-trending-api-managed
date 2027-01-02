@@ -3,7 +3,7 @@
     <title>GitHub Java Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Java Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 18:56:23 GMT</pubDate>
     <item>
       <title>apache/kafka</title>
       <link>https://github.com/apache/kafka</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/apache/kafka</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>34,611</stars>
+      <stars>34,613</stars>
       <forks>15,841</forks>
       <addStars>496</addStars>
       <contributors>
@@ -49,8 +49,8 @@
       <guid>https://github.com/TelegramMessenger/Telegram-Android</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>30,937</stars>
-      <forks>11,368</forks>
+      <stars>30,939</stars>
+      <forks>11,382</forks>
       <addStars>497</addStars>
       <contributors>
         <contributor>
@@ -87,7 +87,7 @@
       <guid>https://github.com/keycloak/keycloak</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>38,842</stars>
+      <stars>38,843</stars>
       <forks>9,483</forks>
       <addStars>761</addStars>
       <contributors>
@@ -120,8 +120,8 @@
       <guid>https://github.com/termux/termux-app</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>68,479</stars>
-      <forks>8,979</forks>
+      <stars>68,507</stars>
+      <forks>8,983</forks>
       <addStars>2,476</addStars>
       <contributors>
         <contributor>
@@ -153,8 +153,8 @@
       <guid>https://github.com/traccar/traccar</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>8,523</stars>
-      <forks>3,600</forks>
+      <stars>8,526</stars>
+      <forks>3,601</forks>
       <addStars>310</addStars>
       <contributors>
         <contributor>
@@ -191,7 +191,7 @@
       <guid>https://github.com/hxreborn/morphe-patches</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>1,021</stars>
+      <stars>1,026</stars>
       <forks>69</forks>
       <addStars>536</addStars>
       <contributors>
@@ -219,8 +219,8 @@
       <guid>https://github.com/apache/cassandra</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>10,211</stars>
-      <forks>4,014</forks>
+      <stars>10,210</stars>
+      <forks>4,015</forks>
       <addStars>90</addStars>
       <contributors>
         <contributor>
@@ -257,8 +257,8 @@
       <guid>https://github.com/MorpheApp/morphe-patches</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>6,043</stars>
-      <forks>580</forks>
+      <stars>6,057</stars>
+      <forks>584</forks>
       <addStars>769</addStars>
       <contributors>
         <contributor>
@@ -295,7 +295,7 @@
       <guid>https://github.com/zalexdev/strykerapp</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>2,632</stars>
+      <stars>2,634</stars>
       <forks>392</forks>
       <addStars>443</addStars>
       <contributors>
@@ -333,8 +333,8 @@
       <guid>https://github.com/AbdurazaaqMohammed/MP-Manager</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>1,299</stars>
-      <forks>174</forks>
+      <stars>1,305</stars>
+      <forks>175</forks>
       <addStars>555</addStars>
       <contributors>
         <contributor>
@@ -371,8 +371,8 @@
       <guid>https://github.com/RikkaApps/Shizuku-API</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>3,052</stars>
-      <forks>1,481</forks>
+      <stars>3,056</stars>
+      <forks>1,482</forks>
       <addStars>199</addStars>
       <contributors>
         <contributor>
@@ -409,8 +409,8 @@
       <guid>https://github.com/microg/GmsCore</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>16,103</stars>
-      <forks>3,538</forks>
+      <stars>16,110</stars>
+      <forks>3,542</forks>
       <addStars>577</addStars>
       <contributors>
         <contributor>
@@ -447,8 +447,8 @@
       <guid>https://github.com/unitycatalog/unitycatalog</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>4,519</stars>
-      <forks>823</forks>
+      <stars>4,521</stars>
+      <forks>824</forks>
       <addStars>933</addStars>
       <contributors>
         <contributor>
@@ -485,8 +485,8 @@
       <guid>https://github.com/halo-dev/halo</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>40,930</stars>
-      <forks>10,294</forks>
+      <stars>40,938</stars>
+      <forks>10,295</forks>
       <addStars>555</addStars>
       <contributors>
         <contributor>
@@ -518,8 +518,8 @@
       <guid>https://github.com/TeamNewPipe/NewPipe</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>41,766</stars>
-      <forks>4,187</forks>
+      <stars>41,774</stars>
+      <forks>4,188</forks>
       <addStars>822</addStars>
       <contributors>
         <contributor>
@@ -556,7 +556,7 @@
       <guid>https://github.com/PaperMC/Paper</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>12,930</stars>
+      <stars>12,932</stars>
       <forks>3,590</forks>
       <addStars>106</addStars>
       <contributors>
@@ -594,8 +594,8 @@
       <guid>https://github.com/ghorbelhamdi/buddy-android</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>944</stars>
-      <forks>161</forks>
+      <stars>956</stars>
+      <forks>164</forks>
       <addStars>554</addStars>
       <contributors>
         <contributor>
@@ -632,8 +632,8 @@
       <guid>https://github.com/crimera/piko</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>6,550</stars>
-      <forks>345</forks>
+      <stars>6,549</stars>
+      <forks>346</forks>
       <addStars>414</addStars>
       <contributors>
         <contributor>

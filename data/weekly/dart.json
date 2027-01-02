@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Weekly Trending",
   "description": "Weekly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "flutter/flutter",
@@ -10,7 +10,7 @@
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "182,007",
+      "stars": "182,012",
       "forks": "31,551",
       "addStars": "288",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "89,627",
-      "forks": "3,655",
+      "stars": "90,025",
+      "forks": "3,670",
       "addStars": "11,875",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,535",
-      "forks": "638",
+      "stars": "9,539",
+      "forks": "637",
       "addStars": "129",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "107,976",
-      "forks": "6,377",
+      "stars": "108,032",
+      "forks": "6,385",
       "addStars": "1,661",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,424",
+      "stars": "23,441",
       "forks": "812",
       "addStars": "363",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "💸 An app created to help users manage a budget and purchases",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,968",
+      "stars": "4,970",
       "forks": "912",
       "addStars": "50",
       "contributors": [
@@ -207,8 +207,8 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,102",
-      "forks": "2,038",
+      "stars": "23,116",
+      "forks": "2,043",
       "addStars": "444",
       "contributors": [
         {
@@ -244,7 +244,7 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,693",
+      "stars": "35,708",
       "forks": "3,417",
       "addStars": "315",
       "contributors": [
@@ -281,8 +281,8 @@
       "description": "App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,308",
-      "forks": "254",
+      "stars": "1,311",
+      "forks": "256",
       "addStars": "84",
       "contributors": [
         {
@@ -318,7 +318,7 @@
       "description": "Clash Mihomo for iOS/MacOS/Android/Windows/Linux",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,596",
+      "stars": "11,602",
       "forks": "711",
       "addStars": "201",
       "contributors": [
@@ -355,8 +355,8 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,529",
-      "forks": "316",
+      "stars": "1,532",
+      "forks": "320",
       "addStars": "66",
       "contributors": [
         {
@@ -392,7 +392,7 @@
       "description": "一个支持免代理直连及查看动图的第三方Pixiv flutter客户端",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "13,958",
+      "stars": "13,966",
       "forks": "546",
       "addStars": "135",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,892",
+      "stars": "2,902",
       "forks": "338",
       "addStars": "236",
       "contributors": [
@@ -466,7 +466,7 @@
       "description": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,728",
+      "stars": "2,729",
       "forks": "315",
       "addStars": "45",
       "contributors": [
@@ -503,7 +503,7 @@
       "description": "Open source free capture HTTP(S) traffic software ProxyPin, supporting full platform systems",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "14,816",
+      "stars": "14,815",
       "forks": "1,338",
       "addStars": "88",
       "contributors": [
@@ -540,7 +540,7 @@
       "description": "A cross-platform tool for installing additional apps on your Peloton.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "363",
+      "stars": "365",
       "forks": "32",
       "addStars": "17",
       "contributors": [
@@ -572,8 +572,8 @@
       "description": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "3,242",
-      "forks": "455",
+      "stars": "3,247",
+      "forks": "457",
       "addStars": "101",
       "contributors": [
         {

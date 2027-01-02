@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Weekly Trending",
   "description": "Weekly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "pq-code-package/mlkem-native",
@@ -11,7 +11,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "311",
-      "forks": "98",
+      "forks": "99",
       "addStars": "10",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "776",
-      "forks": "179",
+      "forks": "178",
       "addStars": "7",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "Hello world in every computer language. Thanks to everyone who contributes to this, make sure to see contributing.md for contribution instructions!",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "12,090",
-      "forks": "2,129",
+      "stars": "12,092",
+      "forks": "2,130",
       "addStars": "10",
       "contributors": [
         {
@@ -370,7 +370,7 @@
       "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "6,604",
+      "stars": "6,605",
       "forks": "511",
       "addStars": "16",
       "contributors": [
@@ -471,8 +471,8 @@
       "description": "Disassembly of Pokémon Crystal",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "2,588",
-      "forks": "1,021",
+      "stars": "2,589",
+      "forks": "1,022",
       "addStars": "6",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Daily Trending",
   "description": "Daily Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "Perl/perl5",
@@ -10,7 +10,7 @@
       "description": "🐪 The Perl programming language",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "2,382",
+      "stars": "2,383",
       "forks": "681",
       "addStars": "1",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "5,518",
+      "stars": "5,519",
       "forks": "531",
       "addStars": "9",
       "contributors": [
@@ -69,7 +69,7 @@
       "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "23,749",
+      "stars": "23,750",
       "forks": "1,142",
       "addStars": "3",
       "contributors": [
@@ -106,7 +106,7 @@
       "description": "A terminal for iOS, with multiple windows",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "4,131",
+      "stars": "4,132",
       "forks": "253",
       "addStars": "3",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "Stack trace visualizer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "19,903",
+      "stars": "19,905",
       "forks": "2,111",
       "addStars": "1",
       "contributors": [

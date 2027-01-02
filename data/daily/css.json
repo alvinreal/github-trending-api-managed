@@ -2,7 +2,7 @@
   "title": "GitHub Css Languages Daily Trending",
   "description": "Daily Trending of Css Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "ryanoasis/nerd-fonts",
@@ -11,8 +11,8 @@
       "language": "CSS",
       "languageColor": "#663399",
       "stars": "65,622",
-      "forks": "3,980",
-      "addStars": "11",
+      "forks": "3,979",
+      "addStars": "16",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/16012374?s=40&v=4",
@@ -37,7 +37,7 @@
       "description": "Discord Theme | v3.0.3 | by Corellan",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "202",
+      "stars": "203",
       "forks": "46",
       "addStars": "0",
       "contributors": [
@@ -64,7 +64,7 @@
       "description": "Argon is a clean and tidy OpenWrt LuCI theme that allows users to customize their login interface with images or videos. It also supports automatic and manual switching between light and dark modes.",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "5,781",
+      "stars": "5,784",
       "forks": "955",
       "addStars": "11",
       "contributors": [

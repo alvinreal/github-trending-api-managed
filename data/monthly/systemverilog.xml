@@ -3,7 +3,7 @@
     <title>GitHub Systemverilog Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Systemverilog Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 18:56:23 GMT</pubDate>
     <item>
       <title>lowRISC/opentitan</title>
       <link>https://github.com/lowRISC/opentitan</link>
@@ -12,7 +12,7 @@
       <language>SystemVerilog</language>
       <languageColor>#DAE1C2</languageColor>
       <stars>3,890</stars>
-      <forks>1,205</forks>
+      <forks>1,206</forks>
       <addStars>93</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/verilator/verilator</guid>
       <language>SystemVerilog</language>
       <languageColor>#DAE1C2</languageColor>
-      <stars>4,239</stars>
-      <forks>1,054</forks>
+      <stars>4,240</stars>
+      <forks>1,055</forks>
       <addStars>122</addStars>
       <contributors>
         <contributor>
@@ -88,7 +88,7 @@
       <language>SystemVerilog</language>
       <languageColor>#DAE1C2</languageColor>
       <stars>832</stars>
-      <forks>218</forks>
+      <forks>219</forks>
       <addStars>14</addStars>
       <contributors>
         <contributor>
@@ -201,7 +201,7 @@
       <guid>https://github.com/adam-maj/tiny-gpu</guid>
       <language>SystemVerilog</language>
       <languageColor>#DAE1C2</languageColor>
-      <stars>14,028</stars>
+      <stars>14,031</stars>
       <forks>1,375</forks>
       <addStars>165</addStars>
       <contributors>

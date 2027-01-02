@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "ccch1mneyyy/dsh-Go",
@@ -10,8 +10,8 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "89,627",
-      "forks": "3,655",
+      "stars": "90,025",
+      "forks": "3,670",
       "addStars": "54,919",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "107,976",
-      "forks": "6,377",
+      "stars": "108,032",
+      "forks": "6,385",
       "addStars": "6,389",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,547",
+      "stars": "31,559",
       "forks": "2,058",
       "addStars": "889",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,892",
+      "stars": "2,902",
       "forks": "338",
       "addStars": "861",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,424",
+      "stars": "23,441",
       "forks": "812",
       "addStars": "1,355",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,141",
+      "stars": "2,142",
       "forks": "470",
       "addStars": "389",
       "contributors": [
@@ -222,8 +222,8 @@
       "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,102",
-      "forks": "2,038",
+      "stars": "23,116",
+      "forks": "2,043",
       "addStars": "1,615",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,535",
-      "forks": "638",
+      "stars": "9,539",
+      "forks": "637",
       "addStars": "450",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,308",
-      "forks": "254",
+      "stars": "1,311",
+      "forks": "256",
       "addStars": "310",
       "contributors": [
         {
@@ -328,7 +328,7 @@
       "description": "修狗TV · Tvbox电脑版 Windows 桌面端影视聚合播放器",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "809",
+      "stars": "812",
       "forks": "99",
       "addStars": "424",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,278",
+      "stars": "5,280",
       "forks": "626",
       "addStars": "453",
       "contributors": [
@@ -397,8 +397,8 @@
       "description": "Unlock the full potential of music: Stream effortlessly with one app!",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,651",
-      "forks": "467",
+      "stars": "4,653",
+      "forks": "468",
       "addStars": "170",
       "contributors": [
         {
@@ -466,7 +466,7 @@
       "description": "基于 Venera 增强的跨平台漫画阅读器，支持 AI 翻译、鸿蒙系统及更多功能。 | An enhanced, cross-platform comic reader based on Venera, featuring AI translation, HarmonyOS support, and more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,610",
+      "stars": "1,615",
       "forks": "60",
       "addStars": "485",
       "contributors": [
@@ -498,7 +498,7 @@
       "description": "💸 An app created to help users manage a budget and purchases",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "4,968",
+      "stars": "4,970",
       "forks": "912",
       "addStars": "127",
       "contributors": [
@@ -520,7 +520,7 @@
       "description": "JM漫画全平台客户端。支持Ai上色。A comic browser，support Android / iOS / MacOS / Windows / Linux.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,874",
+      "stars": "5,876",
       "forks": "383",
       "addStars": "253",
       "contributors": [
@@ -547,8 +547,8 @@
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,529",
-      "forks": "316",
+      "stars": "1,532",
+      "forks": "320",
       "addStars": "306",
       "contributors": [
         {

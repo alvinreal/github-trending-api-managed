@@ -2,7 +2,7 @@
   "title": "GitHub Bikeshed Languages Monthly Trending",
   "description": "Monthly Trending of Bikeshed Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "w3c/webauthn",
@@ -111,7 +111,7 @@
       "description": "🤖 WebMCP",
       "language": "Bikeshed",
       "languageColor": "#5562ac",
-      "stars": "5,221",
+      "stars": "5,220",
       "forks": "366",
       "addStars": "157",
       "contributors": [
@@ -249,8 +249,8 @@
       "description": "Where the GPU for the Web work happens!",
       "language": "Bikeshed",
       "languageColor": "#5562ac",
-      "stars": "5,569",
-      "forks": "395",
+      "stars": "5,570",
+      "forks": "396",
       "addStars": "33",
       "contributors": [
         {

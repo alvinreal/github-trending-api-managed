@@ -2,7 +2,7 @@
   "title": "GitHub Tex Languages Monthly Trending",
   "description": "Monthly Trending of Tex Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "mikubaka88/CCFA-Skills",
@@ -10,7 +10,7 @@
       "description": "A skill family for shaping the research storyline of CCF-A papers.",
       "language": "TeX",
       "languageColor": "#3D6117",
-      "stars": "5,841",
+      "stars": "5,849",
       "forks": "224",
       "addStars": "1,309",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "[Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experiments in the style of CVPR/ICCV/NeurIPS best papers, distilled from 60 award-winning papers.",
       "language": "TeX",
       "languageColor": "#3D6117",
-      "stars": "2,248",
+      "stars": "2,254",
       "forks": "133",
       "addStars": "1,061",
       "contributors": [
@@ -101,7 +101,7 @@
       "description": "Zcash Improvement Proposals",
       "language": "TeX",
       "languageColor": "#3D6117",
-      "stars": "320",
+      "stars": "321",
       "forks": "223",
       "addStars": "6",
       "contributors": [

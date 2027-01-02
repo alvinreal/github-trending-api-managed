@@ -3,7 +3,7 @@
     <title>GitHub Ruby Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Ruby Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 18:56:23 GMT</pubDate>
     <item>
       <title>huginn/huginn</title>
       <link>https://github.com/huginn/huginn</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/huginn/huginn</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>50,980</stars>
+      <stars>50,984</stars>
       <forks>4,428</forks>
       <addStars>13</addStars>
       <contributors>
@@ -44,8 +44,8 @@
       <guid>https://github.com/spree/spree</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>15,923</stars>
-      <forks>5,348</forks>
+      <stars>15,925</stars>
+      <forks>5,346</forks>
       <addStars>5</addStars>
       <contributors>
         <contributor>
@@ -82,7 +82,7 @@
       <guid>https://github.com/antiwork/gumroad</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>10,350</stars>
+      <stars>10,352</stars>
       <forks>2,157</forks>
       <addStars>3</addStars>
       <contributors>
@@ -120,7 +120,7 @@
       <guid>https://github.com/ruby/ruby</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>23,956</stars>
+      <stars>23,957</stars>
       <forks>5,767</forks>
       <addStars>6</addStars>
       <contributors>
@@ -158,7 +158,7 @@
       <guid>https://github.com/otwcode/otwarchive</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>2,504</stars>
+      <stars>2,505</stars>
       <forks>926</forks>
       <addStars>0</addStars>
       <contributors>
@@ -196,8 +196,8 @@
       <guid>https://github.com/fastlane/fastlane</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>42,750</stars>
-      <forks>6,102</forks>
+      <stars>42,756</stars>
+      <forks>6,105</forks>
       <addStars>8</addStars>
       <contributors>
         <contributor>
@@ -234,8 +234,8 @@
       <guid>https://github.com/Homebrew/homebrew-cask</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>22,378</stars>
-      <forks>12,339</forks>
+      <stars>22,379</stars>
+      <forks>12,338</forks>
       <addStars>3</addStars>
       <contributors>
         <contributor>
@@ -348,8 +348,8 @@
       <guid>https://github.com/Homebrew/homebrew-core</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>15,761</stars>
-      <forks>14,046</forks>
+      <stars>15,763</stars>
+      <forks>14,047</forks>
       <addStars>4</addStars>
       <contributors>
         <contributor>
@@ -424,8 +424,8 @@
       <guid>https://github.com/chatwoot/chatwoot</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>42,241</stars>
-      <forks>10,321</forks>
+      <stars>42,244</stars>
+      <forks>10,320</forks>
       <addStars>73</addStars>
       <contributors>
         <contributor>
@@ -490,8 +490,8 @@
       <guid>https://github.com/we-promise/sure</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>19,883</stars>
-      <forks>1,817</forks>
+      <stars>19,886</stars>
+      <forks>1,821</forks>
       <addStars>24</addStars>
       <contributors>
         <contributor>
@@ -556,7 +556,7 @@
       <guid>https://github.com/basecamp/fizzy</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>8,364</stars>
+      <stars>8,366</stars>
       <forks>1,208</forks>
       <addStars>11</addStars>
       <contributors>
@@ -594,8 +594,8 @@
       <guid>https://github.com/Homebrew/brew</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>50,726</stars>
-      <forks>11,478</forks>
+      <stars>50,730</stars>
+      <forks>11,483</forks>
       <addStars>25</addStars>
       <contributors>
         <contributor>
@@ -627,8 +627,8 @@
       <guid>https://github.com/rails/rails</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>59,328</stars>
-      <forks>22,382</forks>
+      <stars>59,330</stars>
+      <forks>22,381</forks>
       <addStars>18</addStars>
       <contributors>
         <contributor>
@@ -697,6 +697,39 @@
       </contributors>
     </item>
     <item>
+      <title>github/explore</title>
+      <link>https://github.com/github/explore</link>
+      <description>Community-curated topic and collection pages on GitHub</description>
+      <guid>https://github.com/github/explore</guid>
+      <language>Ruby</language>
+      <languageColor>#701516</languageColor>
+      <stars>5,006</stars>
+      <forks>14,866</forks>
+      <addStars>2</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/56753?s=40&amp;v=4</avatar>
+          <name>ahpook</name>
+          <url>https://github.com/ahpook</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/125011?s=40&amp;v=4</avatar>
+          <name>MikeMcQuaid</name>
+          <url>https://github.com/MikeMcQuaid</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11225821?s=40&amp;v=4</avatar>
+          <name>shaedrich</name>
+          <url>https://github.com/shaedrich</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17565?s=40&amp;v=4</avatar>
+          <name>smashwilson</name>
+          <url>https://github.com/smashwilson</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>dependabot/demo</title>
       <link>https://github.com/dependabot/demo</link>
       <description>🤖 Fork me to try out Dependabot</description>
@@ -736,7 +769,7 @@
       <guid>https://github.com/freeCodeCamp/devdocs</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>39,767</stars>
+      <stars>39,769</stars>
       <forks>2,678</forks>
       <addStars>2</addStars>
       <contributors>
@@ -769,7 +802,7 @@
       <guid>https://github.com/rubocop/rubocop</guid>
       <language>Ruby</language>
       <languageColor>#701516</languageColor>
-      <stars>12,937</stars>
+      <stars>12,938</stars>
       <forks>3,205</forks>
       <addStars>3</addStars>
       <contributors>

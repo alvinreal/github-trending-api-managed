@@ -3,7 +3,7 @@
     <title>GitHub Emacs-lisp Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Emacs-lisp Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 18:56:23 GMT</pubDate>
     <item>
       <title>xenodium/agent-shell</title>
       <link>https://github.com/xenodium/agent-shell</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/xenodium/agent-shell</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>2,226</stars>
-      <forks>287</forks>
+      <stars>2,227</stars>
+      <forks>288</forks>
       <addStars>35</addStars>
       <contributors>
         <contributor>
@@ -87,7 +87,7 @@
       <guid>https://github.com/syl20bnr/spacemacs</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>24,561</stars>
+      <stars>24,560</stars>
       <forks>4,801</forks>
       <addStars>3</addStars>
       <contributors>
@@ -125,8 +125,8 @@
       <guid>https://github.com/doomemacs/core</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>22,895</stars>
-      <forks>3,131</forks>
+      <stars>22,896</stars>
+      <forks>3,130</forks>
       <addStars>22</addStars>
       <contributors>
         <contributor>
@@ -201,7 +201,7 @@
       <guid>https://github.com/magit/magit</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>7,272</stars>
+      <stars>7,273</stars>
       <forks>877</forks>
       <addStars>2</addStars>
       <contributors>
@@ -239,8 +239,8 @@
       <guid>https://github.com/google/styleguide</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>40,010</stars>
-      <forks>12,894</forks>
+      <stars>40,011</stars>
+      <forks>12,893</forks>
       <addStars>36</addStars>
       <contributors>
         <contributor>

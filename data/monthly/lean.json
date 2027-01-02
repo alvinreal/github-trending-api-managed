@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "leanprover-community/mathlib4",
@@ -10,8 +10,8 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,979",
-      "forks": "2,169",
+      "stars": "4,982",
+      "forks": "2,170",
       "addStars": "254",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,367",
+      "stars": "11,374",
       "forks": "1,272",
       "addStars": "797",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,602",
-      "forks": "1,018",
+      "stars": "1,603",
+      "forks": "1,021",
       "addStars": "159",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,012",
-      "forks": "319",
+      "stars": "1,013",
+      "forks": "320",
       "addStars": "98",
       "contributors": [
         {
@@ -306,7 +306,7 @@
       "description": "The \"batteries included\" extended library for the Lean programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "453",
+      "stars": "454",
       "forks": "187",
       "addStars": "10",
       "contributors": [

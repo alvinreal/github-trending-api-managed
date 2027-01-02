@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,8 +10,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,608",
-      "forks": "2,302",
+      "stars": "26,680",
+      "forks": "2,306",
       "addStars": "17,272",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,616",
-      "forks": "1,139",
+      "stars": "15,649",
+      "forks": "1,141",
       "addStars": "5,578",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,344",
-      "forks": "3,439",
+      "stars": "24,347",
+      "forks": "3,440",
       "addStars": "4,672",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "139,211",
-      "forks": "22,982",
+      "stars": "139,297",
+      "forks": "22,988",
       "addStars": "7,042",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,770",
-      "forks": "766",
+      "stars": "15,804",
+      "forks": "767",
       "addStars": "6,641",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "42,669",
-      "forks": "2,821",
+      "stars": "42,769",
+      "forks": "2,833",
       "addStars": "2,942",
       "contributors": [
         {
@@ -207,8 +207,8 @@
       "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "20,269",
-      "forks": "1,644",
+      "stars": "20,321",
+      "forks": "1,652",
       "addStars": "6,814",
       "contributors": [
         {
@@ -234,7 +234,7 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,372",
+      "stars": "24,379",
       "forks": "2,857",
       "addStars": "2,301",
       "contributors": [
@@ -266,8 +266,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "111,109",
-      "forks": "14,277",
+      "stars": "111,130",
+      "forks": "14,279",
       "addStars": "5,653",
       "contributors": [
         {
@@ -298,8 +298,8 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,272",
-      "forks": "546",
+      "stars": "6,281",
+      "forks": "547",
       "addStars": "2,527",
       "contributors": [
         {
@@ -335,8 +335,8 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "51,106",
-      "forks": "5,301",
+      "stars": "51,116",
+      "forks": "5,305",
       "addStars": "1,053",
       "contributors": [
         {
@@ -372,8 +372,8 @@
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "169,828",
-      "forks": "12,078",
+      "stars": "169,884",
+      "forks": "12,083",
       "addStars": "8,357",
       "contributors": [
         {
@@ -404,7 +404,7 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,569",
+      "stars": "10,571",
       "forks": "646",
       "addStars": "1,374",
       "contributors": [
@@ -441,8 +441,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "48,130",
-      "forks": "1,537",
+      "stars": "48,433",
+      "forks": "1,545",
       "addStars": "44,044",
       "contributors": [
         {
@@ -478,8 +478,8 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,633",
-      "forks": "423",
+      "stars": "2,646",
+      "forks": "424",
       "addStars": "2,187",
       "contributors": [
         {
@@ -510,8 +510,8 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,554",
-      "forks": "700",
+      "stars": "11,130",
+      "forks": "732",
       "addStars": "7,302",
       "contributors": [
         {
@@ -547,8 +547,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,558",
-      "forks": "712",
+      "stars": "9,587",
+      "forks": "715",
       "addStars": "6,737",
       "contributors": [
         {

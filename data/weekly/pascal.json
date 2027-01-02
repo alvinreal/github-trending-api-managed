@@ -2,7 +2,7 @@
   "title": "GitHub Pascal Languages Weekly Trending",
   "description": "Weekly Trending of Pascal Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "peazip/PeaZip",
@@ -10,8 +10,8 @@
       "description": "Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, compression, authenticated encryption. Supports 7Z, 7-Zip sfx, ACE, ARJ, Brotli, BZ2, CAB, CHM, CPIO, DEB, GZ, ISO, JAR, LHA/LZH, NSIS, OOo, PAQ/LPAQ, PEA, QUAD, RAR, RPM, split, TAR, Z, ZIP, ZIPX, Zstandard.",
       "language": "Pascal",
       "languageColor": "#E3F171",
-      "stars": "8,418",
-      "forks": "439",
+      "stars": "8,427",
+      "forks": "440",
       "addStars": "77",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Cheat Engine. A development environment focused on modding",
       "language": "Pascal",
       "languageColor": "#E3F171",
-      "stars": "19,737",
+      "stars": "19,741",
       "forks": "2,921",
       "addStars": "44",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "Double Commander is a free cross platform open source file manager with two panels side by side.",
       "language": "Pascal",
       "languageColor": "#E3F171",
-      "stars": "5,010",
+      "stars": "5,011",
       "forks": "435",
       "addStars": "40",
       "contributors": [
@@ -149,7 +149,7 @@
       "language": "Pascal",
       "languageColor": "#E3F171",
       "stars": "1,357",
-      "forks": "249",
+      "forks": "250",
       "addStars": "17",
       "contributors": [
         {
@@ -186,7 +186,7 @@
       "language": "Pascal",
       "languageColor": "#E3F171",
       "stars": "5,852",
-      "forks": "1,112",
+      "forks": "1,113",
       "addStars": "17",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "A lightweight client for managing MariaDB, MySQL, SQL Server, PostgreSQL, SQLite, Interbase and Firebird, written in Delphi and Lazarus/FreePascal",
       "language": "Pascal",
       "languageColor": "#E3F171",
-      "stars": "6,372",
+      "stars": "6,374",
       "forks": "617",
       "addStars": "10",
       "contributors": [
@@ -334,7 +334,7 @@
       "language": "Pascal",
       "languageColor": "#E3F171",
       "stars": "78",
-      "forks": "19",
+      "forks": "20",
       "addStars": "4",
       "contributors": [
         {

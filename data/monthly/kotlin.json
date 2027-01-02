@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Monthly Trending",
   "description": "Monthly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "sudiptacmd/homedroid",
@@ -10,8 +10,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,746",
-      "forks": "554",
+      "stars": "5,764",
+      "forks": "555",
       "addStars": "5,335",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "22,995",
-      "forks": "5,916",
+      "stars": "23,010",
+      "forks": "5,919",
       "addStars": "1,771",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "38,678",
-      "forks": "4,267",
+      "stars": "38,712",
+      "forks": "4,272",
       "addStars": "3,521",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,818",
-      "forks": "162",
+      "stars": "1,824",
+      "forks": "163",
       "addStars": "1,243",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,744",
-      "forks": "183",
+      "stars": "4,767",
+      "forks": "184",
       "addStars": "2,011",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,901",
+      "stars": "1,903",
       "forks": "307",
       "addStars": "1,076",
       "contributors": [
@@ -227,8 +227,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,514",
-      "forks": "178",
+      "stars": "1,525",
+      "forks": "180",
       "addStars": "894",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,012",
+      "stars": "12,019",
       "forks": "606",
       "addStars": "663",
       "contributors": [
@@ -296,8 +296,8 @@
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,674",
-      "forks": "480",
+      "stars": "12,677",
+      "forks": "481",
       "addStars": "523",
       "contributors": [
         {
@@ -328,7 +328,7 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "32,240",
+      "stars": "32,251",
       "forks": "1,711",
       "addStars": "1,168",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,868",
+      "stars": "11,869",
       "forks": "1,366",
       "addStars": "421",
       "contributors": [
@@ -402,7 +402,7 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,210",
+      "stars": "5,214",
       "forks": "199",
       "addStars": "703",
       "contributors": [
@@ -439,8 +439,8 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,537",
-      "forks": "240",
+      "stars": "1,552",
+      "forks": "241",
       "addStars": "687",
       "contributors": [
         {
@@ -476,8 +476,8 @@
       "description": "More Expressive InstallerX !",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,441",
-      "forks": "324",
+      "stars": "8,444",
+      "forks": "326",
       "addStars": "702",
       "contributors": [
         {
@@ -508,7 +508,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,393",
+      "stars": "2,398",
       "forks": "135",
       "addStars": "447",
       "contributors": [
@@ -545,8 +545,8 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "723",
-      "forks": "117",
+      "stars": "729",
+      "forks": "118",
       "addStars": "553",
       "contributors": [
         {
@@ -582,8 +582,8 @@
       "description": "A Minecraft: Java Edition Launcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,574",
-      "forks": "900",
+      "stars": "2,575",
+      "forks": "910",
       "addStars": "248",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "0x0funky/agent-sprite-forge",
@@ -10,8 +10,8 @@
       "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,992",
-      "forks": "1,373",
+      "stars": "17,156",
+      "forks": "1,382",
       "addStars": "9,273",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,430",
-      "forks": "3,254",
+      "stars": "25,513",
+      "forks": "3,264",
       "addStars": "7,767",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "91,163",
-      "forks": "7,314",
+      "stars": "91,233",
+      "forks": "7,320",
       "addStars": "5,320",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "34,815",
-      "forks": "6,156",
+      "stars": "35,153",
+      "forks": "6,218",
       "addStars": "9,949",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "18,813",
-      "forks": "1,718",
+      "stars": "19,066",
+      "forks": "1,740",
       "addStars": "7,012",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "132,486",
-      "forks": "11,899",
+      "stars": "132,601",
+      "forks": "11,914",
       "addStars": "8,655",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,053",
-      "forks": "1,251",
+      "stars": "10,095",
+      "forks": "1,253",
       "addStars": "3,072",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "47,368",
-      "forks": "5,343",
+      "stars": "47,410",
+      "forks": "5,348",
       "addStars": "2,621",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "88,730",
-      "forks": "12,730",
+      "stars": "88,783",
+      "forks": "12,737",
       "addStars": "1,784",
       "contributors": [
         {
@@ -328,7 +328,7 @@
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,135",
+      "stars": "9,150",
       "forks": "906",
       "addStars": "1,550",
       "contributors": [
@@ -365,8 +365,8 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "44,151",
-      "forks": "3,653",
+      "stars": "44,393",
+      "forks": "3,672",
       "addStars": "1,849",
       "contributors": [
         {
@@ -392,8 +392,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "178,305",
-      "forks": "18,400",
+      "stars": "178,446",
+      "forks": "18,414",
       "addStars": "6,816",
       "contributors": [
         {
@@ -429,8 +429,8 @@
       "description": "Build voice agents with open-source models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,977",
-      "forks": "1,823",
+      "stars": "14,999",
+      "forks": "1,827",
       "addStars": "562",
       "contributors": [
         {
@@ -466,8 +466,8 @@
       "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,017",
-      "forks": "420",
+      "stars": "4,026",
+      "forks": "424",
       "addStars": "537",
       "contributors": [
         {
@@ -503,8 +503,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "45,217",
-      "forks": "7,043",
+      "stars": "45,238",
+      "forks": "7,044",
       "addStars": "1,500",
       "contributors": [
         {
@@ -535,8 +535,8 @@
       "description": "Native and Compact Structured Latents for 3D Generation",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,389",
-      "forks": "1,729",
+      "stars": "14,409",
+      "forks": "1,731",
       "addStars": "400",
       "contributors": [
         {

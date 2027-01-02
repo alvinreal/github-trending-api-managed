@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,8 +10,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "5,000",
-      "forks": "445",
+      "stars": "5,021",
+      "forks": "450",
       "addStars": "1,356",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,887",
-      "forks": "6,674",
+      "stars": "7,901",
+      "forks": "6,678",
       "addStars": "184",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,153",
-      "forks": "533",
+      "stars": "2,159",
+      "forks": "532",
       "addStars": "214",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,655",
-      "forks": "281",
+      "stars": "3,664",
+      "forks": "283",
       "addStars": "418",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,097",
-      "forks": "537",
+      "stars": "3,105",
+      "forks": "540",
       "addStars": "215",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,332",
-      "forks": "362",
+      "stars": "2,348",
+      "forks": "364",
       "addStars": "249",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,737",
-      "forks": "1,823",
+      "stars": "25,743",
+      "forks": "1,824",
       "addStars": "181",
       "contributors": [
         {
@@ -254,7 +254,7 @@
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,225",
+      "stars": "1,227",
       "forks": "118",
       "addStars": "105",
       "contributors": [
@@ -291,8 +291,8 @@
       "description": "Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,387",
-      "forks": "176",
+      "stars": "1,393",
+      "forks": "177",
       "addStars": "832",
       "contributors": [
         {
@@ -318,8 +318,8 @@
       "description": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,665",
-      "forks": "527",
+      "stars": "3,670",
+      "forks": "529",
       "addStars": "88",
       "contributors": [
         {
@@ -355,7 +355,7 @@
       "description": "Espressif IoT Development Framework. Official development framework for Espressif SoCs.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "19,913",
+      "stars": "19,916",
       "forks": "8,729",
       "addStars": "82",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "Playstation 4/5 DNS proxy server",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "986",
+      "stars": "990",
       "forks": "45",
       "addStars": "170",
       "contributors": [
@@ -461,8 +461,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "30,021",
-      "forks": "13,900",
+      "stars": "30,023",
+      "forks": "13,908",
       "addStars": "143",
       "contributors": [
         {

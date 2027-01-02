@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Daily Trending",
   "description": "Daily Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,9 +10,9 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,592",
-      "forks": "2,831",
-      "addStars": "33",
+      "stars": "38,609",
+      "forks": "2,833",
+      "addStars": "44",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/50780822?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "32,237",
-      "forks": "2,170",
-      "addStars": "21",
+      "stars": "32,244",
+      "forks": "2,171",
+      "addStars": "26",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/670302?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "4,337",
+      "stars": "4,341",
       "forks": "393",
-      "addStars": "6",
+      "addStars": "9",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/116906279?s=40&v=4",
@@ -117,8 +117,8 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "400",
-      "forks": "42",
-      "addStars": "3",
+      "forks": "43",
+      "addStars": "0",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/83970636?s=40&v=4",
@@ -153,7 +153,7 @@
       "description": "MCP server for Adobe Lightroom Classic",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "344",
+      "stars": "345",
       "forks": "70",
       "addStars": "3",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,501",
+      "stars": "2,502",
       "forks": "749",
       "addStars": "13",
       "contributors": [
@@ -217,7 +217,7 @@
       "description": "Obsidian 🤝 Neovim (actively maintained version)",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,292",
+      "stars": "2,291",
       "forks": "158",
       "addStars": "0",
       "contributors": [
@@ -249,9 +249,9 @@
       "description": "🦍 The API and AI Gateway",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "44,607",
-      "forks": "5,269",
-      "addStars": "5",
+      "stars": "44,609",
+      "forks": "5,270",
+      "addStars": "12",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1125431?s=40&v=4",
@@ -286,7 +286,7 @@
       "description": "A language server that offers Lua language support - programmed in Lua",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "4,448",
+      "stars": "4,449",
       "forks": "466",
       "addStars": "1",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "A hackable markdown, Typst, latex, html(inline) & Asciidoc previewer for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "3,737",
+      "stars": "3,736",
       "forks": "117",
       "addStars": "0",
       "contributors": [
@@ -434,7 +434,7 @@
       "description": "Offline build planner for Path of Exile.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,652",
+      "stars": "5,653",
       "forks": "2,514",
       "addStars": "2",
       "contributors": [

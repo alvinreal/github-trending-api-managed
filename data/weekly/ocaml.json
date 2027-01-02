@@ -2,7 +2,7 @@
   "title": "GitHub Ocaml Languages Weekly Trending",
   "description": "Weekly Trending of Ocaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "janestreet/magic-trace",
@@ -10,7 +10,7 @@
       "description": "magic-trace collects and displays high-resolution traces of what a process is doing",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "6,657",
+      "stars": "6,658",
       "forks": "277",
       "addStars": "103",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "The core OCaml system: compilers, runtime system, base libraries",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "6,698",
-      "forks": "1,344",
+      "stars": "6,697",
+      "forks": "1,343",
       "addStars": "15",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "A static analyzer for Java, C, C++, and Objective-C",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "15,810",
-      "forks": "2,109",
+      "stars": "15,811",
+      "forks": "2,110",
       "addStars": "8",
       "contributors": [
         {
@@ -233,7 +233,7 @@
       "language": "OCaml",
       "languageColor": "#ef7a08",
       "stars": "1,961",
-      "forks": "524",
+      "forks": "525",
       "addStars": "4",
       "contributors": [
         {
@@ -375,7 +375,7 @@
       "description": "A verification toolchain for Rust programs",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "1,632",
+      "stars": "1,633",
       "forks": "216",
       "addStars": "41",
       "contributors": [

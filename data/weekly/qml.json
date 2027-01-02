@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Weekly Trending",
   "description": "Weekly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "caelestia-dots/shell",
@@ -10,8 +10,8 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,979",
-      "forks": "1,093",
+      "stars": "13,986",
+      "forks": "1,095",
       "addStars": "108",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "Usability-first dotfiles",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "16,988",
+      "stars": "16,989",
       "forks": "1,465",
       "addStars": "67",
       "contributors": [
@@ -106,7 +106,7 @@
       "description": "The ML4W OS - Dotfiles for Hyprland - An advanced and full-featured configuration for the dynamic tiling window manager Hyprland. Ready to install for Arch Linux, Fedora and openSuse.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "5,154",
+      "stars": "5,156",
       "forks": "394",
       "addStars": "12",
       "contributors": [
@@ -318,7 +318,7 @@
       "description": "Custom end4",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "4,118",
+      "stars": "4,119",
       "forks": "283",
       "addStars": "32",
       "contributors": [

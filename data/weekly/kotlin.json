@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "fahadalijaved/OneOS",
@@ -10,8 +10,8 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,537",
-      "forks": "240",
+      "stars": "1,552",
+      "forks": "241",
       "addStars": "444",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Kernel-based Android Root Solution & KPM",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,193",
-      "forks": "1,536",
+      "stars": "8,198",
+      "forks": "1,537",
       "addStars": "184",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,868",
+      "stars": "11,869",
       "forks": "1,366",
       "addStars": "122",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "450",
-      "forks": "47",
+      "stars": "451",
+      "forks": "48",
       "addStars": "82",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,581",
-      "forks": "174",
+      "stars": "2,596",
+      "forks": "178",
       "addStars": "299",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "69,044",
-      "forks": "9,069",
+      "stars": "69,062",
+      "forks": "9,070",
       "addStars": "576",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "Open-source Android/Desktop remake of Civ V",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,805",
-      "forks": "2,101",
+      "stars": "11,806",
+      "forks": "2,103",
       "addStars": "40",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,146",
-      "forks": "445",
+      "stars": "4,151",
+      "forks": "446",
       "addStars": "152",
       "contributors": [
         {
@@ -287,7 +287,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "53,761",
-      "forks": "6,539",
+      "forks": "6,538",
       "addStars": "89",
       "contributors": [
         {
@@ -323,7 +323,7 @@
       "description": "Run Stable Diffusion on Android Devices with Snapdragon NPU acceleration. Also supports CPU/GPU inference.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,591",
+      "stars": "4,596",
       "forks": "351",
       "addStars": "118",
       "contributors": [
@@ -355,7 +355,7 @@
       "description": "Andee lives on your phone or Mac and uses any app like you do—no integrations, no root, any model; memory and passwords never leave your device | Andee 住进你的手机或 Mac，像你一样操作任何 App——无需集成、无需 Root、支持任意模型，记忆和密码绝不离开设备。",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,781",
+      "stars": "3,783",
       "forks": "320",
       "addStars": "89",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "7,794",
+      "stars": "7,799",
       "forks": "1,204",
       "addStars": "113",
       "contributors": [
@@ -461,8 +461,8 @@
       "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,693",
-      "forks": "593",
+      "stars": "12,695",
+      "forks": "594",
       "addStars": "174",
       "contributors": [
         {
@@ -498,8 +498,8 @@
       "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "723",
-      "forks": "117",
+      "stars": "729",
+      "forks": "118",
       "addStars": "160",
       "contributors": [
         {
@@ -535,8 +535,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "38,678",
-      "forks": "4,267",
+      "stars": "38,712",
+      "forks": "4,272",
       "addStars": "844",
       "contributors": [
         {

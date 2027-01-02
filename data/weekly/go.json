@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Weekly Trending",
   "description": "Weekly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "margbug01/OpenBar",
@@ -10,8 +10,8 @@
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,407",
-      "forks": "279",
+      "stars": "1,415",
+      "forks": "281",
       "addStars": "495",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "9,317",
-      "forks": "631",
+      "stars": "9,396",
+      "forks": "634",
       "addStars": "538",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Send push notifications to your phone or desktop using PUT/POST",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "36,868",
-      "forks": "1,891",
+      "stars": "36,897",
+      "forks": "1,894",
       "addStars": "349",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,718",
-      "forks": "211",
+      "stars": "3,735",
+      "forks": "212",
       "addStars": "1,325",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,714",
+      "stars": "1,718",
       "forks": "170",
       "addStars": "140",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "97,561",
-      "forks": "11,984",
+      "stars": "97,580",
+      "forks": "11,989",
       "addStars": "1,707",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "62,519",
-      "forks": "4,872",
+      "stars": "62,538",
+      "forks": "4,874",
       "addStars": "1,385",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "62,339",
-      "forks": "22,519",
+      "stars": "62,649",
+      "forks": "22,631",
       "addStars": "9,295",
       "contributors": [
         {
@@ -296,8 +296,8 @@
       "description": "Meshery, the cloud native manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,857",
-      "forks": "4,778",
+      "stars": "12,863",
+      "forks": "4,791",
       "addStars": "181",
       "contributors": [
         {
@@ -333,8 +333,8 @@
       "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,802",
-      "forks": "989",
+      "stars": "12,827",
+      "forks": "992",
       "addStars": "507",
       "contributors": [
         {
@@ -370,8 +370,8 @@
       "description": "An open, programmable decision layer for models and compute.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "7,114",
-      "forks": "1,317",
+      "stars": "7,120",
+      "forks": "1,318",
       "addStars": "177",
       "contributors": [
         {
@@ -402,8 +402,8 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,505",
-      "forks": "486",
+      "stars": "6,527",
+      "forks": "487",
       "addStars": "661",
       "contributors": [
         {
@@ -439,8 +439,8 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "7,270",
-      "forks": "655",
+      "stars": "7,388",
+      "forks": "663",
       "addStars": "1,582",
       "contributors": [
         {
@@ -476,8 +476,8 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,626",
-      "forks": "313",
+      "stars": "2,637",
+      "forks": "316",
       "addStars": "391",
       "contributors": [
         {
@@ -513,8 +513,8 @@
       "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "13,412",
-      "forks": "585",
+      "stars": "13,414",
+      "forks": "586",
       "addStars": "137",
       "contributors": [
         {
@@ -545,8 +545,8 @@
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,619",
-      "forks": "631",
+      "stars": "2,627",
+      "forks": "633",
       "addStars": "274",
       "contributors": [
         {
@@ -582,8 +582,8 @@
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "32,520",
-      "forks": "2,013",
+      "stars": "32,526",
+      "forks": "2,014",
       "addStars": "421",
       "contributors": [
         {
@@ -619,8 +619,8 @@
       "description": "Open source workflow engine for building your software factory.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "11,445",
-      "forks": "814",
+      "stars": "11,479",
+      "forks": "818",
       "addStars": "754",
       "contributors": [
         {
@@ -656,8 +656,8 @@
       "description": "The Prometheus monitoring system and time series database.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "68,641",
-      "forks": "11,267",
+      "stars": "68,643",
+      "forks": "11,269",
       "addStars": "222",
       "contributors": [
         {
@@ -688,7 +688,7 @@
       "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "89,922",
+      "stars": "89,923",
       "forks": "8,933",
       "addStars": "131",
       "contributors": [
@@ -720,8 +720,8 @@
       "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "4,347",
-      "forks": "459",
+      "stars": "4,358",
+      "forks": "460",
       "addStars": "173",
       "contributors": [
         {

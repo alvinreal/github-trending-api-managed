@@ -2,7 +2,7 @@
   "title": "GitHub Fortran Languages Daily Trending",
   "description": "Daily Trending of Fortran Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "PlummersSoftwareLLC/Primes",
@@ -10,8 +10,8 @@
       "description": "Prime number projects in 100+ programming languages, to compare their speed - and their programmer's cleverness",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": "3,072",
-      "forks": "631",
+      "stars": "3,077",
+      "forks": "633",
       "addStars": "16",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Quantum chemistry and solid state physics software package",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": "1,270",
+      "stars": "1,271",
       "forks": "541",
       "addStars": "1",
       "contributors": [

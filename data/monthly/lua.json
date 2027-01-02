@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,592",
-      "forks": "2,831",
+      "stars": "38,609",
+      "forks": "2,833",
       "addStars": "2,012",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "32,237",
-      "forks": "2,170",
+      "stars": "32,244",
+      "forks": "2,171",
       "addStars": "789",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "21,044",
+      "stars": "21,053",
       "forks": "1,238",
       "addStars": "654",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "Nvim Treesitter configurations and abstraction layer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,745",
+      "stars": "14,748",
       "forks": "1,460",
       "addStars": "229",
       "contributors": [
@@ -185,8 +185,8 @@
       "description": "🦍 The API and AI Gateway",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "44,607",
-      "forks": "5,269",
+      "stars": "44,609",
+      "forks": "5,270",
       "addStars": "207",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,501",
+      "stars": "2,502",
       "forks": "749",
       "addStars": "542",
       "contributors": [
@@ -259,7 +259,7 @@
       "description": "🍿 A collection of QoL plugins for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "8,292",
+      "stars": "8,293",
       "forks": "552",
       "addStars": "64",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "💤 A modern plugin manager for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "21,958",
+      "stars": "21,960",
       "forks": "683",
       "addStars": "286",
       "contributors": [
@@ -318,7 +318,7 @@
       "description": "🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "8,372",
+      "stars": "8,374",
       "forks": "560",
       "addStars": "148",
       "contributors": [
@@ -350,7 +350,7 @@
       "description": "Quickstart configs for Nvim LSP",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,039",
+      "stars": "14,040",
       "forks": "2,531",
       "addStars": "58",
       "contributors": [
@@ -378,7 +378,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "400",
-      "forks": "42",
+      "forks": "43",
       "addStars": "65",
       "contributors": [
         {
@@ -414,7 +414,7 @@
       "description": "Neovim config for the lazy",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "28,129",
+      "stars": "28,131",
       "forks": "1,836",
       "addStars": "256",
       "contributors": [
@@ -478,7 +478,7 @@
       "description": "MCP server for Adobe Lightroom Classic",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "344",
+      "stars": "345",
       "forks": "70",
       "addStars": "98",
       "contributors": [
@@ -542,7 +542,7 @@
       "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,538",
+      "stars": "5,542",
       "forks": "191",
       "addStars": "324",
       "contributors": [
@@ -574,7 +574,7 @@
       "description": "Lightweight yet powerful formatter plugin for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,519",
+      "stars": "5,520",
       "forks": "344",
       "addStars": "147",
       "contributors": [
@@ -606,7 +606,7 @@
       "description": "Neovim file explorer: edit your filesystem like a buffer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,124",
+      "stars": "7,125",
       "forks": "286",
       "addStars": "165",
       "contributors": [
@@ -638,7 +638,7 @@
       "description": "✨ AI Coding, Vim Style",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,003",
+      "stars": "7,005",
       "forks": "484",
       "addStars": "52",
       "contributors": [
@@ -665,7 +665,7 @@
       "description": "Obsidian 🤝 Neovim (actively maintained version)",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,292",
+      "stars": "2,291",
       "forks": "158",
       "addStars": "35",
       "contributors": [
@@ -697,7 +697,7 @@
       "description": "Improve viewing Markdown in Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,375",
+      "stars": "5,377",
       "forks": "167",
       "addStars": "89",
       "contributors": [

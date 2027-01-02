@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Daily Trending",
   "description": "Daily Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "pengchujin/aerial-tv",
@@ -10,9 +10,9 @@
       "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "16,225",
-      "forks": "1,386",
-      "addStars": "136",
+      "stars": "16,282",
+      "forks": "1,390",
+      "addStars": "246",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/16513318?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,581",
-      "forks": "174",
-      "addStars": "40",
+      "stars": "2,596",
+      "forks": "178",
+      "addStars": "87",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/97009989?s=40&v=4",
@@ -84,7 +84,7 @@
       "description": "Essential tools and mods for Android nerds",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,453",
+      "stars": "4,454",
       "forks": "145",
       "addStars": "27",
       "contributors": [
@@ -121,9 +121,9 @@
       "description": "DroidDeck: Valve's native ARM64 Linux Steam client on Android - gamescope + proot + in-app Wayland compositor",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "205",
+      "stars": "216",
       "forks": "15",
-      "addStars": "32",
+      "addStars": "33",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/136133082?s=40&v=4",
@@ -153,7 +153,7 @@
       "description": "🪐 Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "16,876",
+      "stars": "16,881",
       "forks": "553",
       "addStars": "87",
       "contributors": [
@@ -190,9 +190,9 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,537",
-      "forks": "240",
-      "addStars": "81",
+      "stars": "1,552",
+      "forks": "241",
+      "addStars": "44",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/289961908?s=40&v=4",
@@ -227,7 +227,7 @@
       "description": "Open-source media hub for Android TV, Samsung TV, phones, tablets and the web. Brings Plex, Jellyfin, Emby, live TV, music and add-ons together in one app.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "973",
+      "stars": "974",
       "forks": "176",
       "addStars": "4",
       "contributors": [
@@ -264,8 +264,8 @@
       "description": "YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,010",
-      "forks": "548",
+      "stars": "12,030",
+      "forks": "550",
       "addStars": "79",
       "contributors": [
         {
@@ -301,8 +301,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "38,678",
-      "forks": "4,267",
+      "stars": "38,712",
+      "forks": "4,272",
       "addStars": "127",
       "contributors": [
         {
@@ -338,7 +338,7 @@
       "description": "Multi-core VPN client for Android and desktop: Xray, sing-box, Psiphon, Tor, DNS tunnels, WireGuard/AmneziaWG, OpenConnect, IKEv2",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,336",
+      "stars": "1,339",
       "forks": "169",
       "addStars": "8",
       "contributors": [
@@ -365,8 +365,8 @@
       "description": "Compose Multiplatform Liquid Glass effect",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,455",
-      "forks": "449",
+      "stars": "5,463",
+      "forks": "451",
       "addStars": "30",
       "contributors": [
         {
@@ -392,8 +392,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,514",
-      "forks": "178",
+      "stars": "1,525",
+      "forks": "180",
       "addStars": "29",
       "contributors": [
         {
@@ -429,7 +429,7 @@
       "description": "StudyOnTV (题了个题) — open-source Android TV, tablet & phone learning gate where kids unlock screen time by answering questions. Runs fully locally: no server, no account. Parents scan a QR code and manage from the LAN. Learn first. Watch later.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,094",
+      "stars": "2,096",
       "forks": "464",
       "addStars": "12",
       "contributors": [
@@ -461,9 +461,9 @@
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "69,044",
-      "forks": "9,069",
-      "addStars": "71",
+      "stars": "69,062",
+      "forks": "9,070",
+      "addStars": "80",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31833384?s=40&v=4",
@@ -498,8 +498,8 @@
       "description": "Loop Habit Tracker, a mobile app for creating and maintaining long-term positive habits",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "10,578",
-      "forks": "1,335",
+      "stars": "10,580",
+      "forks": "1,336",
       "addStars": "7",
       "contributors": [
         {
@@ -530,9 +530,9 @@
       "description": "Kernel-based Android Root Solution & KPM",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,193",
-      "forks": "1,536",
-      "addStars": "30",
+      "stars": "8,198",
+      "forks": "1,537",
+      "addStars": "40",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4233744?s=40&v=4",

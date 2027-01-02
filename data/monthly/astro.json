@@ -2,7 +2,7 @@
   "title": "GitHub Astro Languages Monthly Trending",
   "description": "Monthly Trending of Astro Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "arthelokyo/astrowind",
@@ -10,7 +10,7 @@
       "description": "⭕️ AstroWind: A free template using Astro v7 and Tailwind CSS v4. Astro starter theme.",
       "language": "Astro",
       "languageColor": "#ff5a03",
-      "stars": "6,235",
+      "stars": "6,236",
       "forks": "1,726",
       "addStars": "84",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "AdminLTE - Free admin dashboard template based on Bootstrap 5",
       "language": "Astro",
       "languageColor": "#ff5a03",
-      "stars": "45,726",
+      "stars": "45,725",
       "forks": "18,037",
       "addStars": "60",
       "contributors": [
@@ -74,44 +74,12 @@
       ]
     },
     {
-      "title": "tortuvshin/open-apps",
-      "url": "https://github.com/tortuvshin/open-apps",
-      "description": "A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn from production apps and find projects worth contributing to.",
-      "language": "Astro",
-      "languageColor": "#ff5a03",
-      "stars": "4,535",
-      "forks": "954",
-      "addStars": "32",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9257227?s=40&v=4",
-          "name": "tortuvshin",
-          "url": "https://github.com/tortuvshin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/57590688?s=40&v=4",
-          "name": "j-j-gajjar",
-          "url": "https://github.com/j-j-gajjar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3402688?s=40&v=4",
-          "name": "sridharkalaibala",
-          "url": "https://github.com/sridharkalaibala"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9362970?s=40&v=4",
-          "name": "LocNguyenHuu",
-          "url": "https://github.com/LocNguyenHuu"
-        }
-      ]
-    },
-    {
       "title": "Rvelamen/Awesome-AI-Tools",
       "url": "https://github.com/Rvelamen/Awesome-AI-Tools",
       "description": "🚀 AI Tools Universe: 1000+ AI tools, 24 categories ✨ For developers | ✅ Standardized | 🔍 Searchable",
       "language": "Astro",
       "languageColor": "#ff5a03",
-      "stars": "26",
+      "stars": "27",
       "forks": "229",
       "addStars": "6",
       "contributors": [
@@ -149,7 +117,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "128",
-      "forks": "365",
+      "forks": "366",
       "addStars": "9",
       "contributors": [
         {
@@ -218,7 +186,7 @@
       "language": "Astro",
       "languageColor": "#ff5a03",
       "stars": "1,988",
-      "forks": "1,473",
+      "forks": "1,474",
       "addStars": "10",
       "contributors": [
         {
@@ -308,7 +276,7 @@
       "description": "Open-source tool to build your Windows script from scratch. It includes debloat, privacy, performance & app installing scripts.",
       "language": "Astro",
       "languageColor": "#ff5a03",
-      "stars": "3,204",
+      "stars": "3,205",
       "forks": "197",
       "addStars": "139",
       "contributors": [

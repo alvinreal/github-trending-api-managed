@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Monthly Trending",
   "description": "Monthly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "aws/aws-lc",
@@ -47,7 +47,7 @@
       "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,275",
+      "stars": "3,276",
       "forks": "1,099",
       "addStars": "54",
       "contributors": [
@@ -116,7 +116,7 @@
       "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "6,604",
+      "stars": "6,605",
       "forks": "511",
       "addStars": "74",
       "contributors": [
@@ -360,8 +360,8 @@
       "description": "Disassembly of Pokémon Crystal",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "2,588",
-      "forks": "1,021",
+      "stars": "2,589",
+      "forks": "1,022",
       "addStars": "29",
       "contributors": [
         {
@@ -435,7 +435,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "776",
-      "forks": "179",
+      "forks": "178",
       "addStars": "19",
       "contributors": [
         {
@@ -471,8 +471,8 @@
       "description": "Collection of malware source code for a variety of platforms in an array of different programming languages.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "19,035",
-      "forks": "2,106",
+      "stars": "19,036",
+      "forks": "2,107",
       "addStars": "93",
       "contributors": [
         {
@@ -545,7 +545,7 @@
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,899",
+      "stars": "3,902",
       "forks": "146",
       "addStars": "189",
       "contributors": [

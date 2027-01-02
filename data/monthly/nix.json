@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Monthly Trending",
   "description": "Monthly Trending of Nix Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "NixOS/nixpkgs",
@@ -10,8 +10,8 @@
       "description": "Nix Packages collection & NixOS",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "27,508",
-      "forks": "21,308",
+      "stars": "27,514",
+      "forks": "21,314",
       "addStars": "521",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Manage a user environment using Nix [maintainer=@khaneliman, @rycee]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "10,683",
-      "forks": "2,562",
+      "stars": "10,684",
+      "forks": "2,561",
       "addStars": "131",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "A collection of NixOS modules covering hardware quirks.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "3,402",
-      "forks": "1,033",
+      "stars": "3,405",
+      "forks": "1,034",
       "addStars": "34",
       "contributors": [
         {
@@ -149,7 +149,7 @@
       "language": "Nix",
       "languageColor": "#7e7eff",
       "stars": "3,548",
-      "forks": "354",
+      "forks": "355",
       "addStars": "92",
       "contributors": [
         {
@@ -175,8 +175,8 @@
       "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "2,466",
-      "forks": "390",
+      "stars": "2,465",
+      "forks": "391",
       "addStars": "122",
       "contributors": [
         {
@@ -224,7 +224,7 @@
       "description": "NixOS MicroVMs",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "3,200",
+      "stars": "3,201",
       "forks": "255",
       "addStars": "78",
       "contributors": [

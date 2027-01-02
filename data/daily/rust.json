@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "physicsdolphin/nv-uefi-unlocker",
@@ -10,8 +10,8 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,554",
-      "forks": "700",
+      "stars": "11,130",
+      "forks": "732",
       "addStars": "1,978",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "73,806",
-      "forks": "3,565",
+      "stars": "73,904",
+      "forks": "3,570",
       "addStars": "399",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "42,669",
-      "forks": "2,821",
+      "stars": "42,769",
+      "forks": "2,833",
       "addStars": "385",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "29,320",
-      "forks": "2,371",
+      "stars": "29,600",
+      "forks": "2,386",
       "addStars": "383",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "Craft Anything: understand how any software works, and craft your own.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "58,955",
-      "forks": "11,377",
+      "stars": "59,365",
+      "forks": "11,420",
       "addStars": "848",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "The Craft App Launcher",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,845",
-      "forks": "1,735",
+      "stars": "6,869",
+      "forks": "1,737",
       "addStars": "125",
       "contributors": [
         {
@@ -217,9 +217,9 @@
       "description": "Property-based testing for web and terminal UIs",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,095",
-      "forks": "174",
-      "addStars": "68",
+      "stars": "5,165",
+      "forks": "175",
+      "addStars": "477",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1464328?s=40&v=4",
@@ -254,9 +254,9 @@
       "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "20,269",
-      "forks": "1,644",
-      "addStars": "411",
+      "stars": "20,321",
+      "forks": "1,652",
+      "addStars": "297",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -281,9 +281,9 @@
       "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,509",
-      "forks": "456",
-      "addStars": "191",
+      "stars": "5,551",
+      "forks": "458",
+      "addStars": "141",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/129982137?s=40&v=4",
@@ -318,7 +318,7 @@
       "description": "Free, open-source video downloader, download manager and yt-dlp GUI for Windows, macOS and Linux: YouTube, Instagram, TikTok, music, torrents and the courses you bought on Udemy or Hotmart. Also a local MCP server, so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. The original OmniGet.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,208",
+      "stars": "15,220",
       "forks": "1,328",
       "addStars": "25",
       "contributors": [
@@ -355,8 +355,8 @@
       "description": "LoopCraft: An open-source music production studio and beat maker written from scratch in pure Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "509",
-      "forks": "132",
+      "stars": "522",
+      "forks": "135",
       "addStars": "36",
       "contributors": [
         {
@@ -392,8 +392,8 @@
       "description": "Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server for Claude, Codex and Cursor, JSON output, and paper trading on live prices.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,417",
-      "forks": "177",
+      "stars": "1,434",
+      "forks": "176",
       "addStars": "46",
       "contributors": [
         {
@@ -429,9 +429,9 @@
       "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "28,326",
-      "forks": "1,181",
-      "addStars": "83",
+      "stars": "28,349",
+      "forks": "1,184",
+      "addStars": "94",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/37977109?s=40&v=4",
@@ -456,8 +456,8 @@
       "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "47,587",
-      "forks": "7,844",
+      "stars": "47,633",
+      "forks": "7,882",
       "addStars": "157",
       "contributors": [
         {

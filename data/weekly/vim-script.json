@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Weekly Trending",
   "description": "Weekly Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "vim/vim",
@@ -10,8 +10,8 @@
       "description": "The official Vim repository",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "41,683",
-      "forks": "6,274",
+      "stars": "41,686",
+      "forks": "6,277",
       "addStars": "150",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "104,762",
-      "forks": "7,418",
+      "stars": "104,772",
+      "forks": "7,424",
       "addStars": "306",
       "contributors": [
         {
@@ -232,7 +232,7 @@
       "description": "lean & mean status/tabline for vim that's light as air",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "17,954",
+      "stars": "17,955",
       "forks": "1,101",
       "addStars": "4",
       "contributors": [
@@ -307,7 +307,7 @@
       "language": "Vim Script",
       "languageColor": "#199f4b",
       "stars": "14,025",
-      "forks": "1,500",
+      "forks": "1,501",
       "addStars": "2",
       "contributors": [
         {
@@ -471,7 +471,7 @@
       "description": "🌺 Minimalist Vim Plugin Manager",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "35,784",
+      "stars": "35,785",
       "forks": "1,925",
       "addStars": "7",
       "contributors": [
@@ -535,7 +535,7 @@
       "description": "Gruvbox with Material Palette",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "2,681",
+      "stars": "2,682",
       "forks": "192",
       "addStars": "4",
       "contributors": [
@@ -609,7 +609,7 @@
       "description": "A collection of themes for vim-airline",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "2,065",
+      "stars": "2,066",
       "forks": "347",
       "addStars": "0",
       "contributors": [

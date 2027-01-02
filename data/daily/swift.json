@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "finnmckenty/NTSCRT",
@@ -10,7 +10,7 @@
       "description": "VHS, CRT, NTSC and glitch effects for video and images, with fine control over every stage. Mac and Windows.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "1,040",
+      "stars": "1,043",
       "forks": "63",
       "addStars": "23",
       "contributors": [
@@ -37,8 +37,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,527",
-      "forks": "818",
+      "stars": "15,558",
+      "forks": "819",
       "addStars": "84",
       "contributors": [
         {
@@ -74,9 +74,9 @@
       "description": "Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,785",
-      "forks": "939",
-      "addStars": "56",
+      "stars": "6,802",
+      "forks": "940",
+      "addStars": "93",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20528382?s=40&v=4",
@@ -111,7 +111,7 @@
       "description": "Protect your SSH keys with your Mac's Secure Enclave",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,872",
+      "stars": "9,877",
       "forks": "276",
       "addStars": "24",
       "contributors": [
@@ -148,8 +148,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,802",
-      "forks": "3,724",
+      "stars": "9,803",
+      "forks": "3,726",
       "addStars": "10",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "Any window from your Mac, live on your iPhone or iPad. Touch, Apple Pencil, trackpad and keys. Free, open source, no servers.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "5,765",
+      "stars": "5,770",
       "forks": "398",
       "addStars": "49",
       "contributors": [
@@ -254,8 +254,8 @@
       "description": "A Swift command line tool for generating your Xcode project",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,078",
-      "forks": "944",
+      "stars": "9,079",
+      "forks": "947",
       "addStars": "5",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "5,568",
-      "forks": "562",
+      "stars": "5,569",
+      "forks": "564",
       "addStars": "11",
       "contributors": [
         {
@@ -365,8 +365,8 @@
       "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "5,050",
-      "forks": "821",
+      "stars": "5,053",
+      "forks": "823",
       "addStars": "26",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "Delta is an all-in-one classic video game emulator for non-jailbroken iOS devices.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,362",
+      "stars": "6,363",
       "forks": "521",
       "addStars": "5",
       "contributors": [
@@ -440,8 +440,8 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "2,478",
-      "forks": "11,819",
-      "addStars": "3",
+      "forks": "11,821",
+      "addStars": "1",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/94960726?s=40&v=4",
@@ -476,7 +476,7 @@
       "description": "Torrent client for iOS 16+",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,495",
+      "stars": "3,496",
       "forks": "328",
       "addStars": "9",
       "contributors": [
@@ -513,9 +513,9 @@
       "description": "Run a virtual iPhone on an Apple Silicon Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "17,870",
-      "forks": "2,094",
-      "addStars": "27",
+      "stars": "17,878",
+      "forks": "2,097",
+      "addStars": "29",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25259084?s=40&v=4",

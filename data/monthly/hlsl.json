@@ -2,7 +2,7 @@
   "title": "GitHub Hlsl Languages Monthly Trending",
   "description": "Monthly Trending of Hlsl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "unkwsr/open-aim",
@@ -10,8 +10,8 @@
       "description": "VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.",
       "language": "HLSL",
       "languageColor": "#aace60",
-      "stars": "863",
-      "forks": "203",
+      "stars": "877",
+      "forks": "204",
       "addStars": "696",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Luma is DX11 games modding framework based on the ReShade Addon system. Multiple mods are currently included, the biggest one being Prey (2017), which refactors its post processing rendering phase (e.g. adding HDR support, DLSS). Mod list here: https://github.com/Filoppi/Luma-Framework/wiki",
       "language": "HLSL",
       "languageColor": "#aace60",
-      "stars": "1,030",
+      "stars": "1,033",
       "forks": "95",
       "addStars": "76",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Renovation Engine for DirectX Games",
       "language": "HLSL",
       "languageColor": "#aace60",
-      "stars": "5,033",
+      "stars": "5,036",
       "forks": "256",
       "addStars": "137",
       "contributors": [

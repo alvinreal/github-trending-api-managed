@@ -2,7 +2,7 @@
   "title": "GitHub Dockerfile Languages Daily Trending",
   "description": "Daily Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:56:23 GMT",
   "items": [
     {
       "title": "GuillaumeFalourd/useful-actions",
@@ -10,7 +10,7 @@
       "description": "Curated list of useful Github actions with workflows examples 💡",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "321",
+      "stars": "322",
       "forks": "79",
       "addStars": "0",
       "contributors": [
@@ -38,7 +38,7 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "182",
-      "forks": "1,411",
+      "forks": "1,410",
       "addStars": "0",
       "contributors": [
         {
@@ -92,7 +92,7 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "30",
-      "forks": "4,224",
+      "forks": "4,225",
       "addStars": "0",
       "contributors": [
         {
@@ -177,7 +177,7 @@
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "21,743",
+      "stars": "21,748",
       "forks": "4,848",
       "addStars": "5",
       "contributors": [
@@ -246,8 +246,8 @@
       "description": "Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "23,948",
-      "forks": "1,191",
+      "stars": "23,951",
+      "forks": "1,192",
       "addStars": "6",
       "contributors": [
         {
