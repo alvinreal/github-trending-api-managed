@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 20:51:09 GMT",
+  "pubDate": "Sat, 02 Jan 2027 01:18:16 GMT",
   "items": [
     {
       "title": "0x0funky/agent-sprite-forge",
@@ -10,9 +10,9 @@
       "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,640",
-      "forks": "1,347",
-      "addStars": "8,531",
+      "stars": "16,724",
+      "forks": "1,351",
+      "addStars": "9,273",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,245",
-      "forks": "3,236",
-      "addStars": "8,402",
+      "stars": "25,285",
+      "forks": "3,241",
+      "addStars": "7,767",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/72613958?s=40&v=4",
@@ -62,14 +62,14 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "name": "rudycelekli",
-          "url": "https://github.com/rudycelekli"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/224833376?s=40&v=4",
           "name": "AdithyanandanArun",
           "url": "https://github.com/AdithyanandanArun"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+          "name": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/294200613?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "90,980",
-      "forks": "7,305",
-      "addStars": "4,706",
+      "stars": "91,017",
+      "forks": "7,309",
+      "addStars": "5,320",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/11393164?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "18,226",
-      "forks": "1,673",
-      "addStars": "7,424",
+      "stars": "18,407",
+      "forks": "1,690",
+      "addStars": "7,012",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "34,027",
-      "forks": "6,027",
-      "addStars": "9,499",
+      "stars": "34,279",
+      "forks": "6,063",
+      "addStars": "9,949",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "132,151",
-      "forks": "11,865",
-      "addStars": "8,475",
+      "stars": "132,211",
+      "forks": "11,871",
+      "addStars": "8,655",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/73925474?s=40&v=4",
@@ -227,9 +227,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "177,904",
-      "forks": "18,361",
-      "addStars": "8,164",
+      "stars": "177,998",
+      "forks": "18,378",
+      "addStars": "6,816",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -264,9 +264,9 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,941",
-      "forks": "1,245",
-      "addStars": "2,947",
+      "stars": "9,968",
+      "forks": "1,247",
+      "addStars": "3,072",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -291,9 +291,9 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "47,241",
-      "forks": "5,332",
-      "addStars": "2,554",
+      "stars": "47,278",
+      "forks": "5,336",
+      "addStars": "2,621",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/63361337?s=40&v=4",
@@ -328,9 +328,9 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "88,583",
-      "forks": "12,697",
-      "addStars": "1,368",
+      "stars": "88,625",
+      "forks": "12,702",
+      "addStars": "1,784",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/219644?s=40&v=4",
@@ -365,9 +365,9 @@
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,066",
-      "forks": "897",
-      "addStars": "1,529",
+      "stars": "9,090",
+      "forks": "902",
+      "addStars": "1,550",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/97630937?s=40&v=4",
@@ -402,9 +402,9 @@
       "description": "Python toolkit for quantitative finance",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,602",
+      "stars": "15,616",
       "forks": "2,218",
-      "addStars": "670",
+      "addStars": "693",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/50672250?s=40&v=4",
@@ -439,9 +439,9 @@
       "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,000",
-      "forks": "417",
-      "addStars": "589",
+      "stars": "4,006",
+      "forks": "419",
+      "addStars": "537",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2140110?s=40&v=4",
@@ -476,9 +476,9 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "103,695",
-      "forks": "15,004",
-      "addStars": "2,134",
+      "stars": "103,700",
+      "forks": "15,005",
+      "addStars": "1,491",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1267200?s=40&v=4",
@@ -513,9 +513,9 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "45,146",
-      "forks": "7,028",
-      "addStars": "1,809",
+      "stars": "45,165",
+      "forks": "7,033",
+      "addStars": "1,500",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
@@ -545,9 +545,9 @@
       "description": "Linux firmware for the Echo Dot 2nd to 5th gen, the Echo 2nd and 4th gen, the Echo Input and the Echo Pop: no Fire OS, no Alexa. A local Home Assistant voice satellite with on-device wake word, Bluetooth speaker mode and signed A/B updates.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "826",
-      "forks": "81",
-      "addStars": "194",
+      "stars": "839",
+      "forks": "82",
+      "addStars": "190",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&v=4",
@@ -582,9 +582,9 @@
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "117,258",
-      "forks": "14,286",
-      "addStars": "1,734",
+      "stars": "117,280",
+      "forks": "14,290",
+      "addStars": "1,738",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/266841?s=40&v=4",
@@ -619,9 +619,9 @@
       "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,931",
-      "forks": "3,311",
-      "addStars": "1,369",
+      "stars": "12,966",
+      "forks": "3,315",
+      "addStars": "1,350",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -641,9 +641,9 @@
       "description": "Build voice agents with open-source models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,685",
-      "forks": "1,804",
-      "addStars": "426",
+      "stars": "14,774",
+      "forks": "1,812",
+      "addStars": "562",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/9143109?s=40&v=4",
@@ -678,9 +678,9 @@
       "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "40,183",
-      "forks": "2,865",
-      "addStars": "418",
+      "stars": "40,194",
+      "forks": "2,866",
+      "addStars": "422",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/19271735?s=40&v=4",
