@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:18:19 GMT",
+  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
   "items": [
     {
       "title": "google/or-tools",
@@ -10,7 +10,7 @@
       "description": "Google's Operations Research tools:",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "17,096",
+      "stars": "17,097",
       "forks": "2,826",
       "addStars": "2,259",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "21,580",
+      "stars": "21,581",
       "forks": "2,408",
       "addStars": "629",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "35,590",
+      "stars": "35,592",
       "forks": "8,784",
       "addStars": "522",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "14,079",
+      "stars": "14,081",
       "forks": "1,295",
       "addStars": "469",
       "contributors": [
@@ -190,7 +190,7 @@
       "description": "A high performance, editable terrain system for Godot 4.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,896",
+      "stars": "5,897",
       "forks": "581",
       "addStars": "336",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "945",
+      "stars": "946",
       "forks": "90",
       "addStars": "221",
       "contributors": [
@@ -318,7 +318,7 @@
       "description": "An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,551",
+      "stars": "1,552",
       "forks": "167",
       "addStars": "397",
       "contributors": [
@@ -429,7 +429,7 @@
       "description": "Official inference framework for 1-bit LLMs",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "43,271",
+      "stars": "43,272",
       "forks": "4,113",
       "addStars": "323",
       "contributors": [

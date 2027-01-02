@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:18:19 GMT",
+  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
   "items": [
     {
       "title": "physicsdolphin/nv-uefi-unlocker",
@@ -10,8 +10,8 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,055",
-      "forks": "667",
+      "stars": "10,080",
+      "forks": "668",
       "addStars": "1,564",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "42,584",
+      "stars": "42,589",
       "forks": "2,816",
       "addStars": "45",
       "contributors": [
@@ -74,8 +74,8 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "73,716",
-      "forks": "3,566",
+      "stars": "73,720",
+      "forks": "3,567",
       "addStars": "161",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,699",
+      "stars": "35,700",
       "forks": "3,207",
       "addStars": "104",
       "contributors": [
@@ -143,8 +143,8 @@
       "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,469",
-      "forks": "452",
+      "stars": "5,470",
+      "forks": "453",
       "addStars": "191",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,025",
-      "forks": "375",
+      "stars": "9,034",
+      "forks": "377",
       "addStars": "212",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,700",
+      "stars": "2,701",
       "forks": "262",
       "addStars": "166",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,902",
+      "stars": "8,903",
       "forks": "468",
       "addStars": "215",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "Property-based testing for web and terminal UIs",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,029",
+      "stars": "5,031",
       "forks": "173",
       "addStars": "68",
       "contributors": [
@@ -328,7 +328,7 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "31,492",
+      "stars": "31,495",
       "forks": "3,829",
       "addStars": "271",
       "contributors": [
@@ -365,7 +365,7 @@
       "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "20,151",
+      "stars": "20,155",
       "forks": "1,633",
       "addStars": "411",
       "contributors": [
@@ -392,8 +392,8 @@
       "description": "Turn your coding agents into research agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,961",
-      "forks": "731",
+      "stars": "9,965",
+      "forks": "732",
       "addStars": "96",
       "contributors": [
         {
@@ -498,7 +498,7 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "135,223",
+      "stars": "135,232",
       "forks": "8,304",
       "addStars": "440",
       "contributors": [

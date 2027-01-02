@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:18:19 GMT",
+  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
   "items": [
     {
       "title": "apache/kafka",
@@ -116,7 +116,7 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "68,444",
+      "stars": "68,446",
       "forks": "8,976",
       "addStars": "2,476",
       "contributors": [
@@ -185,7 +185,7 @@
       "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "8,520",
+      "stars": "8,521",
       "forks": "3,600",
       "addStars": "310",
       "contributors": [
@@ -286,7 +286,7 @@
       "description": "Dual pane Android file manager with focus on APKs",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "1,294",
+      "stars": "1,296",
       "forks": "174",
       "addStars": "555",
       "contributors": [

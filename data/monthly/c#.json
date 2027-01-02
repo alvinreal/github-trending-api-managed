@@ -2,7 +2,7 @@
   "title": "GitHub C# Languages Monthly Trending",
   "description": "Monthly Trending of C# Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:18:19 GMT",
+  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
   "items": [
     {
       "title": "06066060606060/t2can-universal-unlock",
@@ -143,8 +143,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "159,977",
-      "forks": "14,636",
+      "stars": "159,980",
+      "forks": "14,637",
       "addStars": "108",
       "contributors": [
         {
@@ -180,7 +180,7 @@
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "9,635",
+      "stars": "9,636",
       "forks": "760",
       "addStars": "38",
       "contributors": [

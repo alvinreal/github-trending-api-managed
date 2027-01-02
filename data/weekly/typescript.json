@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Weekly Trending",
   "description": "Weekly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:18:19 GMT",
+  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
   "items": [
     {
       "title": "anhao/ai-pose-gallery-zh",
@@ -10,7 +10,7 @@
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "14,061",
+      "stars": "14,069",
       "forks": "3,510",
       "addStars": "2,851",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "10,416",
+      "stars": "10,423",
       "forks": "737",
       "addStars": "3,557",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,445",
+      "stars": "17,453",
       "forks": "1,130",
       "addStars": "4,557",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "98,967",
+      "stars": "98,972",
       "forks": "15,897",
       "addStars": "2,527",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,574",
+      "stars": "3,576",
       "forks": "799",
       "addStars": "1,145",
       "contributors": [
@@ -264,7 +264,7 @@
       "description": "User friendly sideloader",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,637",
+      "stars": "6,639",
       "forks": "520",
       "addStars": "379",
       "contributors": [
@@ -301,7 +301,7 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "34,594",
+      "stars": "34,605",
       "forks": "3,683",
       "addStars": "6,667",
       "contributors": [
@@ -338,8 +338,8 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "118,404",
-      "forks": "11,666",
+      "stars": "118,415",
+      "forks": "11,667",
       "addStars": "4,474",
       "contributors": [
         {
@@ -370,13 +370,50 @@
       ]
     },
     {
+      "title": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "9,991",
+      "forks": "1,502",
+      "addStars": "857",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12794925?s=40&v=4",
+          "name": "agegr",
+          "url": "https://github.com/agegr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/190373053?s=40&v=4",
+          "name": "shani-singh1",
+          "url": "https://github.com/shani-singh1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/143140385?s=40&v=4",
+          "name": "Zhangs-11",
+          "url": "https://github.com/Zhangs-11"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ]
+    },
+    {
       "title": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "230,431",
-      "forks": "15,103",
+      "stars": "230,475",
+      "forks": "15,105",
       "addStars": "17,005",
       "contributors": [
         {
@@ -412,7 +449,7 @@
       "description": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,361",
+      "stars": "9,364",
       "forks": "253",
       "addStars": "1,715",
       "contributors": [
@@ -449,8 +486,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "120,794",
-      "forks": "19,567",
+      "stars": "120,808",
+      "forks": "19,569",
       "addStars": "8,571",
       "contributors": [
         {

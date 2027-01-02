@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:18:19 GMT",
+  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
   "items": [
     {
       "title": "microsoft/ai-agents-for-beginners",
@@ -10,8 +10,8 @@
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "84,686",
-      "forks": "27,803",
+      "stars": "84,688",
+      "forks": "27,805",
       "addStars": "3,454",
       "contributors": [
         {
@@ -74,7 +74,7 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "57,113",
+      "stars": "57,116",
       "forks": "7,046",
       "addStars": "1,699",
       "contributors": [
@@ -143,7 +143,7 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "41,079",
+      "stars": "41,080",
       "forks": "4,625",
       "addStars": "1,040",
       "contributors": [
@@ -234,7 +234,7 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,930",
+      "stars": "110,933",
       "forks": "17,177",
       "addStars": "1,717",
       "contributors": [
@@ -304,7 +304,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "221",
-      "forks": "604",
+      "forks": "605",
       "addStars": "76",
       "contributors": [
         {
@@ -516,7 +516,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "126,380",
-      "forks": "68,343",
+      "forks": "68,346",
       "addStars": "1,932",
       "contributors": [
         {
@@ -658,7 +658,7 @@
       "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,718",
+      "stars": "47,719",
       "forks": "9,200",
       "addStars": "629",
       "contributors": [

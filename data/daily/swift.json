@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Daily Trending",
   "description": "Daily Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:18:19 GMT",
+  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
   "items": [
     {
       "title": "onehumanbeing/esp32-iphone-agent",
@@ -10,8 +10,8 @@
       "description": "Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,761",
-      "forks": "936",
+      "stars": "6,763",
+      "forks": "938",
       "addStars": "56",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Run a virtual iPhone on an Apple Silicon Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "17,864",
+      "stars": "17,865",
       "forks": "2,091",
       "addStars": "27",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "The Photoshop alternative for Mac",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "19,587",
-      "forks": "1,944",
+      "stars": "19,588",
+      "forks": "1,945",
       "addStars": "25",
       "contributors": [
         {

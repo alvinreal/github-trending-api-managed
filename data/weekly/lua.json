@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Weekly Trending",
   "description": "Weekly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:18:19 GMT",
+  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
   "items": [
     {
       "title": "koreader/koreader",
@@ -10,7 +10,7 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "32,230",
+      "stars": "32,231",
       "forks": "2,170",
       "addStars": "199",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,498",
+      "stars": "2,500",
       "forks": "748",
       "addStars": "69",
       "contributors": [
@@ -228,7 +228,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "12,435",
-      "forks": "981",
+      "forks": "982",
       "addStars": "43",
       "contributors": [
         {

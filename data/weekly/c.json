@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:18:19 GMT",
+  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,7 +10,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,972",
+      "stars": "4,976",
       "forks": "442",
       "addStars": "1,356",
       "contributors": [
@@ -111,7 +111,7 @@
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,319",
+      "stars": "2,321",
       "forks": "361",
       "addStars": "249",
       "contributors": [
@@ -148,7 +148,7 @@
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,224",
+      "stars": "1,225",
       "forks": "117",
       "addStars": "105",
       "contributors": [
@@ -254,7 +254,7 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,638",
+      "stars": "3,639",
       "forks": "916",
       "addStars": "169",
       "contributors": [
@@ -365,8 +365,8 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "13,920",
-      "forks": "1,586",
+      "stars": "13,921",
+      "forks": "1,585",
       "addStars": "89",
       "contributors": [
         {
@@ -402,7 +402,7 @@
       "description": "Playstation 4/5 DNS proxy server",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "982",
+      "stars": "983",
       "forks": "45",
       "addStars": "170",
       "contributors": [

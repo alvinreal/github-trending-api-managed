@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Daily Trending",
   "description": "Daily Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:18:19 GMT",
+  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
   "items": [
     {
       "title": "Akshayykadam/PixelBoard",
@@ -10,7 +10,7 @@
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,561",
+      "stars": "2,565",
       "forks": "172",
       "addStars": "40",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,524",
+      "stars": "1,525",
       "forks": "238",
       "addStars": "81",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "More Expressive InstallerX !",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,434",
-      "forks": "322",
+      "stars": "8,433",
+      "forks": "323",
       "addStars": "29",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "16,163",
-      "forks": "1,383",
+      "stars": "16,170",
+      "forks": "1,384",
       "addStars": "136",
       "contributors": [
         {
@@ -190,7 +190,7 @@
       "description": "DroidDeck: Valve's native ARM64 Linux Steam client on Android - gamescope + proot + in-app Wayland compositor",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "200",
+      "stars": "201",
       "forks": "15",
       "addStars": "32",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,720",
+      "stars": "4,723",
       "forks": "181",
       "addStars": "74",
       "contributors": [
@@ -291,7 +291,7 @@
       "description": "Kernel-based Android Root Solution & KPM",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,178",
+      "stars": "8,179",
       "forks": "1,536",
       "addStars": "30",
       "contributors": [
@@ -323,7 +323,7 @@
       "description": "A Minecraft: Java Edition Launcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,568",
+      "stars": "2,570",
       "forks": "895",
       "addStars": "10",
       "contributors": [
@@ -360,7 +360,7 @@
       "description": "YunX（云析）的官方 windows 桌面端",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "10,956",
+      "stars": "10,958",
       "forks": "801",
       "addStars": "60",
       "contributors": [
@@ -435,7 +435,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "644",
-      "forks": "64",
+      "forks": "65",
       "addStars": "23",
       "contributors": [
         {

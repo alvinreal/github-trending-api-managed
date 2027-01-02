@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Daily Trending",
   "description": "Daily Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:18:19 GMT",
+  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
   "items": [
     {
       "title": "discourse/discourse",
@@ -111,7 +111,7 @@
       "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,978",
+      "stars": "50,977",
       "forks": "4,426",
       "addStars": "13",
       "contributors": [
@@ -356,7 +356,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "9,071",
-      "forks": "4,996",
+      "forks": "4,997",
       "addStars": "8",
       "contributors": [
         {

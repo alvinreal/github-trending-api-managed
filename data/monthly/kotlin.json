@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Monthly Trending",
   "description": "Monthly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:18:19 GMT",
+  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
   "items": [
     {
       "title": "sudiptacmd/homedroid",
@@ -10,7 +10,7 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,725",
+      "stars": "5,727",
       "forks": "553",
       "addStars": "5,335",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "38,634",
+      "stars": "38,638",
       "forks": "4,262",
       "addStars": "3,521",
       "contributors": [
@@ -122,7 +122,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "22,975",
-      "forks": "5,909",
+      "forks": "5,910",
       "addStars": "1,771",
       "contributors": [
         {
@@ -158,7 +158,7 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,898",
+      "stars": "1,899",
       "forks": "307",
       "addStars": "1,076",
       "contributors": [
@@ -195,7 +195,7 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,720",
+      "stars": "4,723",
       "forks": "181",
       "addStars": "2,011",
       "contributors": [
@@ -228,7 +228,7 @@
       "language": "Kotlin",
       "languageColor": "#A97BFF",
       "stars": "1,502",
-      "forks": "177",
+      "forks": "178",
       "addStars": "894",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,524",
+      "stars": "1,525",
       "forks": "238",
       "addStars": "687",
       "contributors": [
@@ -508,7 +508,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,386",
+      "stars": "2,387",
       "forks": "135",
       "addStars": "447",
       "contributors": [
@@ -582,8 +582,8 @@
       "description": "More Expressive InstallerX !",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,434",
-      "forks": "322",
+      "stars": "8,433",
+      "forks": "323",
       "addStars": "702",
       "contributors": [
         {

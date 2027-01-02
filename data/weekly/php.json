@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Weekly Trending",
   "description": "Weekly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:18:19 GMT",
+  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
   "items": [
     {
       "title": "FreshRSS/FreshRSS",
@@ -11,7 +11,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "16,937",
-      "forks": "1,475",
+      "forks": "1,476",
       "addStars": "80",
       "contributors": [
         {
@@ -387,7 +387,7 @@
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "26,526",
+      "stars": "26,530",
       "forks": "2,723",
       "addStars": "267",
       "contributors": [
@@ -562,7 +562,7 @@
       "description": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "8,035",
+      "stars": "8,036",
       "forks": "3,708",
       "addStars": "25",
       "contributors": [
