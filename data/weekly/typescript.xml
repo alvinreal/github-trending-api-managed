@@ -3,7 +3,7 @@
     <title>GitHub Typescript Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Typescript Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 01:18:16 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 07:18:19 GMT</pubDate>
     <item>
       <title>anhao/ai-pose-gallery-zh</title>
       <link>https://github.com/anhao/ai-pose-gallery-zh</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/anhao/ai-pose-gallery-zh</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>14,016</stars>
-      <forks>3,499</forks>
+      <stars>14,061</stars>
+      <forks>3,510</forks>
       <addStars>2,851</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/shinyobjectz/raea</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>10,321</stars>
-      <forks>733</forks>
+      <stars>10,416</stars>
+      <forks>737</forks>
       <addStars>3,557</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/anthropics/claude-code-action</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>11,349</stars>
-      <forks>2,457</forks>
+      <stars>11,350</stars>
+      <forks>2,458</forks>
       <addStars>641</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>17,365</stars>
-      <forks>1,126</forks>
+      <stars>17,445</stars>
+      <forks>1,130</forks>
       <addStars>4,557</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/cheaper-inference/OmniRoute</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>98,864</stars>
-      <forks>15,879</forks>
+      <stars>98,967</stars>
+      <forks>15,897</forks>
       <addStars>2,527</addStars>
       <contributors>
         <contributor>
@@ -196,8 +196,8 @@
       <guid>https://github.com/cloudflare/kitesurf</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>3,420</stars>
-      <forks>216</forks>
+      <stars>3,424</stars>
+      <forks>218</forks>
       <addStars>442</addStars>
       <contributors>
         <contributor>
@@ -234,8 +234,8 @@
       <guid>https://github.com/Bennettxai/FounderOS</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>3,533</stars>
-      <forks>788</forks>
+      <stars>3,574</stars>
+      <forks>799</forks>
       <addStars>1,145</addStars>
       <contributors>
         <contributor>
@@ -272,7 +272,7 @@
       <guid>https://github.com/nab138/iloader</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>6,619</stars>
+      <stars>6,637</stars>
       <forks>520</forks>
       <addStars>379</addStars>
       <contributors>
@@ -310,8 +310,8 @@
       <guid>https://github.com/cursor/plugins</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>34,407</stars>
-      <forks>3,666</forks>
+      <stars>34,594</stars>
+      <forks>3,683</forks>
       <addStars>6,667</addStars>
       <contributors>
         <contributor>
@@ -348,8 +348,8 @@
       <guid>https://github.com/heygen-com/hyperframes</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>118,261</stars>
-      <forks>11,638</forks>
+      <stars>118,404</stars>
+      <forks>11,666</forks>
       <addStars>4,474</addStars>
       <contributors>
         <contributor>
@@ -380,52 +380,14 @@
       </contributors>
     </item>
     <item>
-      <title>agegr/pi-web</title>
-      <link>https://github.com/agegr/pi-web</link>
-      <description>Web UI for the pi coding agent</description>
-      <guid>https://github.com/agegr/pi-web</guid>
-      <language>TypeScript</language>
-      <languageColor>#3178c6</languageColor>
-      <stars>9,976</stars>
-      <forks>1,502</forks>
-      <addStars>857</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12794925?s=40&amp;v=4</avatar>
-          <name>agegr</name>
-          <url>https://github.com/agegr</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/190373053?s=40&amp;v=4</avatar>
-          <name>shani-singh1</name>
-          <url>https://github.com/shani-singh1</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/143140385?s=40&amp;v=4</avatar>
-          <name>Zhangs-11</name>
-          <url>https://github.com/Zhangs-11</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
-          <name>cursoragent</name>
-          <url>https://github.com/cursoragent</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>stablyai/orca</title>
       <link>https://github.com/stablyai/orca</link>
       <description>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
       <guid>https://github.com/stablyai/orca</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>229,949</stars>
-      <forks>15,059</forks>
+      <stars>230,431</stars>
+      <forks>15,103</forks>
       <addStars>17,005</addStars>
       <contributors>
         <contributor>
@@ -456,14 +418,52 @@
       </contributors>
     </item>
     <item>
+      <title>Ikaleio/dubias</title>
+      <link>https://github.com/Ikaleio/dubias</link>
+      <description>Model fingerprint detection with a shared Web and Bun CLI reference bank</description>
+      <guid>https://github.com/Ikaleio/dubias</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>9,361</stars>
+      <forks>253</forks>
+      <addStars>1,715</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/48874489?s=40&amp;v=4</avatar>
+          <name>Ikaleio</name>
+          <url>https://github.com/Ikaleio</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/180387319?s=40&amp;v=4</avatar>
+          <name>Alice39s</name>
+          <url>https://github.com/Alice39s</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/61079068?s=40&amp;v=4</avatar>
+          <name>MiaM1ku</name>
+          <url>https://github.com/MiaM1ku</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/87564515?s=40&amp;v=4</avatar>
+          <name>FengYing1314</name>
+          <url>https://github.com/FengYing1314</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/282551838?s=40&amp;v=4</avatar>
+          <name>heimixieb</name>
+          <url>https://github.com/heimixieb</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>pingdotgg/t3code</title>
       <link>https://github.com/pingdotgg/t3code</link>
       <description>The best way to control Claude Code, Codex and more from any computer or phone</description>
       <guid>https://github.com/pingdotgg/t3code</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>120,567</stars>
-      <forks>19,529</forks>
+      <stars>120,794</stars>
+      <forks>19,567</forks>
       <addStars>8,571</addStars>
       <contributors>
         <contributor>
