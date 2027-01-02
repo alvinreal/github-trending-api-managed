@@ -3,22 +3,27 @@
     <title>GitHub C# Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of C# Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
-      <title>06066060606060/t2can-universal-unlock</title>
-      <link>https://github.com/06066060606060/t2can-universal-unlock</link>
-      <description/>
-      <guid>https://github.com/06066060606060/t2can-universal-unlock</guid>
+      <title>antirez/ds4</title>
+      <link>https://github.com/antirez/ds4</link>
+      <description>DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</description>
+      <guid>https://github.com/antirez/ds4</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>860</stars>
-      <forks>292</forks>
-      <addStars>13</addStars>
+      <stars>25,497</stars>
+      <forks>2,497</forks>
+      <addStars>85</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10818228?s=40&amp;v=4</avatar>
-          <name>06066060606060</name>
-          <url>https://github.com/06066060606060</url>
+          <avatar>https://avatars.githubusercontent.com/u/65632?s=40&amp;v=4</avatar>
+          <name>antirez</name>
+          <url>https://github.com/antirez</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/260404?s=40&amp;v=4</avatar>
+          <name>kernelpool</name>
+          <url>https://github.com/kernelpool</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -26,265 +31,166 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17785102?s=40&amp;v=4</avatar>
-          <name>maertems</name>
-          <url>https://github.com/maertems</url>
+          <avatar>https://avatars.githubusercontent.com/u/111227665?s=40&amp;v=4</avatar>
+          <name>GiorgioOppo</name>
+          <url>https://github.com/GiorgioOppo</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6874658?s=40&amp;v=4</avatar>
+          <name>kyuz0</name>
+          <url>https://github.com/kyuz0</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>luka-dev/mib2q-carplay-rgi</title>
-      <link>https://github.com/luka-dev/mib2q-carplay-rgi</link>
-      <description>Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more</description>
-      <guid>https://github.com/luka-dev/mib2q-carplay-rgi</guid>
+      <title>xiaojieonly/Ehviewer_CN_SXJ</title>
+      <link>https://github.com/xiaojieonly/Ehviewer_CN_SXJ</link>
+      <description>ehviewer，用爱发电，快乐前行</description>
+      <guid>https://github.com/xiaojieonly/Ehviewer_CN_SXJ</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>931</stars>
-      <forks>131</forks>
-      <addStars>24</addStars>
+      <stars>31,287</stars>
+      <forks>837</forks>
+      <addStars>66</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/43535027?s=40&amp;v=4</avatar>
-          <name>luka-dev</name>
-          <url>https://github.com/luka-dev</url>
+          <avatar>https://avatars.githubusercontent.com/u/49278135?s=40&amp;v=4</avatar>
+          <name>xiaojieonly</name>
+          <url>https://github.com/xiaojieonly</url>
         </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/125150101?s=40&amp;v=4</avatar>
+          <name>UjuiUjuMandan</name>
+          <url>https://github.com/UjuiUjuMandan</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/26041764?s=40&amp;v=4</avatar>
+          <name>Maoweicao</name>
+          <url>https://github.com/Maoweicao</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/26220729?s=40&amp;v=4</avatar>
+          <name>wyapx</name>
+          <url>https://github.com/wyapx</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/61046297?s=40&amp;v=4</avatar>
+          <name>zhao-ng327</name>
+          <url>https://github.com/zhao-ng327</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>Zagitta/gpu-unlock</title>
+      <link>https://github.com/Zagitta/gpu-unlock</link>
+      <description>Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput</description>
+      <guid>https://github.com/Zagitta/gpu-unlock</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>25,670</stars>
+      <forks>2,600</forks>
+      <addStars>130</addStars>
+      <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/37409593?s=40&amp;v=4</avatar>
-          <name>tigerblue77</name>
-          <url>https://github.com/tigerblue77</url>
+          <avatar>https://avatars.githubusercontent.com/u/865977?s=40&amp;v=4</avatar>
+          <name>Zagitta</name>
+          <url>https://github.com/Zagitta</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/48729601?s=40&amp;v=4</avatar>
-          <name>tfourj</name>
-          <url>https://github.com/tfourj</url>
+          <avatar>https://avatars.githubusercontent.com/u/158827?s=40&amp;v=4</avatar>
+          <name>jesvs</name>
+          <url>https://github.com/jesvs</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/153354288?s=40&amp;v=4</avatar>
-          <name>wwisheess</name>
-          <url>https://github.com/wwisheess</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>raysan5/raylib</title>
-      <link>https://github.com/raysan5/raylib</link>
-      <description>A simple and easy-to-use library to enjoy videogames programming</description>
-      <guid>https://github.com/raysan5/raylib</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>36,231</stars>
-      <forks>3,471</forks>
-      <addStars>21</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5766837?s=40&amp;v=4</avatar>
-          <name>raysan5</name>
-          <url>https://github.com/raysan5</url>
+          <avatar>https://avatars.githubusercontent.com/u/64496590?s=40&amp;v=4</avatar>
+          <name>randomizedcoder</name>
+          <url>https://github.com/randomizedcoder</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/322174?s=40&amp;v=4</avatar>
-          <name>JeffM2501</name>
-          <url>https://github.com/JeffM2501</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5204368?s=40&amp;v=4</avatar>
-          <name>a3f</name>
-          <url>https://github.com/a3f</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10688349?s=40&amp;v=4</avatar>
-          <name>victorfisac</name>
-          <url>https://github.com/victorfisac</url>
+          <avatar>https://avatars.githubusercontent.com/u/1146028?s=40&amp;v=4</avatar>
+          <name>foureight84</name>
+          <url>https://github.com/foureight84</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>curl/curl</title>
-      <link>https://github.com/curl/curl</link>
-      <description>A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features</description>
-      <guid>https://github.com/curl/curl</guid>
+      <title>microsoft/mimalloc</title>
+      <link>https://github.com/microsoft/mimalloc</link>
+      <description>mimalloc is a compact general purpose allocator with excellent performance.</description>
+      <guid>https://github.com/microsoft/mimalloc</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>43,956</stars>
-      <forks>7,638</forks>
-      <addStars>10</addStars>
+      <stars>13,687</stars>
+      <forks>1,254</forks>
+      <addStars>7</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/177011?s=40&amp;v=4</avatar>
-          <name>bagder</name>
-          <url>https://github.com/bagder</url>
+          <avatar>https://avatars.githubusercontent.com/u/2171100?s=40&amp;v=4</avatar>
+          <name>daanx</name>
+          <url>https://github.com/daanx</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1446897?s=40&amp;v=4</avatar>
-          <name>vszakats</name>
-          <url>https://github.com/vszakats</url>
+          <avatar>https://avatars.githubusercontent.com/u/4922778?s=40&amp;v=4</avatar>
+          <name>devnexen</name>
+          <url>https://github.com/devnexen</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/242954?s=40&amp;v=4</avatar>
-          <name>yangtse</name>
-          <url>https://github.com/yangtse</url>
+          <avatar>https://avatars.githubusercontent.com/u/478921?s=40&amp;v=4</avatar>
+          <name>jserv</name>
+          <url>https://github.com/jserv</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1523871?s=40&amp;v=4</avatar>
-          <name>captain-caveman2k</name>
-          <url>https://github.com/captain-caveman2k</url>
+          <avatar>https://avatars.githubusercontent.com/u/4117506?s=40&amp;v=4</avatar>
+          <name>res2k</name>
+          <url>https://github.com/res2k</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/228259?s=40&amp;v=4</avatar>
-          <name>dfandrich</name>
-          <url>https://github.com/dfandrich</url>
+          <avatar>https://avatars.githubusercontent.com/u/67392?s=40&amp;v=4</avatar>
+          <name>asl</name>
+          <url>https://github.com/asl</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>Genymobile/scrcpy</title>
-      <link>https://github.com/Genymobile/scrcpy</link>
-      <description>Display and control your Android device</description>
-      <guid>https://github.com/Genymobile/scrcpy</guid>
+      <title>yugabyte/yugabyte-db</title>
+      <link>https://github.com/yugabyte/yugabyte-db</link>
+      <description>YugabyteDB - the cloud native distributed SQL database for mission-critical applications.</description>
+      <guid>https://github.com/yugabyte/yugabyte-db</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>159,980</stars>
-      <forks>14,637</forks>
-      <addStars>108</addStars>
+      <stars>10,719</stars>
+      <forks>1,434</forks>
+      <addStars>2</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/543275?s=40&amp;v=4</avatar>
-          <name>rom1v</name>
-          <url>https://github.com/rom1v</url>
+          <avatar>https://avatars.githubusercontent.com/u/79169168?s=40&amp;v=4</avatar>
+          <name>ddhodge</name>
+          <url>https://github.com/ddhodge</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1330321?s=40&amp;v=4</avatar>
-          <name>yume-chan</name>
-          <url>https://github.com/yume-chan</url>
+          <avatar>https://avatars.githubusercontent.com/u/891914?s=40&amp;v=4</avatar>
+          <name>spolitov</name>
+          <url>https://github.com/spolitov</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5494432?s=40&amp;v=4</avatar>
-          <name>npes87184</name>
-          <url>https://github.com/npes87184</url>
+          <avatar>https://avatars.githubusercontent.com/u/5341399?s=40&amp;v=4</avatar>
+          <name>aishwarya24</name>
+          <url>https://github.com/aishwarya24</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/639467?s=40&amp;v=4</avatar>
-          <name>brunoais</name>
-          <url>https://github.com/brunoais</url>
+          <avatar>https://avatars.githubusercontent.com/u/552936?s=40&amp;v=4</avatar>
+          <name>mbautin</name>
+          <url>https://github.com/mbautin</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/209740551?s=40&amp;v=4</avatar>
-          <name>DavidEide</name>
-          <url>https://github.com/DavidEide</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>valentderah/totk-pc-recomp</title>
-      <link>https://github.com/valentderah/totk-pc-recomp</link>
-      <description>Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.</description>
-      <guid>https://github.com/valentderah/totk-pc-recomp</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>9,636</stars>
-      <forks>760</forks>
-      <addStars>38</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/41872026?s=40&amp;v=4</avatar>
-          <name>valentderah</name>
-          <url>https://github.com/valentderah</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/90012158?s=40&amp;v=4</avatar>
-          <name>ShannoonRuaaa</name>
-          <url>https://github.com/ShannoonRuaaa</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/165683571?s=40&amp;v=4</avatar>
-          <name>itaskaev2</name>
-          <url>https://github.com/itaskaev2</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>nothings/stb</title>
-      <link>https://github.com/nothings/stb</link>
-      <description>stb single-file public domain libraries for C/C++</description>
-      <guid>https://github.com/nothings/stb</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>35,333</stars>
-      <forks>8,136</forks>
-      <addStars>3</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7525026?s=40&amp;v=4</avatar>
-          <name>nothings</name>
-          <url>https://github.com/nothings</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1077496?s=40&amp;v=4</avatar>
-          <name>rygorous</name>
-          <url>https://github.com/rygorous</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/815310?s=40&amp;v=4</avatar>
-          <name>BSVino</name>
-          <url>https://github.com/BSVino</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8225057?s=40&amp;v=4</avatar>
-          <name>ocornut</name>
-          <url>https://github.com/ocornut</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7214365?s=40&amp;v=4</avatar>
-          <name>rwhitworth</name>
-          <url>https://github.com/rwhitworth</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>morerokk/MHGURecomp</title>
-      <link>https://github.com/morerokk/MHGURecomp</link>
-      <description>A native PC port of Monster Hunter Generations Ultimate. Requires the game's files to play or build.</description>
-      <guid>https://github.com/morerokk/MHGURecomp</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>1,049</stars>
-      <forks>132</forks>
-      <addStars>9</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5961617?s=40&amp;v=4</avatar>
-          <name>morerokk</name>
-          <url>https://github.com/morerokk</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/164452230?s=40&amp;v=4</avatar>
-          <name>Huss3A</name>
-          <url>https://github.com/Huss3A</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/333963397?s=40&amp;v=4</avatar>
-          <name>Oddity-git</name>
-          <url>https://github.com/Oddity-git</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/71559949?s=40&amp;v=4</avatar>
-          <name>marcValdz</name>
-          <url>https://github.com/marcValdz</url>
+          <avatar>https://avatars.githubusercontent.com/u/16715704?s=40&amp;v=4</avatar>
+          <name>jaki</name>
+          <url>https://github.com/jaki</url>
         </contributor>
       </contributors>
     </item>
@@ -295,7 +201,7 @@
       <guid>https://github.com/meta/zstd</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>28,613</stars>
+      <stars>28,616</stars>
       <forks>2,806</forks>
       <addStars>6</addStars>
       <contributors>
@@ -327,20 +233,20 @@
       </contributors>
     </item>
     <item>
-      <title>kamgurgul/mib2q-carplay</title>
-      <link>https://github.com/kamgurgul/mib2q-carplay</link>
-      <description>CarPlay and Android Auto on the Audi Virtual Cockpit for MHI2Q</description>
-      <guid>https://github.com/kamgurgul/mib2q-carplay</guid>
+      <title>daijro/camoucat</title>
+      <link>https://github.com/daijro/camoucat</link>
+      <description>🐱 Anti-detect browser based on Mozilla's Firefox</description>
+      <guid>https://github.com/daijro/camoucat</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>241</stars>
-      <forks>38</forks>
-      <addStars>1</addStars>
+      <stars>15,506</stars>
+      <forks>1,396</forks>
+      <addStars>93</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6876371?s=40&amp;v=4</avatar>
-          <name>kamgurgul</name>
-          <url>https://github.com/kamgurgul</url>
+          <avatar>https://avatars.githubusercontent.com/u/46006813?s=40&amp;v=4</avatar>
+          <name>JWriter20</name>
+          <url>https://github.com/JWriter20</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -348,90 +254,128 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/61430803?s=40&amp;v=4</avatar>
-          <name>ferzool</name>
-          <url>https://github.com/ferzool</url>
+          <avatar>https://avatars.githubusercontent.com/u/72637910?s=40&amp;v=4</avatar>
+          <name>daijro</name>
+          <url>https://github.com/daijro</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/43535027?s=40&amp;v=4</avatar>
-          <name>luka-dev</name>
-          <url>https://github.com/luka-dev</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>microsoft/mimalloc</title>
-      <link>https://github.com/microsoft/mimalloc</link>
-      <description>mimalloc is a compact general purpose allocator with excellent performance.</description>
-      <guid>https://github.com/microsoft/mimalloc</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>13,686</stars>
-      <forks>1,253</forks>
-      <addStars>7</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2171100?s=40&amp;v=4</avatar>
-          <name>daanx</name>
-          <url>https://github.com/daanx</url>
+          <avatar>https://avatars.githubusercontent.com/u/48842933?s=40&amp;v=4</avatar>
+          <name>heydryft</name>
+          <url>https://github.com/heydryft</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4922778?s=40&amp;v=4</avatar>
-          <name>devnexen</name>
-          <url>https://github.com/devnexen</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/478921?s=40&amp;v=4</avatar>
-          <name>jserv</name>
-          <url>https://github.com/jserv</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4117506?s=40&amp;v=4</avatar>
-          <name>res2k</name>
-          <url>https://github.com/res2k</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/67392?s=40&amp;v=4</avatar>
-          <name>asl</name>
-          <url>https://github.com/asl</url>
+          <avatar>https://avatars.githubusercontent.com/u/103264516?s=40&amp;v=4</avatar>
+          <name>coffeegrind123</name>
+          <url>https://github.com/coffeegrind123</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>espressif/esp-idf</title>
-      <link>https://github.com/espressif/esp-idf</link>
-      <description>Espressif IoT Development Framework. Official development framework for Espressif SoCs.</description>
-      <guid>https://github.com/espressif/esp-idf</guid>
+      <title>raysan5/raylib</title>
+      <link>https://github.com/raysan5/raylib</link>
+      <description>A simple and easy-to-use library to enjoy videogames programming</description>
+      <guid>https://github.com/raysan5/raylib</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>19,910</stars>
-      <forks>8,728</forks>
-      <addStars>8</addStars>
+      <stars>36,231</stars>
+      <forks>3,470</forks>
+      <addStars>21</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4349050?s=40&amp;v=4</avatar>
-          <name>igrr</name>
-          <url>https://github.com/igrr</url>
+          <avatar>https://avatars.githubusercontent.com/u/5766837?s=40&amp;v=4</avatar>
+          <name>raysan5</name>
+          <url>https://github.com/raysan5</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/205573?s=40&amp;v=4</avatar>
-          <name>projectgus</name>
-          <url>https://github.com/projectgus</url>
+          <avatar>https://avatars.githubusercontent.com/u/322174?s=40&amp;v=4</avatar>
+          <name>JeffM2501</name>
+          <url>https://github.com/JeffM2501</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8869469?s=40&amp;v=4</avatar>
-          <name>suda-morris</name>
-          <url>https://github.com/suda-morris</url>
+          <avatar>https://avatars.githubusercontent.com/u/5204368?s=40&amp;v=4</avatar>
+          <name>a3f</name>
+          <url>https://github.com/a3f</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/21117421?s=40&amp;v=4</avatar>
-          <name>jack0c</name>
-          <url>https://github.com/jack0c</url>
+          <avatar>https://avatars.githubusercontent.com/u/10688349?s=40&amp;v=4</avatar>
+          <name>victorfisac</name>
+          <url>https://github.com/victorfisac</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>mpv-player/mpv</title>
+      <link>https://github.com/mpv-player/mpv</link>
+      <description>🎥 Command line media player</description>
+      <guid>https://github.com/mpv-player/mpv</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>38,962</stars>
+      <forks>3,822</forks>
+      <addStars>38</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1126053?s=40&amp;v=4</avatar>
+          <name>kasper93</name>
+          <url>https://github.com/kasper93</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/902446?s=40&amp;v=4</avatar>
-          <name>mahavirj</name>
-          <url>https://github.com/mahavirj</url>
+          <avatar>https://avatars.githubusercontent.com/u/5105515?s=40&amp;v=4</avatar>
+          <name>Dudemanguy</name>
+          <url>https://github.com/Dudemanguy</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11783568?s=40&amp;v=4</avatar>
+          <name>guidocella</name>
+          <url>https://github.com/guidocella</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1149047?s=40&amp;v=4</avatar>
+          <name>haasn</name>
+          <url>https://github.com/haasn</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/24681?s=40&amp;v=4</avatar>
+          <name>pigoz</name>
+          <url>https://github.com/pigoz</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>freebsd/freebsd-src</title>
+      <link>https://github.com/freebsd/freebsd-src</link>
+      <description>The FreeBSD src tree publish-only repository. Experimenting with 'simple' pull requests....</description>
+      <guid>https://github.com/freebsd/freebsd-src</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>9,561</stars>
+      <forks>3,591</forks>
+      <addStars>3</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4139006?s=40&amp;v=4</avatar>
+          <name>bsdimp</name>
+          <url>https://github.com/bsdimp</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8976613?s=40&amp;v=4</avatar>
+          <name>bsdjhb</name>
+          <url>https://github.com/bsdjhb</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2607252?s=40&amp;v=4</avatar>
+          <name>kostikbel</name>
+          <url>https://github.com/kostikbel</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/567236?s=40&amp;v=4</avatar>
+          <name>bsdphk</name>
+          <url>https://github.com/bsdphk</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/342419?s=40&amp;v=4</avatar>
+          <name>DarkHelmet433</name>
+          <url>https://github.com/DarkHelmet433</url>
         </contributor>
       </contributors>
     </item>
@@ -442,8 +386,8 @@
       <guid>https://github.com/KernelSU-Next/KernelSU-Next</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>5,458</stars>
-      <forks>1,428</forks>
+      <stars>5,467</stars>
+      <forks>1,431</forks>
       <addStars>33</addStars>
       <contributors>
         <contributor>
@@ -470,6 +414,77 @@
           <avatar>https://avatars.githubusercontent.com/u/56485584?s=40&amp;v=4</avatar>
           <name>5ec1cff</name>
           <url>https://github.com/5ec1cff</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>knutwurst/ps5-patchdl</title>
+      <link>https://github.com/knutwurst/ps5-patchdl</link>
+      <description>Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.</description>
+      <guid>https://github.com/knutwurst/ps5-patchdl</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>710</stars>
+      <forks>28</forks>
+      <addStars>73</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/36196269?s=40&amp;v=4</avatar>
+          <name>knutwurst</name>
+          <url>https://github.com/knutwurst</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/206826?s=40&amp;v=4</avatar>
+          <name>NicolasR</name>
+          <url>https://github.com/NicolasR</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1895436?s=40&amp;v=4</avatar>
+          <name>nikigx2</name>
+          <url>https://github.com/nikigx2</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/147728505?s=40&amp;v=4</avatar>
+          <name>Shane589</name>
+          <url>https://github.com/Shane589</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>etaHEN/etaHEN</title>
+      <link>https://github.com/etaHEN/etaHEN</link>
+      <description>AIO HEN payload</description>
+      <guid>https://github.com/etaHEN/etaHEN</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>942</stars>
+      <forks>84</forks>
+      <addStars>16</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/34066913?s=40&amp;v=4</avatar>
+          <name>LightningMods</name>
+          <url>https://github.com/LightningMods</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6047225?s=40&amp;v=4</avatar>
+          <name>adamfur</name>
+          <url>https://github.com/adamfur</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17078864?s=40&amp;v=4</avatar>
+          <name>SonyUSA</name>
+          <url>https://github.com/SonyUSA</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35520491?s=40&amp;v=4</avatar>
+          <name>gorshco</name>
+          <url>https://github.com/gorshco</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/46449697?s=40&amp;v=4</avatar>
+          <name>YassineElbouchaibi</name>
+          <url>https://github.com/YassineElbouchaibi</url>
         </contributor>
       </contributors>
     </item>

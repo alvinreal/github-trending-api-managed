@@ -2,7 +2,7 @@
   "title": "GitHub Bikeshed Languages Monthly Trending",
   "description": "Monthly Trending of Bikeshed Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "w3c/webauthn",
@@ -111,7 +111,7 @@
       "description": "🤖 WebMCP",
       "language": "Bikeshed",
       "languageColor": "#5562ac",
-      "stars": "5,219",
+      "stars": "5,221",
       "forks": "366",
       "addStars": "157",
       "contributors": [
@@ -240,6 +240,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/1298200?s=40&v=4",
           "name": "dirkschulze",
           "url": "https://github.com/dirkschulze"
+        }
+      ]
+    },
+    {
+      "title": "gpuweb/gpuweb",
+      "url": "https://github.com/gpuweb/gpuweb",
+      "description": "Where the GPU for the Web work happens!",
+      "language": "Bikeshed",
+      "languageColor": "#5562ac",
+      "stars": "5,569",
+      "forks": "395",
+      "addStars": "33",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/606355?s=40&v=4",
+          "name": "kainino0x",
+          "url": "https://github.com/kainino0x"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13054574?s=40&v=4",
+          "name": "dneto0",
+          "url": "https://github.com/dneto0"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33432579?s=40&v=4",
+          "name": "alan-baker",
+          "url": "https://github.com/alan-baker"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/805273?s=40&v=4",
+          "name": "toji",
+          "url": "https://github.com/toji"
         }
       ]
     }

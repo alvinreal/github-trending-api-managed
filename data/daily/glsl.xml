@@ -3,7 +3,7 @@
     <title>GitHub Glsl Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Glsl Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>patriciogonzalezvivo/lygia</title>
       <link>https://github.com/patriciogonzalezvivo/lygia</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/patriciogonzalezvivo/lygia</guid>
       <language>GLSL</language>
       <languageColor>#5686a5</languageColor>
-      <stars>3,802</stars>
+      <stars>3,812</stars>
       <forks>252</forks>
-      <addStars>30</addStars>
+      <addStars>34</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/346914?s=40&amp;v=4</avatar>
@@ -39,6 +39,72 @@
           <avatar>https://avatars.githubusercontent.com/u/1322824?s=40&amp;v=4</avatar>
           <name>bonsak</name>
           <url>https://github.com/bonsak</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>Tigerest/Tigerest-Theater</title>
+      <link>https://github.com/Tigerest/Tigerest-Theater</link>
+      <description>Emby／Jellyfin 客户端：海报墙、新番时间表、MPV 播放器、弹幕和评论。支持 Windows、Mac、Android、iPhone／iPad 和 Apple TV。</description>
+      <guid>https://github.com/Tigerest/Tigerest-Theater</guid>
+      <language>GLSL</language>
+      <languageColor>#5686a5</languageColor>
+      <stars>390</stars>
+      <forks>17</forks>
+      <addStars>6</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/45537505?s=40&amp;v=4</avatar>
+          <name>Tigerest</name>
+          <url>https://github.com/Tigerest</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4</avatar>
+          <name>codex</name>
+          <url>https://github.com/codex</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>sixthsurge/photon</title>
+      <link>https://github.com/sixthsurge/photon</link>
+      <description>A gameplay-focused shader pack for Minecraft</description>
+      <guid>https://github.com/sixthsurge/photon</guid>
+      <language>GLSL</language>
+      <languageColor>#5686a5</languageColor>
+      <stars>1,978</stars>
+      <forks>364</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/61250625?s=40&amp;v=4</avatar>
+          <name>sixthsurge</name>
+          <url>https://github.com/sixthsurge</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/68742864?s=40&amp;v=4</avatar>
+          <name>Lassebq</name>
+          <url>https://github.com/Lassebq</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/236174005?s=40&amp;v=4</avatar>
+          <name>PatataNL</name>
+          <url>https://github.com/PatataNL</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/231252946?s=40&amp;v=4</avatar>
+          <name>ad-blocker-bot</name>
+          <url>https://github.com/ad-blocker-bot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/60805088?s=40&amp;v=4</avatar>
+          <name>Timtaran</name>
+          <url>https://github.com/Timtaran</url>
         </contributor>
       </contributors>
     </item>
@@ -81,68 +147,78 @@
       </contributors>
     </item>
     <item>
-      <title>sixthsurge/photon</title>
-      <link>https://github.com/sixthsurge/photon</link>
-      <description>A gameplay-focused shader pack for Minecraft</description>
-      <guid>https://github.com/sixthsurge/photon</guid>
+      <title>X0nk/Bliss-Shader</title>
+      <link>https://github.com/X0nk/Bliss-Shader</link>
+      <description>A minecraft shader which is an edit of chocapic v9</description>
+      <guid>https://github.com/X0nk/Bliss-Shader</guid>
       <language>GLSL</language>
       <languageColor>#5686a5</languageColor>
-      <stars>1,977</stars>
-      <forks>364</forks>
-      <addStars>0</addStars>
+      <stars>1,035</stars>
+      <forks>182</forks>
+      <addStars>1</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/61250625?s=40&amp;v=4</avatar>
-          <name>sixthsurge</name>
-          <url>https://github.com/sixthsurge</url>
+          <avatar>https://avatars.githubusercontent.com/u/122314734?s=40&amp;v=4</avatar>
+          <name>X0nk</name>
+          <url>https://github.com/X0nk</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/68742864?s=40&amp;v=4</avatar>
-          <name>Lassebq</name>
-          <url>https://github.com/Lassebq</url>
+          <avatar>https://avatars.githubusercontent.com/u/79966387?s=40&amp;v=4</avatar>
+          <name>MikiP98</name>
+          <url>https://github.com/MikiP98</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/236174005?s=40&amp;v=4</avatar>
-          <name>PatataNL</name>
-          <url>https://github.com/PatataNL</url>
+          <avatar>https://avatars.githubusercontent.com/u/17755767?s=40&amp;v=4</avatar>
+          <name>null511</name>
+          <url>https://github.com/null511</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/231252946?s=40&amp;v=4</avatar>
-          <name>ad-blocker-bot</name>
-          <url>https://github.com/ad-blocker-bot</url>
+          <avatar>https://avatars.githubusercontent.com/u/75141113?s=40&amp;v=4</avatar>
+          <name>NakiriRuri</name>
+          <url>https://github.com/NakiriRuri</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/60805088?s=40&amp;v=4</avatar>
-          <name>Timtaran</name>
-          <url>https://github.com/Timtaran</url>
+          <avatar>https://avatars.githubusercontent.com/u/109946006?s=40&amp;v=4</avatar>
+          <name>NekoNoct</name>
+          <url>https://github.com/NekoNoct</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>Tigerest/Tigerest-Theater</title>
-      <link>https://github.com/Tigerest/Tigerest-Theater</link>
-      <description>Emby／Jellyfin 客户端：海报墙、新番时间表、MPV 播放器、弹幕和评论。支持 Windows、Mac、Android、iPhone／iPad 和 Apple TV。</description>
-      <guid>https://github.com/Tigerest/Tigerest-Theater</guid>
+      <title>cizia64/CrossMix-OS</title>
+      <link>https://github.com/cizia64/CrossMix-OS</link>
+      <description>Enhanced OS for the TrimUI Smart Pro</description>
+      <guid>https://github.com/cizia64/CrossMix-OS</guid>
       <language>GLSL</language>
       <languageColor>#5686a5</languageColor>
-      <stars>389</stars>
-      <forks>17</forks>
-      <addStars>6</addStars>
+      <stars>1,026</stars>
+      <forks>103</forks>
+      <addStars>1</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/45537505?s=40&amp;v=4</avatar>
-          <name>Tigerest</name>
-          <url>https://github.com/Tigerest</url>
+          <avatar>https://avatars.githubusercontent.com/u/170717619?s=40&amp;v=4</avatar>
+          <name>cizia64</name>
+          <url>https://github.com/cizia64</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/13476270?s=40&amp;v=4</avatar>
+          <name>Nevrdid</name>
+          <url>https://github.com/Nevrdid</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4</avatar>
-          <name>codex</name>
-          <url>https://github.com/codex</url>
+          <avatar>https://avatars.githubusercontent.com/u/65132371?s=40&amp;v=4</avatar>
+          <name>cobaltgit</name>
+          <url>https://github.com/cobaltgit</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/637273?s=40&amp;v=4</avatar>
+          <name>welblade</name>
+          <url>https://github.com/welblade</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/23296974?s=40&amp;v=4</avatar>
+          <name>mut2nt</name>
+          <url>https://github.com/mut2nt</url>
         </contributor>
       </contributors>
     </item>

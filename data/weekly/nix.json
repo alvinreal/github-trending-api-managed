@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Weekly Trending",
   "description": "Weekly Trending of Nix Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "NixOS/nixpkgs",
@@ -10,8 +10,8 @@
       "description": "Nix Packages collection & NixOS",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "27,504",
-      "forks": "21,301",
+      "stars": "27,508",
+      "forks": "21,308",
       "addStars": "147",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Manage a user environment using Nix [maintainer=@khaneliman, @rycee]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "10,682",
-      "forks": "2,561",
+      "stars": "10,683",
+      "forks": "2,562",
       "addStars": "44",
       "contributors": [
         {
@@ -75,38 +75,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/20448408?s=40&v=4",
           "name": "berbiche",
           "url": "https://github.com/berbiche"
-        }
-      ]
-    },
-    {
-      "title": "nix-community/emacs-overlay",
-      "url": "https://github.com/nix-community/emacs-overlay",
-      "description": "Bleeding edge emacs overlay [maintainer=@adisbladis]",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": "643",
-      "forks": "191",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63286?s=40&v=4",
-          "name": "adisbladis",
-          "url": "https://github.com/adisbladis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29217594?s=40&v=4",
-          "name": "leungbk",
-          "url": "https://github.com/leungbk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/75130626?s=40&v=4",
-          "name": "jian-lin",
-          "url": "https://github.com/jian-lin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63433?s=40&v=4",
-          "name": "talyz",
-          "url": "https://github.com/talyz"
         }
       ]
     },
@@ -148,8 +116,8 @@
       "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "2,465",
-      "forks": "389",
+      "stars": "2,466",
+      "forks": "390",
       "addStars": "32",
       "contributors": [
         {
@@ -170,12 +138,44 @@
       ]
     },
     {
+      "title": "nix-community/emacs-overlay",
+      "url": "https://github.com/nix-community/emacs-overlay",
+      "description": "Bleeding edge emacs overlay [maintainer=@adisbladis]",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": "643",
+      "forks": "191",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63286?s=40&v=4",
+          "name": "adisbladis",
+          "url": "https://github.com/adisbladis"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29217594?s=40&v=4",
+          "name": "leungbk",
+          "url": "https://github.com/leungbk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/75130626?s=40&v=4",
+          "name": "jian-lin",
+          "url": "https://github.com/jian-lin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63433?s=40&v=4",
+          "name": "talyz",
+          "url": "https://github.com/talyz"
+        }
+      ]
+    },
+    {
       "title": "nix-darwin/nix-darwin",
       "url": "https://github.com/nix-darwin/nix-darwin",
       "description": "Manage your macOS using Nix",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "6,192",
+      "stars": "6,193",
       "forks": "692",
       "addStars": "26",
       "contributors": [
@@ -230,43 +230,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/50653293?s=40&v=4",
           "name": "mksafavi",
           "url": "https://github.com/mksafavi"
-        }
-      ]
-    },
-    {
-      "title": "oxalica/rust-overlay",
-      "url": "https://github.com/oxalica/rust-overlay",
-      "description": "Pure and reproducible nix overlay of binary distributed rust toolchains",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": "1,608",
-      "forks": "87",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
-          "name": "actions-user",
-          "url": "https://github.com/actions-user"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14816024?s=40&v=4",
-          "name": "oxalica",
-          "url": "https://github.com/oxalica"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/455022?s=40&v=4",
-          "name": "abbec",
-          "url": "https://github.com/abbec"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/386765?s=40&v=4",
-          "name": "K900",
-          "url": "https://github.com/K900"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2189609?s=40&v=4",
-          "name": "zhaofengli",
-          "url": "https://github.com/zhaofengli"
         }
       ]
     }

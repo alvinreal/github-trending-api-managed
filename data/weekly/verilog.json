@@ -2,45 +2,8 @@
   "title": "GitHub Verilog Languages Weekly Trending",
   "description": "Weekly Trending of Verilog Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
-    {
-      "title": "The-OpenROAD-Project/OpenROAD",
-      "url": "https://github.com/The-OpenROAD-Project/OpenROAD",
-      "description": "OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/latest/",
-      "language": "Verilog",
-      "languageColor": "#b2b7f8",
-      "stars": "3,459",
-      "forks": "1,155",
-      "addStars": "25",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/761514?s=40&v=4",
-          "name": "maliberty",
-          "url": "https://github.com/maliberty"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43450810?s=40&v=4",
-          "name": "eder-matheus",
-          "url": "https://github.com/eder-matheus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/34749589?s=40&v=4",
-          "name": "jjcherry56",
-          "url": "https://github.com/jjcherry56"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56893454?s=40&v=4",
-          "name": "osamahammad21",
-          "url": "https://github.com/osamahammad21"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37420320?s=40&v=4",
-          "name": "gudeh",
-          "url": "https://github.com/gudeh"
-        }
-      ]
-    },
     {
       "title": "steveicarus/iverilog",
       "url": "https://github.com/steveicarus/iverilog",
@@ -70,6 +33,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/4000916?s=40&v=4",
           "name": "martinwhitaker",
           "url": "https://github.com/martinwhitaker"
+        }
+      ]
+    },
+    {
+      "title": "The-OpenROAD-Project/OpenROAD",
+      "url": "https://github.com/The-OpenROAD-Project/OpenROAD",
+      "description": "OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/latest/",
+      "language": "Verilog",
+      "languageColor": "#b2b7f8",
+      "stars": "3,460",
+      "forks": "1,155",
+      "addStars": "25",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/761514?s=40&v=4",
+          "name": "maliberty",
+          "url": "https://github.com/maliberty"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43450810?s=40&v=4",
+          "name": "eder-matheus",
+          "url": "https://github.com/eder-matheus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/34749589?s=40&v=4",
+          "name": "jjcherry56",
+          "url": "https://github.com/jjcherry56"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56893454?s=40&v=4",
+          "name": "osamahammad21",
+          "url": "https://github.com/osamahammad21"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37420320?s=40&v=4",
+          "name": "gudeh",
+          "url": "https://github.com/gudeh"
         }
       ]
     },
@@ -144,43 +144,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/220220075?s=40&v=4",
           "name": "jhkim-pii",
           "url": "https://github.com/jhkim-pii"
-        }
-      ]
-    },
-    {
-      "title": "YosysHQ/picorv32",
-      "url": "https://github.com/YosysHQ/picorv32",
-      "description": "PicoRV32 - A Size-Optimized RISC-V CPU",
-      "language": "Verilog",
-      "languageColor": "#b2b7f8",
-      "stars": "4,396",
-      "forks": "1,052",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/619764?s=40&v=4",
-          "name": "cliffordwolf",
-          "url": "https://github.com/cliffordwolf"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70348?s=40&v=4",
-          "name": "wallclimber21",
-          "url": "https://github.com/wallclimber21"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3416?s=40&v=4",
-          "name": "thoughtpolice",
-          "url": "https://github.com/thoughtpolice"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1768286?s=40&v=4",
-          "name": "ldoolitt",
-          "url": "https://github.com/ldoolitt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2194902?s=40&v=4",
-          "name": "olofk",
-          "url": "https://github.com/olofk"
         }
       ]
     }

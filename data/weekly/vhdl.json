@@ -2,45 +2,8 @@
   "title": "GitHub Vhdl Languages Weekly Trending",
   "description": "Weekly Trending of Vhdl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
-    {
-      "title": "ghdl/ghdl",
-      "url": "https://github.com/ghdl/ghdl",
-      "description": "VHDL 2008/93/87 simulator",
-      "language": "VHDL",
-      "languageColor": "#adb2cb",
-      "stars": "2,960",
-      "forks": "449",
-      "addStars": "5",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13433645?s=40&v=4",
-          "name": "tgingold",
-          "url": "https://github.com/tgingold"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/956109?s=40&v=4",
-          "name": "Paebbels",
-          "url": "https://github.com/Paebbels"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38422348?s=40&v=4",
-          "name": "umarcor",
-          "url": "https://github.com/umarcor"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32539604?s=40&v=4",
-          "name": "Ha333an",
-          "url": "https://github.com/Ha333an"
-        }
-      ]
-    },
     {
       "title": "stnolting/neorv32",
       "url": "https://github.com/stnolting/neorv32",
@@ -75,6 +38,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/6671137?s=40&v=4",
           "name": "zipotron",
           "url": "https://github.com/zipotron"
+        }
+      ]
+    },
+    {
+      "title": "ghdl/ghdl",
+      "url": "https://github.com/ghdl/ghdl",
+      "description": "VHDL 2008/93/87 simulator",
+      "language": "VHDL",
+      "languageColor": "#adb2cb",
+      "stars": "2,960",
+      "forks": "449",
+      "addStars": "5",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13433645?s=40&v=4",
+          "name": "tgingold",
+          "url": "https://github.com/tgingold"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/956109?s=40&v=4",
+          "name": "Paebbels",
+          "url": "https://github.com/Paebbels"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38422348?s=40&v=4",
+          "name": "umarcor",
+          "url": "https://github.com/umarcor"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32539604?s=40&v=4",
+          "name": "Ha333an",
+          "url": "https://github.com/Ha333an"
         }
       ]
     }

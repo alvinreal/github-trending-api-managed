@@ -2,7 +2,7 @@
   "title": "GitHub Haxe Languages Monthly Trending",
   "description": "Monthly Trending of Haxe Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "FunkinCrew/Funkin",
@@ -10,8 +10,8 @@
       "description": "A rhythm game made with HaxeFlixel",
       "language": "Haxe",
       "languageColor": "#df7900",
-      "stars": "3,921",
-      "forks": "2,678",
+      "stars": "3,922",
+      "forks": "2,677",
       "addStars": "67",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "awesome fnf engine :D",
       "language": "Haxe",
       "languageColor": "#df7900",
-      "stars": "528",
+      "stars": "529",
       "forks": "440",
       "addStars": "20",
       "contributors": [
@@ -79,50 +79,13 @@
       ]
     },
     {
-      "title": "deepnight/ldtk",
-      "url": "https://github.com/deepnight/ldtk",
-      "description": "Modern, lightweight and efficient 2D level editor",
-      "language": "Haxe",
-      "languageColor": "#df7900",
-      "stars": "5,259",
-      "forks": "359",
-      "addStars": "221",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1671695?s=40&v=4",
-          "name": "deepnight",
-          "url": "https://github.com/deepnight"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1431949?s=40&v=4",
-          "name": "sangohan",
-          "url": "https://github.com/sangohan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33508026?s=40&v=4",
-          "name": "Lojemiru",
-          "url": "https://github.com/Lojemiru"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6101998?s=40&v=4",
-          "name": "kLabz",
-          "url": "https://github.com/kLabz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14964651?s=40&v=4",
-          "name": "IrishBruse",
-          "url": "https://github.com/IrishBruse"
-        }
-      ]
-    },
-    {
       "title": "Psych-Slice/P-Slice",
       "url": "https://github.com/Psych-Slice/P-Slice",
       "description": "",
       "language": "Haxe",
       "languageColor": "#df7900",
       "stars": "190",
-      "forks": "171",
+      "forks": "170",
       "addStars": "12",
       "contributors": [
         {
@@ -159,7 +122,7 @@
       "language": "Haxe",
       "languageColor": "#df7900",
       "stars": "6,997",
-      "forks": "734",
+      "forks": "735",
       "addStars": "33",
       "contributors": [
         {
@@ -218,6 +181,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/120539333?s=40&v=4",
           "name": "Adrim23",
           "url": "https://github.com/Adrim23"
+        }
+      ]
+    },
+    {
+      "title": "deepnight/ldtk",
+      "url": "https://github.com/deepnight/ldtk",
+      "description": "Modern, lightweight and efficient 2D level editor",
+      "language": "Haxe",
+      "languageColor": "#df7900",
+      "stars": "5,259",
+      "forks": "359",
+      "addStars": "221",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1671695?s=40&v=4",
+          "name": "deepnight",
+          "url": "https://github.com/deepnight"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1431949?s=40&v=4",
+          "name": "sangohan",
+          "url": "https://github.com/sangohan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33508026?s=40&v=4",
+          "name": "Lojemiru",
+          "url": "https://github.com/Lojemiru"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6101998?s=40&v=4",
+          "name": "kLabz",
+          "url": "https://github.com/kLabz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14964651?s=40&v=4",
+          "name": "IrishBruse",
+          "url": "https://github.com/IrishBruse"
         }
       ]
     },

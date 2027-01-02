@@ -2,7 +2,7 @@
   "title": "GitHub Mustache Languages Monthly Trending",
   "description": "Monthly Trending of Mustache Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "argoproj/argo-helm",
@@ -42,7 +42,7 @@
       "description": "Prometheus community Helm charts",
       "language": "Mustache",
       "languageColor": "#724b3b",
-      "stars": "6,255",
+      "stars": "6,254",
       "forks": "5,430",
       "addStars": "25",
       "contributors": [
@@ -60,6 +60,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/47476160?s=40&v=4",
           "name": "zeritti",
           "url": "https://github.com/zeritti"
+        }
+      ]
+    },
+    {
+      "title": "renovatebot/helm-charts",
+      "url": "https://github.com/renovatebot/helm-charts",
+      "description": "",
+      "language": "Mustache",
+      "languageColor": "#724b3b",
+      "stars": "148",
+      "forks": "83",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
+          "name": "renovate-bot",
+          "url": "https://github.com/renovate-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1798109?s=40&v=4",
+          "name": "viceice",
+          "url": "https://github.com/viceice"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1358764?s=40&v=4",
+          "name": "JamieMagee",
+          "url": "https://github.com/JamieMagee"
         }
       ]
     },
@@ -97,33 +124,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/89214940?s=40&v=4",
           "name": "mentiaa",
           "url": "https://github.com/mentiaa"
-        }
-      ]
-    },
-    {
-      "title": "renovatebot/helm-charts",
-      "url": "https://github.com/renovatebot/helm-charts",
-      "description": "",
-      "language": "Mustache",
-      "languageColor": "#724b3b",
-      "stars": "148",
-      "forks": "83",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
-          "name": "renovate-bot",
-          "url": "https://github.com/renovate-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1798109?s=40&v=4",
-          "name": "viceice",
-          "url": "https://github.com/viceice"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1358764?s=40&v=4",
-          "name": "JamieMagee",
-          "url": "https://github.com/JamieMagee"
         }
       ]
     },

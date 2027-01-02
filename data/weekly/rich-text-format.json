@@ -2,7 +2,7 @@
   "title": "GitHub Rich-text-format Languages Weekly Trending",
   "description": "Weekly Trending of Rich-text-format Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "jlord/patchwork",
@@ -11,7 +11,7 @@
       "language": "Rich Text Format",
       "languageColor": "#ccc",
       "stars": "1,175",
-      "forks": "41,694",
+      "forks": "41,693",
       "addStars": "4",
       "contributors": [
         {
@@ -79,39 +79,34 @@
       ]
     },
     {
-      "title": "nicehash/NiceHashMiner",
-      "url": "https://github.com/nicehash/NiceHashMiner",
-      "description": "NiceHash Miner",
+      "title": "mathoudebine/turing-smart-screen-python",
+      "url": "https://github.com/mathoudebine/turing-smart-screen-python",
+      "description": "Unofficial Python system monitor and library for small IPS USB-C displays like Turing Smart Screen / TURZX",
       "language": "Rich Text Format",
       "languageColor": "#ccc",
-      "stars": "526",
-      "forks": "224",
-      "addStars": "3",
+      "stars": "2,426",
+      "forks": "452",
+      "addStars": "6",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1517233?s=40&v=4",
-          "name": "S74nk0",
-          "url": "https://github.com/S74nk0"
+          "avatar": "https://avatars.githubusercontent.com/u/38615348?s=40&v=4",
+          "name": "mathoudebine",
+          "url": "https://github.com/mathoudebine"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5328577?s=40&v=4",
-          "name": "DillonN",
-          "url": "https://github.com/DillonN"
+          "avatar": "https://avatars.githubusercontent.com/u/535234?s=40&v=4",
+          "name": "hchargois",
+          "url": "https://github.com/hchargois"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/87410727?s=40&v=4",
-          "name": "Z1gismundus",
-          "url": "https://github.com/Z1gismundus"
+          "avatar": "https://avatars.githubusercontent.com/u/86650802?s=40&v=4",
+          "name": "Rollbacke",
+          "url": "https://github.com/Rollbacke"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/98818732?s=40&v=4",
-          "name": "alanH1998",
-          "url": "https://github.com/alanH1998"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38202823?s=40&v=4",
-          "name": "luc1an24",
-          "url": "https://github.com/luc1an24"
+          "avatar": "https://avatars.githubusercontent.com/u/7596915?s=40&v=4",
+          "name": "amiltonjr",
+          "url": "https://github.com/amiltonjr"
         }
       ]
     },
@@ -153,34 +148,39 @@
       ]
     },
     {
-      "title": "mathoudebine/turing-smart-screen-python",
-      "url": "https://github.com/mathoudebine/turing-smart-screen-python",
-      "description": "Unofficial Python system monitor and library for small IPS USB-C displays like Turing Smart Screen / TURZX",
+      "title": "nicehash/NiceHashMiner",
+      "url": "https://github.com/nicehash/NiceHashMiner",
+      "description": "NiceHash Miner",
       "language": "Rich Text Format",
       "languageColor": "#ccc",
-      "stars": "2,425",
-      "forks": "451",
-      "addStars": "6",
+      "stars": "526",
+      "forks": "224",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/38615348?s=40&v=4",
-          "name": "mathoudebine",
-          "url": "https://github.com/mathoudebine"
+          "avatar": "https://avatars.githubusercontent.com/u/1517233?s=40&v=4",
+          "name": "S74nk0",
+          "url": "https://github.com/S74nk0"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/535234?s=40&v=4",
-          "name": "hchargois",
-          "url": "https://github.com/hchargois"
+          "avatar": "https://avatars.githubusercontent.com/u/5328577?s=40&v=4",
+          "name": "DillonN",
+          "url": "https://github.com/DillonN"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/86650802?s=40&v=4",
-          "name": "Rollbacke",
-          "url": "https://github.com/Rollbacke"
+          "avatar": "https://avatars.githubusercontent.com/u/87410727?s=40&v=4",
+          "name": "Z1gismundus",
+          "url": "https://github.com/Z1gismundus"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7596915?s=40&v=4",
-          "name": "amiltonjr",
-          "url": "https://github.com/amiltonjr"
+          "avatar": "https://avatars.githubusercontent.com/u/98818732?s=40&v=4",
+          "name": "alanH1998",
+          "url": "https://github.com/alanH1998"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38202823?s=40&v=4",
+          "name": "luc1an24",
+          "url": "https://github.com/luc1an24"
         }
       ]
     }

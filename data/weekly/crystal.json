@@ -2,7 +2,7 @@
   "title": "GitHub Crystal Languages Weekly Trending",
   "description": "Weekly Trending of Crystal Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "crystal-lang/crystal",
@@ -10,8 +10,8 @@
       "description": "The Crystal Programming Language",
       "language": "Crystal",
       "languageColor": "#000100",
-      "stars": "20,564",
-      "forks": "1,756",
+      "stars": "20,563",
+      "forks": "1,755",
       "addStars": "17",
       "contributors": [
         {
@@ -38,43 +38,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/47380?s=40&v=4",
           "name": "ysbaddaden",
           "url": "https://github.com/ysbaddaden"
-        }
-      ]
-    },
-    {
-      "title": "iyilang/iyi",
-      "url": "https://github.com/iyilang/iyi",
-      "description": "A friendly, fast programming language for people and their agents.",
-      "language": "Crystal",
-      "languageColor": "#000100",
-      "stars": "206",
-      "forks": "18",
-      "addStars": "21",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/990485?s=40&v=4",
-          "name": "sdogruyol",
-          "url": "https://github.com/sdogruyol"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43164?s=40&v=4",
-          "name": "jwaldrip",
-          "url": "https://github.com/jwaldrip"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/466378?s=40&v=4",
-          "name": "straight-shoota",
-          "url": "https://github.com/straight-shoota"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1361918?s=40&v=4",
-          "name": "HertzDevil",
-          "url": "https://github.com/HertzDevil"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/209371?s=40&v=4",
-          "name": "asterite",
-          "url": "https://github.com/asterite"
         }
       ]
     },
@@ -121,7 +84,7 @@
       "description": "Invidious is an alternative front-end to YouTube",
       "language": "Crystal",
       "languageColor": "#000100",
-      "stars": "26,489",
+      "stars": "26,488",
       "forks": "2,973",
       "addStars": "46",
       "contributors": [

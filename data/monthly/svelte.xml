@@ -3,7 +3,7 @@
     <title>GitHub Svelte Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Svelte Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>open-webui/open-webui</title>
       <link>https://github.com/open-webui/open-webui</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/open-webui/open-webui</guid>
       <language>Svelte</language>
       <languageColor>#ff3e00</languageColor>
-      <stars>162,715</stars>
-      <forks>23,558</forks>
+      <stars>162,733</stars>
+      <forks>23,560</forks>
       <addStars>3,143</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/open-webui/desktop</guid>
       <language>Svelte</language>
       <languageColor>#ff3e00</languageColor>
-      <stars>3,506</stars>
+      <stars>3,507</stars>
       <forks>320</forks>
       <addStars>239</addStars>
       <contributors>
@@ -149,7 +149,7 @@
       <language>Svelte</language>
       <languageColor>#ff3e00</languageColor>
       <stars>27</stars>
-      <forks>109</forks>
+      <forks>110</forks>
       <addStars>0</addStars>
       <contributors>
         <contributor>
@@ -247,39 +247,6 @@
           <avatar>https://avatars.githubusercontent.com/u/1243002?s=40&amp;v=4</avatar>
           <name>mrwatson-de</name>
           <url>https://github.com/mrwatson-de</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>Abdenasser/neohtop</title>
-      <link>https://github.com/Abdenasser/neohtop</link>
-      <description>💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri &amp; Svelte)</description>
-      <guid>https://github.com/Abdenasser/neohtop</guid>
-      <language>Svelte</language>
-      <languageColor>#ff3e00</languageColor>
-      <stars>9,671</stars>
-      <forks>329</forks>
-      <addStars>131</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8364240?s=40&amp;v=4</avatar>
-          <name>Abdenasser</name>
-          <url>https://github.com/Abdenasser</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/75797743?s=40&amp;v=4</avatar>
-          <name>Pinguin2001</name>
-          <url>https://github.com/Pinguin2001</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/45561?s=40&amp;v=4</avatar>
-          <name>razor950</name>
-          <url>https://github.com/razor950</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/170102251?s=40&amp;v=4</avatar>
-          <name>laciferin2024</name>
-          <url>https://github.com/laciferin2024</url>
         </contributor>
       </contributors>
     </item>

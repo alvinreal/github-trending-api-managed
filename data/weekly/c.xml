@@ -3,7 +3,7 @@
     <title>GitHub C Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of C Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>Gamer92000/echo-dot-assist</title>
       <link>https://github.com/Gamer92000/echo-dot-assist</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Gamer92000/echo-dot-assist</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>4,976</stars>
-      <forks>442</forks>
+      <stars>5,000</stars>
+      <forks>445</forks>
       <addStars>1,356</addStars>
       <contributors>
         <contributor>
@@ -43,42 +43,14 @@
       </contributors>
     </item>
     <item>
-      <title>tr4m0ryp/tr4mpass</title>
-      <link>https://github.com/tr4m0ryp/tr4mpass</link>
-      <description>Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).</description>
-      <guid>https://github.com/tr4m0ryp/tr4mpass</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>2,152</stars>
-      <forks>533</forks>
-      <addStars>214</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/175369445?s=40&amp;v=4</avatar>
-          <name>tr4m0ryp</name>
-          <url>https://github.com/tr4m0ryp</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/64815950?s=40&amp;v=4</avatar>
-          <name>Apocrypha12</name>
-          <url>https://github.com/Apocrypha12</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>opa334/Dopamine</title>
       <link>https://github.com/opa334/Dopamine</link>
       <description>Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)</description>
       <guid>https://github.com/opa334/Dopamine</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>7,881</stars>
-      <forks>6,672</forks>
+      <stars>7,887</stars>
+      <forks>6,674</forks>
       <addStars>184</addStars>
       <contributors>
         <contributor>
@@ -109,14 +81,113 @@
       </contributors>
     </item>
     <item>
+      <title>tr4m0ryp/tr4mpass</title>
+      <link>https://github.com/tr4m0ryp/tr4mpass</link>
+      <description>Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).</description>
+      <guid>https://github.com/tr4m0ryp/tr4mpass</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>2,153</stars>
+      <forks>533</forks>
+      <addStars>214</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/175369445?s=40&amp;v=4</avatar>
+          <name>tr4m0ryp</name>
+          <url>https://github.com/tr4m0ryp</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/64815950?s=40&amp;v=4</avatar>
+          <name>Apocrypha12</name>
+          <url>https://github.com/Apocrypha12</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>LiberNT/LiberNT</title>
+      <link>https://github.com/LiberNT/LiberNT</link>
+      <description>A free Windows-compatible Operating System</description>
+      <guid>https://github.com/LiberNT/LiberNT</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>3,655</stars>
+      <forks>281</forks>
+      <addStars>418</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17293844?s=40&amp;v=4</avatar>
+          <name>ahmedarif193</name>
+          <url>https://github.com/ahmedarif193</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/313067?s=40&amp;v=4</avatar>
+          <name>tkreuzer</name>
+          <url>https://github.com/tkreuzer</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/352225?s=40&amp;v=4</avatar>
+          <name>AmineKhaldi</name>
+          <url>https://github.com/AmineKhaldi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/32571919?s=40&amp;v=4</avatar>
+          <name>EricKohl</name>
+          <url>https://github.com/EricKohl</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1969829?s=40&amp;v=4</avatar>
+          <name>HBelusca</name>
+          <url>https://github.com/HBelusca</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>effekseer/Effekseer</title>
+      <link>https://github.com/effekseer/Effekseer</link>
+      <description/>
+      <guid>https://github.com/effekseer/Effekseer</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>3,097</stars>
+      <forks>537</forks>
+      <addStars>215</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5775729?s=40&amp;v=4</avatar>
+          <name>durswd</name>
+          <url>https://github.com/durswd</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1732153?s=40&amp;v=4</avatar>
+          <name>ueshita</name>
+          <url>https://github.com/ueshita</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/59052150?s=40&amp;v=4</avatar>
+          <name>OmaeY</name>
+          <url>https://github.com/OmaeY</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8991185?s=40&amp;v=4</avatar>
+          <name>lriki</name>
+          <url>https://github.com/lriki</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>ESPARGOS/esp-sdr</title>
       <link>https://github.com/ESPARGOS/esp-sdr</link>
       <description>ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios</description>
       <guid>https://github.com/ESPARGOS/esp-sdr</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>2,321</stars>
-      <forks>361</forks>
+      <stars>2,332</stars>
+      <forks>362</forks>
       <addStars>249</addStars>
       <contributors>
         <contributor>
@@ -147,85 +218,14 @@
       </contributors>
     </item>
     <item>
-      <title>itsPLK/ps5-payload-manager</title>
-      <link>https://github.com/itsPLK/ps5-payload-manager</link>
-      <description>A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.</description>
-      <guid>https://github.com/itsPLK/ps5-payload-manager</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>1,225</stars>
-      <forks>117</forks>
-      <addStars>105</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4890607?s=40&amp;v=4</avatar>
-          <name>najdek</name>
-          <url>https://github.com/najdek</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9076865?s=40&amp;v=4</avatar>
-          <name>owendswang</name>
-          <url>https://github.com/owendswang</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20980720?s=40&amp;v=4</avatar>
-          <name>lucaszhongsj</name>
-          <url>https://github.com/lucaszhongsj</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/73022360?s=40&amp;v=4</avatar>
-          <name>Dang3rZone</name>
-          <url>https://github.com/Dang3rZone</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/203186797?s=40&amp;v=4</avatar>
-          <name>Techsociology</name>
-          <url>https://github.com/Techsociology</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>effekseer/Effekseer</title>
-      <link>https://github.com/effekseer/Effekseer</link>
-      <description/>
-      <guid>https://github.com/effekseer/Effekseer</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>3,091</stars>
-      <forks>536</forks>
-      <addStars>215</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5775729?s=40&amp;v=4</avatar>
-          <name>durswd</name>
-          <url>https://github.com/durswd</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1732153?s=40&amp;v=4</avatar>
-          <name>ueshita</name>
-          <url>https://github.com/ueshita</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59052150?s=40&amp;v=4</avatar>
-          <name>OmaeY</name>
-          <url>https://github.com/OmaeY</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8991185?s=40&amp;v=4</avatar>
-          <name>lriki</name>
-          <url>https://github.com/lriki</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>HandBrake/HandBrake</title>
       <link>https://github.com/HandBrake/HandBrake</link>
       <description>HandBrake's development repository</description>
       <guid>https://github.com/HandBrake/HandBrake</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>25,733</stars>
-      <forks>1,822</forks>
+      <stars>25,737</stars>
+      <forks>1,823</forks>
       <addStars>181</addStars>
       <contributors>
         <contributor>
@@ -256,154 +256,182 @@
       </contributors>
     </item>
     <item>
-      <title>meta/muse-gadget-sdk</title>
-      <link>https://github.com/meta/muse-gadget-sdk</link>
-      <description>Open source SDK to build Muse gadgets</description>
-      <guid>https://github.com/meta/muse-gadget-sdk</guid>
+      <title>itsPLK/ps5-payload-manager</title>
+      <link>https://github.com/itsPLK/ps5-payload-manager</link>
+      <description>A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.</description>
+      <guid>https://github.com/itsPLK/ps5-payload-manager</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>3,639</stars>
-      <forks>916</forks>
-      <addStars>169</addStars>
+      <stars>1,225</stars>
+      <forks>118</forks>
+      <addStars>105</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/37190?s=40&amp;v=4</avatar>
-          <name>anantn</name>
-          <url>https://github.com/anantn</url>
+          <avatar>https://avatars.githubusercontent.com/u/4890607?s=40&amp;v=4</avatar>
+          <name>najdek</name>
+          <url>https://github.com/najdek</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/333577952?s=40&amp;v=4</avatar>
-          <name>jerpay-meta</name>
-          <url>https://github.com/jerpay-meta</url>
+          <avatar>https://avatars.githubusercontent.com/u/9076865?s=40&amp;v=4</avatar>
+          <name>owendswang</name>
+          <url>https://github.com/owendswang</url>
         </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20980720?s=40&amp;v=4</avatar>
+          <name>lucaszhongsj</name>
+          <url>https://github.com/lucaszhongsj</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/73022360?s=40&amp;v=4</avatar>
+          <name>Dang3rZone</name>
+          <url>https://github.com/Dang3rZone</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/203186797?s=40&amp;v=4</avatar>
+          <name>Techsociology</name>
+          <url>https://github.com/Techsociology</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>openai/openai-live-esp32</title>
+      <link>https://github.com/openai/openai-live-esp32</link>
+      <description>Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.</description>
+      <guid>https://github.com/openai/openai-live-esp32</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>1,387</stars>
+      <forks>176</forks>
+      <addStars>832</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1172710?s=40&amp;v=4</avatar>
+          <name>bakks</name>
+          <url>https://github.com/bakks</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/72290172?s=40&amp;v=4</avatar>
+          <name>DrunkTrader</name>
+          <url>https://github.com/DrunkTrader</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/129892939?s=40&amp;v=4</avatar>
+          <name>pundhiranshul</name>
+          <url>https://github.com/pundhiranshul</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>willfaust/Madeira</title>
+      <link>https://github.com/willfaust/Madeira</link>
+      <description>Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT</description>
+      <guid>https://github.com/willfaust/Madeira</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>3,665</stars>
+      <forks>527</forks>
+      <addStars>88</addStars>
+      <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/556530?s=40&amp;v=4</avatar>
-          <name>shaeberling</name>
-          <url>https://github.com/shaeberling</url>
+          <avatar>https://avatars.githubusercontent.com/u/39139570?s=40&amp;v=4</avatar>
+          <name>willfaust</name>
+          <url>https://github.com/willfaust</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/188819057?s=40&amp;v=4</avatar>
-          <name>nozomugit</name>
-          <url>https://github.com/nozomugit</url>
+          <avatar>https://avatars.githubusercontent.com/u/133181124?s=40&amp;v=4</avatar>
+          <name>125hz</name>
+          <url>https://github.com/125hz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/357895486?s=40&amp;v=4</avatar>
+          <name>camhoc</name>
+          <url>https://github.com/camhoc</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/265588704?s=40&amp;v=4</avatar>
+          <name>intraducine</name>
+          <url>https://github.com/intraducine</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>libuv/libuv</title>
-      <link>https://github.com/libuv/libuv</link>
-      <description>Cross-platform asynchronous I/O</description>
-      <guid>https://github.com/libuv/libuv</guid>
+      <title>espressif/esp-idf</title>
+      <link>https://github.com/espressif/esp-idf</link>
+      <description>Espressif IoT Development Framework. Official development framework for Espressif SoCs.</description>
+      <guid>https://github.com/espressif/esp-idf</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>27,426</stars>
-      <forks>4,073</forks>
+      <stars>19,913</stars>
+      <forks>8,729</forks>
+      <addStars>82</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4349050?s=40&amp;v=4</avatar>
+          <name>igrr</name>
+          <url>https://github.com/igrr</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/205573?s=40&amp;v=4</avatar>
+          <name>projectgus</name>
+          <url>https://github.com/projectgus</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8869469?s=40&amp;v=4</avatar>
+          <name>suda-morris</name>
+          <url>https://github.com/suda-morris</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/21117421?s=40&amp;v=4</avatar>
+          <name>jack0c</name>
+          <url>https://github.com/jack0c</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/902446?s=40&amp;v=4</avatar>
+          <name>mahavirj</name>
+          <url>https://github.com/mahavirj</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>matz/spinel</title>
+      <link>https://github.com/matz/spinel</link>
+      <description>Ruby AOT compiler</description>
+      <guid>https://github.com/matz/spinel</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>2,441</stars>
+      <forks>205</forks>
       <addStars>28</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/275871?s=40&amp;v=4</avatar>
-          <name>bnoordhuis</name>
-          <url>https://github.com/bnoordhuis</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/218257?s=40&amp;v=4</avatar>
-          <name>piscisaureus</name>
-          <url>https://github.com/piscisaureus</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/317464?s=40&amp;v=4</avatar>
-          <name>saghul</name>
-          <url>https://github.com/saghul</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/80?s=40&amp;v=4</avatar>
-          <name>ry</name>
-          <url>https://github.com/ry</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2512748?s=40&amp;v=4</avatar>
-          <name>cjihrig</name>
-          <url>https://github.com/cjihrig</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>luka-dev/mib2q-carplay-rgi</title>
-      <link>https://github.com/luka-dev/mib2q-carplay-rgi</link>
-      <description>Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more</description>
-      <guid>https://github.com/luka-dev/mib2q-carplay-rgi</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>931</stars>
-      <forks>131</forks>
-      <addStars>149</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/43535027?s=40&amp;v=4</avatar>
-          <name>luka-dev</name>
-          <url>https://github.com/luka-dev</url>
-        </contributor>
-        <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/37409593?s=40&amp;v=4</avatar>
-          <name>tigerblue77</name>
-          <url>https://github.com/tigerblue77</url>
+          <avatar>https://avatars.githubusercontent.com/u/30733?s=40&amp;v=4</avatar>
+          <name>matz</name>
+          <url>https://github.com/matz</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/48729601?s=40&amp;v=4</avatar>
-          <name>tfourj</name>
-          <url>https://github.com/tfourj</url>
+          <avatar>https://avatars.githubusercontent.com/u/919278?s=40&amp;v=4</avatar>
+          <name>FrancescoK</name>
+          <url>https://github.com/FrancescoK</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/153354288?s=40&amp;v=4</avatar>
-          <name>wwisheess</name>
-          <url>https://github.com/wwisheess</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>darktable-org/darktable</title>
-      <link>https://github.com/darktable-org/darktable</link>
-      <description>darktable is an open source photography workflow application and raw developer</description>
-      <guid>https://github.com/darktable-org/darktable</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>13,921</stars>
-      <forks>1,585</forks>
-      <addStars>89</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/467069?s=40&amp;v=4</avatar>
-          <name>TurboGit</name>
-          <url>https://github.com/TurboGit</url>
+          <avatar>https://avatars.githubusercontent.com/u/35801?s=40&amp;v=4</avatar>
+          <name>wtn</name>
+          <url>https://github.com/wtn</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1574185?s=40&amp;v=4</avatar>
-          <name>hanatos</name>
-          <url>https://github.com/hanatos</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1624064?s=40&amp;v=4</avatar>
-          <name>houz</name>
-          <url>https://github.com/houz</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/88600?s=40&amp;v=4</avatar>
-          <name>LebedevRI</name>
-          <url>https://github.com/LebedevRI</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/50982232?s=40&amp;v=4</avatar>
-          <name>jenshannoschwalm</name>
-          <url>https://github.com/jenshannoschwalm</url>
+          <avatar>https://avatars.githubusercontent.com/u/11493?s=40&amp;v=4</avatar>
+          <name>amatsuda</name>
+          <url>https://github.com/amatsuda</url>
         </contributor>
       </contributors>
     </item>
@@ -414,7 +442,7 @@
       <guid>https://github.com/drakmor/nanoDNS</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>983</stars>
+      <stars>986</stars>
       <forks>45</forks>
       <addStars>170</addStars>
       <contributors>
@@ -437,6 +465,44 @@
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>openwrt/openwrt</title>
+      <link>https://github.com/openwrt/openwrt</link>
+      <description>This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.</description>
+      <guid>https://github.com/openwrt/openwrt</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>30,021</stars>
+      <forks>13,900</forks>
+      <addStars>143</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19352056?s=40&amp;v=4</avatar>
+          <name>juhosg</name>
+          <url>https://github.com/juhosg</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2529314?s=40&amp;v=4</avatar>
+          <name>nbd168</name>
+          <url>https://github.com/nbd168</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1110044?s=40&amp;v=4</avatar>
+          <name>ffainelli</name>
+          <url>https://github.com/ffainelli</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/78494?s=40&amp;v=4</avatar>
+          <name>hauke</name>
+          <url>https://github.com/hauke</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2528802?s=40&amp;v=4</avatar>
+          <name>jow-</name>
+          <url>https://github.com/jow-</url>
         </contributor>
       </contributors>
     </item>

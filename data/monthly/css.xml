@@ -3,7 +3,7 @@
     <title>GitHub Css Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Css Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>XiaomingX/ai-money-maker-handbook</title>
       <link>https://github.com/XiaomingX/ai-money-maker-handbook</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/XiaomingX/ai-money-maker-handbook</guid>
       <language>CSS</language>
       <languageColor>#663399</languageColor>
-      <stars>14,252</stars>
-      <forks>1,272</forks>
+      <stars>14,267</stars>
+      <forks>1,273</forks>
       <addStars>5,875</addStars>
       <contributors>
         <contributor>
@@ -29,7 +29,7 @@
       <guid>https://github.com/ryanoasis/nerd-fonts</guid>
       <language>CSS</language>
       <languageColor>#663399</languageColor>
-      <stars>65,619</stars>
+      <stars>65,622</stars>
       <forks>3,980</forks>
       <addStars>378</addStars>
       <contributors>
@@ -57,8 +57,8 @@
       <guid>https://github.com/Nutlope/hallmark</guid>
       <language>CSS</language>
       <languageColor>#663399</languageColor>
-      <stars>74,254</stars>
-      <forks>4,403</forks>
+      <stars>74,295</stars>
+      <forks>4,409</forks>
       <addStars>10,220</addStars>
       <contributors>
         <contributor>
@@ -95,8 +95,8 @@
       <guid>https://github.com/jerrykuku/luci-theme-argon</guid>
       <language>CSS</language>
       <languageColor>#663399</languageColor>
-      <stars>5,780</stars>
-      <forks>954</forks>
+      <stars>5,781</stars>
+      <forks>955</forks>
       <addStars>127</addStars>
       <contributors>
         <contributor>
@@ -118,6 +118,34 @@
           <avatar>https://avatars.githubusercontent.com/u/2673520?s=40&amp;v=4</avatar>
           <name>McGiverGim</name>
           <url>https://github.com/McGiverGim</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>hkhcoder/vprofile-project</title>
+      <link>https://github.com/hkhcoder/vprofile-project</link>
+      <description/>
+      <guid>https://github.com/hkhcoder/vprofile-project</guid>
+      <language>CSS</language>
+      <languageColor>#663399</languageColor>
+      <stars>1,530</stars>
+      <forks>8,261</forks>
+      <addStars>29</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/137309866?s=40&amp;v=4</avatar>
+          <name>hkhcoder</name>
+          <url>https://github.com/hkhcoder</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/46835275?s=40&amp;v=4</avatar>
+          <name>devopshydclub</name>
+          <url>https://github.com/devopshydclub</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/147797447?s=40&amp;v=4</avatar>
+          <name>devops4sure</name>
+          <url>https://github.com/devops4sure</url>
         </contributor>
       </contributors>
     </item>
@@ -156,34 +184,6 @@
           <avatar>https://avatars.githubusercontent.com/u/23207079?s=40&amp;v=4</avatar>
           <name>Jiyang00</name>
           <url>https://github.com/Jiyang00</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>hkhcoder/vprofile-project</title>
-      <link>https://github.com/hkhcoder/vprofile-project</link>
-      <description/>
-      <guid>https://github.com/hkhcoder/vprofile-project</guid>
-      <language>CSS</language>
-      <languageColor>#663399</languageColor>
-      <stars>1,530</stars>
-      <forks>8,257</forks>
-      <addStars>29</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/137309866?s=40&amp;v=4</avatar>
-          <name>hkhcoder</name>
-          <url>https://github.com/hkhcoder</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/46835275?s=40&amp;v=4</avatar>
-          <name>devopshydclub</name>
-          <url>https://github.com/devopshydclub</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/147797447?s=40&amp;v=4</avatar>
-          <name>devops4sure</name>
-          <url>https://github.com/devops4sure</url>
         </contributor>
       </contributors>
     </item>
@@ -233,7 +233,7 @@
       <language>CSS</language>
       <languageColor>#663399</languageColor>
       <stars>394</stars>
-      <forks>298</forks>
+      <forks>299</forks>
       <addStars>7</addStars>
       <contributors>
         <contributor>
@@ -308,8 +308,8 @@
       <guid>https://github.com/animate-css/animate.css</guid>
       <language>CSS</language>
       <languageColor>#663399</languageColor>
-      <stars>83,194</stars>
-      <forks>15,812</forks>
+      <stars>83,197</stars>
+      <forks>15,811</forks>
       <addStars>214</addStars>
       <contributors>
         <contributor>
@@ -335,52 +335,14 @@
       </contributors>
     </item>
     <item>
-      <title>thewhiteh4t/seeker</title>
-      <link>https://github.com/thewhiteh4t/seeker</link>
-      <description>Accurately Locate Smartphones using Social Engineering</description>
-      <guid>https://github.com/thewhiteh4t/seeker</guid>
-      <language>CSS</language>
-      <languageColor>#663399</languageColor>
-      <stars>10,539</stars>
-      <forks>2,361</forks>
-      <addStars>152</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/36354846?s=40&amp;v=4</avatar>
-          <name>thewhiteh4t</name>
-          <url>https://github.com/thewhiteh4t</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11071770?s=40&amp;v=4</avatar>
-          <name>Resousse</name>
-          <url>https://github.com/Resousse</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/89315818?s=40&amp;v=4</avatar>
-          <name>a7maadf</name>
-          <url>https://github.com/a7maadf</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32103950?s=40&amp;v=4</avatar>
-          <name>MasterDevX</name>
-          <url>https://github.com/MasterDevX</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/30162978?s=40&amp;v=4</avatar>
-          <name>thehappydinoa</name>
-          <url>https://github.com/thehappydinoa</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>alex-shpak/hugo-book</title>
       <link>https://github.com/alex-shpak/hugo-book</link>
       <description>Hugo documentation theme as simple as plain book</description>
       <guid>https://github.com/alex-shpak/hugo-book</guid>
       <language>CSS</language>
       <languageColor>#663399</languageColor>
-      <stars>4,124</stars>
-      <forks>1,307</forks>
+      <stars>4,123</stars>
+      <forks>1,308</forks>
       <addStars>21</addStars>
       <contributors>
         <contributor>
@@ -417,7 +379,7 @@
       <guid>https://github.com/bradtraversy/50projects50days</guid>
       <language>CSS</language>
       <languageColor>#663399</languageColor>
-      <stars>40,597</stars>
+      <stars>40,598</stars>
       <forks>9,669</forks>
       <addStars>48</addStars>
       <contributors>
@@ -449,6 +411,44 @@
       </contributors>
     </item>
     <item>
+      <title>vinceliuice/WhiteSur-gtk-theme</title>
+      <link>https://github.com/vinceliuice/WhiteSur-gtk-theme</link>
+      <description>MacOS like theme for all gtk based desktops</description>
+      <guid>https://github.com/vinceliuice/WhiteSur-gtk-theme</guid>
+      <language>CSS</language>
+      <languageColor>#663399</languageColor>
+      <stars>9,543</stars>
+      <forks>737</forks>
+      <addStars>101</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7604295?s=40&amp;v=4</avatar>
+          <name>vinceliuice</name>
+          <url>https://github.com/vinceliuice</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6300910?s=40&amp;v=4</avatar>
+          <name>stormbeforesunsetbee</name>
+          <url>https://github.com/stormbeforesunsetbee</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/108715053?s=40&amp;v=4</avatar>
+          <name>zzxxchen</name>
+          <url>https://github.com/zzxxchen</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/71726270?s=40&amp;v=4</avatar>
+          <name>afpfernandes</name>
+          <url>https://github.com/afpfernandes</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6800453?s=40&amp;v=4</avatar>
+          <name>AdamXweb</name>
+          <url>https://github.com/AdamXweb</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>noctalia-dev/community-templates</title>
       <link>https://github.com/noctalia-dev/community-templates</link>
       <description>Community templates</description>
@@ -456,7 +456,7 @@
       <language>CSS</language>
       <languageColor>#663399</languageColor>
       <stars>83</stars>
-      <forks>143</forks>
+      <forks>145</forks>
       <addStars>17</addStars>
       <contributors>
         <contributor>
@@ -483,34 +483,6 @@
           <avatar>https://avatars.githubusercontent.com/u/103715457?s=40&amp;v=4</avatar>
           <name>phoropter</name>
           <url>https://github.com/phoropter</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>zarazhangrui/codebase-to-course</title>
-      <link>https://github.com/zarazhangrui/codebase-to-course</link>
-      <description>A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.</description>
-      <guid>https://github.com/zarazhangrui/codebase-to-course</guid>
-      <language>CSS</language>
-      <languageColor>#663399</languageColor>
-      <stars>5,956</stars>
-      <forks>583</forks>
-      <addStars>134</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/153693696?s=40&amp;v=4</avatar>
-          <name>zarazhangrui</name>
-          <url>https://github.com/zarazhangrui</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/57465570?s=40&amp;v=4</avatar>
-          <name>oil-oil</name>
-          <url>https://github.com/oil-oil</url>
         </contributor>
       </contributors>
     </item>

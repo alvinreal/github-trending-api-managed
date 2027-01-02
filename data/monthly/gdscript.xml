@@ -3,7 +3,7 @@
     <title>GitHub Gdscript Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Gdscript Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>RodZill4/material-maker</title>
       <link>https://github.com/RodZill4/material-maker</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/RodZill4/material-maker</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>6,941</stars>
-      <forks>538</forks>
+      <stars>6,953</stars>
+      <forks>539</forks>
       <addStars>588</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/hi-godot/godot-ai</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>4,510</stars>
-      <forks>251</forks>
+      <stars>4,525</stars>
+      <forks>253</forks>
       <addStars>693</addStars>
       <contributors>
         <contributor>
@@ -82,7 +82,7 @@
       <guid>https://github.com/godotengine/godot-demo-projects</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>10,076</stars>
+      <stars>10,078</stars>
       <forks>2,353</forks>
       <addStars>230</addStars>
       <contributors>
@@ -120,7 +120,7 @@
       <guid>https://github.com/Orama-Interactive/Pixelorama</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>11,669</stars>
+      <stars>11,672</stars>
       <forks>658</forks>
       <addStars>425</addStars>
       <contributors>
@@ -175,44 +175,6 @@
       </contributors>
     </item>
     <item>
-      <title>ramokz/phantom-camera</title>
-      <link>https://github.com/ramokz/phantom-camera</link>
-      <description>A Camera addon for Godot 4. Inspired by Cinemachine.</description>
-      <guid>https://github.com/ramokz/phantom-camera</guid>
-      <language>GDScript</language>
-      <languageColor>#355570</languageColor>
-      <stars>3,764</stars>
-      <forks>167</forks>
-      <addStars>77</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5159399?s=40&amp;v=4</avatar>
-          <name>ramokz</name>
-          <url>https://github.com/ramokz</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12200619?s=40&amp;v=4</avatar>
-          <name>ZenithStar</name>
-          <url>https://github.com/ZenithStar</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/123309403?s=40&amp;v=4</avatar>
-          <name>GabCoolDude</name>
-          <url>https://github.com/GabCoolDude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/55060124?s=40&amp;v=4</avatar>
-          <name>audeck</name>
-          <url>https://github.com/audeck</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/504259?s=40&amp;v=4</avatar>
-          <name>TranquilMarmot</name>
-          <url>https://github.com/TranquilMarmot</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>dee-dee-catorce/desksaw</title>
       <link>https://github.com/dee-dee-catorce/desksaw</link>
       <description>An interactable desktop pet based on the Expie from Casualties Unknown, a neat little game by Orsoniks/Moffee.</description>
@@ -247,6 +209,120 @@
           <avatar>https://avatars.githubusercontent.com/u/180658163?s=40&amp;v=4</avatar>
           <name>ImPetrM</name>
           <url>https://github.com/ImPetrM</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>bitwes/Gut</title>
+      <link>https://github.com/bitwes/Gut</link>
+      <description>Godot Unit Test. Unit testing tool for Godot Game Engine.</description>
+      <guid>https://github.com/bitwes/Gut</guid>
+      <language>GDScript</language>
+      <languageColor>#355570</languageColor>
+      <stars>2,841</stars>
+      <forks>171</forks>
+      <addStars>45</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1156520?s=40&amp;v=4</avatar>
+          <name>bitwes</name>
+          <url>https://github.com/bitwes</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/90269491?s=40&amp;v=4</avatar>
+          <name>goba-bot</name>
+          <url>https://github.com/goba-bot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25569850?s=40&amp;v=4</avatar>
+          <name>Tim-Fronsee</name>
+          <url>https://github.com/Tim-Fronsee</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/98676521?s=40&amp;v=4</avatar>
+          <name>Curtis-Barnhart</name>
+          <url>https://github.com/Curtis-Barnhart</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/822035?s=40&amp;v=4</avatar>
+          <name>bitbrain</name>
+          <url>https://github.com/bitbrain</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>ramokz/phantom-camera</title>
+      <link>https://github.com/ramokz/phantom-camera</link>
+      <description>A Camera addon for Godot 4. Inspired by Cinemachine.</description>
+      <guid>https://github.com/ramokz/phantom-camera</guid>
+      <language>GDScript</language>
+      <languageColor>#355570</languageColor>
+      <stars>3,766</stars>
+      <forks>167</forks>
+      <addStars>77</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5159399?s=40&amp;v=4</avatar>
+          <name>ramokz</name>
+          <url>https://github.com/ramokz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12200619?s=40&amp;v=4</avatar>
+          <name>ZenithStar</name>
+          <url>https://github.com/ZenithStar</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/123309403?s=40&amp;v=4</avatar>
+          <name>GabCoolDude</name>
+          <url>https://github.com/GabCoolDude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/55060124?s=40&amp;v=4</avatar>
+          <name>audeck</name>
+          <url>https://github.com/audeck</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/504259?s=40&amp;v=4</avatar>
+          <name>TranquilMarmot</name>
+          <url>https://github.com/TranquilMarmot</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>Alexofp/BDCC</title>
+      <link>https://github.com/Alexofp/BDCC</link>
+      <description>Text based game about being a prisoner in a space prison with a lot of adult themes. Working title is Broken Dreams Correctional Center or BDCC for short. Test the latest version here: (could be unstable)</description>
+      <guid>https://github.com/Alexofp/BDCC</guid>
+      <language>GDScript</language>
+      <languageColor>#355570</languageColor>
+      <stars>395</stars>
+      <forks>139</forks>
+      <addStars>20</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/14040378?s=40&amp;v=4</avatar>
+          <name>Alexofp</name>
+          <url>https://github.com/Alexofp</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/29272208?s=40&amp;v=4</avatar>
+          <name>keerifox</name>
+          <url>https://github.com/keerifox</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/174571210?s=40&amp;v=4</avatar>
+          <name>AverageAcee</name>
+          <url>https://github.com/AverageAcee</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/155451800?s=40&amp;v=4</avatar>
+          <name>Selinoccino</name>
+          <url>https://github.com/Selinoccino</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/26345275?s=40&amp;v=4</avatar>
+          <name>CKRainbow</name>
+          <url>https://github.com/CKRainbow</url>
         </contributor>
       </contributors>
     </item>
@@ -296,7 +372,7 @@
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
       <stars>3,390</stars>
-      <forks>352</forks>
+      <forks>353</forks>
       <addStars>45</addStars>
       <contributors>
         <contributor>

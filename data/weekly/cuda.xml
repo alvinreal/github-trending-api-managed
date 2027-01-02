@@ -3,7 +3,7 @@
     <title>GitHub Cuda Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Cuda Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>flashinfer-ai/flashinfer</title>
       <link>https://github.com/flashinfer-ai/flashinfer</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/flashinfer-ai/flashinfer</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>7,216</stars>
-      <forks>2,099</forks>
+      <stars>7,219</stars>
+      <forks>2,101</forks>
       <addStars>38</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/karpathy/llm.c</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>31,844</stars>
+      <stars>31,846</stars>
       <forks>3,883</forks>
       <addStars>73</addStars>
       <contributors>
@@ -119,6 +119,44 @@
       </contributors>
     </item>
     <item>
+      <title>deepseek-ai/DeepEP</title>
+      <link>https://github.com/deepseek-ai/DeepEP</link>
+      <description>DeepEP: an efficient expert-parallel communication library</description>
+      <guid>https://github.com/deepseek-ai/DeepEP</guid>
+      <language>Cuda</language>
+      <languageColor>#3A4E3A</languageColor>
+      <stars>10,568</stars>
+      <forks>1,604</forks>
+      <addStars>18</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35299455?s=40&amp;v=4</avatar>
+          <name>LyricZhao</name>
+          <url>https://github.com/LyricZhao</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9213347?s=40&amp;v=4</avatar>
+          <name>sphish</name>
+          <url>https://github.com/sphish</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5236035?s=40&amp;v=4</avatar>
+          <name>fzyzcjy</name>
+          <url>https://github.com/fzyzcjy</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/166747556?s=40&amp;v=4</avatar>
+          <name>seth-howell</name>
+          <url>https://github.com/seth-howell</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/37924463?s=40&amp;v=4</avatar>
+          <name>polarstormx</name>
+          <url>https://github.com/polarstormx</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>NVIDIA/cuvs</title>
       <link>https://github.com/NVIDIA/cuvs</link>
       <description>cuVS - a library for vector search and clustering on the GPU</description>
@@ -153,44 +191,6 @@
           <avatar>https://avatars.githubusercontent.com/u/9253178?s=40&amp;v=4</avatar>
           <name>achirkin</name>
           <url>https://github.com/achirkin</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>deepseek-ai/DeepEP</title>
-      <link>https://github.com/deepseek-ai/DeepEP</link>
-      <description>DeepEP: an efficient expert-parallel communication library</description>
-      <guid>https://github.com/deepseek-ai/DeepEP</guid>
-      <language>Cuda</language>
-      <languageColor>#3A4E3A</languageColor>
-      <stars>10,568</stars>
-      <forks>1,603</forks>
-      <addStars>18</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/35299455?s=40&amp;v=4</avatar>
-          <name>LyricZhao</name>
-          <url>https://github.com/LyricZhao</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9213347?s=40&amp;v=4</avatar>
-          <name>sphish</name>
-          <url>https://github.com/sphish</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5236035?s=40&amp;v=4</avatar>
-          <name>fzyzcjy</name>
-          <url>https://github.com/fzyzcjy</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/166747556?s=40&amp;v=4</avatar>
-          <name>seth-howell</name>
-          <url>https://github.com/seth-howell</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/37924463?s=40&amp;v=4</avatar>
-          <name>polarstormx</name>
-          <url>https://github.com/polarstormx</url>
         </contributor>
       </contributors>
     </item>

@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "fahadalijaved/OneOS",
@@ -10,8 +10,8 @@
       "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,525",
-      "forks": "238",
+      "stars": "1,537",
+      "forks": "240",
       "addStars": "444",
       "contributors": [
         {
@@ -42,13 +42,45 @@
       ]
     },
     {
+      "title": "SukiSU-Nova/SukiSU-Nova",
+      "url": "https://github.com/SukiSU-Nova/SukiSU-Nova",
+      "description": "Kernel-based Android Root Solution & KPM",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "8,193",
+      "forks": "1,536",
+      "addStars": "184",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4233744?s=40&v=4",
+          "name": "tiann",
+          "url": "https://github.com/tiann"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56485584?s=40&v=4",
+          "name": "5ec1cff",
+          "url": "https://github.com/5ec1cff"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30978685?s=40&v=4",
+          "name": "Ylarod",
+          "url": "https://github.com/Ylarod"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70465933?s=40&v=4",
+          "name": "YuKongA",
+          "url": "https://github.com/YuKongA"
+        }
+      ]
+    },
+    {
       "title": "recloudstream/cloudstream",
       "url": "https://github.com/recloudstream/cloudstream",
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,863",
-      "forks": "1,364",
+      "stars": "11,868",
+      "forks": "1,366",
       "addStars": "122",
       "contributors": [
         {
@@ -79,13 +111,40 @@
       ]
     },
     {
+      "title": "benbishop028-arch/Horizon-Maps",
+      "url": "https://github.com/benbishop028-arch/Horizon-Maps",
+      "description": "",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "450",
+      "forks": "47",
+      "addStars": "82",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/255750941?s=40&v=4",
+          "name": "benbishop028-arch",
+          "url": "https://github.com/benbishop028-arch"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/697251?s=40&v=4",
+          "name": "notz",
+          "url": "https://github.com/notz"
+        }
+      ]
+    },
+    {
       "title": "Akshayykadam/PixelBoard",
       "url": "https://github.com/Akshayykadam/PixelBoard",
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,565",
-      "forks": "172",
+      "stars": "2,581",
+      "forks": "174",
       "addStars": "299",
       "contributors": [
         {
@@ -116,45 +175,13 @@
       ]
     },
     {
-      "title": "LegadoTeam/legado",
-      "url": "https://github.com/LegadoTeam/legado",
-      "description": "Legado 3.0 Book Reader with powerful controls",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "2,458",
-      "forks": "556",
-      "addStars": "111",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8674809?s=40&v=4",
-          "name": "821938089",
-          "url": "https://github.com/821938089"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/69211489?s=40&v=4",
-          "name": "mgz0227",
-          "url": "https://github.com/mgz0227"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/82232510?s=40&v=4",
-          "name": "Xwite",
-          "url": "https://github.com/Xwite"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/59725261?s=40&v=4",
-          "name": "Luoyacheng",
-          "url": "https://github.com/Luoyacheng"
-        }
-      ]
-    },
-    {
       "title": "2dust/v2rayNG",
       "url": "https://github.com/2dust/v2rayNG",
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "69,020",
-      "forks": "9,065",
+      "stars": "69,044",
+      "forks": "9,069",
       "addStars": "576",
       "contributors": [
         {
@@ -185,39 +212,39 @@
       ]
     },
     {
-      "title": "utkarshdalal/GameNative",
-      "url": "https://github.com/utkarshdalal/GameNative",
-      "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android",
+      "title": "yairm210/Unciv",
+      "url": "https://github.com/yairm210/Unciv",
+      "description": "Open-source Android/Desktop remake of Civ V",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,689",
-      "forks": "593",
-      "addStars": "174",
+      "stars": "11,805",
+      "forks": "2,101",
+      "addStars": "40",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3746571?s=40&v=4",
-          "name": "utkarshdalal",
-          "url": "https://github.com/utkarshdalal"
+          "avatar": "https://avatars.githubusercontent.com/u/8366208?s=40&v=4",
+          "name": "yairm210",
+          "url": "https://github.com/yairm210"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4994318?s=40&v=4",
-          "name": "LossyDragon",
-          "url": "https://github.com/LossyDragon"
+          "avatar": "https://avatars.githubusercontent.com/u/63000004?s=40&v=4",
+          "name": "SomeTroglodyte",
+          "url": "https://github.com/SomeTroglodyte"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/15348986?s=40&v=4",
-          "name": "oxters168",
-          "url": "https://github.com/oxters168"
+          "avatar": "https://avatars.githubusercontent.com/u/41149920?s=40&v=4",
+          "name": "Smashfanful",
+          "url": "https://github.com/Smashfanful"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/297250?s=40&v=4",
-          "name": "joshuatam",
-          "url": "https://github.com/joshuatam"
+          "avatar": "https://avatars.githubusercontent.com/u/71121390?s=40&v=4",
+          "name": "xlenstra",
+          "url": "https://github.com/xlenstra"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5970062?s=40&v=4",
-          "name": "phobos665",
-          "url": "https://github.com/phobos665"
+          "avatar": "https://avatars.githubusercontent.com/u/11946570?s=40&v=4",
+          "name": "Ouaz",
+          "url": "https://github.com/Ouaz"
         }
       ]
     },
@@ -227,8 +254,8 @@
       "description": "Headunit App for displaying Android Auto and Apple CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "4,139",
-      "forks": "440",
+      "stars": "4,146",
+      "forks": "445",
       "addStars": "152",
       "contributors": [
         {
@@ -254,71 +281,12 @@
       ]
     },
     {
-      "title": "cx342662/CatTV",
-      "url": "https://github.com/cx342662/CatTV",
-      "description": "",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "1,029",
-      "forks": "95",
-      "addStars": "287",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/173689563?s=40&v=4",
-          "name": "XiaochangXu",
-          "url": "https://github.com/XiaochangXu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/97395177?s=40&v=4",
-          "name": "cx342662",
-          "url": "https://github.com/cx342662"
-        }
-      ]
-    },
-    {
-      "title": "fw867/hypercar",
-      "url": "https://github.com/fw867/hypercar",
-      "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "716",
-      "forks": "115",
-      "addStars": "160",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2239543?s=40&v=4",
-          "name": "fw867",
-          "url": "https://github.com/fw867"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15059760?s=40&v=4",
-          "name": "AapeAlex",
-          "url": "https://github.com/AapeAlex"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36808766?s=40&v=4",
-          "name": "ghhccghk",
-          "url": "https://github.com/ghhccghk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
       "title": "JetBrains/kotlin",
       "url": "https://github.com/JetBrains/kotlin",
       "description": "The Kotlin Programming Language.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "53,760",
+      "stars": "53,761",
       "forks": "6,539",
       "addStars": "89",
       "contributors": [
@@ -350,13 +318,119 @@
       ]
     },
     {
+      "title": "xororz/local-dream",
+      "url": "https://github.com/xororz/local-dream",
+      "description": "Run Stable Diffusion on Android Devices with Snapdragon NPU acceleration. Also supports CPU/GPU inference.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "4,591",
+      "forks": "351",
+      "addStars": "118",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/157940664?s=40&v=4",
+          "name": "xororz",
+          "url": "https://github.com/xororz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/76156149?s=40&v=4",
+          "name": "yukkuri-Dev",
+          "url": "https://github.com/yukkuri-Dev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/96101183?s=40&v=4",
+          "name": "happyyzy",
+          "url": "https://github.com/happyyzy"
+        }
+      ]
+    },
+    {
+      "title": "kuafuai/andee",
+      "url": "https://github.com/kuafuai/andee",
+      "description": "Andee lives on your phone or Mac and uses any app like you do—no integrations, no root, any model; memory and passwords never leave your device | Andee 住进你的手机或 Mac，像你一样操作任何 App——无需集成、无需 Root、支持任意模型，记忆和密码绝不离开设备。",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "3,781",
+      "forks": "320",
+      "addStars": "89",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9410078?s=40&v=4",
+          "name": "suibber",
+          "url": "https://github.com/suibber"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/139328168?s=40&v=4",
+          "name": "booboosui",
+          "url": "https://github.com/booboosui"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/297099045?s=40&v=4",
+          "name": "lirongkuafuai",
+          "url": "https://github.com/lirongkuafuai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/232490542?s=40&v=4",
+          "name": "harry03612",
+          "url": "https://github.com/harry03612"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "keiyoushi/extensions-source",
+      "url": "https://github.com/keiyoushi/extensions-source",
+      "description": "Source code of extensions in https://github.com/keiyoushi/extensions",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "5,045",
+      "forks": "1,966",
+      "addStars": "32",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48650614?s=40&v=4",
+          "name": "AwkwardPeak7",
+          "url": "https://github.com/AwkwardPeak7"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13540478?s=40&v=4",
+          "name": "vetleledaal",
+          "url": "https://github.com/vetleledaal"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36674601?s=40&v=4",
+          "name": "hazptr",
+          "url": "https://github.com/hazptr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/156493704?s=40&v=4",
+          "name": "choppeh",
+          "url": "https://github.com/choppeh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/90949336?s=40&v=4",
+          "name": "bapeey",
+          "url": "https://github.com/bapeey"
+        }
+      ]
+    },
+    {
       "title": "shiaho777/web-to-app",
       "url": "https://github.com/shiaho777/web-to-app",
       "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "7,788",
-      "forks": "1,203",
+      "stars": "7,794",
+      "forks": "1,204",
       "addStars": "113",
       "contributors": [
         {
@@ -382,34 +456,113 @@
       ]
     },
     {
-      "title": "misaka10032w/Han1meViewer",
-      "url": "https://github.com/misaka10032w/Han1meViewer",
-      "description": "hanime1的三方客户端，提高了一些播放体验",
+      "title": "utkarshdalal/GameNative",
+      "url": "https://github.com/utkarshdalal/GameNative",
+      "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,330",
-      "forks": "111",
-      "addStars": "190",
+      "stars": "12,693",
+      "forks": "593",
+      "addStars": "174",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20655434?s=40&v=4",
-          "name": "misaka10032w",
-          "url": "https://github.com/misaka10032w"
+          "avatar": "https://avatars.githubusercontent.com/u/3746571?s=40&v=4",
+          "name": "utkarshdalal",
+          "url": "https://github.com/utkarshdalal"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/92662107?s=40&v=4",
-          "name": "YenalyLiew",
-          "url": "https://github.com/YenalyLiew"
+          "avatar": "https://avatars.githubusercontent.com/u/4994318?s=40&v=4",
+          "name": "LossyDragon",
+          "url": "https://github.com/LossyDragon"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/111511925?s=40&v=4",
-          "name": "NeKoOuO",
-          "url": "https://github.com/NeKoOuO"
+          "avatar": "https://avatars.githubusercontent.com/u/15348986?s=40&v=4",
+          "name": "oxters168",
+          "url": "https://github.com/oxters168"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/355601557?s=40&v=4",
-          "name": "liuliuya2333",
-          "url": "https://github.com/liuliuya2333"
+          "avatar": "https://avatars.githubusercontent.com/u/297250?s=40&v=4",
+          "name": "joshuatam",
+          "url": "https://github.com/joshuatam"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5970062?s=40&v=4",
+          "name": "phobos665",
+          "url": "https://github.com/phobos665"
+        }
+      ]
+    },
+    {
+      "title": "fw867/hypercar",
+      "url": "https://github.com/fw867/hypercar",
+      "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "723",
+      "forks": "117",
+      "addStars": "160",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2239543?s=40&v=4",
+          "name": "fw867",
+          "url": "https://github.com/fw867"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15059760?s=40&v=4",
+          "name": "AapeAlex",
+          "url": "https://github.com/AapeAlex"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36808766?s=40&v=4",
+          "name": "ghhccghk",
+          "url": "https://github.com/ghhccghk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "RikkaApps/Shizuku",
+      "url": "https://github.com/RikkaApps/Shizuku",
+      "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "38,678",
+      "forks": "4,267",
+      "addStars": "844",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12999176?s=40&v=4",
+          "name": "RikkaW",
+          "url": "https://github.com/RikkaW"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26996262?s=40&v=4",
+          "name": "vvb2060",
+          "url": "https://github.com/vvb2060"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13131972?s=40&v=4",
+          "name": "haruue",
+          "url": "https://github.com/haruue"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22442525?s=40&v=4",
+          "name": "ryuunoakaihitomi",
+          "url": "https://github.com/ryuunoakaihitomi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50289872?s=40&v=4",
+          "name": "tclement0922",
+          "url": "https://github.com/tclement0922"
         }
       ]
     }

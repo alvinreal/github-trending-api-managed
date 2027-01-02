@@ -2,7 +2,7 @@
   "title": "GitHub Haxe Languages Weekly Trending",
   "description": "Weekly Trending of Haxe Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "CodenameCrew/CodenameEngine",
@@ -10,7 +10,7 @@
       "description": "awesome fnf engine :D",
       "language": "Haxe",
       "languageColor": "#df7900",
-      "stars": "528",
+      "stars": "529",
       "forks": "440",
       "addStars": "8",
       "contributors": [
@@ -42,13 +42,50 @@
       ]
     },
     {
+      "title": "FunkinCrew/Funkin",
+      "url": "https://github.com/FunkinCrew/Funkin",
+      "description": "A rhythm game made with HaxeFlixel",
+      "language": "Haxe",
+      "languageColor": "#df7900",
+      "stars": "3,922",
+      "forks": "2,677",
+      "addStars": "14",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22229331?s=40&v=4",
+          "name": "ninjamuffin99",
+          "url": "https://github.com/ninjamuffin99"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4635334?s=40&v=4",
+          "name": "EliteMasterEric",
+          "url": "https://github.com/EliteMasterEric"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/170126004?s=40&v=4",
+          "name": "Hundrec",
+          "url": "https://github.com/Hundrec"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/86753001?s=40&v=4",
+          "name": "AbnormalPoof",
+          "url": "https://github.com/AbnormalPoof"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/77043862?s=40&v=4",
+          "name": "MAJigsaw77",
+          "url": "https://github.com/MAJigsaw77"
+        }
+      ]
+    },
+    {
       "title": "HaxeFoundation/haxe",
       "url": "https://github.com/HaxeFoundation/haxe",
       "description": "Haxe - The Cross-Platform Toolkit",
       "language": "Haxe",
       "languageColor": "#df7900",
       "stars": "6,997",
-      "forks": "734",
+      "forks": "735",
       "addStars": "8",
       "contributors": [
         {
@@ -79,39 +116,34 @@
       ]
     },
     {
-      "title": "FunkinCrew/Funkin",
-      "url": "https://github.com/FunkinCrew/Funkin",
-      "description": "A rhythm game made with HaxeFlixel",
+      "title": "Snirozu/Funkin-Psych-Online",
+      "url": "https://github.com/Snirozu/Funkin-Psych-Online",
+      "description": "Friday Night Funkin' Mod that utilizes Online Features",
       "language": "Haxe",
       "languageColor": "#df7900",
-      "stars": "3,921",
-      "forks": "2,678",
-      "addStars": "14",
+      "stars": "117",
+      "forks": "103",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/22229331?s=40&v=4",
-          "name": "ninjamuffin99",
-          "url": "https://github.com/ninjamuffin99"
+          "avatar": "https://avatars.githubusercontent.com/u/72814880?s=40&v=4",
+          "name": "Snirozu",
+          "url": "https://github.com/Snirozu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4635334?s=40&v=4",
-          "name": "EliteMasterEric",
-          "url": "https://github.com/EliteMasterEric"
+          "avatar": "https://avatars.githubusercontent.com/u/89487150?s=40&v=4",
+          "name": "TechnikTil",
+          "url": "https://github.com/TechnikTil"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/170126004?s=40&v=4",
-          "name": "Hundrec",
-          "url": "https://github.com/Hundrec"
+          "avatar": "https://avatars.githubusercontent.com/u/103583353?s=40&v=4",
+          "name": "xenkap",
+          "url": "https://github.com/xenkap"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/86753001?s=40&v=4",
-          "name": "AbnormalPoof",
-          "url": "https://github.com/AbnormalPoof"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/77043862?s=40&v=4",
-          "name": "MAJigsaw77",
-          "url": "https://github.com/MAJigsaw77"
+          "avatar": "https://avatars.githubusercontent.com/u/120539333?s=40&v=4",
+          "name": "Adrim23",
+          "url": "https://github.com/Adrim23"
         }
       ]
     },
@@ -153,45 +185,13 @@
       ]
     },
     {
-      "title": "Snirozu/Funkin-Psych-Online",
-      "url": "https://github.com/Snirozu/Funkin-Psych-Online",
-      "description": "Friday Night Funkin' Mod that utilizes Online Features",
-      "language": "Haxe",
-      "languageColor": "#df7900",
-      "stars": "117",
-      "forks": "103",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/72814880?s=40&v=4",
-          "name": "Snirozu",
-          "url": "https://github.com/Snirozu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89487150?s=40&v=4",
-          "name": "TechnikTil",
-          "url": "https://github.com/TechnikTil"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/103583353?s=40&v=4",
-          "name": "xenkap",
-          "url": "https://github.com/xenkap"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/120539333?s=40&v=4",
-          "name": "Adrim23",
-          "url": "https://github.com/Adrim23"
-        }
-      ]
-    },
-    {
       "title": "Psych-Slice/P-Slice",
       "url": "https://github.com/Psych-Slice/P-Slice",
       "description": "",
       "language": "Haxe",
       "languageColor": "#df7900",
       "stars": "190",
-      "forks": "171",
+      "forks": "170",
       "addStars": "4",
       "contributors": [
         {

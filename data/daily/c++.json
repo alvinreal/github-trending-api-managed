@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "islandmed/SculptForge",
@@ -10,7 +10,7 @@
       "description": "The open 3D sculpting studio. Millions of polygons with layers and micro detail, Booleans, quad remeshing, cloth simulation, posing, PBR painting, UVs and map baking, Gaussian splats, Python scripting and macros, straight to Blender and Unreal. No subscription, no account. Free on Windows, macOS and Linux. Now on Google Play. Coming to iPad.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,006",
+      "stars": "1,007",
       "forks": "136",
       "addStars": "35",
       "contributors": [
@@ -37,76 +37,76 @@
       ]
     },
     {
-      "title": "zeux/meshoptimizer",
-      "url": "https://github.com/zeux/meshoptimizer",
-      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "title": "zortos293/Lichii",
+      "url": "https://github.com/zortos293/Lichii",
+      "description": "Nintendo Switch 1/2 emulator",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,844",
-      "forks": "855",
-      "addStars": "24",
+      "stars": "11,210",
+      "forks": "1,737",
+      "addStars": "42",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1106629?s=40&v=4",
-          "name": "zeux",
-          "url": "https://github.com/zeux"
+          "avatar": "https://avatars.githubusercontent.com/u/6956688?s=40&v=4",
+          "name": "bunnei",
+          "url": "https://github.com/bunnei"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/344828?s=40&v=4",
-          "name": "mosra",
-          "url": "https://github.com/mosra"
+          "avatar": "https://avatars.githubusercontent.com/u/712067?s=40&v=4",
+          "name": "lioncash",
+          "url": "https://github.com/lioncash"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2510143?s=40&v=4",
-          "name": "corporateshark",
-          "url": "https://github.com/corporateshark"
+          "avatar": "https://avatars.githubusercontent.com/u/26564870?s=40&v=4",
+          "name": "ReinUsesLisp",
+          "url": "https://github.com/ReinUsesLisp"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7506147?s=40&v=4",
-          "name": "dtrebilco",
-          "url": "https://github.com/dtrebilco"
+          "avatar": "https://avatars.githubusercontent.com/u/9658600?s=40&v=4",
+          "name": "liamwhite",
+          "url": "https://github.com/liamwhite"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1749069?s=40&v=4",
-          "name": "l0calh05t",
-          "url": "https://github.com/l0calh05t"
+          "avatar": "https://avatars.githubusercontent.com/u/65777760?s=40&v=4",
+          "name": "zortos293",
+          "url": "https://github.com/zortos293"
         }
       ]
     },
     {
-      "title": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "title": "tdlib/td",
+      "url": "https://github.com/tdlib/td",
+      "description": "Cross-platform library for building Telegram clients",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "73,038",
-      "forks": "8,226",
-      "addStars": "394",
+      "stars": "9,456",
+      "forks": "2,311",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/86886444?s=40&v=4",
-          "name": "Niko1221",
-          "url": "https://github.com/Niko1221"
+          "avatar": "https://avatars.githubusercontent.com/u/22669599?s=40&v=4",
+          "name": "levlam",
+          "url": "https://github.com/levlam"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/77289967?s=40&v=4",
-          "name": "zacharyblasczyk",
-          "url": "https://github.com/zacharyblasczyk"
+          "avatar": "https://avatars.githubusercontent.com/u/2579809?s=40&v=4",
+          "name": "arseny30",
+          "url": "https://github.com/arseny30"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/291151058?s=40&v=4",
-          "name": "RubenTorney",
-          "url": "https://github.com/RubenTorney"
+          "avatar": "https://avatars.githubusercontent.com/u/8152849?s=40&v=4",
+          "name": "FrayxRulez",
+          "url": "https://github.com/FrayxRulez"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1060585?s=40&v=4",
-          "name": "cobra91",
-          "url": "https://github.com/cobra91"
+          "avatar": "https://avatars.githubusercontent.com/u/53928879?s=40&v=4",
+          "name": "AYMENJD",
+          "url": "https://github.com/AYMENJD"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/196535660?s=40&v=4",
-          "name": "MarrasFederico",
-          "url": "https://github.com/MarrasFederico"
+          "avatar": "https://avatars.githubusercontent.com/u/129410215?s=40&v=4",
+          "name": "roundedrectangle",
+          "url": "https://github.com/roundedrectangle"
         }
       ]
     },
@@ -116,7 +116,7 @@
       "description": "Dungeons of Infinity in HD-2D, with a new dungeon every run. One app for many systems with multiplayer support.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "235",
+      "stars": "253",
       "forks": "20",
       "addStars": "49",
       "contributors": [
@@ -148,167 +148,135 @@
       ]
     },
     {
-      "title": "78/xiaozhi-esp32",
-      "url": "https://github.com/78/xiaozhi-esp32",
-      "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
+      "title": "google/flatbuffers",
+      "url": "https://github.com/google/flatbuffers",
+      "description": "FlatBuffers: Memory Efficient Serialization Library",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "35,592",
-      "forks": "8,784",
-      "addStars": "56",
+      "stars": "26,731",
+      "forks": "3,821",
+      "addStars": "5",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4488133?s=40&v=4",
-          "name": "78",
-          "url": "https://github.com/78"
+          "avatar": "https://avatars.githubusercontent.com/u/1477247?s=40&v=4",
+          "name": "dbaileychess",
+          "url": "https://github.com/dbaileychess"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/21034251?s=40&v=4",
-          "name": "goodtft",
-          "url": "https://github.com/goodtft"
+          "avatar": "https://avatars.githubusercontent.com/u/4663648?s=40&v=4",
+          "name": "aardappel",
+          "url": "https://github.com/aardappel"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/66012385?s=40&v=4",
-          "name": "Y1hsiaochunnn",
-          "url": "https://github.com/Y1hsiaochunnn"
+          "avatar": "https://avatars.githubusercontent.com/u/31897320?s=40&v=4",
+          "name": "vglavnyy",
+          "url": "https://github.com/vglavnyy"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/198868291?s=40&v=4",
-          "name": "laride",
-          "url": "https://github.com/laride"
+          "avatar": "https://avatars.githubusercontent.com/u/21367?s=40&v=4",
+          "name": "rw",
+          "url": "https://github.com/rw"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/26250654?s=40&v=4",
+          "name": "mustiikhalil",
+          "url": "https://github.com/mustiikhalil"
         }
       ]
     },
     {
-      "title": "k2-fsa/sherpa-onnx",
-      "url": "https://github.com/k2-fsa/sherpa-onnx",
-      "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
+      "title": "lightgbm-org/LightGBM",
+      "url": "https://github.com/lightgbm-org/LightGBM",
+      "description": "A fast, distributed, high performance gradient boosting (GBT, GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for ranking, classification and many other machine learning tasks.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "17,097",
-      "forks": "2,128",
-      "addStars": "27",
+      "stars": "19,152",
+      "forks": "4,160",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5284924?s=40&v=4",
-          "name": "csukuangfj",
-          "url": "https://github.com/csukuangfj"
+          "avatar": "https://avatars.githubusercontent.com/u/7608904?s=40&v=4",
+          "name": "jameslamb",
+          "url": "https://github.com/jameslamb"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/150865334?s=40&v=4",
-          "name": "Wasser1462",
-          "url": "https://github.com/Wasser1462"
+          "avatar": "https://avatars.githubusercontent.com/u/25141164?s=40&v=4",
+          "name": "StrikerRUS",
+          "url": "https://github.com/StrikerRUS"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11765074?s=40&v=4",
-          "name": "pkufool",
-          "url": "https://github.com/pkufool"
+          "avatar": "https://avatars.githubusercontent.com/u/16040950?s=40&v=4",
+          "name": "guolinke",
+          "url": "https://github.com/guolinke"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/162402244?s=40&v=4",
-          "name": "TranHoaiPhu",
-          "url": "https://github.com/TranHoaiPhu"
+          "avatar": "https://avatars.githubusercontent.com/u/13624043?s=40&v=4",
+          "name": "wxchan",
+          "url": "https://github.com/wxchan"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/70573166?s=40&v=4",
-          "name": "XDcobra",
-          "url": "https://github.com/XDcobra"
+          "avatar": "https://avatars.githubusercontent.com/u/14541765?s=40&v=4",
+          "name": "shiyu1994",
+          "url": "https://github.com/shiyu1994"
         }
       ]
     },
     {
-      "title": "mw00/MayaEngine",
-      "url": "https://github.com/mw00/MayaEngine",
-      "description": "An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own.",
+      "title": "google/benchmark",
+      "url": "https://github.com/google/benchmark",
+      "description": "A microbenchmark support library",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,644",
-      "forks": "724",
-      "addStars": "14",
+      "stars": "10,595",
+      "forks": "1,862",
+      "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/14845178?s=40&v=4",
-          "name": "mw00",
-          "url": "https://github.com/mw00"
+          "avatar": "https://avatars.githubusercontent.com/u/510002?s=40&v=4",
+          "name": "dmah42",
+          "url": "https://github.com/dmah42"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/338662122?s=40&v=4",
-          "name": "needmorevram",
-          "url": "https://github.com/needmorevram"
+          "avatar": "https://avatars.githubusercontent.com/u/1176427?s=40&v=4",
+          "name": "EricWF",
+          "url": "https://github.com/EricWF"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/88600?s=40&v=4",
+          "name": "LebedevRI",
+          "url": "https://github.com/LebedevRI"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8544654?s=40&v=4",
-          "name": "pepuscz",
-          "url": "https://github.com/pepuscz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68546545?s=40&v=4",
-          "name": "alesha-pro",
-          "url": "https://github.com/alesha-pro"
+          "avatar": "https://avatars.githubusercontent.com/u/54248170?s=40&v=4",
+          "name": "nicholasjng",
+          "url": "https://github.com/nicholasjng"
         }
       ]
     },
     {
-      "title": "OHF-Voice/piper1-gpl",
-      "url": "https://github.com/OHF-Voice/piper1-gpl",
-      "description": "Fast and local neural text-to-speech engine",
+      "title": "wolfpld/tracy",
+      "url": "https://github.com/wolfpld/tracy",
+      "description": "Frame profiler",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "6,883",
-      "forks": "764",
-      "addStars": "18",
+      "stars": "17,370",
+      "forks": "1,226",
+      "addStars": "13",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2743976?s=40&v=4",
-          "name": "synesthesiam",
-          "url": "https://github.com/synesthesiam"
+          "avatar": "https://avatars.githubusercontent.com/u/600573?s=40&v=4",
+          "name": "wolfpld",
+          "url": "https://github.com/wolfpld"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/526886?s=40&v=4",
+          "name": "slomp",
+          "url": "https://github.com/slomp"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8997814?s=40&v=4",
-          "name": "IhorShevchuk",
-          "url": "https://github.com/IhorShevchuk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/201237731?s=40&v=4",
-          "name": "RobertasTa",
-          "url": "https://github.com/RobertasTa"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/84630851?s=40&v=4",
-          "name": "ANDROIDHASSAN",
-          "url": "https://github.com/ANDROIDHASSAN"
-        }
-      ]
-    },
-    {
-      "title": "ClickHouse/ClickHouse",
-      "url": "https://github.com/ClickHouse/ClickHouse",
-      "description": "ClickHouse® is a real-time analytics database management system",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "51,880",
-      "forks": "9,576",
-      "addStars": "22",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18581488?s=40&v=4",
-          "name": "alexey-milovidov",
-          "url": "https://github.com/alexey-milovidov"
+          "avatar": "https://avatars.githubusercontent.com/u/6024225?s=40&v=4",
+          "name": "Lectem",
+          "url": "https://github.com/Lectem"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -316,56 +284,221 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/270696204?s=40&v=4",
-          "name": "groeneai",
-          "url": "https://github.com/groeneai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/664253?s=40&v=4",
-          "name": "Algunenano",
-          "url": "https://github.com/Algunenano"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3684697?s=40&v=4",
-          "name": "alesapin",
-          "url": "https://github.com/alesapin"
+          "avatar": "https://avatars.githubusercontent.com/u/1794388?s=40&v=4",
+          "name": "YaLTeR",
+          "url": "https://github.com/YaLTeR"
         }
       ]
     },
     {
-      "title": "colmap/colmap",
-      "url": "https://github.com/colmap/colmap",
-      "description": "COLMAP - Structure-from-Motion and Multi-View Stereo",
+      "title": "meshtastic/firmware",
+      "url": "https://github.com/meshtastic/firmware",
+      "description": "The official firmware for Meshtastic, an open-source, off-grid mesh communication system.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,605",
-      "forks": "2,294",
-      "addStars": "6",
+      "stars": "8,876",
+      "forks": "3,073",
+      "addStars": "48",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/134307?s=40&v=4",
-          "name": "ahojnnes",
-          "url": "https://github.com/ahojnnes"
+          "avatar": "https://avatars.githubusercontent.com/u/9000580?s=40&v=4",
+          "name": "thebentern",
+          "url": "https://github.com/thebentern"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/27623481?s=40&v=4",
-          "name": "B1ueber2y",
-          "url": "https://github.com/B1ueber2y"
+          "avatar": "https://avatars.githubusercontent.com/u/225513?s=40&v=4",
+          "name": "geeksville",
+          "url": "https://github.com/geeksville"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/15985472?s=40&v=4",
-          "name": "sarlinpe",
-          "url": "https://github.com/sarlinpe"
+          "avatar": "https://avatars.githubusercontent.com/u/25002?s=40&v=4",
+          "name": "caveman99",
+          "url": "https://github.com/caveman99"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/132809511?s=40&v=4",
-          "name": "Afloat16",
-          "url": "https://github.com/Afloat16"
+          "avatar": "https://avatars.githubusercontent.com/u/12804989?s=40&v=4",
+          "name": "mc-hamster",
+          "url": "https://github.com/mc-hamster"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/271219501?s=40&v=4",
-          "name": "fringehush-gif",
-          "url": "https://github.com/fringehush-gif"
+          "avatar": "https://avatars.githubusercontent.com/u/5630967?s=40&v=4",
+          "name": "jp-bennett",
+          "url": "https://github.com/jp-bennett"
+        }
+      ]
+    },
+    {
+      "title": "tensorflow/tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "200,560",
+      "forks": "76,860",
+      "addStars": "43",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17151892?s=40&v=4",
+          "name": "tensorflower-gardener",
+          "url": "https://github.com/tensorflower-gardener"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1174378?s=40&v=4",
+          "name": "ezhulenev",
+          "url": "https://github.com/ezhulenev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14309772?s=40&v=4",
+          "name": "akuegel",
+          "url": "https://github.com/akuegel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/348932?s=40&v=4",
+          "name": "hawkinsp",
+          "url": "https://github.com/hawkinsp"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/323199?s=40&v=4",
+          "name": "mihaimaruseac",
+          "url": "https://github.com/mihaimaruseac"
+        }
+      ]
+    },
+    {
+      "title": "shader-slang/slang",
+      "url": "https://github.com/shader-slang/slang",
+      "description": "Making it easier to work with shaders",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "5,947",
+      "forks": "564",
+      "addStars": "8",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2652293?s=40&v=4",
+          "name": "csyonghe",
+          "url": "https://github.com/csyonghe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14912361?s=40&v=4",
+          "name": "jsmall-zzz",
+          "url": "https://github.com/jsmall-zzz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/82421531?s=40&v=4",
+          "name": "jkwak-work",
+          "url": "https://github.com/jkwak-work"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/857308?s=40&v=4",
+          "name": "expipiplus1",
+          "url": "https://github.com/expipiplus1"
+        }
+      ]
+    },
+    {
+      "title": "scottbez1/smartknob",
+      "url": "https://github.com/scottbez1/smartknob",
+      "description": "Haptic input knob with software-defined endstops and virtual detents",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "22,535",
+      "forks": "1,306",
+      "addStars": "21",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/414890?s=40&v=4",
+          "name": "scottbez1",
+          "url": "https://github.com/scottbez1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/527924?s=40&v=4",
+          "name": "christophgysin",
+          "url": "https://github.com/christophgysin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/686579?s=40&v=4",
+          "name": "Kagee",
+          "url": "https://github.com/Kagee"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1392296?s=40&v=4",
+          "name": "CrosseyeJack",
+          "url": "https://github.com/CrosseyeJack"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2124392?s=40&v=4",
+          "name": "baku89",
+          "url": "https://github.com/baku89"
+        }
+      ]
+    },
+    {
+      "title": "MaaAssistantArknights/MaaAssistantArknights",
+      "url": "https://github.com/MaaAssistantArknights/MaaAssistantArknights",
+      "description": "《明日方舟》小助手，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "25,391",
+      "forks": "3,056",
+      "addStars": "21",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18511905?s=40&v=4",
+          "name": "MistEO",
+          "url": "https://github.com/MistEO"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/99072975?s=40&v=4",
+          "name": "ABA2396",
+          "url": "https://github.com/ABA2396"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/102887808?s=40&v=4",
+          "name": "status102",
+          "url": "https://github.com/status102"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56174894?s=40&v=4",
+          "name": "Constrat",
+          "url": "https://github.com/Constrat"
+        }
+      ]
+    },
+    {
+      "title": "unicode-org/icu",
+      "url": "https://github.com/unicode-org/icu",
+      "description": "The home of the ICU project source code.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "3,675",
+      "forks": "981",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14851107?s=40&v=4",
+          "name": "grhoten",
+          "url": "https://github.com/grhoten"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12720407?s=40&v=4",
+          "name": "markusicu",
+          "url": "https://github.com/markusicu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/855219?s=40&v=4",
+          "name": "srl295",
+          "url": "https://github.com/srl295"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1046529?s=40&v=4",
+          "name": "poulsbo",
+          "url": "https://github.com/poulsbo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5431140?s=40&v=4",
+          "name": "yumaoka",
+          "url": "https://github.com/yumaoka"
         }
       ]
     }

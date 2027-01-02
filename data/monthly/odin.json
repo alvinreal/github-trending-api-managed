@@ -2,7 +2,7 @@
   "title": "GitHub Odin Languages Monthly Trending",
   "description": "Monthly Trending of Odin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "odin-lang/Odin",
@@ -10,8 +10,8 @@
       "description": "Odin Programming Language",
       "language": "Odin",
       "languageColor": "#60AFFE",
-      "stars": "12,661",
-      "forks": "1,219",
+      "stars": "12,662",
+      "forks": "1,221",
       "addStars": "255",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "A simple Markdown viewer for reading .md files",
       "language": "Odin",
       "languageColor": "#60AFFE",
-      "stars": "3,247",
-      "forks": "161",
+      "stars": "3,249",
+      "forks": "162",
       "addStars": "266",
       "contributors": [
         {

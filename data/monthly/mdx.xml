@@ -3,7 +3,7 @@
     <title>GitHub Mdx Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Mdx Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>magicuidesign/magicui</title>
       <link>https://github.com/magicuidesign/magicui</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/magicuidesign/magicui</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>25,059</stars>
+      <stars>25,065</stars>
       <forks>1,444</forks>
       <addStars>1,328</addStars>
       <contributors>
@@ -44,8 +44,8 @@
       <guid>https://github.com/huggingface/agents-course</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>37,593</stars>
-      <forks>2,704</forks>
+      <stars>37,615</stars>
+      <forks>2,707</forks>
       <addStars>1,968</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/cloudflare/cloudflare-docs</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>5,645</stars>
-      <forks>17,977</forks>
+      <stars>5,646</stars>
+      <forks>17,980</forks>
       <addStars>128</addStars>
       <contributors>
         <contributor>
@@ -121,7 +121,7 @@
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
       <stars>480</stars>
-      <forks>2,945</forks>
+      <forks>2,946</forks>
       <addStars>21</addStars>
       <contributors>
         <contributor>
@@ -143,280 +143,6 @@
           <avatar>https://avatars.githubusercontent.com/u/44557882?s=40&amp;v=4</avatar>
           <name>katmayb</name>
           <url>https://github.com/katmayb</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>langfuse/langfuse-docs</title>
-      <link>https://github.com/langfuse/langfuse-docs</link>
-      <description>🪢 Open source agent evals &amp; observability: Trace, evaluate, and improve LLM applications with one open platform.</description>
-      <guid>https://github.com/langfuse/langfuse-docs</guid>
-      <language>MDX</language>
-      <languageColor>#fcb32c</languageColor>
-      <stars>274</stars>
-      <forks>413</forks>
-      <addStars>14</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2834609?s=40&amp;v=4</avatar>
-          <name>marcklingen</name>
-          <url>https://github.com/marcklingen</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4</avatar>
-          <name>actions-user</name>
-          <url>https://github.com/actions-user</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/48529566?s=40&amp;v=4</avatar>
-          <name>jannikmaierhoefer</name>
-          <url>https://github.com/jannikmaierhoefer</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
-          <name>cursoragent</name>
-          <url>https://github.com/cursoragent</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>Pannoniae/rex</title>
-      <link>https://github.com/Pannoniae/rex</link>
-      <description>Repository for REX/M2EX for Rome: Total War and Medieval II: Total War.</description>
-      <guid>https://github.com/Pannoniae/rex</guid>
-      <language>MDX</language>
-      <languageColor>#fcb32c</languageColor>
-      <stars>312</stars>
-      <forks>15</forks>
-      <addStars>38</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/337287851?s=40&amp;v=4</avatar>
-          <name>arthurmorgan42</name>
-          <url>https://github.com/arthurmorgan42</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25565223?s=40&amp;v=4</avatar>
-          <name>Pannoniae</name>
-          <url>https://github.com/Pannoniae</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/14143366?s=40&amp;v=4</avatar>
-          <name>Tafferwocky</name>
-          <url>https://github.com/Tafferwocky</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>thedaviddias/llms-txt-hub</title>
-      <link>https://github.com/thedaviddias/llms-txt-hub</link>
-      <description>🤖 The largest directory for AI-ready documentation and tools implementing the proposed llms.txt standard</description>
-      <guid>https://github.com/thedaviddias/llms-txt-hub</guid>
-      <language>MDX</language>
-      <languageColor>#fcb32c</languageColor>
-      <stars>950</stars>
-      <forks>1,963</forks>
-      <addStars>17</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/237229?s=40&amp;v=4</avatar>
-          <name>thedaviddias</name>
-          <url>https://github.com/thedaviddias</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/175533627?s=40&amp;v=4</avatar>
-          <name>blureshot</name>
-          <url>https://github.com/blureshot</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/279631235?s=40&amp;v=4</avatar>
-          <name>jeremy665</name>
-          <url>https://github.com/jeremy665</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>apache/doris-website</title>
-      <link>https://github.com/apache/doris-website</link>
-      <description>Apache Doris Website</description>
-      <guid>https://github.com/apache/doris-website</guid>
-      <language>MDX</language>
-      <languageColor>#fcb32c</languageColor>
-      <stars>140</stars>
-      <forks>499</forks>
-      <addStars>2</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2899462?s=40&amp;v=4</avatar>
-          <name>morningman</name>
-          <url>https://github.com/morningman</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/139741991?s=40&amp;v=4</avatar>
-          <name>KassieZ</name>
-          <url>https://github.com/KassieZ</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/820301?s=40&amp;v=4</avatar>
-          <name>hf200012</name>
-          <url>https://github.com/hf200012</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3947648?s=40&amp;v=4</avatar>
-          <name>boluor</name>
-          <url>https://github.com/boluor</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>withastro/docs</title>
-      <link>https://github.com/withastro/docs</link>
-      <description>Astro documentation</description>
-      <guid>https://github.com/withastro/docs</guid>
-      <language>MDX</language>
-      <languageColor>#fcb32c</languageColor>
-      <stars>1,719</stars>
-      <forks>1,983</forks>
-      <addStars>16</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/61414485?s=40&amp;v=4</avatar>
-          <name>yanthomasdev</name>
-          <url>https://github.com/yanthomasdev</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5098874?s=40&amp;v=4</avatar>
-          <name>sarah11918</name>
-          <url>https://github.com/sarah11918</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59021693?s=40&amp;v=4</avatar>
-          <name>ArmandPhilippot</name>
-          <url>https://github.com/ArmandPhilippot</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/39112954?s=40&amp;v=4</avatar>
-          <name>jsparkdev</name>
-          <url>https://github.com/jsparkdev</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/357379?s=40&amp;v=4</avatar>
-          <name>delucis</name>
-          <url>https://github.com/delucis</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>getsentry/sentry-docs</title>
-      <link>https://github.com/getsentry/sentry-docs</link>
-      <description>Sentry's documentation (and tools to build it)</description>
-      <guid>https://github.com/getsentry/sentry-docs</guid>
-      <language>MDX</language>
-      <languageColor>#fcb32c</languageColor>
-      <stars>457</stars>
-      <forks>1,710</forks>
-      <addStars>7</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/23610?s=40&amp;v=4</avatar>
-          <name>dcramer</name>
-          <url>https://github.com/dcramer</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/26800704?s=40&amp;v=4</avatar>
-          <name>lizokm</name>
-          <url>https://github.com/lizokm</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1633368?s=40&amp;v=4</avatar>
-          <name>bruno-garcia</name>
-          <url>https://github.com/bruno-garcia</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>huggingface/course</title>
-      <link>https://github.com/huggingface/course</link>
-      <description>The Hugging Face course on Transformers</description>
-      <guid>https://github.com/huggingface/course</guid>
-      <language>MDX</language>
-      <languageColor>#fcb32c</languageColor>
-      <stars>4,490</stars>
-      <forks>1,526</forks>
-      <addStars>89</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/26859204?s=40&amp;v=4</avatar>
-          <name>lewtun</name>
-          <url>https://github.com/lewtun</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5528894?s=40&amp;v=4</avatar>
-          <name>kambizG</name>
-          <url>https://github.com/kambizG</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19620375?s=40&amp;v=4</avatar>
-          <name>burtenshaw</name>
-          <url>https://github.com/burtenshaw</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17560478?s=40&amp;v=4</avatar>
-          <name>artyomboyko</name>
-          <url>https://github.com/artyomboyko</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/66115008?s=40&amp;v=4</avatar>
-          <name>eduard-balamatiuc</name>
-          <url>https://github.com/eduard-balamatiuc</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>Comfy-Org/docs</title>
-      <link>https://github.com/Comfy-Org/docs</link>
-      <description>Documentation for ComfyUI</description>
-      <guid>https://github.com/Comfy-Org/docs</guid>
-      <language>MDX</language>
-      <languageColor>#fcb32c</languageColor>
-      <stars>342</stars>
-      <forks>238</forks>
-      <addStars>18</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/192523189?s=40&amp;v=4</avatar>
-          <name>comfyui-wiki</name>
-          <url>https://github.com/comfyui-wiki</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7741082?s=40&amp;v=4</avatar>
-          <name>mattmillerai</name>
-          <url>https://github.com/mattmillerai</url>
         </contributor>
       </contributors>
     </item>
@@ -450,6 +176,77 @@
           <avatar>https://avatars.githubusercontent.com/u/75003086?s=40&amp;v=4</avatar>
           <name>ZYJLiu</name>
           <url>https://github.com/ZYJLiu</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>langfuse/langfuse-docs</title>
+      <link>https://github.com/langfuse/langfuse-docs</link>
+      <description>🪢 Open source agent evals &amp; observability: Trace, evaluate, and improve LLM applications with one open platform.</description>
+      <guid>https://github.com/langfuse/langfuse-docs</guid>
+      <language>MDX</language>
+      <languageColor>#fcb32c</languageColor>
+      <stars>274</stars>
+      <forks>415</forks>
+      <addStars>14</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2834609?s=40&amp;v=4</avatar>
+          <name>marcklingen</name>
+          <url>https://github.com/marcklingen</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4</avatar>
+          <name>actions-user</name>
+          <url>https://github.com/actions-user</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/48529566?s=40&amp;v=4</avatar>
+          <name>jannikmaierhoefer</name>
+          <url>https://github.com/jannikmaierhoefer</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
+          <name>cursoragent</name>
+          <url>https://github.com/cursoragent</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>thedaviddias/llms-txt-hub</title>
+      <link>https://github.com/thedaviddias/llms-txt-hub</link>
+      <description>🤖 The largest directory for AI-ready documentation and tools implementing the proposed llms.txt standard</description>
+      <guid>https://github.com/thedaviddias/llms-txt-hub</guid>
+      <language>MDX</language>
+      <languageColor>#fcb32c</languageColor>
+      <stars>950</stars>
+      <forks>1,966</forks>
+      <addStars>17</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/237229?s=40&amp;v=4</avatar>
+          <name>thedaviddias</name>
+          <url>https://github.com/thedaviddias</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/175533627?s=40&amp;v=4</avatar>
+          <name>blureshot</name>
+          <url>https://github.com/blureshot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/279631235?s=40&amp;v=4</avatar>
+          <name>jeremy665</name>
+          <url>https://github.com/jeremy665</url>
         </contributor>
       </contributors>
     </item>
@@ -492,35 +289,96 @@
       </contributors>
     </item>
     <item>
-      <title>npm/documentation</title>
-      <link>https://github.com/npm/documentation</link>
-      <description>Documentation for the npm registry, website, and command-line interface.</description>
-      <guid>https://github.com/npm/documentation</guid>
+      <title>withastro/docs</title>
+      <link>https://github.com/withastro/docs</link>
+      <description>Astro documentation</description>
+      <guid>https://github.com/withastro/docs</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>765</stars>
-      <forks>4,378</forks>
-      <addStars>23</addStars>
+      <stars>1,719</stars>
+      <forks>1,983</forks>
+      <addStars>16</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/105249312?s=40&amp;v=4</avatar>
-          <name>npm-cli-bot</name>
-          <url>https://github.com/npm-cli-bot</url>
+          <avatar>https://avatars.githubusercontent.com/u/61414485?s=40&amp;v=4</avatar>
+          <name>yanthomasdev</name>
+          <url>https://github.com/yanthomasdev</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/542108?s=40&amp;v=4</avatar>
-          <name>lukekarrys</name>
-          <url>https://github.com/lukekarrys</url>
+          <avatar>https://avatars.githubusercontent.com/u/5098874?s=40&amp;v=4</avatar>
+          <name>sarah11918</name>
+          <url>https://github.com/sarah11918</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/498775?s=40&amp;v=4</avatar>
-          <name>MylesBorins</name>
-          <url>https://github.com/MylesBorins</url>
+          <avatar>https://avatars.githubusercontent.com/u/59021693?s=40&amp;v=4</avatar>
+          <name>ArmandPhilippot</name>
+          <url>https://github.com/ArmandPhilippot</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/36607?s=40&amp;v=4</avatar>
-          <name>wraithgar</name>
-          <url>https://github.com/wraithgar</url>
+          <avatar>https://avatars.githubusercontent.com/u/39112954?s=40&amp;v=4</avatar>
+          <name>jsparkdev</name>
+          <url>https://github.com/jsparkdev</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/357379?s=40&amp;v=4</avatar>
+          <name>delucis</name>
+          <url>https://github.com/delucis</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>Comfy-Org/docs</title>
+      <link>https://github.com/Comfy-Org/docs</link>
+      <description>Documentation for ComfyUI</description>
+      <guid>https://github.com/Comfy-Org/docs</guid>
+      <language>MDX</language>
+      <languageColor>#fcb32c</languageColor>
+      <stars>342</stars>
+      <forks>238</forks>
+      <addStars>18</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/192523189?s=40&amp;v=4</avatar>
+          <name>comfyui-wiki</name>
+          <url>https://github.com/comfyui-wiki</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7741082?s=40&amp;v=4</avatar>
+          <name>mattmillerai</name>
+          <url>https://github.com/mattmillerai</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>getsentry/sentry-docs</title>
+      <link>https://github.com/getsentry/sentry-docs</link>
+      <description>Sentry's documentation (and tools to build it)</description>
+      <guid>https://github.com/getsentry/sentry-docs</guid>
+      <language>MDX</language>
+      <languageColor>#fcb32c</languageColor>
+      <stars>457</stars>
+      <forks>1,710</forks>
+      <addStars>7</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/23610?s=40&amp;v=4</avatar>
+          <name>dcramer</name>
+          <url>https://github.com/dcramer</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/26800704?s=40&amp;v=4</avatar>
+          <name>lizokm</name>
+          <url>https://github.com/lizokm</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1633368?s=40&amp;v=4</avatar>
+          <name>bruno-garcia</name>
+          <url>https://github.com/bruno-garcia</url>
         </contributor>
       </contributors>
     </item>
@@ -531,7 +389,7 @@
       <guid>https://github.com/react/react-native-website</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>2,174</stars>
+      <stars>2,175</stars>
       <forks>6,428</forks>
       <addStars>5</addStars>
       <contributors>
@@ -554,6 +412,39 @@
           <avatar>https://avatars.githubusercontent.com/u/3001957?s=40&amp;v=4</avatar>
           <name>cortinico</name>
           <url>https://github.com/cortinico</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>npm/documentation</title>
+      <link>https://github.com/npm/documentation</link>
+      <description>Documentation for the npm registry, website, and command-line interface.</description>
+      <guid>https://github.com/npm/documentation</guid>
+      <language>MDX</language>
+      <languageColor>#fcb32c</languageColor>
+      <stars>766</stars>
+      <forks>4,379</forks>
+      <addStars>23</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/105249312?s=40&amp;v=4</avatar>
+          <name>npm-cli-bot</name>
+          <url>https://github.com/npm-cli-bot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/542108?s=40&amp;v=4</avatar>
+          <name>lukekarrys</name>
+          <url>https://github.com/lukekarrys</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/498775?s=40&amp;v=4</avatar>
+          <name>MylesBorins</name>
+          <url>https://github.com/MylesBorins</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/36607?s=40&amp;v=4</avatar>
+          <name>wraithgar</name>
+          <url>https://github.com/wraithgar</url>
         </contributor>
       </contributors>
     </item>
@@ -630,7 +521,7 @@
       <guid>https://github.com/openui/open-ui</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>4,591</stars>
+      <stars>4,592</stars>
       <forks>235</forks>
       <addStars>45</addStars>
       <contributors>
@@ -662,13 +553,89 @@
       </contributors>
     </item>
     <item>
+      <title>react-native-elements/react-native-elements</title>
+      <link>https://github.com/react-native-elements/react-native-elements</link>
+      <description>Cross-Platform React Native UI Toolkit</description>
+      <guid>https://github.com/react-native-elements/react-native-elements</guid>
+      <language>MDX</language>
+      <languageColor>#fcb32c</languageColor>
+      <stars>25,881</stars>
+      <forks>4,638</forks>
+      <addStars>36</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5962998?s=40&amp;v=4</avatar>
+          <name>iRoachie</name>
+          <url>https://github.com/iRoachie</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/55053424?s=40&amp;v=4</avatar>
+          <name>arpitBhalla</name>
+          <url>https://github.com/arpitBhalla</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7840686?s=40&amp;v=4</avatar>
+          <name>Monte9</name>
+          <url>https://github.com/Monte9</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1857282?s=40&amp;v=4</avatar>
+          <name>dabit3</name>
+          <url>https://github.com/dabit3</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/37510403?s=40&amp;v=4</avatar>
+          <name>react-native-elements-ci</name>
+          <url>https://github.com/react-native-elements-ci</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>huggingface/course</title>
+      <link>https://github.com/huggingface/course</link>
+      <description>The Hugging Face course on Transformers</description>
+      <guid>https://github.com/huggingface/course</guid>
+      <language>MDX</language>
+      <languageColor>#fcb32c</languageColor>
+      <stars>4,489</stars>
+      <forks>1,526</forks>
+      <addStars>89</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/26859204?s=40&amp;v=4</avatar>
+          <name>lewtun</name>
+          <url>https://github.com/lewtun</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5528894?s=40&amp;v=4</avatar>
+          <name>kambizG</name>
+          <url>https://github.com/kambizG</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19620375?s=40&amp;v=4</avatar>
+          <name>burtenshaw</name>
+          <url>https://github.com/burtenshaw</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17560478?s=40&amp;v=4</avatar>
+          <name>artyomboyko</name>
+          <url>https://github.com/artyomboyko</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/66115008?s=40&amp;v=4</avatar>
+          <name>eduard-balamatiuc</name>
+          <url>https://github.com/eduard-balamatiuc</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>discord/discord-api-docs</title>
       <link>https://github.com/discord/discord-api-docs</link>
       <description>Official Discord Developer Docs</description>
       <guid>https://github.com/discord/discord-api-docs</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>6,557</stars>
+      <stars>6,558</stars>
       <forks>1,408</forks>
       <addStars>29</addStars>
       <contributors>
@@ -700,40 +667,35 @@
       </contributors>
     </item>
     <item>
-      <title>react-native-elements/react-native-elements</title>
-      <link>https://github.com/react-native-elements/react-native-elements</link>
-      <description>Cross-Platform React Native UI Toolkit</description>
-      <guid>https://github.com/react-native-elements/react-native-elements</guid>
+      <title>Pannoniae/rex</title>
+      <link>https://github.com/Pannoniae/rex</link>
+      <description>Repository for REX/M2EX for Rome: Total War and Medieval II: Total War.</description>
+      <guid>https://github.com/Pannoniae/rex</guid>
       <language>MDX</language>
       <languageColor>#fcb32c</languageColor>
-      <stars>25,881</stars>
-      <forks>4,639</forks>
-      <addStars>36</addStars>
+      <stars>312</stars>
+      <forks>15</forks>
+      <addStars>38</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5962998?s=40&amp;v=4</avatar>
-          <name>iRoachie</name>
-          <url>https://github.com/iRoachie</url>
+          <avatar>https://avatars.githubusercontent.com/u/337287851?s=40&amp;v=4</avatar>
+          <name>arthurmorgan42</name>
+          <url>https://github.com/arthurmorgan42</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/55053424?s=40&amp;v=4</avatar>
-          <name>arpitBhalla</name>
-          <url>https://github.com/arpitBhalla</url>
+          <avatar>https://avatars.githubusercontent.com/u/25565223?s=40&amp;v=4</avatar>
+          <name>Pannoniae</name>
+          <url>https://github.com/Pannoniae</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7840686?s=40&amp;v=4</avatar>
-          <name>Monte9</name>
-          <url>https://github.com/Monte9</url>
+          <avatar>https://avatars.githubusercontent.com/u/14143366?s=40&amp;v=4</avatar>
+          <name>Tafferwocky</name>
+          <url>https://github.com/Tafferwocky</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1857282?s=40&amp;v=4</avatar>
-          <name>dabit3</name>
-          <url>https://github.com/dabit3</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/37510403?s=40&amp;v=4</avatar>
-          <name>react-native-elements-ci</name>
-          <url>https://github.com/react-native-elements-ci</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
       </contributors>
     </item>
@@ -757,6 +719,44 @@
           <avatar>https://avatars.githubusercontent.com/u/23616154?s=40&amp;v=4</avatar>
           <name>JimMadge</name>
           <url>https://github.com/JimMadge</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>hashicorp/web-unified-docs</title>
+      <link>https://github.com/hashicorp/web-unified-docs</link>
+      <description>Hashicorp Unified Docs</description>
+      <guid>https://github.com/hashicorp/web-unified-docs</guid>
+      <language>MDX</language>
+      <languageColor>#fcb32c</languageColor>
+      <stars>101</stars>
+      <forks>327</forks>
+      <addStars>5</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/62622282?s=40&amp;v=4</avatar>
+          <name>hashibot-web</name>
+          <url>https://github.com/hashibot-web</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/62406755?s=40&amp;v=4</avatar>
+          <name>schavis</name>
+          <url>https://github.com/schavis</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/47586768?s=40&amp;v=4</avatar>
+          <name>trujillo-adam</name>
+          <url>https://github.com/trujillo-adam</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/26799583?s=40&amp;v=4</avatar>
+          <name>aimeeu</name>
+          <url>https://github.com/aimeeu</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/76443935?s=40&amp;v=4</avatar>
+          <name>Dan-Heath</name>
+          <url>https://github.com/Dan-Heath</url>
         </contributor>
       </contributors>
     </item>

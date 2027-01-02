@@ -3,7 +3,7 @@
     <title>GitHub Scss Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Scss Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>academicpages/academicpages.github.io</title>
       <link>https://github.com/academicpages/academicpages.github.io</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/academicpages/academicpages.github.io</guid>
       <language>SCSS</language>
       <languageColor>#c6538c</languageColor>
-      <stars>17,918</stars>
-      <forks>10,513</forks>
+      <stars>17,919</stars>
+      <forks>10,512</forks>
       <addStars>4</addStars>
       <contributors>
         <contributor>
@@ -43,73 +43,73 @@
       </contributors>
     </item>
     <item>
-      <title>jax-ml/scaling-book</title>
-      <link>https://github.com/jax-ml/scaling-book</link>
-      <description>Home for "How To Scale Your Model", a short blog-style textbook about scaling LLMs on TPUs</description>
-      <guid>https://github.com/jax-ml/scaling-book</guid>
+      <title>selectize/selectize.js</title>
+      <link>https://github.com/selectize/selectize.js</link>
+      <description>Selectize is the hybrid of a textbox and &lt;select&gt; box. It's jQuery based, and it has autocomplete and native-feeling keyboard navigation; useful for tagging, contact lists, etc.</description>
+      <guid>https://github.com/selectize/selectize.js</guid>
       <language>SCSS</language>
       <languageColor>#c6538c</languageColor>
-      <stars>1,641</stars>
-      <forks>228</forks>
-      <addStars>1</addStars>
+      <stars>12,991</stars>
+      <forks>3,423</forks>
+      <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/28993550?s=40&amp;v=4</avatar>
-          <name>jacobaustin123</name>
-          <url>https://github.com/jacobaustin123</url>
+          <avatar>https://avatars.githubusercontent.com/u/118480?s=40&amp;v=4</avatar>
+          <name>brianreavis</name>
+          <url>https://github.com/brianreavis</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/5329119?s=40&amp;v=4</avatar>
+          <name>risadams</name>
+          <url>https://github.com/risadams</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/243654771?s=40&amp;v=4</avatar>
-          <name>jaustin-ant</name>
-          <url>https://github.com/jaustin-ant</url>
+          <avatar>https://avatars.githubusercontent.com/u/949482?s=40&amp;v=4</avatar>
+          <name>joallard</name>
+          <url>https://github.com/joallard</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/107178?s=40&amp;v=4</avatar>
-          <name>fedelebron</name>
-          <url>https://github.com/fedelebron</url>
+          <avatar>https://avatars.githubusercontent.com/u/49644785?s=40&amp;v=4</avatar>
+          <name>fabienwnklr</name>
+          <url>https://github.com/fabienwnklr</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>jonico/awesome-runners</title>
-      <link>https://github.com/jonico/awesome-runners</link>
-      <description>A curated list of awesome self-hosted GitHub Action runners in a large comparison matrix</description>
-      <guid>https://github.com/jonico/awesome-runners</guid>
+      <title>material-components/material-web</title>
+      <link>https://github.com/material-components/material-web</link>
+      <description>Material Design Web Components</description>
+      <guid>https://github.com/material-components/material-web</guid>
       <language>SCSS</language>
       <languageColor>#c6538c</languageColor>
-      <stars>920</stars>
-      <forks>101</forks>
-      <addStars>0</addStars>
+      <stars>11,589</stars>
+      <forks>1,189</forks>
+      <addStars>4</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1872314?s=40&amp;v=4</avatar>
-          <name>jonico</name>
-          <url>https://github.com/jonico</url>
+          <avatar>https://avatars.githubusercontent.com/u/34382620?s=40&amp;v=4</avatar>
+          <name>asyncliz</name>
+          <url>https://github.com/asyncliz</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1414733?s=40&amp;v=4</avatar>
-          <name>blueeon</name>
-          <url>https://github.com/blueeon</url>
+          <avatar>https://avatars.githubusercontent.com/u/46725?s=40&amp;v=4</avatar>
+          <name>dfreedm</name>
+          <url>https://github.com/dfreedm</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/165138458?s=40&amp;v=4</avatar>
-          <name>GitPusher99</name>
-          <url>https://github.com/GitPusher99</url>
+          <avatar>https://avatars.githubusercontent.com/u/59487319?s=40&amp;v=4</avatar>
+          <name>material-web-copybara</name>
+          <url>https://github.com/material-web-copybara</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/72347897?s=40&amp;v=4</avatar>
-          <name>gohoski</name>
-          <url>https://github.com/gohoski</url>
+          <avatar>https://avatars.githubusercontent.com/u/15639815?s=40&amp;v=4</avatar>
+          <name>tedium-bot</name>
+          <url>https://github.com/tedium-bot</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9354142?s=40&amp;v=4</avatar>
-          <name>alifhughes</name>
-          <url>https://github.com/alifhughes</url>
+          <avatar>https://avatars.githubusercontent.com/u/48894?s=40&amp;v=4</avatar>
+          <name>aomarks</name>
+          <url>https://github.com/aomarks</url>
         </contributor>
       </contributors>
     </item>
@@ -186,39 +186,6 @@
           <avatar>https://avatars.githubusercontent.com/u/1696148?s=40&amp;v=4</avatar>
           <name>bgcngm</name>
           <url>https://github.com/bgcngm</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>catppuccin/discord</title>
-      <link>https://github.com/catppuccin/discord</link>
-      <description>🎮 Soothing pastel theme for Discord</description>
-      <guid>https://github.com/catppuccin/discord</guid>
-      <language>SCSS</language>
-      <languageColor>#c6538c</languageColor>
-      <stars>1,481</stars>
-      <forks>192</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/53945697?s=40&amp;v=4</avatar>
-          <name>ToxicAven</name>
-          <url>https://github.com/ToxicAven</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/79978224?s=40&amp;v=4</avatar>
-          <name>nekowinston</name>
-          <url>https://github.com/nekowinston</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/102488279?s=40&amp;v=4</avatar>
-          <name>AnubisNekhet</name>
-          <url>https://github.com/AnubisNekhet</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/72592921?s=40&amp;v=4</avatar>
-          <name>WitherCubes</name>
-          <url>https://github.com/WitherCubes</url>
         </contributor>
       </contributors>
     </item>

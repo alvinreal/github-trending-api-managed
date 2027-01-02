@@ -3,7 +3,7 @@
     <title>GitHub Elixir Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Elixir Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>elixir-lang/elixir</title>
       <link>https://github.com/elixir-lang/elixir</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/elixir-lang/elixir</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>26,839</stars>
+      <stars>26,841</stars>
       <forks>3,567</forks>
       <addStars>196</addStars>
       <contributors>
@@ -49,7 +49,7 @@
       <guid>https://github.com/plausible/analytics</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>30,295</stars>
+      <stars>30,297</stars>
       <forks>1,994</forks>
       <addStars>380</addStars>
       <contributors>
@@ -72,39 +72,6 @@
           <avatar>https://avatars.githubusercontent.com/u/56999674?s=40&amp;v=4</avatar>
           <name>RobertJoonas</name>
           <url>https://github.com/RobertJoonas</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>teslamate-org/teslamate</title>
-      <link>https://github.com/teslamate-org/teslamate</link>
-      <description>A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]</description>
-      <guid>https://github.com/teslamate-org/teslamate</guid>
-      <language>Elixir</language>
-      <languageColor>#8847B9</languageColor>
-      <stars>9,487</stars>
-      <forks>1,074</forks>
-      <addStars>161</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8999358?s=40&amp;v=4</avatar>
-          <name>adriankumpf</name>
-          <url>https://github.com/adriankumpf</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16510328?s=40&amp;v=4</avatar>
-          <name>JakobLichterfeld</name>
-          <url>https://github.com/JakobLichterfeld</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2990373?s=40&amp;v=4</avatar>
-          <name>swiffer</name>
-          <url>https://github.com/swiffer</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
         </contributor>
       </contributors>
     </item>
@@ -147,13 +114,46 @@
       </contributors>
     </item>
     <item>
+      <title>teslamate-org/teslamate</title>
+      <link>https://github.com/teslamate-org/teslamate</link>
+      <description>A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]</description>
+      <guid>https://github.com/teslamate-org/teslamate</guid>
+      <language>Elixir</language>
+      <languageColor>#8847B9</languageColor>
+      <stars>9,489</stars>
+      <forks>1,073</forks>
+      <addStars>161</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8999358?s=40&amp;v=4</avatar>
+          <name>adriankumpf</name>
+          <url>https://github.com/adriankumpf</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16510328?s=40&amp;v=4</avatar>
+          <name>JakobLichterfeld</name>
+          <url>https://github.com/JakobLichterfeld</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2990373?s=40&amp;v=4</avatar>
+          <name>swiffer</name>
+          <url>https://github.com/swiffer</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>livebook-dev/livebook</title>
       <link>https://github.com/livebook-dev/livebook</link>
       <description>Automate code &amp; data workflows with interactive Elixir notebooks</description>
       <guid>https://github.com/livebook-dev/livebook</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>6,156</stars>
+      <stars>6,157</stars>
       <forks>558</forks>
       <addStars>180</addStars>
       <contributors>
@@ -185,35 +185,35 @@
       </contributors>
     </item>
     <item>
-      <title>phoenixframework/phoenix</title>
-      <link>https://github.com/phoenixframework/phoenix</link>
-      <description>Peace of mind from prototype to production</description>
-      <guid>https://github.com/phoenixframework/phoenix</guid>
+      <title>firezone/firezone</title>
+      <link>https://github.com/firezone/firezone</link>
+      <description>Blazing-fast remote access</description>
+      <guid>https://github.com/firezone/firezone</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>23,246</stars>
-      <forks>3,156</forks>
-      <addStars>94</addStars>
+      <stars>9,243</stars>
+      <forks>472</forks>
+      <addStars>55</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/576796?s=40&amp;v=4</avatar>
-          <name>chrismccord</name>
-          <url>https://github.com/chrismccord</url>
+          <avatar>https://avatars.githubusercontent.com/u/167144?s=40&amp;v=4</avatar>
+          <name>jamilbk</name>
+          <url>https://github.com/jamilbk</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9582?s=40&amp;v=4</avatar>
-          <name>josevalim</name>
-          <url>https://github.com/josevalim</url>
+          <avatar>https://avatars.githubusercontent.com/u/5486389?s=40&amp;v=4</avatar>
+          <name>thomaseizinger</name>
+          <url>https://github.com/thomaseizinger</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/359224?s=40&amp;v=4</avatar>
-          <name>lancehalvorsen</name>
-          <url>https://github.com/lancehalvorsen</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4116351?s=40&amp;v=4</avatar>
-          <name>SteffenDE</name>
-          <url>https://github.com/SteffenDE</url>
+          <avatar>https://avatars.githubusercontent.com/u/1877644?s=40&amp;v=4</avatar>
+          <name>AndrewDryga</name>
+          <url>https://github.com/AndrewDryga</url>
         </contributor>
       </contributors>
     </item>
@@ -256,6 +256,39 @@
       </contributors>
     </item>
     <item>
+      <title>phoenixframework/phoenix</title>
+      <link>https://github.com/phoenixframework/phoenix</link>
+      <description>Peace of mind from prototype to production</description>
+      <guid>https://github.com/phoenixframework/phoenix</guid>
+      <language>Elixir</language>
+      <languageColor>#8847B9</languageColor>
+      <stars>23,246</stars>
+      <forks>3,157</forks>
+      <addStars>94</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/576796?s=40&amp;v=4</avatar>
+          <name>chrismccord</name>
+          <url>https://github.com/chrismccord</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9582?s=40&amp;v=4</avatar>
+          <name>josevalim</name>
+          <url>https://github.com/josevalim</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/359224?s=40&amp;v=4</avatar>
+          <name>lancehalvorsen</name>
+          <url>https://github.com/lancehalvorsen</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4116351?s=40&amp;v=4</avatar>
+          <name>SteffenDE</name>
+          <url>https://github.com/SteffenDE</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>supabase/supavisor</title>
       <link>https://github.com/supabase/supavisor</link>
       <description>A cloud-native, multi-tenant Postgres connection pooler.</description>
@@ -263,7 +296,7 @@
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
       <stars>2,305</stars>
-      <forks>138</forks>
+      <forks>139</forks>
       <addStars>12</addStars>
       <contributors>
         <contributor>
@@ -300,8 +333,8 @@
       <guid>https://github.com/blockscout/blockscout</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>4,814</stars>
-      <forks>3,249</forks>
+      <stars>4,815</stars>
+      <forks>3,250</forks>
       <addStars>38</addStars>
       <contributors>
         <contributor>
@@ -365,39 +398,6 @@
       </contributors>
     </item>
     <item>
-      <title>ash-project/ash</title>
-      <link>https://github.com/ash-project/ash</link>
-      <description>A declarative, extensible framework for building Elixir applications.</description>
-      <guid>https://github.com/ash-project/ash</guid>
-      <language>Elixir</language>
-      <languageColor>#8847B9</languageColor>
-      <stars>2,589</stars>
-      <forks>487</forks>
-      <addStars>15</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5722339?s=40&amp;v=4</avatar>
-          <name>zachdaniel</name>
-          <url>https://github.com/zachdaniel</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11669837?s=40&amp;v=4</avatar>
-          <name>barnabasJ</name>
-          <url>https://github.com/barnabasJ</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59449?s=40&amp;v=4</avatar>
-          <name>jimsynz</name>
-          <url>https://github.com/jimsynz</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/543859?s=40&amp;v=4</avatar>
-          <name>sevenseacat</name>
-          <url>https://github.com/sevenseacat</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>elixir-lsp/elixir-ls</title>
       <link>https://github.com/elixir-lsp/elixir-ls</link>
       <description>A frontend-independent IDE "smartness" server for Elixir. Implements the "Language Server Protocol" standard and provides debugger support via the "Debug Adapter Protocol"</description>
@@ -432,6 +432,39 @@
           <avatar>https://avatars.githubusercontent.com/u/55809?s=40&amp;v=4</avatar>
           <name>scohen</name>
           <url>https://github.com/scohen</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>ash-project/ash</title>
+      <link>https://github.com/ash-project/ash</link>
+      <description>A declarative, extensible framework for building Elixir applications.</description>
+      <guid>https://github.com/ash-project/ash</guid>
+      <language>Elixir</language>
+      <languageColor>#8847B9</languageColor>
+      <stars>2,589</stars>
+      <forks>487</forks>
+      <addStars>15</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5722339?s=40&amp;v=4</avatar>
+          <name>zachdaniel</name>
+          <url>https://github.com/zachdaniel</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11669837?s=40&amp;v=4</avatar>
+          <name>barnabasJ</name>
+          <url>https://github.com/barnabasJ</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/59449?s=40&amp;v=4</avatar>
+          <name>jimsynz</name>
+          <url>https://github.com/jimsynz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/543859?s=40&amp;v=4</avatar>
+          <name>sevenseacat</name>
+          <url>https://github.com/sevenseacat</url>
         </contributor>
       </contributors>
     </item>
@@ -474,40 +507,40 @@
       </contributors>
     </item>
     <item>
-      <title>kieraneglin/pinchflat</title>
-      <link>https://github.com/kieraneglin/pinchflat</link>
-      <description>Your next YouTube media manager</description>
-      <guid>https://github.com/kieraneglin/pinchflat</guid>
+      <title>absinthe-graphql/absinthe</title>
+      <link>https://github.com/absinthe-graphql/absinthe</link>
+      <description>The GraphQL toolkit for Elixir</description>
+      <guid>https://github.com/absinthe-graphql/absinthe</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>5,524</stars>
-      <forks>185</forks>
-      <addStars>59</addStars>
+      <stars>4,403</stars>
+      <forks>569</forks>
+      <addStars>3</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/569917?s=40&amp;v=4</avatar>
-          <name>kieraneglin</name>
-          <url>https://github.com/kieraneglin</url>
+          <avatar>https://avatars.githubusercontent.com/u/247817?s=40&amp;v=4</avatar>
+          <name>benwilson512</name>
+          <url>https://github.com/benwilson512</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/64379246?s=40&amp;v=4</avatar>
-          <name>robertkleinschuster</name>
-          <url>https://github.com/robertkleinschuster</url>
+          <avatar>https://avatars.githubusercontent.com/u/72?s=40&amp;v=4</avatar>
+          <name>bruce</name>
+          <url>https://github.com/bruce</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/213795?s=40&amp;v=4</avatar>
-          <name>onedr0p</name>
-          <url>https://github.com/onedr0p</url>
+          <avatar>https://avatars.githubusercontent.com/u/39946?s=40&amp;v=4</avatar>
+          <name>binaryseed</name>
+          <url>https://github.com/binaryseed</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/33544?s=40&amp;v=4</avatar>
-          <name>philips</name>
-          <url>https://github.com/philips</url>
+          <avatar>https://avatars.githubusercontent.com/u/54566?s=40&amp;v=4</avatar>
+          <name>maartenvanvliet</name>
+          <url>https://github.com/maartenvanvliet</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/271673?s=40&amp;v=4</avatar>
-          <name>ddacunha</name>
-          <url>https://github.com/ddacunha</url>
+          <avatar>https://avatars.githubusercontent.com/u/76575?s=40&amp;v=4</avatar>
+          <name>cschiewek</name>
+          <url>https://github.com/cschiewek</url>
         </contributor>
       </contributors>
     </item>
@@ -541,6 +574,44 @@
           <avatar>https://avatars.githubusercontent.com/u/248290?s=40&amp;v=4</avatar>
           <name>lexmag</name>
           <url>https://github.com/lexmag</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>kieraneglin/pinchflat</title>
+      <link>https://github.com/kieraneglin/pinchflat</link>
+      <description>Your next YouTube media manager</description>
+      <guid>https://github.com/kieraneglin/pinchflat</guid>
+      <language>Elixir</language>
+      <languageColor>#8847B9</languageColor>
+      <stars>5,526</stars>
+      <forks>185</forks>
+      <addStars>59</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/569917?s=40&amp;v=4</avatar>
+          <name>kieraneglin</name>
+          <url>https://github.com/kieraneglin</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/64379246?s=40&amp;v=4</avatar>
+          <name>robertkleinschuster</name>
+          <url>https://github.com/robertkleinschuster</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/213795?s=40&amp;v=4</avatar>
+          <name>onedr0p</name>
+          <url>https://github.com/onedr0p</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/33544?s=40&amp;v=4</avatar>
+          <name>philips</name>
+          <url>https://github.com/philips</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/271673?s=40&amp;v=4</avatar>
+          <name>ddacunha</name>
+          <url>https://github.com/ddacunha</url>
         </contributor>
       </contributors>
     </item>
@@ -579,44 +650,6 @@
           <avatar>https://avatars.githubusercontent.com/u/9973?s=40&amp;v=4</avatar>
           <name>axelson</name>
           <url>https://github.com/axelson</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>Tymeslot/tymeslot</title>
-      <link>https://github.com/Tymeslot/tymeslot</link>
-      <description>Open-source meeting scheduling platform built with Elixir/Phoenix LiveView. Self-host or use the managed cloud at tymeslot.app.</description>
-      <guid>https://github.com/Tymeslot/tymeslot</guid>
-      <language>Elixir</language>
-      <languageColor>#8847B9</languageColor>
-      <stars>364</stars>
-      <forks>79</forks>
-      <addStars>33</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/24662784?s=40&amp;v=4</avatar>
-          <name>wahve3</name>
-          <url>https://github.com/wahve3</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3321655?s=40&amp;v=4</avatar>
-          <name>jacotec</name>
-          <url>https://github.com/jacotec</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/105296759?s=40&amp;v=4</avatar>
-          <name>j-cvx</name>
-          <url>https://github.com/j-cvx</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16431273?s=40&amp;v=4</avatar>
-          <name>pavelsg</name>
-          <url>https://github.com/pavelsg</url>
         </contributor>
       </contributors>
     </item>

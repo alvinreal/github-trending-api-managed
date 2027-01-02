@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Monthly Trending",
   "description": "Monthly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "sudiptacmd/homedroid",
@@ -10,8 +10,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,727",
-      "forks": "553",
+      "stars": "5,746",
+      "forks": "554",
       "addStars": "5,335",
       "contributors": [
         {
@@ -42,13 +42,50 @@
       ]
     },
     {
+      "title": "tiann/KernelSU",
+      "url": "https://github.com/tiann/KernelSU",
+      "description": "A Kernel based root solution for Android",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "22,995",
+      "forks": "5,916",
+      "addStars": "1,771",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4233744?s=40&v=4",
+          "name": "tiann",
+          "url": "https://github.com/tiann"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30978685?s=40&v=4",
+          "name": "Ylarod",
+          "url": "https://github.com/Ylarod"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70465933?s=40&v=4",
+          "name": "YuKongA",
+          "url": "https://github.com/YuKongA"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56485584?s=40&v=4",
+          "name": "5ec1cff",
+          "url": "https://github.com/5ec1cff"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18079988?s=40&v=4",
+          "name": "aviraxp",
+          "url": "https://github.com/aviraxp"
+        }
+      ]
+    },
+    {
       "title": "RikkaApps/Shizuku",
       "url": "https://github.com/RikkaApps/Shizuku",
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "38,638",
-      "forks": "4,262",
+      "stars": "38,678",
+      "forks": "4,267",
       "addStars": "3,521",
       "contributors": [
         {
@@ -84,7 +121,7 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,813",
+      "stars": "1,818",
       "forks": "162",
       "addStars": "1,243",
       "contributors": [
@@ -116,39 +153,34 @@
       ]
     },
     {
-      "title": "tiann/KernelSU",
-      "url": "https://github.com/tiann/KernelSU",
-      "description": "A Kernel based root solution for Android",
+      "title": "rushiranpise/Shizuku-Next",
+      "url": "https://github.com/rushiranpise/Shizuku-Next",
+      "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "22,975",
-      "forks": "5,910",
-      "addStars": "1,771",
+      "stars": "4,744",
+      "forks": "183",
+      "addStars": "2,011",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4233744?s=40&v=4",
-          "name": "tiann",
-          "url": "https://github.com/tiann"
+          "avatar": "https://avatars.githubusercontent.com/u/37355997?s=40&v=4",
+          "name": "rushiranpise",
+          "url": "https://github.com/rushiranpise"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/30978685?s=40&v=4",
-          "name": "Ylarod",
-          "url": "https://github.com/Ylarod"
+          "avatar": "https://avatars.githubusercontent.com/u/12999176?s=40&v=4",
+          "name": "RikkaW",
+          "url": "https://github.com/RikkaW"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/70465933?s=40&v=4",
-          "name": "YuKongA",
-          "url": "https://github.com/YuKongA"
+          "avatar": "https://avatars.githubusercontent.com/u/80229487?s=40&v=4",
+          "name": "thedjchi",
+          "url": "https://github.com/thedjchi"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/56485584?s=40&v=4",
-          "name": "5ec1cff",
-          "url": "https://github.com/5ec1cff"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18079988?s=40&v=4",
-          "name": "aviraxp",
-          "url": "https://github.com/aviraxp"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     },
@@ -158,7 +190,7 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,899",
+      "stars": "1,901",
       "forks": "307",
       "addStars": "1,076",
       "contributors": [
@@ -190,44 +222,12 @@
       ]
     },
     {
-      "title": "rushiranpise/Shizuku-Next",
-      "url": "https://github.com/rushiranpise/Shizuku-Next",
-      "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "4,723",
-      "forks": "181",
-      "addStars": "2,011",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37355997?s=40&v=4",
-          "name": "rushiranpise",
-          "url": "https://github.com/rushiranpise"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12999176?s=40&v=4",
-          "name": "RikkaW",
-          "url": "https://github.com/RikkaW"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/80229487?s=40&v=4",
-          "name": "thedjchi",
-          "url": "https://github.com/thedjchi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
       "title": "Mahmud0808/TeleDrive",
       "url": "https://github.com/Mahmud0808/TeleDrive",
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,502",
+      "stars": "1,514",
       "forks": "178",
       "addStars": "894",
       "contributors": [
@@ -264,8 +264,8 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,009",
-      "forks": "605",
+      "stars": "12,012",
+      "forks": "606",
       "addStars": "663",
       "contributors": [
         {
@@ -291,49 +291,12 @@
       ]
     },
     {
-      "title": "fahadalijaved/OneOS",
-      "url": "https://github.com/fahadalijaved/OneOS",
-      "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "1,525",
-      "forks": "238",
-      "addStars": "687",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/289961908?s=40&v=4",
-          "name": "fahadalijaved",
-          "url": "https://github.com/fahadalijaved"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/113133532?s=40&v=4",
-          "name": "thatjoshguy67",
-          "url": "https://github.com/thatjoshguy67"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63583961?s=40&v=4",
-          "name": "kyoyacchi",
-          "url": "https://github.com/kyoyacchi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/23412507?s=40&v=4",
-          "name": "Sunehildeep",
-          "url": "https://github.com/Sunehildeep"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/241297809?s=40&v=4",
-          "name": "vdcoolok",
-          "url": "https://github.com/vdcoolok"
-        }
-      ]
-    },
-    {
       "title": "breezy-weather/breezy-weather",
       "url": "https://github.com/breezy-weather/breezy-weather",
       "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "12,669",
+      "stars": "12,674",
       "forks": "480",
       "addStars": "523",
       "contributors": [
@@ -360,39 +323,39 @@
       ]
     },
     {
-      "title": "RookieEnough/Orion-Store",
-      "url": "https://github.com/RookieEnough/Orion-Store",
-      "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
+      "title": "JunkFood02/Seal",
+      "url": "https://github.com/JunkFood02/Seal",
+      "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,203",
-      "forks": "200",
-      "addStars": "703",
+      "stars": "32,240",
+      "forks": "1,711",
+      "addStars": "1,168",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/128968367?s=40&v=4",
-          "name": "RookieEnough",
-          "url": "https://github.com/RookieEnough"
+          "avatar": "https://avatars.githubusercontent.com/u/69683722?s=40&v=4",
+          "name": "JunkFood02",
+          "url": "https://github.com/JunkFood02"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/230808079?s=40&v=4",
-          "name": "romangalaxys10-spec",
-          "url": "https://github.com/romangalaxys10-spec"
+          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
+          "name": "weblate",
+          "url": "https://github.com/weblate"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/144468403?s=40&v=4",
-          "name": "Zokii0",
-          "url": "https://github.com/Zokii0"
+          "avatar": "https://avatars.githubusercontent.com/u/41828058?s=40&v=4",
+          "name": "Marco-9456",
+          "url": "https://github.com/Marco-9456"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/254634952?s=40&v=4",
-          "name": "04arush",
-          "url": "https://github.com/04arush"
+          "avatar": "https://avatars.githubusercontent.com/u/30853081?s=40&v=4",
+          "name": "chiyi4488",
+          "url": "https://github.com/chiyi4488"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/259336696?s=40&v=4",
-          "name": "Droover-ux",
-          "url": "https://github.com/Droover-ux"
+          "avatar": "https://avatars.githubusercontent.com/u/47475676?s=40&v=4",
+          "name": "Linerly",
+          "url": "https://github.com/Linerly"
         }
       ]
     },
@@ -402,8 +365,8 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,863",
-      "forks": "1,364",
+      "stars": "11,868",
+      "forks": "1,366",
       "addStars": "421",
       "contributors": [
         {
@@ -434,71 +397,108 @@
       ]
     },
     {
-      "title": "ktorio/ktor",
-      "url": "https://github.com/ktorio/ktor",
-      "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
+      "title": "RookieEnough/Orion-Store",
+      "url": "https://github.com/RookieEnough/Orion-Store",
+      "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "14,629",
-      "forks": "1,358",
-      "addStars": "81",
+      "stars": "5,210",
+      "forks": "199",
+      "addStars": "703",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/762598?s=40&v=4",
-          "name": "cy6erGn0m",
-          "url": "https://github.com/cy6erGn0m"
+          "avatar": "https://avatars.githubusercontent.com/u/128968367?s=40&v=4",
+          "name": "RookieEnough",
+          "url": "https://github.com/RookieEnough"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4290035?s=40&v=4",
-          "name": "e5l",
-          "url": "https://github.com/e5l"
+          "avatar": "https://avatars.githubusercontent.com/u/230808079?s=40&v=4",
+          "name": "romangalaxys10-spec",
+          "url": "https://github.com/romangalaxys10-spec"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/616841?s=40&v=4",
-          "name": "orangy",
-          "url": "https://github.com/orangy"
+          "avatar": "https://avatars.githubusercontent.com/u/144468403?s=40&v=4",
+          "name": "Zokii0",
+          "url": "https://github.com/Zokii0"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3684355?s=40&v=4",
-          "name": "osipxd",
-          "url": "https://github.com/osipxd"
+          "avatar": "https://avatars.githubusercontent.com/u/254634952?s=40&v=4",
+          "name": "04arush",
+          "url": "https://github.com/04arush"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/259336696?s=40&v=4",
+          "name": "Droover-ux",
+          "url": "https://github.com/Droover-ux"
         }
       ]
     },
     {
-      "title": "maxrave-dev/SimpMusic",
-      "url": "https://github.com/maxrave-dev/SimpMusic",
-      "description": "A cross-platform music app using YouTube Music for backend",
+      "title": "fahadalijaved/OneOS",
+      "url": "https://github.com/fahadalijaved/OneOS",
+      "description": "Another Android, next to One UI: switch a rooted Samsung Galaxy into another Android system and back, without flashing.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "15,440",
-      "forks": "932",
-      "addStars": "1,424",
+      "stars": "1,537",
+      "forks": "240",
+      "addStars": "687",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/113747128?s=40&v=4",
-          "name": "maxrave-dev",
-          "url": "https://github.com/maxrave-dev"
+          "avatar": "https://avatars.githubusercontent.com/u/289961908?s=40&v=4",
+          "name": "fahadalijaved",
+          "url": "https://github.com/fahadalijaved"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/87689078?s=40&v=4",
-          "name": "RounakDadsena",
-          "url": "https://github.com/RounakDadsena"
+          "avatar": "https://avatars.githubusercontent.com/u/113133532?s=40&v=4",
+          "name": "thatjoshguy67",
+          "url": "https://github.com/thatjoshguy67"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8379824?s=40&v=4",
-          "name": "blimjoe",
-          "url": "https://github.com/blimjoe"
+          "avatar": "https://avatars.githubusercontent.com/u/63583961?s=40&v=4",
+          "name": "kyoyacchi",
+          "url": "https://github.com/kyoyacchi"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/102886591?s=40&v=4",
-          "name": "spiicez21",
-          "url": "https://github.com/spiicez21"
+          "avatar": "https://avatars.githubusercontent.com/u/23412507?s=40&v=4",
+          "name": "Sunehildeep",
+          "url": "https://github.com/Sunehildeep"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16017808?s=40&v=4",
-          "name": "cuong-tran",
-          "url": "https://github.com/cuong-tran"
+          "avatar": "https://avatars.githubusercontent.com/u/241297809?s=40&v=4",
+          "name": "vdcoolok",
+          "url": "https://github.com/vdcoolok"
+        }
+      ]
+    },
+    {
+      "title": "wxxsfxyzm/InstallerX-Revived",
+      "url": "https://github.com/wxxsfxyzm/InstallerX-Revived",
+      "description": "More Expressive InstallerX !",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "8,441",
+      "forks": "324",
+      "addStars": "702",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65166044?s=40&v=4",
+          "name": "wxxsfxyzm",
+          "url": "https://github.com/wxxsfxyzm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
+          "name": "weblate",
+          "url": "https://github.com/weblate"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2564929?s=40&v=4",
+          "name": "marciozomb13",
+          "url": "https://github.com/marciozomb13"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41138521?s=40&v=4",
+          "name": "iamr0s",
+          "url": "https://github.com/iamr0s"
         }
       ]
     },
@@ -508,7 +508,7 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,387",
+      "stars": "2,393",
       "forks": "135",
       "addStars": "447",
       "contributors": [
@@ -540,56 +540,56 @@
       ]
     },
     {
-      "title": "pppscn/SmsForwarder",
-      "url": "https://github.com/pppscn/SmsForwarder",
-      "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
+      "title": "fw867/hypercar",
+      "url": "https://github.com/fw867/hypercar",
+      "description": "安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "29,947",
-      "forks": "3,655",
-      "addStars": "842",
+      "stars": "723",
+      "forks": "117",
+      "addStars": "553",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5105854?s=40&v=4",
-          "name": "pppscn",
-          "url": "https://github.com/pppscn"
+          "avatar": "https://avatars.githubusercontent.com/u/2239543?s=40&v=4",
+          "name": "fw867",
+          "url": "https://github.com/fw867"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/56432636?s=40&v=4",
-          "name": "kvii",
-          "url": "https://github.com/kvii"
+          "avatar": "https://avatars.githubusercontent.com/u/15059760?s=40&v=4",
+          "name": "AapeAlex",
+          "url": "https://github.com/AapeAlex"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/44741777?s=40&v=4",
-          "name": "Naccl",
-          "url": "https://github.com/Naccl"
+          "avatar": "https://avatars.githubusercontent.com/u/36808766?s=40&v=4",
+          "name": "ghhccghk",
+          "url": "https://github.com/ghhccghk"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/12030904?s=40&v=4",
-          "name": "malsony",
-          "url": "https://github.com/malsony"
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/84842989?s=40&v=4",
-          "name": "aoe-iu",
-          "url": "https://github.com/aoe-iu"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     },
     {
-      "title": "wxxsfxyzm/InstallerX-Revived",
-      "url": "https://github.com/wxxsfxyzm/InstallerX-Revived",
-      "description": "More Expressive InstallerX !",
+      "title": "ZalithLauncher/ZalithLauncher2",
+      "url": "https://github.com/ZalithLauncher/ZalithLauncher2",
+      "description": "A Minecraft: Java Edition Launcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,433",
-      "forks": "323",
-      "addStars": "702",
+      "stars": "2,574",
+      "forks": "900",
+      "addStars": "248",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/65166044?s=40&v=4",
-          "name": "wxxsfxyzm",
-          "url": "https://github.com/wxxsfxyzm"
+          "avatar": "https://avatars.githubusercontent.com/u/123115192?s=40&v=4",
+          "name": "MovTery",
+          "url": "https://github.com/MovTery"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
@@ -597,14 +597,19 @@
           "url": "https://github.com/weblate"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2564929?s=40&v=4",
-          "name": "marciozomb13",
-          "url": "https://github.com/marciozomb13"
+          "avatar": "https://avatars.githubusercontent.com/u/86872506?s=40&v=4",
+          "name": "youfeng11",
+          "url": "https://github.com/youfeng11"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/41138521?s=40&v=4",
-          "name": "iamr0s",
-          "url": "https://github.com/iamr0s"
+          "avatar": "https://avatars.githubusercontent.com/u/189323250?s=40&v=4",
+          "name": "Nihonkoku1031",
+          "url": "https://github.com/Nihonkoku1031"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89151134?s=40&v=4",
+          "name": "aaaapai",
+          "url": "https://github.com/aaaapai"
         }
       ]
     }

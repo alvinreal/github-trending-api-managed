@@ -2,377 +2,37 @@
   "title": "GitHub Mdx Languages Daily Trending",
   "description": "Daily Trending of Mdx Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
-      "title": "magicuidesign/magicui",
-      "url": "https://github.com/magicuidesign/magicui",
-      "description": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
+      "title": "langchain-ai/docs",
+      "url": "https://github.com/langchain-ai/docs",
+      "description": "Unified LangChain documentation.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "25,059",
-      "forks": "1,444",
-      "addStars": "48",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16860528?s=40&v=4",
-          "name": "dillionverma",
-          "url": "https://github.com/dillionverma"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89768406?s=40&v=4",
-          "name": "itsarghyadas",
-          "url": "https://github.com/itsarghyadas"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81306489?s=40&v=4",
-          "name": "jinho-yeom",
-          "url": "https://github.com/jinho-yeom"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "thedaviddias/llms-txt-hub",
-      "url": "https://github.com/thedaviddias/llms-txt-hub",
-      "description": "🤖 The largest directory for AI-ready documentation and tools implementing the proposed llms.txt standard",
-      "language": "MDX",
-      "languageColor": "#fcb32c",
-      "stars": "950",
-      "forks": "1,963",
+      "stars": "480",
+      "forks": "2,946",
       "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/237229?s=40&v=4",
-          "name": "thedaviddias",
-          "url": "https://github.com/thedaviddias"
+          "avatar": "https://avatars.githubusercontent.com/u/5212232?s=40&v=4",
+          "name": "npentrel",
+          "url": "https://github.com/npentrel"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/15386648?s=40&v=4",
+          "name": "lnhsingh",
+          "url": "https://github.com/lnhsingh"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/175533627?s=40&v=4",
-          "name": "blureshot",
-          "url": "https://github.com/blureshot"
+          "avatar": "https://avatars.githubusercontent.com/u/61371264?s=40&v=4",
+          "name": "mdrxy",
+          "url": "https://github.com/mdrxy"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/279631235?s=40&v=4",
-          "name": "jeremy665",
-          "url": "https://github.com/jeremy665"
-        }
-      ]
-    },
-    {
-      "title": "thedaviddias/Front-End-Checklist",
-      "url": "https://github.com/thedaviddias/Front-End-Checklist",
-      "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
-      "language": "MDX",
-      "languageColor": "#fcb32c",
-      "stars": "75,131",
-      "forks": "6,774",
-      "addStars": "9",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/237229?s=40&v=4",
-          "name": "thedaviddias",
-          "url": "https://github.com/thedaviddias"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/309946?s=40&v=4",
-          "name": "miya0001",
-          "url": "https://github.com/miya0001"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7329802?s=40&v=4",
-          "name": "jochenkirstaetter",
-          "url": "https://github.com/jochenkirstaetter"
-        }
-      ]
-    },
-    {
-      "title": "newrelic/docs-website",
-      "url": "https://github.com/newrelic/docs-website",
-      "description": "Source code for @newrelic docs. We welcome pull requests and questions on our docs!",
-      "language": "MDX",
-      "languageColor": "#fcb32c",
-      "stars": "198",
-      "forks": "1,487",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9435570?s=40&v=4",
-          "name": "zuluecho9",
-          "url": "https://github.com/zuluecho9"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18040274?s=40&v=4",
-          "name": "rhetoric101",
-          "url": "https://github.com/rhetoric101"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/180251336?s=40&v=4",
-          "name": "adutta-newrelic",
-          "url": "https://github.com/adutta-newrelic"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48104650?s=40&v=4",
-          "name": "homelessbirds",
-          "url": "https://github.com/homelessbirds"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/42678939?s=40&v=4",
-          "name": "bradleycamacho",
-          "url": "https://github.com/bradleycamacho"
-        }
-      ]
-    },
-    {
-      "title": "jellyfin/jellyfin.org",
-      "url": "https://github.com/jellyfin/jellyfin.org",
-      "description": "Jellyfin Project website, blog, and user documentation",
-      "language": "MDX",
-      "languageColor": "#fcb32c",
-      "stars": "174",
-      "forks": "784",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2305178?s=40&v=4",
-          "name": "nielsvanvelzen",
-          "url": "https://github.com/nielsvanvelzen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/94436780?s=40&v=4",
-          "name": "BotBlake",
-          "url": "https://github.com/BotBlake"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25688628?s=40&v=4",
-          "name": "felix920506",
-          "url": "https://github.com/felix920506"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3741446?s=40&v=4",
-          "name": "Shadowghost",
-          "url": "https://github.com/Shadowghost"
-        }
-      ]
-    },
-    {
-      "title": "discord/discord-api-docs",
-      "url": "https://github.com/discord/discord-api-docs",
-      "description": "Official Discord Developer Docs",
-      "language": "MDX",
-      "languageColor": "#fcb32c",
-      "stars": "6,557",
-      "forks": "1,408",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11778454?s=40&v=4",
-          "name": "advaith1",
-          "url": "https://github.com/advaith1"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4193854?s=40&v=4",
-          "name": "msciotti",
-          "url": "https://github.com/msciotti"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3411005?s=40&v=4",
-          "name": "shaydewael",
-          "url": "https://github.com/shaydewael"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/298370?s=40&v=4",
-          "name": "markmandel",
-          "url": "https://github.com/markmandel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36084?s=40&v=4",
-          "name": "colinloretz",
-          "url": "https://github.com/colinloretz"
-        }
-      ]
-    },
-    {
-      "title": "npm/documentation",
-      "url": "https://github.com/npm/documentation",
-      "description": "Documentation for the npm registry, website, and command-line interface.",
-      "language": "MDX",
-      "languageColor": "#fcb32c",
-      "stars": "765",
-      "forks": "4,378",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/105249312?s=40&v=4",
-          "name": "npm-cli-bot",
-          "url": "https://github.com/npm-cli-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/542108?s=40&v=4",
-          "name": "lukekarrys",
-          "url": "https://github.com/lukekarrys"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/498775?s=40&v=4",
-          "name": "MylesBorins",
-          "url": "https://github.com/MylesBorins"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36607?s=40&v=4",
-          "name": "wraithgar",
-          "url": "https://github.com/wraithgar"
-        }
-      ]
-    },
-    {
-      "title": "react/react-native-website",
-      "url": "https://github.com/react/react-native-website",
-      "description": "The React Native website and docs",
-      "language": "MDX",
-      "languageColor": "#fcb32c",
-      "stars": "2,174",
-      "forks": "6,428",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/719641?s=40&v=4",
-          "name": "Simek",
-          "url": "https://github.com/Simek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/165856?s=40&v=4",
-          "name": "hramos",
-          "url": "https://github.com/hramos"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1278991?s=40&v=4",
-          "name": "tesseralis",
-          "url": "https://github.com/tesseralis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3001957?s=40&v=4",
-          "name": "cortinico",
-          "url": "https://github.com/cortinico"
-        }
-      ]
-    },
-    {
-      "title": "CachyOS/wiki",
-      "url": "https://github.com/CachyOS/wiki",
-      "description": "Wiki for CachyOS",
-      "language": "MDX",
-      "languageColor": "#fcb32c",
-      "stars": "177",
-      "forks": "266",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37552959?s=40&v=4",
-          "name": "vnepogodin",
-          "url": "https://github.com/vnepogodin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70081076?s=40&v=4",
-          "name": "ptr1337",
-          "url": "https://github.com/ptr1337"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/96768389?s=40&v=4",
-          "name": "1Naim",
-          "url": "https://github.com/1Naim"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6123841?s=40&v=4",
-          "name": "azdanov",
-          "url": "https://github.com/azdanov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68795737?s=40&v=4",
-          "name": "Aarrayy",
-          "url": "https://github.com/Aarrayy"
-        }
-      ]
-    },
-    {
-      "title": "solana-foundation/solana-com",
-      "url": "https://github.com/solana-foundation/solana-com",
-      "description": "The solana.com website.",
-      "language": "MDX",
-      "languageColor": "#fcb32c",
-      "stars": "550",
-      "forks": "487",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1867900?s=40&v=4",
-          "name": "catalinred",
-          "url": "https://github.com/catalinred"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89045610?s=40&v=4",
-          "name": "h4rkl",
-          "url": "https://github.com/h4rkl"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/75431177?s=40&v=4",
-          "name": "nickfrosty",
-          "url": "https://github.com/nickfrosty"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/75003086?s=40&v=4",
-          "name": "ZYJLiu",
-          "url": "https://github.com/ZYJLiu"
-        }
-      ]
-    },
-    {
-      "title": "langfuse/langfuse-docs",
-      "url": "https://github.com/langfuse/langfuse-docs",
-      "description": "🪢 Open source agent evals & observability: Trace, evaluate, and improve LLM applications with one open platform.",
-      "language": "MDX",
-      "languageColor": "#fcb32c",
-      "stars": "274",
-      "forks": "413",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2834609?s=40&v=4",
-          "name": "marcklingen",
-          "url": "https://github.com/marcklingen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
-          "name": "actions-user",
-          "url": "https://github.com/actions-user"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48529566?s=40&v=4",
-          "name": "jannikmaierhoefer",
-          "url": "https://github.com/jannikmaierhoefer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/44557882?s=40&v=4",
+          "name": "katmayb",
+          "url": "https://github.com/katmayb"
         }
       ]
     },
@@ -382,8 +42,8 @@
       "description": "Cloudflare’s documentation",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "5,645",
-      "forks": "17,977",
+      "stars": "5,646",
+      "forks": "17,980",
       "addStars": "1",
       "contributors": [
         {
@@ -414,103 +74,34 @@
       ]
     },
     {
-      "title": "huggingface/agents-course",
-      "url": "https://github.com/huggingface/agents-course",
-      "description": "This repository contains the Hugging Face Agents Course.",
+      "title": "magicuidesign/magicui",
+      "url": "https://github.com/magicuidesign/magicui",
+      "description": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "37,593",
-      "forks": "2,704",
-      "addStars": "51",
+      "stars": "25,065",
+      "forks": "1,444",
+      "addStars": "48",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/17179696?s=40&v=4",
-          "name": "sergiopaniego",
-          "url": "https://github.com/sergiopaniego"
+          "avatar": "https://avatars.githubusercontent.com/u/16860528?s=40&v=4",
+          "name": "dillionverma",
+          "url": "https://github.com/dillionverma"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/19620375?s=40&v=4",
-          "name": "burtenshaw",
-          "url": "https://github.com/burtenshaw"
+          "avatar": "https://avatars.githubusercontent.com/u/89768406?s=40&v=4",
+          "name": "itsarghyadas",
+          "url": "https://github.com/itsarghyadas"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13088472?s=40&v=4",
-          "name": "simoninithomas",
-          "url": "https://github.com/simoninithomas"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25269220?s=40&v=4",
-          "name": "davidberenstein1957",
-          "url": "https://github.com/davidberenstein1957"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52778543?s=40&v=4",
-          "name": "Jofthomas",
-          "url": "https://github.com/Jofthomas"
-        }
-      ]
-    },
-    {
-      "title": "langchain-ai/docs",
-      "url": "https://github.com/langchain-ai/docs",
-      "description": "Unified LangChain documentation.",
-      "language": "MDX",
-      "languageColor": "#fcb32c",
-      "stars": "480",
-      "forks": "2,945",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5212232?s=40&v=4",
-          "name": "npentrel",
-          "url": "https://github.com/npentrel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15386648?s=40&v=4",
-          "name": "lnhsingh",
-          "url": "https://github.com/lnhsingh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61371264?s=40&v=4",
-          "name": "mdrxy",
-          "url": "https://github.com/mdrxy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44557882?s=40&v=4",
-          "name": "katmayb",
-          "url": "https://github.com/katmayb"
-        }
-      ]
-    },
-    {
-      "title": "danmindru/rare-big-deal",
-      "url": "https://github.com/danmindru/rare-big-deal",
-      "description": "🎁 App deals for Black Friday/Cyber Monday etc. Free to submit yours!",
-      "language": "MDX",
-      "languageColor": "#fcb32c",
-      "stars": "455",
-      "forks": "964",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1515742?s=40&v=4",
-          "name": "danmindru",
-          "url": "https://github.com/danmindru"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
+          "avatar": "https://avatars.githubusercontent.com/u/81306489?s=40&v=4",
+          "name": "jinho-yeom",
+          "url": "https://github.com/jinho-yeom"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16404528?s=40&v=4",
-          "name": "FurkanSimsir",
-          "url": "https://github.com/FurkanSimsir"
         }
       ]
     },
@@ -552,24 +143,51 @@
       ]
     },
     {
-      "title": "adongwanai/AgentGuide",
-      "url": "https://github.com/adongwanai/AgentGuide",
-      "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
+      "title": "Pannoniae/rex",
+      "url": "https://github.com/Pannoniae/rex",
+      "description": "Repository for REX/M2EX for Rome: Total War and Medieval II: Total War.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "13,201",
-      "forks": "1,253",
-      "addStars": "15",
+      "stars": "312",
+      "forks": "15",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/54011546?s=40&v=4",
-          "name": "adongwanai",
-          "url": "https://github.com/adongwanai"
+          "avatar": "https://avatars.githubusercontent.com/u/337287851?s=40&v=4",
+          "name": "arthurmorgan42",
+          "url": "https://github.com/arthurmorgan42"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/155899169?s=40&v=4",
-          "name": "yiweinanzi",
-          "url": "https://github.com/yiweinanzi"
+          "avatar": "https://avatars.githubusercontent.com/u/25565223?s=40&v=4",
+          "name": "Pannoniae",
+          "url": "https://github.com/Pannoniae"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14143366?s=40&v=4",
+          "name": "Tafferwocky",
+          "url": "https://github.com/Tafferwocky"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "thedaviddias/llms-txt-hub",
+      "url": "https://github.com/thedaviddias/llms-txt-hub",
+      "description": "🤖 The largest directory for AI-ready documentation and tools implementing the proposed llms.txt standard",
+      "language": "MDX",
+      "languageColor": "#fcb32c",
+      "stars": "950",
+      "forks": "1,966",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/237229?s=40&v=4",
+          "name": "thedaviddias",
+          "url": "https://github.com/thedaviddias"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -577,68 +195,386 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/34471145?s=40&v=4",
-          "name": "cryanskl",
-          "url": "https://github.com/cryanskl"
+          "avatar": "https://avatars.githubusercontent.com/u/175533627?s=40&v=4",
+          "name": "blureshot",
+          "url": "https://github.com/blureshot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/279631235?s=40&v=4",
+          "name": "jeremy665",
+          "url": "https://github.com/jeremy665"
         }
       ]
     },
     {
-      "title": "dair-ai/Prompt-Engineering-Guide",
-      "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
-      "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
+      "title": "newrelic/docs-website",
+      "url": "https://github.com/newrelic/docs-website",
+      "description": "Source code for @newrelic docs. We welcome pull requests and questions on our docs!",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "81,138",
-      "forks": "8,849",
-      "addStars": "18",
+      "stars": "198",
+      "forks": "1,487",
+      "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7049564?s=40&v=4",
-          "name": "omarsar",
-          "url": "https://github.com/omarsar"
+          "avatar": "https://avatars.githubusercontent.com/u/9435570?s=40&v=4",
+          "name": "zuluecho9",
+          "url": "https://github.com/zuluecho9"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/129090711?s=40&v=4",
-          "name": "S4MFI",
-          "url": "https://github.com/S4MFI"
+          "avatar": "https://avatars.githubusercontent.com/u/18040274?s=40&v=4",
+          "name": "rhetoric101",
+          "url": "https://github.com/rhetoric101"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/50868?s=40&v=4",
-          "name": "behrends",
-          "url": "https://github.com/behrends"
+          "avatar": "https://avatars.githubusercontent.com/u/180251336?s=40&v=4",
+          "name": "adutta-newrelic",
+          "url": "https://github.com/adutta-newrelic"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/48104650?s=40&v=4",
+          "name": "homelessbirds",
+          "url": "https://github.com/homelessbirds"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/53365307?s=40&v=4",
-          "name": "ThunderCatXp",
-          "url": "https://github.com/ThunderCatXp"
+          "avatar": "https://avatars.githubusercontent.com/u/42678939?s=40&v=4",
+          "name": "bradleycamacho",
+          "url": "https://github.com/bradleycamacho"
         }
       ]
     },
     {
-      "title": "Comfy-Org/docs",
-      "url": "https://github.com/Comfy-Org/docs",
-      "description": "Documentation for ComfyUI",
+      "title": "npm/documentation",
+      "url": "https://github.com/npm/documentation",
+      "description": "Documentation for the npm registry, website, and command-line interface.",
       "language": "MDX",
       "languageColor": "#fcb32c",
-      "stars": "342",
-      "forks": "238",
+      "stars": "766",
+      "forks": "4,379",
       "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/192523189?s=40&v=4",
-          "name": "comfyui-wiki",
-          "url": "https://github.com/comfyui-wiki"
+          "avatar": "https://avatars.githubusercontent.com/u/105249312?s=40&v=4",
+          "name": "npm-cli-bot",
+          "url": "https://github.com/npm-cli-bot"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7741082?s=40&v=4",
-          "name": "mattmillerai",
-          "url": "https://github.com/mattmillerai"
+          "avatar": "https://avatars.githubusercontent.com/u/542108?s=40&v=4",
+          "name": "lukekarrys",
+          "url": "https://github.com/lukekarrys"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/498775?s=40&v=4",
+          "name": "MylesBorins",
+          "url": "https://github.com/MylesBorins"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36607?s=40&v=4",
+          "name": "wraithgar",
+          "url": "https://github.com/wraithgar"
+        }
+      ]
+    },
+    {
+      "title": "thedaviddias/Front-End-Checklist",
+      "url": "https://github.com/thedaviddias/Front-End-Checklist",
+      "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
+      "language": "MDX",
+      "languageColor": "#fcb32c",
+      "stars": "75,136",
+      "forks": "6,774",
+      "addStars": "9",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/237229?s=40&v=4",
+          "name": "thedaviddias",
+          "url": "https://github.com/thedaviddias"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/309946?s=40&v=4",
+          "name": "miya0001",
+          "url": "https://github.com/miya0001"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7329802?s=40&v=4",
+          "name": "jochenkirstaetter",
+          "url": "https://github.com/jochenkirstaetter"
+        }
+      ]
+    },
+    {
+      "title": "jellyfin/jellyfin.org",
+      "url": "https://github.com/jellyfin/jellyfin.org",
+      "description": "Jellyfin Project website, blog, and user documentation",
+      "language": "MDX",
+      "languageColor": "#fcb32c",
+      "stars": "174",
+      "forks": "784",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2305178?s=40&v=4",
+          "name": "nielsvanvelzen",
+          "url": "https://github.com/nielsvanvelzen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/94436780?s=40&v=4",
+          "name": "BotBlake",
+          "url": "https://github.com/BotBlake"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25688628?s=40&v=4",
+          "name": "felix920506",
+          "url": "https://github.com/felix920506"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3741446?s=40&v=4",
+          "name": "Shadowghost",
+          "url": "https://github.com/Shadowghost"
+        }
+      ]
+    },
+    {
+      "title": "huggingface/agents-course",
+      "url": "https://github.com/huggingface/agents-course",
+      "description": "This repository contains the Hugging Face Agents Course.",
+      "language": "MDX",
+      "languageColor": "#fcb32c",
+      "stars": "37,615",
+      "forks": "2,707",
+      "addStars": "51",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17179696?s=40&v=4",
+          "name": "sergiopaniego",
+          "url": "https://github.com/sergiopaniego"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19620375?s=40&v=4",
+          "name": "burtenshaw",
+          "url": "https://github.com/burtenshaw"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13088472?s=40&v=4",
+          "name": "simoninithomas",
+          "url": "https://github.com/simoninithomas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25269220?s=40&v=4",
+          "name": "davidberenstein1957",
+          "url": "https://github.com/davidberenstein1957"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52778543?s=40&v=4",
+          "name": "Jofthomas",
+          "url": "https://github.com/Jofthomas"
+        }
+      ]
+    },
+    {
+      "title": "all-contributors/allcontributors.org",
+      "url": "https://github.com/all-contributors/allcontributors.org",
+      "description": "✨ The all-contributors bot website and documentation. Recognize all contributors, not just the ones who push code ✨",
+      "language": "MDX",
+      "languageColor": "#fcb32c",
+      "stars": "8,143",
+      "forks": "1,717",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3534236?s=40&v=4",
+          "name": "jakebolam",
+          "url": "https://github.com/jakebolam"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/23616154?s=40&v=4",
+          "name": "JimMadge",
+          "url": "https://github.com/JimMadge"
+        }
+      ]
+    },
+    {
+      "title": "langfuse/langfuse-docs",
+      "url": "https://github.com/langfuse/langfuse-docs",
+      "description": "🪢 Open source agent evals & observability: Trace, evaluate, and improve LLM applications with one open platform.",
+      "language": "MDX",
+      "languageColor": "#fcb32c",
+      "stars": "274",
+      "forks": "415",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2834609?s=40&v=4",
+          "name": "marcklingen",
+          "url": "https://github.com/marcklingen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
+          "name": "actions-user",
+          "url": "https://github.com/actions-user"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48529566?s=40&v=4",
+          "name": "jannikmaierhoefer",
+          "url": "https://github.com/jannikmaierhoefer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "discord/discord-api-docs",
+      "url": "https://github.com/discord/discord-api-docs",
+      "description": "Official Discord Developer Docs",
+      "language": "MDX",
+      "languageColor": "#fcb32c",
+      "stars": "6,558",
+      "forks": "1,408",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11778454?s=40&v=4",
+          "name": "advaith1",
+          "url": "https://github.com/advaith1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4193854?s=40&v=4",
+          "name": "msciotti",
+          "url": "https://github.com/msciotti"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3411005?s=40&v=4",
+          "name": "shaydewael",
+          "url": "https://github.com/shaydewael"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/298370?s=40&v=4",
+          "name": "markmandel",
+          "url": "https://github.com/markmandel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36084?s=40&v=4",
+          "name": "colinloretz",
+          "url": "https://github.com/colinloretz"
+        }
+      ]
+    },
+    {
+      "title": "ionic-team/capacitor-docs",
+      "url": "https://github.com/ionic-team/capacitor-docs",
+      "description": "",
+      "language": "MDX",
+      "languageColor": "#fcb32c",
+      "stars": "54",
+      "forks": "978",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1637892?s=40&v=4",
+          "name": "jcesarmobile",
+          "url": "https://github.com/jcesarmobile"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2721089?s=40&v=4",
+          "name": "liamdebeasi",
+          "url": "https://github.com/liamdebeasi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/714118?s=40&v=4",
+          "name": "ltm",
+          "url": "https://github.com/ltm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2545368?s=40&v=4",
+          "name": "dotNetkow",
+          "url": "https://github.com/dotNetkow"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6577830?s=40&v=4",
+          "name": "brandyscarney",
+          "url": "https://github.com/brandyscarney"
+        }
+      ]
+    },
+    {
+      "title": "withastro/docs",
+      "url": "https://github.com/withastro/docs",
+      "description": "Astro documentation",
+      "language": "MDX",
+      "languageColor": "#fcb32c",
+      "stars": "1,719",
+      "forks": "1,983",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/61414485?s=40&v=4",
+          "name": "yanthomasdev",
+          "url": "https://github.com/yanthomasdev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5098874?s=40&v=4",
+          "name": "sarah11918",
+          "url": "https://github.com/sarah11918"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59021693?s=40&v=4",
+          "name": "ArmandPhilippot",
+          "url": "https://github.com/ArmandPhilippot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/39112954?s=40&v=4",
+          "name": "jsparkdev",
+          "url": "https://github.com/jsparkdev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/357379?s=40&v=4",
+          "name": "delucis",
+          "url": "https://github.com/delucis"
+        }
+      ]
+    },
+    {
+      "title": "react/react-native-website",
+      "url": "https://github.com/react/react-native-website",
+      "description": "The React Native website and docs",
+      "language": "MDX",
+      "languageColor": "#fcb32c",
+      "stars": "2,175",
+      "forks": "6,428",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/719641?s=40&v=4",
+          "name": "Simek",
+          "url": "https://github.com/Simek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/165856?s=40&v=4",
+          "name": "hramos",
+          "url": "https://github.com/hramos"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1278991?s=40&v=4",
+          "name": "tesseralis",
+          "url": "https://github.com/tesseralis"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3001957?s=40&v=4",
+          "name": "cortinico",
+          "url": "https://github.com/cortinico"
         }
       ]
     }

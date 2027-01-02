@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "leanprover-community/mathlib4",
@@ -10,7 +10,7 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,975",
+      "stars": "4,979",
       "forks": "2,169",
       "addStars": "254",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,363",
+      "stars": "11,367",
       "forks": "1,272",
       "addStars": "797",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,635",
+      "stars": "2,636",
       "forks": "315",
       "addStars": "1,072",
       "contributors": [
@@ -159,7 +159,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "1,012",
-      "forks": "318",
+      "forks": "319",
       "addStars": "98",
       "contributors": [
         {
@@ -301,39 +301,39 @@
       ]
     },
     {
-      "title": "leanprover-community/aesop",
-      "url": "https://github.com/leanprover-community/aesop",
-      "description": "White-box automation for Lean 4",
+      "title": "leanprover-community/batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "description": "The \"batteries included\" extended library for the Lean programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "430",
-      "forks": "66",
-      "addStars": "9",
+      "stars": "453",
+      "forks": "187",
+      "addStars": "10",
       "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/529014?s=40&v=4",
-          "name": "JLimperg",
-          "url": "https://github.com/JLimperg"
-        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
           "name": "kim-em",
           "url": "https://github.com/kim-em"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/109126?s=40&v=4",
-          "name": "Kha",
-          "url": "https://github.com/Kha"
+          "avatar": "https://avatars.githubusercontent.com/u/868588?s=40&v=4",
+          "name": "digama0",
+          "url": "https://github.com/digama0"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/235307?s=40&v=4",
-          "name": "kmill",
-          "url": "https://github.com/kmill"
+          "avatar": "https://avatars.githubusercontent.com/u/3247514?s=40&v=4",
+          "name": "fgdorais",
+          "url": "https://github.com/fgdorais"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11077553?s=40&v=4",
-          "name": "Garmelon",
-          "url": "https://github.com/Garmelon"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/425260?s=40&v=4",
+          "name": "eric-wieser",
+          "url": "https://github.com/eric-wieser"
         }
       ]
     },
@@ -371,43 +371,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/6596305?s=40&v=4",
           "name": "lecopivo",
           "url": "https://github.com/lecopivo"
-        }
-      ]
-    },
-    {
-      "title": "leanprover-community/batteries",
-      "url": "https://github.com/leanprover-community/batteries",
-      "description": "The \"batteries included\" extended library for the Lean programming language and theorem prover",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "453",
-      "forks": "187",
-      "addStars": "10",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
-          "name": "kim-em",
-          "url": "https://github.com/kim-em"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/868588?s=40&v=4",
-          "name": "digama0",
-          "url": "https://github.com/digama0"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3247514?s=40&v=4",
-          "name": "fgdorais",
-          "url": "https://github.com/fgdorais"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/425260?s=40&v=4",
-          "name": "eric-wieser",
-          "url": "https://github.com/eric-wieser"
         }
       ]
     },
@@ -523,6 +486,43 @@
       ]
     },
     {
+      "title": "leanprover-community/aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "description": "White-box automation for Lean 4",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "430",
+      "forks": "66",
+      "addStars": "9",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/529014?s=40&v=4",
+          "name": "JLimperg",
+          "url": "https://github.com/JLimperg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
+          "name": "kim-em",
+          "url": "https://github.com/kim-em"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109126?s=40&v=4",
+          "name": "Kha",
+          "url": "https://github.com/Kha"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/235307?s=40&v=4",
+          "name": "kmill",
+          "url": "https://github.com/kmill"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11077553?s=40&v=4",
+          "name": "Garmelon",
+          "url": "https://github.com/Garmelon"
+        }
+      ]
+    },
+    {
       "title": "leanprover-community/import-graph",
       "url": "https://github.com/leanprover-community/import-graph",
       "description": "Tool to analyse the import structure of lean projects.",
@@ -588,6 +588,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/3010534?s=40&v=4",
           "name": "Selmar",
           "url": "https://github.com/Selmar"
+        }
+      ]
+    },
+    {
+      "title": "cslib-community/cslib-frontier",
+      "url": "https://github.com/cslib-community/cslib-frontier",
+      "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "123",
+      "forks": "98",
+      "addStars": "44",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10200200?s=40&v=4",
+          "name": "SamuelSchlesinger",
+          "url": "https://github.com/SamuelSchlesinger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/142473042?s=40&v=4",
+          "name": "dysfunctor",
+          "url": "https://github.com/dysfunctor"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17099055?s=40&v=4",
+          "name": "schoppmp",
+          "url": "https://github.com/schoppmp"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/306128062?s=40&v=4",
+          "name": "chris-ai1",
+          "url": "https://github.com/chris-ai1"
         }
       ]
     }

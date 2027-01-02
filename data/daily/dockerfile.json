@@ -2,8 +2,143 @@
   "title": "GitHub Dockerfile Languages Daily Trending",
   "description": "Daily Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
+    {
+      "title": "GuillaumeFalourd/useful-actions",
+      "url": "https://github.com/GuillaumeFalourd/useful-actions",
+      "description": "Curated list of useful Github actions with workflows examples 💡",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": "321",
+      "forks": "79",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22433243?s=40&v=4",
+          "name": "GuillaumeFalourd",
+          "url": "https://github.com/GuillaumeFalourd"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
+          "name": "actions-user",
+          "url": "https://github.com/actions-user"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/283381851?s=40&v=4",
+          "name": "Mresyzz",
+          "url": "https://github.com/Mresyzz"
+        }
+      ]
+    },
+    {
+      "title": "freeCodeCamp/rdb-alpha",
+      "url": "https://github.com/freeCodeCamp/rdb-alpha",
+      "description": "",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": "182",
+      "forks": "1,411",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2051070?s=40&v=4",
+          "name": "scissorsneedfoodtoo",
+          "url": "https://github.com/scissorsneedfoodtoo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20648924?s=40&v=4",
+          "name": "moT01",
+          "url": "https://github.com/moT01"
+        }
+      ]
+    },
+    {
+      "title": "nodejs/docker-node",
+      "url": "https://github.com/nodejs/docker-node",
+      "description": "Official Docker Images for Node.js 🐳 🐢 🚀",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": "8,597",
+      "forks": "1,978",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3691490?s=40&v=4",
+          "name": "PeterDaveHello",
+          "url": "https://github.com/PeterDaveHello"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1297909?s=40&v=4",
+          "name": "nschonni",
+          "url": "https://github.com/nschonni"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2781?s=40&v=4",
+          "name": "chorrell",
+          "url": "https://github.com/chorrell"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1404810?s=40&v=4",
+          "name": "SimenB",
+          "url": "https://github.com/SimenB"
+        }
+      ]
+    },
+    {
+      "title": "zoltanctoth/dbt-student-repo",
+      "url": "https://github.com/zoltanctoth/dbt-student-repo",
+      "description": "Starter Repository for the Complete dbt Bootcamp Zero to Hero Course",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": "30",
+      "forks": "4,224",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/445752?s=40&v=4",
+          "name": "zoltanctoth",
+          "url": "https://github.com/zoltanctoth"
+        }
+      ]
+    },
+    {
+      "title": "docker-library/python",
+      "url": "https://github.com/docker-library/python",
+      "description": "Docker Official Image packaging for Python",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": "2,805",
+      "forks": "1,108",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11618900?s=40&v=4",
+          "name": "docker-library-bot",
+          "url": "https://github.com/docker-library-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/161631?s=40&v=4",
+          "name": "tianon",
+          "url": "https://github.com/tianon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/896423?s=40&v=4",
+          "name": "yosifkit",
+          "url": "https://github.com/yosifkit"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1748643?s=40&v=4",
+          "name": "JayH5",
+          "url": "https://github.com/JayH5"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45041769?s=40&v=4",
+          "name": "jnoordsij",
+          "url": "https://github.com/jnoordsij"
+        }
+      ]
+    },
     {
       "title": "goldbergyoni/nodebestpractices",
       "url": "https://github.com/goldbergyoni/nodebestpractices",
@@ -37,142 +172,12 @@
       ]
     },
     {
-      "title": "hassio-addons/app-vscode",
-      "url": "https://github.com/hassio-addons/app-vscode",
-      "description": "Studio Code Server - Home Assistant Community Apps",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": "806",
-      "forks": "126",
-      "addStars": "12",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/195327?s=40&v=4",
-          "name": "frenck",
-          "url": "https://github.com/frenck"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/682041?s=40&v=4",
-          "name": "riemers",
-          "url": "https://github.com/riemers"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24625998?s=40&v=4",
-          "name": "sinclairpaul",
-          "url": "https://github.com/sinclairpaul"
-        }
-      ]
-    },
-    {
-      "title": "jaywcjlove/awesome-uikit",
-      "url": "https://github.com/jaywcjlove/awesome-uikit",
-      "description": "Collect JS Frameworks, Web components library and Admin Template.",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": "1,635",
-      "forks": "227",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1680273?s=40&v=4",
-          "name": "jaywcjlove",
-          "url": "https://github.com/jaywcjlove"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/88199117?s=40&v=4",
-          "name": "saanvi-ts",
-          "url": "https://github.com/saanvi-ts"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/177388?s=40&v=4",
-          "name": "blokhin",
-          "url": "https://github.com/blokhin"
-        }
-      ]
-    },
-    {
-      "title": "autowarefoundation/autoware",
-      "url": "https://github.com/autowarefoundation/autoware",
-      "description": "Autoware - the world's leading open-source software project for autonomous driving",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": "12,375",
-      "forks": "3,759",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10751153?s=40&v=4",
-          "name": "xmfcx",
-          "url": "https://github.com/xmfcx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/579333?s=40&v=4",
-          "name": "youtalk",
-          "url": "https://github.com/youtalk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31987104?s=40&v=4",
-          "name": "kenji-miyake",
-          "url": "https://github.com/kenji-miyake"
-        }
-      ]
-    },
-    {
-      "title": "freeCodeCamp/rdb-alpha",
-      "url": "https://github.com/freeCodeCamp/rdb-alpha",
-      "description": "",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": "182",
-      "forks": "1,411",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2051070?s=40&v=4",
-          "name": "scissorsneedfoodtoo",
-          "url": "https://github.com/scissorsneedfoodtoo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20648924?s=40&v=4",
-          "name": "moT01",
-          "url": "https://github.com/moT01"
-        }
-      ]
-    },
-    {
-      "title": "TristanCage/CypherX",
-      "url": "https://github.com/TristanCage/CypherX",
-      "description": "CypherX Repository",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": "302",
-      "forks": "822",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/185170039?s=40&v=4",
-          "name": "Dark-Xploit",
-          "url": "https://github.com/Dark-Xploit"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/236496610?s=40&v=4",
-          "name": "TristanCage",
-          "url": "https://github.com/TristanCage"
-        }
-      ]
-    },
-    {
       "title": "vulhub/vulhub",
       "url": "https://github.com/vulhub/vulhub",
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "21,742",
+      "stars": "21,743",
       "forks": "4,848",
       "addStars": "5",
       "contributors": [
@@ -204,71 +209,71 @@
       ]
     },
     {
-      "title": "wled/WLED-Docs",
-      "url": "https://github.com/wled/WLED-Docs",
-      "description": "Documentation for the WLED project (kno.wled.ge)",
+      "title": "datawhalechina/vibe-vibe",
+      "url": "https://github.com/datawhalechina/vibe-vibe",
+      "description": "AI for All: The First Systematic Vibe Coding Tutorial | From Zero to Full-Stack, Bring Your Ideas to Life | Live at: www.vibevibe.cn ；全民AI学习第一课，首个系统化 Vibe Coding 开源教程 | 零基础到全栈实战，让人人都能借助 AI 实现自己的想法与创意 | 在线地址：www.vibevibe.cn",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "161",
-      "forks": "507",
-      "addStars": "0",
+      "stars": "6,355",
+      "forks": "509",
+      "addStars": "2",
       "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/21045690?s=40&v=4",
-          "name": "Aircoookie",
-          "url": "https://github.com/Aircoookie"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7722392?s=40&v=4",
-          "name": "blazoncek",
-          "url": "https://github.com/blazoncek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/59397047?s=40&v=4",
-          "name": "tonyn0",
-          "url": "https://github.com/tonyn0"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/91616163?s=40&v=4",
-          "name": "softhack007",
-          "url": "https://github.com/softhack007"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/442066?s=40&v=4",
-          "name": "netmindz",
-          "url": "https://github.com/netmindz"
-        }
-      ]
-    },
-    {
-      "title": "jaywcjlove/reference",
-      "url": "https://github.com/jaywcjlove/reference",
-      "description": "面向开发者的技术速查清单（Cheat Sheets）集合，整理常见技术、工具与开发流程，帮助快速查阅关键信息，提高开发效率。",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": "15,249",
-      "forks": "2,215",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1680273?s=40&v=4",
-          "name": "jaywcjlove",
-          "url": "https://github.com/jaywcjlove"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/82551626?s=40&v=4",
-          "name": "fwqaaq",
-          "url": "https://github.com/fwqaaq"
-        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/78648366?s=40&v=4",
-          "name": "gagan-baghel",
-          "url": "https://github.com/gagan-baghel"
+          "avatar": "https://avatars.githubusercontent.com/u/228831800?s=40&v=4",
+          "name": "happy-otter",
+          "url": "https://github.com/happy-otter"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/92302656?s=40&v=4",
+          "name": "Barca0412",
+          "url": "https://github.com/Barca0412"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2700910?s=40&v=4",
+          "name": "cnb",
+          "url": "https://github.com/cnb"
+        }
+      ]
+    },
+    {
+      "title": "mikeroyal/Self-Hosting-Guide",
+      "url": "https://github.com/mikeroyal/Self-Hosting-Guide",
+      "description": "Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": "23,948",
+      "forks": "1,191",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45159366?s=40&v=4",
+          "name": "mikeroyal",
+          "url": "https://github.com/mikeroyal"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/134135415?s=40&v=4",
+          "name": "ElianaBrininger",
+          "url": "https://github.com/ElianaBrininger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/914224?s=40&v=4",
+          "name": "fiftin",
+          "url": "https://github.com/fiftin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1090838?s=40&v=4",
+          "name": "bsamadi",
+          "url": "https://github.com/bsamadi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2357342?s=40&v=4",
+          "name": "dmayboroda",
+          "url": "https://github.com/dmayboroda"
         }
       ]
     }

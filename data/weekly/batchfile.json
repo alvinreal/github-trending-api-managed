@@ -2,7 +2,7 @@
   "title": "GitHub Batchfile Languages Weekly Trending",
   "description": "Weekly Trending of Batchfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "TeeKay87/HEN-Cheats-Collection",
@@ -123,7 +123,7 @@
       "description": "ip address - Youtube, Instagtam, Twitter, Netflix",
       "language": "Batchfile",
       "languageColor": "#C1F12E",
-      "stars": "2,404",
+      "stars": "2,405",
       "forks": "211",
       "addStars": "10",
       "contributors": [
@@ -229,71 +229,24 @@
       ]
     },
     {
-      "title": "pal1000/Realtek-UAD-generic",
-      "url": "https://github.com/pal1000/Realtek-UAD-generic",
-      "description": "An unofficial package of generic Realtek Universal Audio Driver made from parts of various OEM specific Reatek Universal Audio drivers intended to work on legacy systems lacking OEM UAD support.",
+      "title": "MyOnee/R",
+      "url": "https://github.com/MyOnee/R",
+      "description": "Free RDP from Github Actions",
       "language": "Batchfile",
       "languageColor": "#C1F12E",
-      "stars": "1,468",
-      "forks": "49",
-      "addStars": "2",
+      "stars": "67",
+      "forks": "901",
+      "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1138235?s=40&v=4",
-          "name": "pal1000",
-          "url": "https://github.com/pal1000"
+          "avatar": "https://avatars.githubusercontent.com/u/124869461?s=40&v=4",
+          "name": "MyOnee",
+          "url": "https://github.com/MyOnee"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/67589323?s=40&v=4",
-          "name": "nkh0472",
-          "url": "https://github.com/nkh0472"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1482349?s=40&v=4",
-          "name": "majiang",
-          "url": "https://github.com/majiang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25066224?s=40&v=4",
-          "name": "Antorell",
-          "url": "https://github.com/Antorell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/62884000?s=40&v=4",
-          "name": "shadowpercifal",
-          "url": "https://github.com/shadowpercifal"
-        }
-      ]
-    },
-    {
-      "title": "awesome-windows11/windows11",
-      "url": "https://github.com/awesome-windows11/windows11",
-      "description": "🌎 Windows 11 Settings, Tweaks, Scripts",
-      "language": "Batchfile",
-      "languageColor": "#C1F12E",
-      "stars": "3,676",
-      "forks": "173",
-      "addStars": "13",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/87380272?s=40&v=4",
-          "name": "jestxfot",
-          "url": "https://github.com/jestxfot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10544660?s=40&v=4",
-          "name": "farag2",
-          "url": "https://github.com/farag2"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1519725?s=40&v=4",
-          "name": "ulquiomaru",
-          "url": "https://github.com/ulquiomaru"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4609678?s=40&v=4",
-          "name": "HUMENTH",
-          "url": "https://github.com/HUMENTH"
+          "avatar": "https://avatars.githubusercontent.com/u/125800740?s=40&v=4",
+          "name": "MyDapitt",
+          "url": "https://github.com/MyDapitt"
         }
       ]
     }

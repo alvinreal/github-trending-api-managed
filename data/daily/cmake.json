@@ -2,7 +2,7 @@
   "title": "GitHub Cmake Languages Daily Trending",
   "description": "Daily Trending of Cmake Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "microsoft/vcpkg",
@@ -11,7 +11,7 @@
       "language": "CMake",
       "languageColor": "#DA3434",
       "stars": "27,700",
-      "forks": "7,887",
+      "forks": "7,886",
       "addStars": "3",
       "contributors": [
         {
@@ -38,6 +38,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/13567791?s=40&v=4",
           "name": "dg0yt",
           "url": "https://github.com/dg0yt"
+        }
+      ]
+    },
+    {
+      "title": "arsenm/sanitizers-cmake",
+      "url": "https://github.com/arsenm/sanitizers-cmake",
+      "description": "CMake modules to help use sanitizers",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": "414",
+      "forks": "74",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6250567?s=40&v=4",
+          "name": "alehaa",
+          "url": "https://github.com/alehaa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/138339?s=40&v=4",
+          "name": "arsenm",
+          "url": "https://github.com/arsenm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45819833?s=40&v=4",
+          "name": "MiguelBarro",
+          "url": "https://github.com/MiguelBarro"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/775309?s=40&v=4",
+          "name": "smspillaz",
+          "url": "https://github.com/smspillaz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30975249?s=40&v=4",
+          "name": "purple-lazy",
+          "url": "https://github.com/purple-lazy"
         }
       ]
     },
@@ -79,39 +116,66 @@
       ]
     },
     {
-      "title": "arsenm/sanitizers-cmake",
-      "url": "https://github.com/arsenm/sanitizers-cmake",
-      "description": "CMake modules to help use sanitizers",
+      "title": "shinchiro/mpv-winbuild-cmake",
+      "url": "https://github.com/shinchiro/mpv-winbuild-cmake",
+      "description": "CMake-based MinGW-w64 Cross Toolchain",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": "414",
-      "forks": "74",
-      "addStars": "1",
+      "stars": "1,980",
+      "forks": "303",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6250567?s=40&v=4",
-          "name": "alehaa",
-          "url": "https://github.com/alehaa"
+          "avatar": "https://avatars.githubusercontent.com/u/9623615?s=40&v=4",
+          "name": "shinchiro",
+          "url": "https://github.com/shinchiro"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/138339?s=40&v=4",
-          "name": "arsenm",
-          "url": "https://github.com/arsenm"
+          "avatar": "https://avatars.githubusercontent.com/u/11155705?s=40&v=4",
+          "name": "zhongfly",
+          "url": "https://github.com/zhongfly"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/45819833?s=40&v=4",
-          "name": "MiguelBarro",
-          "url": "https://github.com/MiguelBarro"
+          "avatar": "https://avatars.githubusercontent.com/u/17702502?s=40&v=4",
+          "name": "myfreeer",
+          "url": "https://github.com/myfreeer"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/775309?s=40&v=4",
-          "name": "smspillaz",
-          "url": "https://github.com/smspillaz"
+          "avatar": "https://avatars.githubusercontent.com/u/4589807?s=40&v=4",
+          "name": "NotTsunami",
+          "url": "https://github.com/NotTsunami"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/30975249?s=40&v=4",
-          "name": "purple-lazy",
-          "url": "https://github.com/purple-lazy"
+          "avatar": "https://avatars.githubusercontent.com/u/41094733?s=40&v=4",
+          "name": "hooke007",
+          "url": "https://github.com/hooke007"
+        }
+      ]
+    },
+    {
+      "title": "steinbergmedia/vst3sdk",
+      "url": "https://github.com/steinbergmedia/vst3sdk",
+      "description": "VST 3 Plug-In SDK",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": "2,438",
+      "forks": "243",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16340258?s=40&v=4",
+          "name": "ygrabit",
+          "url": "https://github.com/ygrabit"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5485512?s=40&v=4",
+          "name": "scheffle",
+          "url": "https://github.com/scheffle"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22274925?s=40&v=4",
+          "name": "Msixty7",
+          "url": "https://github.com/Msixty7"
         }
       ]
     }

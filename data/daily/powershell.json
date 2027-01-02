@@ -2,37 +2,32 @@
   "title": "GitHub Powershell Languages Daily Trending",
   "description": "Daily Trending of Powershell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
-      "title": "Raphire/Win11Debloat",
-      "url": "https://github.com/Raphire/Win11Debloat",
-      "description": "A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstalled apps, disable telemetry, get rid of ads and suggestions, and much more.",
+      "title": "actions/runner-images",
+      "url": "https://github.com/actions/runner-images",
+      "description": "GitHub Actions runner images",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "68,061",
-      "forks": "3,037",
-      "addStars": "100",
+      "stars": "13,685",
+      "forks": "4,015",
+      "addStars": "2",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9938813?s=40&v=4",
-          "name": "Raphire",
-          "url": "https://github.com/Raphire"
+          "avatar": "https://avatars.githubusercontent.com/u/72681142?s=40&v=4",
+          "name": "459680",
+          "url": "https://github.com/459680"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/239326951?s=40&v=4",
-          "name": "HetCreep",
-          "url": "https://github.com/HetCreep"
+          "avatar": "https://avatars.githubusercontent.com/u/47745270?s=40&v=4",
+          "name": "al-cheb",
+          "url": "https://github.com/al-cheb"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/291670853?s=40&v=4",
-          "name": "wang13zhe",
-          "url": "https://github.com/wang13zhe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/66299104?s=40&v=4",
-          "name": "SashankBhamidi",
-          "url": "https://github.com/SashankBhamidi"
+          "avatar": "https://avatars.githubusercontent.com/u/48208649?s=40&v=4",
+          "name": "miketimofeev",
+          "url": "https://github.com/miketimofeev"
         }
       ]
     },
@@ -42,7 +37,7 @@
       "description": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "47,132",
+      "stars": "47,137",
       "forks": "7,127",
       "addStars": "47",
       "contributors": [
@@ -74,199 +69,71 @@
       ]
     },
     {
-      "title": "actions/runner-images",
-      "url": "https://github.com/actions/runner-images",
-      "description": "GitHub Actions runner images",
+      "title": "ScoopInstaller/Main",
+      "url": "https://github.com/ScoopInstaller/Main",
+      "description": "📦 The default bucket for Scoop.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "13,685",
-      "forks": "4,015",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/72681142?s=40&v=4",
-          "name": "459680",
-          "url": "https://github.com/459680"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47745270?s=40&v=4",
-          "name": "al-cheb",
-          "url": "https://github.com/al-cheb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48208649?s=40&v=4",
-          "name": "miketimofeev",
-          "url": "https://github.com/miketimofeev"
-        }
-      ]
-    },
-    {
-      "title": "CrowdStrike/psfalcon",
-      "url": "https://github.com/CrowdStrike/psfalcon",
-      "description": "PowerShell for CrowdStrike's OAuth2 APIs",
-      "language": "PowerShell",
-      "languageColor": "#012456",
-      "stars": "497",
-      "forks": "85",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/54042976?s=40&v=4",
-          "name": "bk-cs",
-          "url": "https://github.com/bk-cs"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/74007258?s=40&v=4",
-          "name": "jshcodes",
-          "url": "https://github.com/jshcodes"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/109954900?s=40&v=4",
-          "name": "Cr4shest",
-          "url": "https://github.com/Cr4shest"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89965722?s=40&v=4",
-          "name": "kra-ts",
-          "url": "https://github.com/kra-ts"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10909105?s=40&v=4",
-          "name": "SleepySysadmin",
-          "url": "https://github.com/SleepySysadmin"
-        }
-      ]
-    },
-    {
-      "title": "jamesstringer90/Easy-GPU-PV",
-      "url": "https://github.com/jamesstringer90/Easy-GPU-PV",
-      "description": "A Project dedicated to making GPU Partitioning on Windows easier!",
-      "language": "PowerShell",
-      "languageColor": "#012456",
-      "stars": "5,566",
-      "forks": "575",
+      "stars": "1,900",
+      "forks": "1,228",
       "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/38541878?s=40&v=4",
-          "name": "jamesstringer90",
-          "url": "https://github.com/jamesstringer90"
+          "avatar": "https://avatars.githubusercontent.com/u/432127?s=40&v=4",
+          "name": "r15ch13",
+          "url": "https://github.com/r15ch13"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16600839?s=40&v=4",
-          "name": "Kodikuu",
-          "url": "https://github.com/Kodikuu"
+          "avatar": "https://avatars.githubusercontent.com/u/13260377?s=40&v=4",
+          "name": "Ash258",
+          "url": "https://github.com/Ash258"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/39804469?s=40&v=4",
-          "name": "Borgotto",
-          "url": "https://github.com/Borgotto"
+          "avatar": "https://avatars.githubusercontent.com/u/103446?s=40&v=4",
+          "name": "lukesampson",
+          "url": "https://github.com/lukesampson"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/79947287?s=40&v=4",
-          "name": "CollinCodez",
-          "url": "https://github.com/CollinCodez"
+          "avatar": "https://avatars.githubusercontent.com/u/54583083?s=40&v=4",
+          "name": "z-Fng",
+          "url": "https://github.com/z-Fng"
         }
       ]
     },
     {
-      "title": "KopterBuzz/NOMNOM",
-      "url": "https://github.com/KopterBuzz/NOMNOM",
-      "description": "Package Registry for Nuclear Option Mod Manager Applications",
+      "title": "ChrisTitusTech/winutil",
+      "url": "https://github.com/ChrisTitusTech/winutil",
+      "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "24",
-      "forks": "170",
-      "addStars": "0",
+      "stars": "69,527",
+      "forks": "4,031",
+      "addStars": "56",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6236916?s=40&v=4",
-          "name": "7ep3s",
-          "url": "https://github.com/7ep3s"
+          "avatar": "https://avatars.githubusercontent.com/u/7896101?s=40&v=4",
+          "name": "ChrisTitusTech",
+          "url": "https://github.com/ChrisTitusTech"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/314822159?s=40&v=4",
-          "name": "paintedblacknails",
-          "url": "https://github.com/paintedblacknails"
+          "avatar": "https://avatars.githubusercontent.com/u/121827219?s=40&v=4",
+          "name": "MyDrift-user",
+          "url": "https://github.com/MyDrift-user"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/70659536?s=40&v=4",
+          "name": "og-mrk",
+          "url": "https://github.com/og-mrk"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/144202971?s=40&v=4",
-          "name": "kingwixly",
-          "url": "https://github.com/kingwixly"
-        }
-      ]
-    },
-    {
-      "title": "dhicoc/dsh-reverse-skill",
-      "url": "https://github.com/dhicoc/dsh-reverse-skill",
-      "description": "Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentesting and security research skill pack.",
-      "language": "PowerShell",
-      "languageColor": "#012456",
-      "stars": "684",
-      "forks": "119",
-      "addStars": "5",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/94750419?s=40&v=4",
-          "name": "dhicoc",
-          "url": "https://github.com/dhicoc"
+          "avatar": "https://avatars.githubusercontent.com/u/47688561?s=40&v=4",
+          "name": "Marterich",
+          "url": "https://github.com/Marterich"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1486534?s=40&v=4",
-          "name": "yhc",
-          "url": "https://github.com/yhc"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/283375252?s=40&v=4",
-          "name": "macdf-clou",
-          "url": "https://github.com/macdf-clou"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/287391424?s=40&v=4",
-          "name": "ruiltll2000-hash",
-          "url": "https://github.com/ruiltll2000-hash"
-        }
-      ]
-    },
-    {
-      "title": "maester365/maester",
-      "url": "https://github.com/maester365/maester",
-      "description": "Maester is a test automation framework to help you stay in control of your Microsoft security configuration.",
-      "language": "PowerShell",
-      "languageColor": "#012456",
-      "stars": "1,281",
-      "forks": "322",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1288081?s=40&v=4",
-          "name": "merill",
-          "url": "https://github.com/merill"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20478745?s=40&v=4",
-          "name": "SamErde",
-          "url": "https://github.com/SamErde"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/431932?s=40&v=4",
-          "name": "soulemike",
-          "url": "https://github.com/soulemike"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3834359?s=40&v=4",
-          "name": "f-bader",
-          "url": "https://github.com/f-bader"
+          "avatar": "https://avatars.githubusercontent.com/u/36518683?s=40&v=4",
+          "name": "seanh1995",
+          "url": "https://github.com/seanh1995"
         }
       ]
     },
@@ -308,113 +175,135 @@
       ]
     },
     {
-      "title": "Orange-Cyberdefense/GOAD",
-      "url": "https://github.com/Orange-Cyberdefense/GOAD",
-      "description": "game of active directory",
+      "title": "secretGeek/AwesomeCSV",
+      "url": "https://github.com/secretGeek/AwesomeCSV",
+      "description": "🕶️A curated list of awesome tools for dealing with CSV.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "8,965",
-      "forks": "1,228",
-      "addStars": "3",
+      "stars": "963",
+      "forks": "312",
+      "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/23179648?s=40&v=4",
-          "name": "Mayfly277",
-          "url": "https://github.com/Mayfly277"
+          "avatar": "https://avatars.githubusercontent.com/u/2861690?s=40&v=4",
+          "name": "secretGeek",
+          "url": "https://github.com/secretGeek"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/26311391?s=40&v=4",
-          "name": "aleemladha",
-          "url": "https://github.com/aleemladha"
+          "avatar": "https://avatars.githubusercontent.com/u/1086388?s=40&v=4",
+          "name": "doekman",
+          "url": "https://github.com/doekman"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/679319?s=40&v=4",
-          "name": "mubix",
-          "url": "https://github.com/mubix"
+          "avatar": "https://avatars.githubusercontent.com/u/925443?s=40&v=4",
+          "name": "mef",
+          "url": "https://github.com/mef"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1490292?s=40&v=4",
-          "name": "kernel-sanders",
-          "url": "https://github.com/kernel-sanders"
+          "avatar": "https://avatars.githubusercontent.com/u/38669260?s=40&v=4",
+          "name": "cyrilbois",
+          "url": "https://github.com/cyrilbois"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2059352?s=40&v=4",
-          "name": "fsacer",
-          "url": "https://github.com/fsacer"
+          "avatar": "https://avatars.githubusercontent.com/u/53281?s=40&v=4",
+          "name": "geraldb",
+          "url": "https://github.com/geraldb"
         }
       ]
     },
     {
-      "title": "mandiant/flare-vm",
-      "url": "https://github.com/mandiant/flare-vm",
-      "description": "A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.",
+      "title": "yazdipour/unlimited-ticktick-windows",
+      "url": "https://github.com/yazdipour/unlimited-ticktick-windows",
+      "description": "Reverse engineered TickTick Windows",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "9,478",
-      "forks": "1,144",
-      "addStars": "4",
+      "stars": "898",
+      "forks": "396",
+      "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16052290?s=40&v=4",
-          "name": "Ana06",
-          "url": "https://github.com/Ana06"
+          "avatar": "https://avatars.githubusercontent.com/u/8194807?s=40&v=4",
+          "name": "yazdipour",
+          "url": "https://github.com/yazdipour"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8796047?s=40&v=4",
-          "name": "htnhan",
-          "url": "https://github.com/htnhan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20993114?s=40&v=4",
-          "name": "MalwareMechanic",
-          "url": "https://github.com/MalwareMechanic"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35854880?s=40&v=4",
-          "name": "emtuls",
-          "url": "https://github.com/emtuls"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/887841?s=40&v=4",
-          "name": "iphelix",
-          "url": "https://github.com/iphelix"
+          "avatar": "https://avatars.githubusercontent.com/u/68289584?s=40&v=4",
+          "name": "zzdark",
+          "url": "https://github.com/zzdark"
         }
       ]
     },
     {
-      "title": "ChrisTitusTech/winutil",
-      "url": "https://github.com/ChrisTitusTech/winutil",
-      "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
+      "title": "CrowdStrike/psfalcon",
+      "url": "https://github.com/CrowdStrike/psfalcon",
+      "description": "PowerShell for CrowdStrike's OAuth2 APIs",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "69,517",
-      "forks": "4,033",
-      "addStars": "56",
+      "stars": "497",
+      "forks": "85",
+      "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7896101?s=40&v=4",
-          "name": "ChrisTitusTech",
-          "url": "https://github.com/ChrisTitusTech"
+          "avatar": "https://avatars.githubusercontent.com/u/54042976?s=40&v=4",
+          "name": "bk-cs",
+          "url": "https://github.com/bk-cs"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/121827219?s=40&v=4",
-          "name": "MyDrift-user",
-          "url": "https://github.com/MyDrift-user"
+          "avatar": "https://avatars.githubusercontent.com/u/74007258?s=40&v=4",
+          "name": "jshcodes",
+          "url": "https://github.com/jshcodes"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/70659536?s=40&v=4",
-          "name": "og-mrk",
-          "url": "https://github.com/og-mrk"
+          "avatar": "https://avatars.githubusercontent.com/u/109954900?s=40&v=4",
+          "name": "Cr4shest",
+          "url": "https://github.com/Cr4shest"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/47688561?s=40&v=4",
-          "name": "Marterich",
-          "url": "https://github.com/Marterich"
+          "avatar": "https://avatars.githubusercontent.com/u/89965722?s=40&v=4",
+          "name": "kra-ts",
+          "url": "https://github.com/kra-ts"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/36518683?s=40&v=4",
-          "name": "seanh1995",
-          "url": "https://github.com/seanh1995"
+          "avatar": "https://avatars.githubusercontent.com/u/10909105?s=40&v=4",
+          "name": "SleepySysadmin",
+          "url": "https://github.com/SleepySysadmin"
+        }
+      ]
+    },
+    {
+      "title": "MicrosoftDocs/PowerShell-Docs",
+      "url": "https://github.com/MicrosoftDocs/PowerShell-Docs",
+      "description": "The official PowerShell documentation sources",
+      "language": "PowerShell",
+      "languageColor": "#012456",
+      "stars": "2,606",
+      "forks": "1,745",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19415881?s=40&v=4",
+          "name": "sdwheeler",
+          "url": "https://github.com/sdwheeler"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38988242?s=40&v=4",
+          "name": "huypub",
+          "url": "https://github.com/huypub"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31453523?s=40&v=4",
+          "name": "chasewilson",
+          "url": "https://github.com/chasewilson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17914685?s=40&v=4",
+          "name": "juanpablojofre",
+          "url": "https://github.com/juanpablojofre"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14190564?s=40&v=4",
+          "name": "michaeltlombardi",
+          "url": "https://github.com/michaeltlombardi"
         }
       ]
     }

@@ -2,7 +2,7 @@
   "title": "GitHub Bicep Languages Monthly Trending",
   "description": "Monthly Trending of Bicep Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "Azure/azure-quickstart-templates",
@@ -11,7 +11,7 @@
       "language": "Bicep",
       "languageColor": "#519aba",
       "stars": "14,931",
-      "forks": "16,140",
+      "forks": "16,139",
       "addStars": "33",
       "contributors": [
         {
@@ -38,38 +38,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/15818309?s=40&v=4",
           "name": "amalik99",
           "url": "https://github.com/amalik99"
-        }
-      ]
-    },
-    {
-      "title": "Azure/bicep",
-      "url": "https://github.com/Azure/bicep",
-      "description": "Bicep is a declarative language for describing and deploying Azure resources",
-      "language": "Bicep",
-      "languageColor": "#519aba",
-      "stars": "3,670",
-      "forks": "843",
-      "addStars": "9",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38542602?s=40&v=4",
-          "name": "anthony-c-martin",
-          "url": "https://github.com/anthony-c-martin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6913354?s=40&v=4",
-          "name": "StephenWeatherford",
-          "url": "https://github.com/StephenWeatherford"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16367959?s=40&v=4",
-          "name": "shenglol",
-          "url": "https://github.com/shenglol"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22460039?s=40&v=4",
-          "name": "majastrz",
-          "url": "https://github.com/majastrz"
         }
       ]
     },
@@ -102,6 +70,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/48600046?s=40&v=4",
           "name": "ChrisSidebotham",
           "url": "https://github.com/ChrisSidebotham"
+        }
+      ]
+    },
+    {
+      "title": "Azure/bicep",
+      "url": "https://github.com/Azure/bicep",
+      "description": "Bicep is a declarative language for describing and deploying Azure resources",
+      "language": "Bicep",
+      "languageColor": "#519aba",
+      "stars": "3,670",
+      "forks": "843",
+      "addStars": "9",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38542602?s=40&v=4",
+          "name": "anthony-c-martin",
+          "url": "https://github.com/anthony-c-martin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6913354?s=40&v=4",
+          "name": "StephenWeatherford",
+          "url": "https://github.com/StephenWeatherford"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16367959?s=40&v=4",
+          "name": "shenglol",
+          "url": "https://github.com/shenglol"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22460039?s=40&v=4",
+          "name": "majastrz",
+          "url": "https://github.com/majastrz"
         }
       ]
     }

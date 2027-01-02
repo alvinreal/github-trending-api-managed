@@ -2,7 +2,7 @@
   "title": "GitHub F* Languages Monthly Trending",
   "description": "Monthly Trending of F* Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "FStarLang/FStar",
@@ -10,7 +10,7 @@
       "description": "A Proof-oriented Programming Language",
       "language": "F*",
       "languageColor": "#572e30",
-      "stars": "3,188",
+      "stars": "3,191",
       "forks": "272",
       "addStars": "33",
       "contributors": [

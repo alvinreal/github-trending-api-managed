@@ -3,7 +3,7 @@
     <title>GitHub Java Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Java Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>apache/kafka</title>
       <link>https://github.com/apache/kafka</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/apache/kafka</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>34,609</stars>
-      <forks>15,839</forks>
+      <stars>34,611</stars>
+      <forks>15,841</forks>
       <addStars>496</addStars>
       <contributors>
         <contributor>
@@ -43,47 +43,14 @@
       </contributors>
     </item>
     <item>
-      <title>keycloak/keycloak</title>
-      <link>https://github.com/keycloak/keycloak</link>
-      <description>Open Source Identity and Access Management For Modern Applications and Services</description>
-      <guid>https://github.com/keycloak/keycloak</guid>
-      <language>Java</language>
-      <languageColor>#b07219</languageColor>
-      <stars>38,841</stars>
-      <forks>9,477</forks>
-      <addStars>761</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2271511?s=40&amp;v=4</avatar>
-          <name>stianst</name>
-          <url>https://github.com/stianst</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/704239?s=40&amp;v=4</avatar>
-          <name>patriot1burke</name>
-          <url>https://github.com/patriot1burke</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1223965?s=40&amp;v=4</avatar>
-          <name>mposolda</name>
-          <url>https://github.com/mposolda</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/51133?s=40&amp;v=4</avatar>
-          <name>edewit</name>
-          <url>https://github.com/edewit</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>TelegramMessenger/Telegram-Android</title>
       <link>https://github.com/TelegramMessenger/Telegram-Android</link>
       <description>Telegram for Android source</description>
       <guid>https://github.com/TelegramMessenger/Telegram-Android</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>30,928</stars>
-      <forks>11,361</forks>
+      <stars>30,937</stars>
+      <forks>11,368</forks>
       <addStars>497</addStars>
       <contributors>
         <contributor>
@@ -114,14 +81,47 @@
       </contributors>
     </item>
     <item>
+      <title>keycloak/keycloak</title>
+      <link>https://github.com/keycloak/keycloak</link>
+      <description>Open Source Identity and Access Management For Modern Applications and Services</description>
+      <guid>https://github.com/keycloak/keycloak</guid>
+      <language>Java</language>
+      <languageColor>#b07219</languageColor>
+      <stars>38,842</stars>
+      <forks>9,483</forks>
+      <addStars>761</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2271511?s=40&amp;v=4</avatar>
+          <name>stianst</name>
+          <url>https://github.com/stianst</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/704239?s=40&amp;v=4</avatar>
+          <name>patriot1burke</name>
+          <url>https://github.com/patriot1burke</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1223965?s=40&amp;v=4</avatar>
+          <name>mposolda</name>
+          <url>https://github.com/mposolda</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/51133?s=40&amp;v=4</avatar>
+          <name>edewit</name>
+          <url>https://github.com/edewit</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>termux/termux-app</title>
       <link>https://github.com/termux/termux-app</link>
       <description>Termux - a terminal emulator application for Android OS extendible by variety of packages.</description>
       <guid>https://github.com/termux/termux-app</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>68,446</stars>
-      <forks>8,976</forks>
+      <stars>68,479</stars>
+      <forks>8,979</forks>
       <addStars>2,476</addStars>
       <contributors>
         <contributor>
@@ -143,6 +143,72 @@
           <avatar>https://avatars.githubusercontent.com/u/3536343?s=40&amp;v=4</avatar>
           <name>maoabc</name>
           <url>https://github.com/maoabc</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>traccar/traccar</title>
+      <link>https://github.com/traccar/traccar</link>
+      <description>Open source GPS tracking platform - self-hosted or managed, 200+ device protocols</description>
+      <guid>https://github.com/traccar/traccar</guid>
+      <language>Java</language>
+      <languageColor>#b07219</languageColor>
+      <stars>8,523</stars>
+      <forks>3,600</forks>
+      <addStars>310</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1161863?s=40&amp;v=4</avatar>
+          <name>tananaev</name>
+          <url>https://github.com/tananaev</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5688080?s=40&amp;v=4</avatar>
+          <name>Abyss777</name>
+          <url>https://github.com/Abyss777</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7144996?s=40&amp;v=4</avatar>
+          <name>jon-stumpf</name>
+          <url>https://github.com/jon-stumpf</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/52469633?s=40&amp;v=4</avatar>
+          <name>edvalley</name>
+          <url>https://github.com/edvalley</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17160298?s=40&amp;v=4</avatar>
+          <name>sunhoww</name>
+          <url>https://github.com/sunhoww</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>hxreborn/morphe-patches</title>
+      <link>https://github.com/hxreborn/morphe-patches</link>
+      <description>🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.</description>
+      <guid>https://github.com/hxreborn/morphe-patches</guid>
+      <language>Java</language>
+      <languageColor>#b07219</languageColor>
+      <stars>1,021</stars>
+      <forks>69</forks>
+      <addStars>536</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/32096750?s=40&amp;v=4</avatar>
+          <name>hxreborn</name>
+          <url>https://github.com/hxreborn</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/32174276?s=40&amp;v=4</avatar>
+          <name>semantic-release-bot</name>
+          <url>https://github.com/semantic-release-bot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/76851476?s=40&amp;v=4</avatar>
+          <name>oenderg</name>
+          <url>https://github.com/oenderg</url>
         </contributor>
       </contributors>
     </item>
@@ -185,58 +251,25 @@
       </contributors>
     </item>
     <item>
-      <title>traccar/traccar</title>
-      <link>https://github.com/traccar/traccar</link>
-      <description>Open source GPS tracking platform - self-hosted or managed, 200+ device protocols</description>
-      <guid>https://github.com/traccar/traccar</guid>
+      <title>MorpheApp/morphe-patches</title>
+      <link>https://github.com/MorpheApp/morphe-patches</link>
+      <description>Morphe Patches</description>
+      <guid>https://github.com/MorpheApp/morphe-patches</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>8,521</stars>
-      <forks>3,600</forks>
-      <addStars>310</addStars>
+      <stars>6,043</stars>
+      <forks>580</forks>
+      <addStars>769</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1161863?s=40&amp;v=4</avatar>
-          <name>tananaev</name>
-          <url>https://github.com/tananaev</url>
+          <avatar>https://avatars.githubusercontent.com/u/118716522?s=40&amp;v=4</avatar>
+          <name>LisoUseInAIKyrios</name>
+          <url>https://github.com/LisoUseInAIKyrios</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5688080?s=40&amp;v=4</avatar>
-          <name>Abyss777</name>
-          <url>https://github.com/Abyss777</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7144996?s=40&amp;v=4</avatar>
-          <name>jon-stumpf</name>
-          <url>https://github.com/jon-stumpf</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/52469633?s=40&amp;v=4</avatar>
-          <name>edvalley</name>
-          <url>https://github.com/edvalley</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17160298?s=40&amp;v=4</avatar>
-          <name>sunhoww</name>
-          <url>https://github.com/sunhoww</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>hxreborn/morphe-patches</title>
-      <link>https://github.com/hxreborn/morphe-patches</link>
-      <description>🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.</description>
-      <guid>https://github.com/hxreborn/morphe-patches</guid>
-      <language>Java</language>
-      <languageColor>#b07219</languageColor>
-      <stars>1,018</stars>
-      <forks>69</forks>
-      <addStars>536</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32096750?s=40&amp;v=4</avatar>
-          <name>hxreborn</name>
-          <url>https://github.com/hxreborn</url>
+          <avatar>https://avatars.githubusercontent.com/u/127248639?s=40&amp;v=4</avatar>
+          <name>0xrxL</name>
+          <url>https://github.com/0xrxL</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/32174276?s=40&amp;v=4</avatar>
@@ -244,9 +277,14 @@
           <url>https://github.com/semantic-release-bot</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/76851476?s=40&amp;v=4</avatar>
-          <name>oenderg</name>
-          <url>https://github.com/oenderg</url>
+          <avatar>https://avatars.githubusercontent.com/u/117499019?s=40&amp;v=4</avatar>
+          <name>ILoveOpenSourceApplications</name>
+          <url>https://github.com/ILoveOpenSourceApplications</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/58779643?s=40&amp;v=4</avatar>
+          <name>crowdin-bot</name>
+          <url>https://github.com/crowdin-bot</url>
         </contributor>
       </contributors>
     </item>
@@ -257,8 +295,8 @@
       <guid>https://github.com/zalexdev/strykerapp</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>2,629</stars>
-      <forks>391</forks>
+      <stars>2,632</stars>
+      <forks>392</forks>
       <addStars>443</addStars>
       <contributors>
         <contributor>
@@ -295,7 +333,7 @@
       <guid>https://github.com/AbdurazaaqMohammed/MP-Manager</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>1,296</stars>
+      <stars>1,299</stars>
       <forks>174</forks>
       <addStars>555</addStars>
       <contributors>
@@ -327,52 +365,14 @@
       </contributors>
     </item>
     <item>
-      <title>microg/GmsCore</title>
-      <link>https://github.com/microg/GmsCore</link>
-      <description>Free implementation of Play Services</description>
-      <guid>https://github.com/microg/GmsCore</guid>
-      <language>Java</language>
-      <languageColor>#b07219</languageColor>
-      <stars>16,099</stars>
-      <forks>3,537</forks>
-      <addStars>577</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/994036?s=40&amp;v=4</avatar>
-          <name>mar-v-in</name>
-          <url>https://github.com/mar-v-in</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/150454414?s=40&amp;v=4</avatar>
-          <name>DaVinci9196</name>
-          <url>https://github.com/DaVinci9196</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16943720?s=40&amp;v=4</avatar>
-          <name>fynngodau</name>
-          <url>https://github.com/fynngodau</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/15793015?s=40&amp;v=4</avatar>
-          <name>ale5000-git</name>
-          <url>https://github.com/ale5000-git</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/31284753?s=40&amp;v=4</avatar>
-          <name>p1gp1g</name>
-          <url>https://github.com/p1gp1g</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>RikkaApps/Shizuku-API</title>
       <link>https://github.com/RikkaApps/Shizuku-API</link>
       <description>The API and the developer guide for Shizuku and Sui.</description>
       <guid>https://github.com/RikkaApps/Shizuku-API</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>3,051</stars>
-      <forks>1,479</forks>
+      <stars>3,052</stars>
+      <forks>1,481</forks>
       <addStars>199</addStars>
       <contributors>
         <contributor>
@@ -403,78 +403,40 @@
       </contributors>
     </item>
     <item>
-      <title>MorpheApp/morphe-patches</title>
-      <link>https://github.com/MorpheApp/morphe-patches</link>
-      <description>Morphe Patches</description>
-      <guid>https://github.com/MorpheApp/morphe-patches</guid>
+      <title>microg/GmsCore</title>
+      <link>https://github.com/microg/GmsCore</link>
+      <description>Free implementation of Play Services</description>
+      <guid>https://github.com/microg/GmsCore</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>6,032</stars>
-      <forks>581</forks>
-      <addStars>769</addStars>
+      <stars>16,103</stars>
+      <forks>3,538</forks>
+      <addStars>577</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/118716522?s=40&amp;v=4</avatar>
-          <name>LisoUseInAIKyrios</name>
-          <url>https://github.com/LisoUseInAIKyrios</url>
+          <avatar>https://avatars.githubusercontent.com/u/994036?s=40&amp;v=4</avatar>
+          <name>mar-v-in</name>
+          <url>https://github.com/mar-v-in</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/127248639?s=40&amp;v=4</avatar>
-          <name>0xrxL</name>
-          <url>https://github.com/0xrxL</url>
+          <avatar>https://avatars.githubusercontent.com/u/150454414?s=40&amp;v=4</avatar>
+          <name>DaVinci9196</name>
+          <url>https://github.com/DaVinci9196</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32174276?s=40&amp;v=4</avatar>
-          <name>semantic-release-bot</name>
-          <url>https://github.com/semantic-release-bot</url>
+          <avatar>https://avatars.githubusercontent.com/u/16943720?s=40&amp;v=4</avatar>
+          <name>fynngodau</name>
+          <url>https://github.com/fynngodau</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/117499019?s=40&amp;v=4</avatar>
-          <name>ILoveOpenSourceApplications</name>
-          <url>https://github.com/ILoveOpenSourceApplications</url>
+          <avatar>https://avatars.githubusercontent.com/u/15793015?s=40&amp;v=4</avatar>
+          <name>ale5000-git</name>
+          <url>https://github.com/ale5000-git</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/58779643?s=40&amp;v=4</avatar>
-          <name>crowdin-bot</name>
-          <url>https://github.com/crowdin-bot</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>TeamNewPipe/NewPipe</title>
-      <link>https://github.com/TeamNewPipe/NewPipe</link>
-      <description>A libre lightweight streaming front-end for Android.</description>
-      <guid>https://github.com/TeamNewPipe/NewPipe</guid>
-      <language>Java</language>
-      <languageColor>#b07219</languageColor>
-      <stars>41,759</stars>
-      <forks>4,186</forks>
-      <addStars>822</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17365767?s=40&amp;v=4</avatar>
-          <name>TobiGr</name>
-          <url>https://github.com/TobiGr</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/36421898?s=40&amp;v=4</avatar>
-          <name>Stypox</name>
-          <url>https://github.com/Stypox</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1891273?s=40&amp;v=4</avatar>
-          <name>theScrabi</name>
-          <url>https://github.com/theScrabi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1607653?s=40&amp;v=4</avatar>
-          <name>weblate</name>
-          <url>https://github.com/weblate</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/40789489?s=40&amp;v=4</avatar>
-          <name>litetex</name>
-          <url>https://github.com/litetex</url>
+          <avatar>https://avatars.githubusercontent.com/u/31284753?s=40&amp;v=4</avatar>
+          <name>p1gp1g</name>
+          <url>https://github.com/p1gp1g</url>
         </contributor>
       </contributors>
     </item>
@@ -485,7 +447,7 @@
       <guid>https://github.com/unitycatalog/unitycatalog</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>4,517</stars>
+      <stars>4,519</stars>
       <forks>823</forks>
       <addStars>933</addStars>
       <contributors>
@@ -517,78 +479,73 @@
       </contributors>
     </item>
     <item>
-      <title>libgdx/libgdx</title>
-      <link>https://github.com/libgdx/libgdx</link>
-      <description>Desktop/Android/HTML5/iOS Java game development framework</description>
-      <guid>https://github.com/libgdx/libgdx</guid>
+      <title>halo-dev/halo</title>
+      <link>https://github.com/halo-dev/halo</link>
+      <description>Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。</description>
+      <guid>https://github.com/halo-dev/halo</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>25,713</stars>
-      <forks>6,551</forks>
-      <addStars>188</addStars>
+      <stars>40,930</stars>
+      <forks>10,294</forks>
+      <addStars>555</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/434010?s=40&amp;v=4</avatar>
-          <name>NathanSweet</name>
-          <url>https://github.com/NathanSweet</url>
+          <avatar>https://avatars.githubusercontent.com/u/21301288?s=40&amp;v=4</avatar>
+          <name>ruibaby</name>
+          <url>https://github.com/ruibaby</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/514052?s=40&amp;v=4</avatar>
-          <name>badlogic</name>
-          <url>https://github.com/badlogic</url>
+          <avatar>https://avatars.githubusercontent.com/u/16865714?s=40&amp;v=4</avatar>
+          <name>JohnNiang</name>
+          <url>https://github.com/JohnNiang</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2349087?s=40&amp;v=4</avatar>
-          <name>xoppa</name>
-          <url>https://github.com/xoppa</url>
+          <avatar>https://avatars.githubusercontent.com/u/38999863?s=40&amp;v=4</avatar>
+          <name>guqing</name>
+          <url>https://github.com/guqing</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1095464?s=40&amp;v=4</avatar>
-          <name>MobiDevelop</name>
-          <url>https://github.com/MobiDevelop</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4346114?s=40&amp;v=4</avatar>
-          <name>Tom-Ski</name>
-          <url>https://github.com/Tom-Ski</url>
+          <avatar>https://avatars.githubusercontent.com/u/31335418?s=40&amp;v=4</avatar>
+          <name>LIlGG</name>
+          <url>https://github.com/LIlGG</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>ghorbelhamdi/buddy-android</title>
-      <link>https://github.com/ghorbelhamdi/buddy-android</link>
-      <description>Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.</description>
-      <guid>https://github.com/ghorbelhamdi/buddy-android</guid>
+      <title>TeamNewPipe/NewPipe</title>
+      <link>https://github.com/TeamNewPipe/NewPipe</link>
+      <description>A libre lightweight streaming front-end for Android.</description>
+      <guid>https://github.com/TeamNewPipe/NewPipe</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>932</stars>
-      <forks>158</forks>
-      <addStars>554</addStars>
+      <stars>41,766</stars>
+      <forks>4,187</forks>
+      <addStars>822</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/33120058?s=40&amp;v=4</avatar>
-          <name>ghorbelhamdi</name>
-          <url>https://github.com/ghorbelhamdi</url>
+          <avatar>https://avatars.githubusercontent.com/u/17365767?s=40&amp;v=4</avatar>
+          <name>TobiGr</name>
+          <url>https://github.com/TobiGr</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/36421898?s=40&amp;v=4</avatar>
+          <name>Stypox</name>
+          <url>https://github.com/Stypox</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12608621?s=40&amp;v=4</avatar>
-          <name>bdxoul</name>
-          <url>https://github.com/bdxoul</url>
+          <avatar>https://avatars.githubusercontent.com/u/1891273?s=40&amp;v=4</avatar>
+          <name>theScrabi</name>
+          <url>https://github.com/theScrabi</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/120471399?s=40&amp;v=4</avatar>
-          <name>rob-pal</name>
-          <url>https://github.com/rob-pal</url>
+          <avatar>https://avatars.githubusercontent.com/u/1607653?s=40&amp;v=4</avatar>
+          <name>weblate</name>
+          <url>https://github.com/weblate</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4514582?s=40&amp;v=4</avatar>
-          <name>tugkans</name>
-          <url>https://github.com/tugkans</url>
+          <avatar>https://avatars.githubusercontent.com/u/40789489?s=40&amp;v=4</avatar>
+          <name>litetex</name>
+          <url>https://github.com/litetex</url>
         </contributor>
       </contributors>
     </item>
@@ -599,7 +556,7 @@
       <guid>https://github.com/PaperMC/Paper</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>12,929</stars>
+      <stars>12,930</stars>
       <forks>3,590</forks>
       <addStars>106</addStars>
       <contributors>
@@ -631,40 +588,40 @@
       </contributors>
     </item>
     <item>
-      <title>yashoncode/meetube</title>
-      <link>https://github.com/yashoncode/meetube</link>
-      <description>MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs, Windows, Linux, Mac and Android Auto.</description>
-      <guid>https://github.com/yashoncode/meetube</guid>
+      <title>ghorbelhamdi/buddy-android</title>
+      <link>https://github.com/ghorbelhamdi/buddy-android</link>
+      <description>Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.</description>
+      <guid>https://github.com/ghorbelhamdi/buddy-android</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>968</stars>
-      <forks>98</forks>
-      <addStars>507</addStars>
+      <stars>944</stars>
+      <forks>161</forks>
+      <addStars>554</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/174107281?s=40&amp;v=4</avatar>
-          <name>yashoncode</name>
-          <url>https://github.com/yashoncode</url>
+          <avatar>https://avatars.githubusercontent.com/u/33120058?s=40&amp;v=4</avatar>
+          <name>ghorbelhamdi</name>
+          <url>https://github.com/ghorbelhamdi</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/221634482?s=40&amp;v=4</avatar>
-          <name>MAKAKAIglitch</name>
-          <url>https://github.com/MAKAKAIglitch</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/65817230?s=40&amp;v=4</avatar>
-          <name>ErrorxCode</name>
-          <url>https://github.com/ErrorxCode</url>
+          <avatar>https://avatars.githubusercontent.com/u/12608621?s=40&amp;v=4</avatar>
+          <name>bdxoul</name>
+          <url>https://github.com/bdxoul</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81681912?s=40&amp;v=4</avatar>
-          <name>ShivamXD6</name>
-          <url>https://github.com/ShivamXD6</url>
+          <avatar>https://avatars.githubusercontent.com/u/120471399?s=40&amp;v=4</avatar>
+          <name>rob-pal</name>
+          <url>https://github.com/rob-pal</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/289193971?s=40&amp;v=4</avatar>
-          <name>socsieuquaypro-sketch</name>
-          <url>https://github.com/socsieuquaypro-sketch</url>
+          <avatar>https://avatars.githubusercontent.com/u/4514582?s=40&amp;v=4</avatar>
+          <name>tugkans</name>
+          <url>https://github.com/tugkans</url>
         </contributor>
       </contributors>
     </item>
@@ -675,7 +632,7 @@
       <guid>https://github.com/crimera/piko</guid>
       <language>Java</language>
       <languageColor>#b07219</languageColor>
-      <stars>6,545</stars>
+      <stars>6,550</stars>
       <forks>345</forks>
       <addStars>414</addStars>
       <contributors>

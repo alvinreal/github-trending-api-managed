@@ -2,114 +2,8 @@
   "title": "GitHub Makefile Languages Daily Trending",
   "description": "Daily Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
-    {
-      "title": "open-telemetry/opentelemetry-proto",
-      "url": "https://github.com/open-telemetry/opentelemetry-proto",
-      "description": "OpenTelemetry protocol (OTLP) specification and Protobuf definitions",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "840",
-      "forks": "332",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4194920?s=40&v=4",
-          "name": "tigrannajaryan",
-          "url": "https://github.com/tigrannajaryan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1373887?s=40&v=4",
-          "name": "bogdandrutu",
-          "url": "https://github.com/bogdandrutu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/699369?s=40&v=4",
-          "name": "estolfo",
-          "url": "https://github.com/estolfo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29006?s=40&v=4",
-          "name": "jsuereth",
-          "url": "https://github.com/jsuereth"
-        }
-      ]
-    },
-    {
-      "title": "qmk/qmk_userspace",
-      "url": "https://github.com/qmk/qmk_userspace",
-      "description": "Userspace for the open-source QMK keyboard firmware.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "197",
-      "forks": "2,887",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2985843?s=40&v=4",
-          "name": "tzarc",
-          "url": "https://github.com/tzarc"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63959?s=40&v=4",
-          "name": "peterjc",
-          "url": "https://github.com/peterjc"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/616082?s=40&v=4",
-          "name": "sigprof",
-          "url": "https://github.com/sigprof"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/690135?s=40&v=4",
-          "name": "kroleg",
-          "url": "https://github.com/kroleg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2642266?s=40&v=4",
-          "name": "cskeeters",
-          "url": "https://github.com/cskeeters"
-        }
-      ]
-    },
-    {
-      "title": "shaaravraghu/ClipWallet",
-      "url": "https://github.com/shaaravraghu/ClipWallet",
-      "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "296",
-      "forks": "26",
-      "addStars": "5",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/195157135?s=40&v=4",
-          "name": "shaaravraghu",
-          "url": "https://github.com/shaaravraghu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48431463?s=40&v=4",
-          "name": "Jay-Jay-Tee",
-          "url": "https://github.com/Jay-Jay-Tee"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/129141365?s=40&v=4",
-          "name": "xthxr",
-          "url": "https://github.com/xthxr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/228184960?s=40&v=4",
-          "name": "riddhima25bet10005-a11y",
-          "url": "https://github.com/riddhima25bet10005-a11y"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/130028816?s=40&v=4",
-          "name": "CYPHER8848",
-          "url": "https://github.com/CYPHER8848"
-        }
-      ]
-    },
     {
       "title": "freebsd/freebsd-ports",
       "url": "https://github.com/freebsd/freebsd-ports",
@@ -117,7 +11,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "1,247",
-      "forks": "926",
+      "forks": "927",
       "addStars": "0",
       "contributors": [
         {
@@ -144,75 +38,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/6019796?s=40&v=4",
           "name": "5u623l20",
           "url": "https://github.com/5u623l20"
-        }
-      ]
-    },
-    {
-      "title": "awesome-selfhosted/awesome-selfhosted-data",
-      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data",
-      "description": "machine-readable data for https://awesome-selfhosted.net",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "1,304",
-      "forks": "1,643",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3950390?s=40&v=4",
-          "name": "nodiscc",
-          "url": "https://github.com/nodiscc"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32241933?s=40&v=4",
-          "name": "Ki-er",
-          "url": "https://github.com/Ki-er"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/66558576?s=40&v=4",
-          "name": "Rabenherz112",
-          "url": "https://github.com/Rabenherz112"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70863536?s=40&v=4",
-          "name": "kokomo123",
-          "url": "https://github.com/kokomo123"
-        }
-      ]
-    },
-    {
-      "title": "adriannovegil/awesome-observability",
-      "url": "https://github.com/adriannovegil/awesome-observability",
-      "description": "Awesome observability page",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "757",
-      "forks": "344",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2421793?s=40&v=4",
-          "name": "adriannovegil",
-          "url": "https://github.com/adriannovegil"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/170318752?s=40&v=4",
-          "name": "anovegil-steeldevelop",
-          "url": "https://github.com/anovegil-steeldevelop"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70347936?s=40&v=4",
-          "name": "lbarrosby",
-          "url": "https://github.com/lbarrosby"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/541999?s=40&v=4",
-          "name": "KIvanow",
-          "url": "https://github.com/KIvanow"
         }
       ]
     },
@@ -254,39 +79,34 @@
       ]
     },
     {
-      "title": "duhow/xiaoai-patch",
-      "url": "https://github.com/duhow/xiaoai-patch",
-      "description": "Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A",
+      "title": "open-telemetry/opentelemetry-proto",
+      "url": "https://github.com/open-telemetry/opentelemetry-proto",
+      "description": "OpenTelemetry protocol (OTLP) specification and Protobuf definitions",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "832",
-      "forks": "91",
-      "addStars": "2",
+      "stars": "840",
+      "forks": "332",
+      "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1145001?s=40&v=4",
-          "name": "duhow",
-          "url": "https://github.com/duhow"
+          "avatar": "https://avatars.githubusercontent.com/u/4194920?s=40&v=4",
+          "name": "tigrannajaryan",
+          "url": "https://github.com/tigrannajaryan"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/36566093?s=40&v=4",
-          "name": "danielk117",
-          "url": "https://github.com/danielk117"
+          "avatar": "https://avatars.githubusercontent.com/u/1373887?s=40&v=4",
+          "name": "bogdandrutu",
+          "url": "https://github.com/bogdandrutu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/70802618?s=40&v=4",
-          "name": "firedevel",
-          "url": "https://github.com/firedevel"
+          "avatar": "https://avatars.githubusercontent.com/u/699369?s=40&v=4",
+          "name": "estolfo",
+          "url": "https://github.com/estolfo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1482797?s=40&v=4",
-          "name": "radu4u",
-          "url": "https://github.com/radu4u"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1797645?s=40&v=4",
-          "name": "abramovtv",
-          "url": "https://github.com/abramovtv"
+          "avatar": "https://avatars.githubusercontent.com/u/29006?s=40&v=4",
+          "name": "jsuereth",
+          "url": "https://github.com/jsuereth"
         }
       ]
     },
@@ -328,39 +148,241 @@
       ]
     },
     {
-      "title": "obophenotype/human-phenotype-ontology",
-      "url": "https://github.com/obophenotype/human-phenotype-ontology",
-      "description": "Ontology for the description of human clinical features",
+      "title": "adriannovegil/awesome-observability",
+      "url": "https://github.com/adriannovegil/awesome-observability",
+      "description": "Awesome observability page",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "395",
-      "forks": "75",
-      "addStars": "1",
+      "stars": "757",
+      "forks": "344",
+      "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4943420?s=40&v=4",
-          "name": "pnrobinson",
-          "url": "https://github.com/pnrobinson"
+          "avatar": "https://avatars.githubusercontent.com/u/2421793?s=40&v=4",
+          "name": "adriannovegil",
+          "url": "https://github.com/adriannovegil"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6722114?s=40&v=4",
-          "name": "nicolevasilevsky",
-          "url": "https://github.com/nicolevasilevsky"
+          "avatar": "https://avatars.githubusercontent.com/u/170318752?s=40&v=4",
+          "name": "anovegil-steeldevelop",
+          "url": "https://github.com/anovegil-steeldevelop"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5172897?s=40&v=4",
-          "name": "iamkoehler",
-          "url": "https://github.com/iamkoehler"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7070631?s=40&v=4",
-          "name": "matentzn",
-          "url": "https://github.com/matentzn"
+          "avatar": "https://avatars.githubusercontent.com/u/70347936?s=40&v=4",
+          "name": "lbarrosby",
+          "url": "https://github.com/lbarrosby"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5247075?s=40&v=4",
-          "name": "hrshdhgd",
-          "url": "https://github.com/hrshdhgd"
+          "avatar": "https://avatars.githubusercontent.com/u/541999?s=40&v=4",
+          "name": "KIvanow",
+          "url": "https://github.com/KIvanow"
+        }
+      ]
+    },
+    {
+      "title": "archtaurus/RetroPieBIOS",
+      "url": "https://github.com/archtaurus/RetroPieBIOS",
+      "description": "Full BIOS collection for RetroPie",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "2,203",
+      "forks": "135",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1265068?s=40&v=4",
+          "name": "archtaurus",
+          "url": "https://github.com/archtaurus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/110118347?s=40&v=4",
+          "name": "zhaoxin75",
+          "url": "https://github.com/zhaoxin75"
+        }
+      ]
+    },
+    {
+      "title": "duhow/xiaoai-patch",
+      "url": "https://github.com/duhow/xiaoai-patch",
+      "description": "Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "832",
+      "forks": "91",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1145001?s=40&v=4",
+          "name": "duhow",
+          "url": "https://github.com/duhow"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36566093?s=40&v=4",
+          "name": "danielk117",
+          "url": "https://github.com/danielk117"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70802618?s=40&v=4",
+          "name": "firedevel",
+          "url": "https://github.com/firedevel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1482797?s=40&v=4",
+          "name": "radu4u",
+          "url": "https://github.com/radu4u"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1797645?s=40&v=4",
+          "name": "abramovtv",
+          "url": "https://github.com/abramovtv"
+        }
+      ]
+    },
+    {
+      "title": "sidpalas/devops-directive-docker-course",
+      "url": "https://github.com/sidpalas/devops-directive-docker-course",
+      "description": "Companion repo for complete Docker course",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "3,411",
+      "forks": "2,583",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1320389?s=40&v=4",
+          "name": "sidpalas",
+          "url": "https://github.com/sidpalas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37427?s=40&v=4",
+          "name": "torgoton",
+          "url": "https://github.com/torgoton"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2363326?s=40&v=4",
+          "name": "kkzxak47",
+          "url": "https://github.com/kkzxak47"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66020208?s=40&v=4",
+          "name": "mesmith027",
+          "url": "https://github.com/mesmith027"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/77709772?s=40&v=4",
+          "name": "abdelhaqelamraoui",
+          "url": "https://github.com/abdelhaqelamraoui"
+        }
+      ]
+    },
+    {
+      "title": "SynoCommunity/spksrc",
+      "url": "https://github.com/SynoCommunity/spksrc",
+      "description": "Cross compilation framework to create native packages for the Synology's NAS",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "3,244",
+      "forks": "1,303",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12009964?s=40&v=4",
+          "name": "hgy59",
+          "url": "https://github.com/hgy59"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1538260?s=40&v=4",
+          "name": "Dr-Bean",
+          "url": "https://github.com/Dr-Bean"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17141866?s=40&v=4",
+          "name": "th0ma7",
+          "url": "https://github.com/th0ma7"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/943378?s=40&v=4",
+          "name": "mreid-tt",
+          "url": "https://github.com/mreid-tt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1071643?s=40&v=4",
+          "name": "moneytoo",
+          "url": "https://github.com/moneytoo"
+        }
+      ]
+    },
+    {
+      "title": "shaaravraghu/ClipWallet",
+      "url": "https://github.com/shaaravraghu/ClipWallet",
+      "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "299",
+      "forks": "26",
+      "addStars": "5",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/195157135?s=40&v=4",
+          "name": "shaaravraghu",
+          "url": "https://github.com/shaaravraghu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48431463?s=40&v=4",
+          "name": "Jay-Jay-Tee",
+          "url": "https://github.com/Jay-Jay-Tee"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/129141365?s=40&v=4",
+          "name": "xthxr",
+          "url": "https://github.com/xthxr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/228184960?s=40&v=4",
+          "name": "riddhima25bet10005-a11y",
+          "url": "https://github.com/riddhima25bet10005-a11y"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/130028816?s=40&v=4",
+          "name": "CYPHER8848",
+          "url": "https://github.com/CYPHER8848"
+        }
+      ]
+    },
+    {
+      "title": "awesome-selfhosted/awesome-selfhosted-data",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data",
+      "description": "machine-readable data for https://awesome-selfhosted.net",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "1,304",
+      "forks": "1,643",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3950390?s=40&v=4",
+          "name": "nodiscc",
+          "url": "https://github.com/nodiscc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32241933?s=40&v=4",
+          "name": "Ki-er",
+          "url": "https://github.com/Ki-er"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66558576?s=40&v=4",
+          "name": "Rabenherz112",
+          "url": "https://github.com/Rabenherz112"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70863536?s=40&v=4",
+          "name": "kokomo123",
+          "url": "https://github.com/kokomo123"
         }
       ]
     },
@@ -370,7 +392,7 @@
       "description": "Standard Go Project Layout",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "56,764",
+      "stars": "56,763",
       "forks": "5,394",
       "addStars": "2",
       "contributors": [
@@ -398,6 +420,80 @@
           "avatar": "https://avatars.githubusercontent.com/u/134580892?s=40&v=4",
           "name": "n4x2",
           "url": "https://github.com/n4x2"
+        }
+      ]
+    },
+    {
+      "title": "thenullastris/Zenith-Launcher",
+      "url": "https://github.com/thenullastris/Zenith-Launcher",
+      "description": "A Minecraft: Java Edition Launcher for iOS based on PojavLauncher",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "22",
+      "forks": "37",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/40482367?s=40&v=4",
+          "name": "khanhduytran0",
+          "url": "https://github.com/khanhduytran0"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55281754?s=40&v=4",
+          "name": "crystall1nedev",
+          "url": "https://github.com/crystall1nedev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/206036291?s=40&v=4",
+          "name": "thenullastris",
+          "url": "https://github.com/thenullastris"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/251484739?s=40&v=4",
+          "name": "reaperzxmc",
+          "url": "https://github.com/reaperzxmc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/39605206?s=40&v=4",
+          "name": "HongyiMC",
+          "url": "https://github.com/HongyiMC"
+        }
+      ]
+    },
+    {
+      "title": "qmk/qmk_userspace",
+      "url": "https://github.com/qmk/qmk_userspace",
+      "description": "Userspace for the open-source QMK keyboard firmware.",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "197",
+      "forks": "2,886",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2985843?s=40&v=4",
+          "name": "tzarc",
+          "url": "https://github.com/tzarc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63959?s=40&v=4",
+          "name": "peterjc",
+          "url": "https://github.com/peterjc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/616082?s=40&v=4",
+          "name": "sigprof",
+          "url": "https://github.com/sigprof"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/690135?s=40&v=4",
+          "name": "kroleg",
+          "url": "https://github.com/kroleg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2642266?s=40&v=4",
+          "name": "cskeeters",
+          "url": "https://github.com/cskeeters"
         }
       ]
     },
@@ -435,60 +531,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/13897643?s=40&v=4",
           "name": "jtcohen6",
           "url": "https://github.com/jtcohen6"
-        }
-      ]
-    },
-    {
-      "title": "archtaurus/RetroPieBIOS",
-      "url": "https://github.com/archtaurus/RetroPieBIOS",
-      "description": "Full BIOS collection for RetroPie",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "2,203",
-      "forks": "135",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1265068?s=40&v=4",
-          "name": "archtaurus",
-          "url": "https://github.com/archtaurus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/110118347?s=40&v=4",
-          "name": "zhaoxin75",
-          "url": "https://github.com/zhaoxin75"
-        }
-      ]
-    },
-    {
-      "title": "ashishb/android-security-awesome",
-      "url": "https://github.com/ashishb/android-security-awesome",
-      "description": "A collection of android security related resources",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "9,951",
-      "forks": "1,614",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/389236?s=40&v=4",
-          "name": "ashishb",
-          "url": "https://github.com/ashishb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
-          "name": "shanraisshan",
-          "url": "https://github.com/shanraisshan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3399929?s=40&v=4",
-          "name": "Jiezhi",
-          "url": "https://github.com/Jiezhi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1929316?s=40&v=4",
-          "name": "aquaritus",
-          "url": "https://github.com/aquaritus"
         }
       ]
     }

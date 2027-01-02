@@ -2,39 +2,6 @@
   "title": "GitHub Webassembly Languages Daily Trending",
   "description": "Daily Trending of Webassembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
-  "items": [
-    {
-      "title": "HerringtonDarkholme/hd-lang",
-      "url": "https://github.com/HerringtonDarkholme/hd-lang",
-      "description": "Rustic Effects on Pythonic Goland",
-      "language": "WebAssembly",
-      "languageColor": "#04133b",
-      "stars": "67",
-      "forks": "4",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2883231?s=40&v=4",
-          "name": "HerringtonDarkholme",
-          "url": "https://github.com/HerringtonDarkholme"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
-          "name": "codex",
-          "url": "https://github.com/codex"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24221472?s=40&v=4",
-          "name": "suyanhanx",
-          "url": "https://github.com/suyanhanx"
-        }
-      ]
-    }
-  ]
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "items": []
 }

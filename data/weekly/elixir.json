@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Weekly Trending",
   "description": "Weekly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "livebook-dev/livebook",
@@ -10,7 +10,7 @@
       "description": "Automate code & data workflows with interactive Elixir notebooks",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "6,156",
+      "stars": "6,157",
       "forks": "558",
       "addStars": "49",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,487",
-      "forks": "1,074",
+      "stars": "9,489",
+      "forks": "1,073",
       "addStars": "38",
       "contributors": [
         {
@@ -70,43 +70,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "elixir-lang/elixir",
-      "url": "https://github.com/elixir-lang/elixir",
-      "description": "Simple from zero to scale",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "26,839",
-      "forks": "3,567",
-      "addStars": "24",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
-          "name": "josevalim",
-          "url": "https://github.com/josevalim"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9133420?s=40&v=4",
-          "name": "eksperimental",
-          "url": "https://github.com/eksperimental"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/248290?s=40&v=4",
-          "name": "lexmag",
-          "url": "https://github.com/lexmag"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3890250?s=40&v=4",
-          "name": "whatyouhide",
-          "url": "https://github.com/whatyouhide"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
-          "name": "ericmj",
-          "url": "https://github.com/ericmj"
         }
       ]
     },
@@ -154,7 +117,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "23,246",
-      "forks": "3,156",
+      "forks": "3,157",
       "addStars": "8",
       "contributors": [
         {
@@ -180,13 +143,50 @@
       ]
     },
     {
+      "title": "elixir-lang/elixir",
+      "url": "https://github.com/elixir-lang/elixir",
+      "description": "Simple from zero to scale",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "26,841",
+      "forks": "3,567",
+      "addStars": "24",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9133420?s=40&v=4",
+          "name": "eksperimental",
+          "url": "https://github.com/eksperimental"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/248290?s=40&v=4",
+          "name": "lexmag",
+          "url": "https://github.com/lexmag"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3890250?s=40&v=4",
+          "name": "whatyouhide",
+          "url": "https://github.com/whatyouhide"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
+          "name": "ericmj",
+          "url": "https://github.com/ericmj"
+        }
+      ]
+    },
+    {
       "title": "firezone/firezone",
       "url": "https://github.com/firezone/firezone",
       "description": "Blazing-fast remote access",
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "9,243",
-      "forks": "471",
+      "forks": "472",
       "addStars": "15",
       "contributors": [
         {
@@ -208,38 +208,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1877644?s=40&v=4",
           "name": "AndrewDryga",
           "url": "https://github.com/AndrewDryga"
-        }
-      ]
-    },
-    {
-      "title": "plausible/analytics",
-      "url": "https://github.com/plausible/analytics",
-      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "30,295",
-      "forks": "1,994",
-      "addStars": "80",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3731516?s=40&v=4",
-          "name": "ukutaht",
-          "url": "https://github.com/ukutaht"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/173738?s=40&v=4",
-          "name": "aerosol",
-          "url": "https://github.com/aerosol"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/588351?s=40&v=4",
-          "name": "zoldar",
-          "url": "https://github.com/zoldar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56999674?s=40&v=4",
-          "name": "RobertJoonas",
-          "url": "https://github.com/RobertJoonas"
         }
       ]
     },
@@ -276,71 +244,34 @@
       ]
     },
     {
-      "title": "blockscout/blockscout",
-      "url": "https://github.com/blockscout/blockscout",
-      "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
+      "title": "plausible/analytics",
+      "url": "https://github.com/plausible/analytics",
+      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "4,814",
-      "forks": "3,249",
-      "addStars": "11",
+      "stars": "30,297",
+      "forks": "1,994",
+      "addStars": "80",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4341812?s=40&v=4",
-          "name": "vbaranov",
-          "url": "https://github.com/vbaranov"
+          "avatar": "https://avatars.githubusercontent.com/u/3731516?s=40&v=4",
+          "name": "ukutaht",
+          "url": "https://github.com/ukutaht"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6567687?s=40&v=4",
-          "name": "ayrat555",
-          "url": "https://github.com/ayrat555"
+          "avatar": "https://avatars.githubusercontent.com/u/173738?s=40&v=4",
+          "name": "aerosol",
+          "url": "https://github.com/aerosol"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32202610?s=40&v=4",
-          "name": "nikitosing",
-          "url": "https://github.com/nikitosing"
+          "avatar": "https://avatars.githubusercontent.com/u/588351?s=40&v=4",
+          "name": "zoldar",
+          "url": "https://github.com/zoldar"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/298259?s=40&v=4",
-          "name": "KronicDeth",
-          "url": "https://github.com/KronicDeth"
-        }
-      ]
-    },
-    {
-      "title": "elixir-ecto/ecto",
-      "url": "https://github.com/elixir-ecto/ecto",
-      "description": "A toolkit for data mapping and language integrated query.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "6,515",
-      "forks": "1,496",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
-          "name": "josevalim",
-          "url": "https://github.com/josevalim"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
-          "name": "ericmj",
-          "url": "https://github.com/ericmj"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/477062?s=40&v=4",
-          "name": "michalmuskala",
-          "url": "https://github.com/michalmuskala"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7695024?s=40&v=4",
-          "name": "greg-rychlewski",
-          "url": "https://github.com/greg-rychlewski"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/76071?s=40&v=4",
-          "name": "wojtekmach",
-          "url": "https://github.com/wojtekmach"
+          "avatar": "https://avatars.githubusercontent.com/u/56999674?s=40&v=4",
+          "name": "RobertJoonas",
+          "url": "https://github.com/RobertJoonas"
         }
       ]
     },
@@ -378,6 +309,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/7374640?s=40&v=4",
           "name": "snewcomer",
           "url": "https://github.com/snewcomer"
+        }
+      ]
+    },
+    {
+      "title": "elixir-ecto/ecto",
+      "url": "https://github.com/elixir-ecto/ecto",
+      "description": "A toolkit for data mapping and language integrated query.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "6,515",
+      "forks": "1,496",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
+          "name": "ericmj",
+          "url": "https://github.com/ericmj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/477062?s=40&v=4",
+          "name": "michalmuskala",
+          "url": "https://github.com/michalmuskala"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7695024?s=40&v=4",
+          "name": "greg-rychlewski",
+          "url": "https://github.com/greg-rychlewski"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/76071?s=40&v=4",
+          "name": "wojtekmach",
+          "url": "https://github.com/wojtekmach"
         }
       ]
     },
@@ -451,6 +419,102 @@
       ]
     },
     {
+      "title": "open-telemetry/opentelemetry-erlang-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-erlang-contrib",
+      "description": "OpenTelemetry instrumentation for Erlang & Elixir",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "220",
+      "forks": "179",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5731285?s=40&v=4",
+          "name": "bryannaegele",
+          "url": "https://github.com/bryannaegele"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4237280?s=40&v=4",
+          "name": "yordis",
+          "url": "https://github.com/yordis"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36227?s=40&v=4",
+          "name": "tsloughter",
+          "url": "https://github.com/tsloughter"
+        }
+      ]
+    },
+    {
+      "title": "blockscout/blockscout",
+      "url": "https://github.com/blockscout/blockscout",
+      "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "4,815",
+      "forks": "3,250",
+      "addStars": "11",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4341812?s=40&v=4",
+          "name": "vbaranov",
+          "url": "https://github.com/vbaranov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6567687?s=40&v=4",
+          "name": "ayrat555",
+          "url": "https://github.com/ayrat555"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32202610?s=40&v=4",
+          "name": "nikitosing",
+          "url": "https://github.com/nikitosing"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/298259?s=40&v=4",
+          "name": "KronicDeth",
+          "url": "https://github.com/KronicDeth"
+        }
+      ]
+    },
+    {
+      "title": "kieraneglin/pinchflat",
+      "url": "https://github.com/kieraneglin/pinchflat",
+      "description": "Your next YouTube media manager",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "5,526",
+      "forks": "185",
+      "addStars": "13",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/569917?s=40&v=4",
+          "name": "kieraneglin",
+          "url": "https://github.com/kieraneglin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64379246?s=40&v=4",
+          "name": "robertkleinschuster",
+          "url": "https://github.com/robertkleinschuster"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/213795?s=40&v=4",
+          "name": "onedr0p",
+          "url": "https://github.com/onedr0p"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33544?s=40&v=4",
+          "name": "philips",
+          "url": "https://github.com/philips"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/271673?s=40&v=4",
+          "name": "ddacunha",
+          "url": "https://github.com/ddacunha"
+        }
+      ]
+    },
+    {
       "title": "glific/glific",
       "url": "https://github.com/glific/glific",
       "description": "The Main application that provides the core interface via the glific APIs",
@@ -484,102 +548,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/90472056?s=40&v=4",
           "name": "AmishaBisht",
           "url": "https://github.com/AmishaBisht"
-        }
-      ]
-    },
-    {
-      "title": "swoosh/swoosh",
-      "url": "https://github.com/swoosh/swoosh",
-      "description": "Compose, deliver and test your emails easily in Elixir",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "1,530",
-      "forks": "282",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1329716?s=40&v=4",
-          "name": "princemaple",
-          "url": "https://github.com/princemaple"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/512246?s=40&v=4",
-          "name": "stevedomin",
-          "url": "https://github.com/stevedomin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/196469?s=40&v=4",
-          "name": "barisbalic",
-          "url": "https://github.com/barisbalic"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "open-telemetry/opentelemetry-erlang-contrib",
-      "url": "https://github.com/open-telemetry/opentelemetry-erlang-contrib",
-      "description": "OpenTelemetry instrumentation for Erlang & Elixir",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "220",
-      "forks": "179",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5731285?s=40&v=4",
-          "name": "bryannaegele",
-          "url": "https://github.com/bryannaegele"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4237280?s=40&v=4",
-          "name": "yordis",
-          "url": "https://github.com/yordis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36227?s=40&v=4",
-          "name": "tsloughter",
-          "url": "https://github.com/tsloughter"
-        }
-      ]
-    },
-    {
-      "title": "kieraneglin/pinchflat",
-      "url": "https://github.com/kieraneglin/pinchflat",
-      "description": "Your next YouTube media manager",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "5,524",
-      "forks": "185",
-      "addStars": "13",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/569917?s=40&v=4",
-          "name": "kieraneglin",
-          "url": "https://github.com/kieraneglin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/64379246?s=40&v=4",
-          "name": "robertkleinschuster",
-          "url": "https://github.com/robertkleinschuster"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/213795?s=40&v=4",
-          "name": "onedr0p",
-          "url": "https://github.com/onedr0p"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33544?s=40&v=4",
-          "name": "philips",
-          "url": "https://github.com/philips"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/271673?s=40&v=4",
-          "name": "ddacunha",
-          "url": "https://github.com/ddacunha"
         }
       ]
     }

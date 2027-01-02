@@ -2,7 +2,7 @@
   "title": "GitHub Svelte Languages Weekly Trending",
   "description": "Weekly Trending of Svelte Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "open-webui/open-webui",
@@ -10,8 +10,8 @@
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "162,715",
-      "forks": "23,558",
+      "stars": "162,733",
+      "forks": "23,560",
       "addStars": "716",
       "contributors": [
         {
@@ -74,65 +74,6 @@
       ]
     },
     {
-      "title": "open-webui/desktop",
-      "url": "https://github.com/open-webui/desktop",
-      "description": "Open WebUI Desktop 🌐",
-      "language": "Svelte",
-      "languageColor": "#ff3e00",
-      "stars": "3,506",
-      "forks": "320",
-      "addStars": "44",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25473318?s=40&v=4",
-          "name": "tjbck",
-          "url": "https://github.com/tjbck"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/27028174?s=40&v=4",
-          "name": "Classic298",
-          "url": "https://github.com/Classic298"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20534082?s=40&v=4",
-          "name": "NN708",
-          "url": "https://github.com/NN708"
-        }
-      ]
-    },
-    {
-      "title": "mylofi/lofi.so",
-      "url": "https://github.com/mylofi/lofi.so",
-      "description": "Home for Sync and Local-first",
-      "language": "Svelte",
-      "languageColor": "#ff3e00",
-      "stars": "27",
-      "forks": "109",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/135310799?s=40&v=4",
-          "name": "Dagmawi-Y",
-          "url": "https://github.com/Dagmawi-Y"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8634344?s=40&v=4",
-          "name": "devYonz",
-          "url": "https://github.com/devYonz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19343?s=40&v=4",
-          "name": "ai",
-          "url": "https://github.com/ai"
-        }
-      ]
-    },
-    {
       "title": "Bittu5134/LOTM-Reader",
       "url": "https://github.com/Bittu5134/LOTM-Reader",
       "description": "A community driven webnovel reader built with Svelte, with offline caching and a tons of optimizations. Built to be faster and cleaner than what was out there.",
@@ -166,6 +107,70 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "open-webui/desktop",
+      "url": "https://github.com/open-webui/desktop",
+      "description": "Open WebUI Desktop 🌐",
+      "language": "Svelte",
+      "languageColor": "#ff3e00",
+      "stars": "3,507",
+      "forks": "320",
+      "addStars": "44",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25473318?s=40&v=4",
+          "name": "tjbck",
+          "url": "https://github.com/tjbck"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/27028174?s=40&v=4",
+          "name": "Classic298",
+          "url": "https://github.com/Classic298"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20534082?s=40&v=4",
+          "name": "NN708",
+          "url": "https://github.com/NN708"
+        }
+      ]
+    },
+    {
+      "title": "MultiMote/niimblue",
+      "url": "https://github.com/MultiMote/niimblue",
+      "description": "🖨 NIIMBOT custom web client/app. Design and print labels with NIIMBOT printers directly from your PC or mobile web browser!",
+      "language": "Svelte",
+      "languageColor": "#ff3e00",
+      "stars": "918",
+      "forks": "160",
+      "addStars": "9",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8068160?s=40&v=4",
+          "name": "MultiMote",
+          "url": "https://github.com/MultiMote"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11673398?s=40&v=4",
+          "name": "xfqz86",
+          "url": "https://github.com/xfqz86"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41920498?s=40&v=4",
+          "name": "mode0192",
+          "url": "https://github.com/mode0192"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3757869?s=40&v=4",
+          "name": "biuklija",
+          "url": "https://github.com/biuklija"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3816495?s=40&v=4",
+          "name": "jelinj8",
+          "url": "https://github.com/jelinj8"
         }
       ]
     },
@@ -207,6 +212,75 @@
       ]
     },
     {
+      "title": "imputnet/cobalt",
+      "url": "https://github.com/imputnet/cobalt",
+      "description": "best way to save what you love",
+      "language": "Svelte",
+      "languageColor": "#ff3e00",
+      "stars": "48,436",
+      "forks": "4,390",
+      "addStars": "244",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/71202418?s=40&v=4",
+          "name": "wukko",
+          "url": "https://github.com/wukko"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/136796770?s=40&v=4",
+          "name": "dumbmoron",
+          "url": "https://github.com/dumbmoron"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7025343?s=40&v=4",
+          "name": "Snazzah",
+          "url": "https://github.com/Snazzah"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/110288996?s=40&v=4",
+          "name": "lexito-o",
+          "url": "https://github.com/lexito-o"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13475823?s=40&v=4",
+          "name": "hyperdefined",
+          "url": "https://github.com/hyperdefined"
+        }
+      ]
+    },
+    {
+      "title": "mylofi/lofi.so",
+      "url": "https://github.com/mylofi/lofi.so",
+      "description": "Home for Sync and Local-first",
+      "language": "Svelte",
+      "languageColor": "#ff3e00",
+      "stars": "27",
+      "forks": "110",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/135310799?s=40&v=4",
+          "name": "Dagmawi-Y",
+          "url": "https://github.com/Dagmawi-Y"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8634344?s=40&v=4",
+          "name": "devYonz",
+          "url": "https://github.com/devYonz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19343?s=40&v=4",
+          "name": "ai",
+          "url": "https://github.com/ai"
+        }
+      ]
+    },
+    {
       "title": "kagisearch/kite-public",
       "url": "https://github.com/kagisearch/kite-public",
       "description": "Open source repository for Kite, news app by Kagi.",
@@ -235,43 +309,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/3706841?s=40&v=4",
           "name": "mikaeldui",
           "url": "https://github.com/mikaeldui"
-        }
-      ]
-    },
-    {
-      "title": "imputnet/cobalt",
-      "url": "https://github.com/imputnet/cobalt",
-      "description": "best way to save what you love",
-      "language": "Svelte",
-      "languageColor": "#ff3e00",
-      "stars": "48,432",
-      "forks": "4,389",
-      "addStars": "244",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/71202418?s=40&v=4",
-          "name": "wukko",
-          "url": "https://github.com/wukko"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/136796770?s=40&v=4",
-          "name": "dumbmoron",
-          "url": "https://github.com/dumbmoron"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7025343?s=40&v=4",
-          "name": "Snazzah",
-          "url": "https://github.com/Snazzah"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/110288996?s=40&v=4",
-          "name": "lexito-o",
-          "url": "https://github.com/lexito-o"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13475823?s=40&v=4",
-          "name": "hyperdefined",
-          "url": "https://github.com/hyperdefined"
         }
       ]
     }

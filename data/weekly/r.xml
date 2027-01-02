@@ -3,7 +3,45 @@
     <title>GitHub R Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of R Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
+    <item>
+      <title>r-lib/lintr</title>
+      <link>https://github.com/r-lib/lintr</link>
+      <description>Static Code Analysis for R</description>
+      <guid>https://github.com/r-lib/lintr</guid>
+      <language>R</language>
+      <languageColor>#198CE7</languageColor>
+      <stars>1,298</stars>
+      <forks>210</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7606389?s=40&amp;v=4</avatar>
+          <name>MichaelChirico</name>
+          <url>https://github.com/MichaelChirico</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2363178?s=40&amp;v=4</avatar>
+          <name>AshesITR</name>
+          <url>https://github.com/AshesITR</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11330453?s=40&amp;v=4</avatar>
+          <name>IndrajeetPatil</name>
+          <url>https://github.com/IndrajeetPatil</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/205275?s=40&amp;v=4</avatar>
+          <name>jimhester</name>
+          <url>https://github.com/jimhester</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/231905?s=40&amp;v=4</avatar>
+          <name>fangly</name>
+          <url>https://github.com/fangly</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>Rdatatable/data.table</title>
       <link>https://github.com/Rdatatable/data.table</link>
@@ -39,44 +77,6 @@
           <avatar>https://avatars.githubusercontent.com/u/52290390?s=40&amp;v=4</avatar>
           <name>ben-schwen</name>
           <url>https://github.com/ben-schwen</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>sparklyr/sparklyr</title>
-      <link>https://github.com/sparklyr/sparklyr</link>
-      <description>R interface for Apache Spark</description>
-      <guid>https://github.com/sparklyr/sparklyr</guid>
-      <language>R</language>
-      <languageColor>#198CE7</languageColor>
-      <stars>971</stars>
-      <forks>309</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3478847?s=40&amp;v=4</avatar>
-          <name>javierluraschi</name>
-          <url>https://github.com/javierluraschi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5582151?s=40&amp;v=4</avatar>
-          <name>kevinykuo</name>
-          <url>https://github.com/kevinykuo</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/77294576?s=40&amp;v=4</avatar>
-          <name>edgararuiz</name>
-          <url>https://github.com/edgararuiz</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1976582?s=40&amp;v=4</avatar>
-          <name>kevinushey</name>
-          <url>https://github.com/kevinushey</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/38018689?s=40&amp;v=4</avatar>
-          <name>lu-wang-dl</name>
-          <url>https://github.com/lu-wang-dl</url>
         </contributor>
       </contributors>
     </item>

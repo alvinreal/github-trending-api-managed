@@ -3,45 +3,7 @@
     <title>GitHub Vala Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Vala Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
-    <item>
-      <title>kem-a/AppManager</title>
-      <link>https://github.com/kem-a/AppManager</link>
-      <description>MacOS style AppImage installer and management application for Linux</description>
-      <guid>https://github.com/kem-a/AppManager</guid>
-      <language>Vala</language>
-      <languageColor>#a56de2</languageColor>
-      <stars>1,742</stars>
-      <forks>54</forks>
-      <addStars>31</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/33252703?s=40&amp;v=4</avatar>
-          <name>kem-a</name>
-          <url>https://github.com/kem-a</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11374027?s=40&amp;v=4</avatar>
-          <name>denisrennes</name>
-          <url>https://github.com/denisrennes</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20663380?s=40&amp;v=4</avatar>
-          <name>crnisamuraj</name>
-          <url>https://github.com/crnisamuraj</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/36420837?s=40&amp;v=4</avatar>
-          <name>Samueru-sama</name>
-          <url>https://github.com/Samueru-sama</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/68134588?s=40&amp;v=4</avatar>
-          <name>haggen88</name>
-          <url>https://github.com/haggen88</url>
-        </contributor>
-      </contributors>
-    </item>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>BuddiesOfBudgie/budgie-desktop</title>
       <link>https://github.com/BuddiesOfBudgie/budgie-desktop</link>
@@ -77,6 +39,82 @@
           <avatar>https://avatars.githubusercontent.com/u/8473629?s=40&amp;v=4</avatar>
           <name>horst3180</name>
           <url>https://github.com/horst3180</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>tkashkin/GameHub</title>
+      <link>https://github.com/tkashkin/GameHub</link>
+      <description>All your games in one place</description>
+      <guid>https://github.com/tkashkin/GameHub</guid>
+      <language>Vala</language>
+      <languageColor>#a56de2</languageColor>
+      <stars>2,913</stars>
+      <forks>229</forks>
+      <addStars>3</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2003017?s=40&amp;v=4</avatar>
+          <name>tkashkin</name>
+          <url>https://github.com/tkashkin</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13802408?s=40&amp;v=4</avatar>
+          <name>comradekingu</name>
+          <url>https://github.com/comradekingu</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1716229?s=40&amp;v=4</avatar>
+          <name>Vistaus</name>
+          <url>https://github.com/Vistaus</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/31543615?s=40&amp;v=4</avatar>
+          <name>SantosSi</name>
+          <url>https://github.com/SantosSi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1408843?s=40&amp;v=4</avatar>
+          <name>Lucki</name>
+          <url>https://github.com/Lucki</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>kem-a/AppManager</title>
+      <link>https://github.com/kem-a/AppManager</link>
+      <description>MacOS style AppImage installer and management application for Linux</description>
+      <guid>https://github.com/kem-a/AppManager</guid>
+      <language>Vala</language>
+      <languageColor>#a56de2</languageColor>
+      <stars>1,745</stars>
+      <forks>54</forks>
+      <addStars>31</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/33252703?s=40&amp;v=4</avatar>
+          <name>kem-a</name>
+          <url>https://github.com/kem-a</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11374027?s=40&amp;v=4</avatar>
+          <name>denisrennes</name>
+          <url>https://github.com/denisrennes</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20663380?s=40&amp;v=4</avatar>
+          <name>crnisamuraj</name>
+          <url>https://github.com/crnisamuraj</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/36420837?s=40&amp;v=4</avatar>
+          <name>Samueru-sama</name>
+          <url>https://github.com/Samueru-sama</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/68134588?s=40&amp;v=4</avatar>
+          <name>haggen88</name>
+          <url>https://github.com/haggen88</url>
         </contributor>
       </contributors>
     </item>

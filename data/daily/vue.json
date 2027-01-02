@@ -2,72 +2,8 @@
   "title": "GitHub Vue Languages Daily Trending",
   "description": "Daily Trending of Vue Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
-    {
-      "title": "lissy93/dashy",
-      "url": "https://github.com/lissy93/dashy",
-      "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
-      "language": "Vue",
-      "languageColor": "#41b883",
-      "stars": "27,353",
-      "forks": "1,998",
-      "addStars": "13",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1862727?s=40&v=4",
-          "name": "lissy93",
-          "url": "https://github.com/lissy93"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/87835202?s=40&v=4",
-          "name": "liss-bot",
-          "url": "https://github.com/liss-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/96661824?s=40&v=4",
-          "name": "CrazyWolf13",
-          "url": "https://github.com/CrazyWolf13"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/220757921?s=40&v=4",
-          "name": "aspenyang",
-          "url": "https://github.com/aspenyang"
-        }
-      ]
-    },
-    {
-      "title": "MoeKoeMusic/MoeKoeMusic",
-      "url": "https://github.com/MoeKoeMusic/MoeKoeMusic",
-      "description": "一款开源简洁高颜值的酷狗第三方客户端 An open-source, concise, and aesthetically pleasing third-party client for KuGou that supports Windows / macOS / Linux / Web",
-      "language": "Vue",
-      "languageColor": "#41b883",
-      "stars": "7,523",
-      "forks": "482",
-      "addStars": "10",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32321958?s=40&v=4",
-          "name": "iAJue",
-          "url": "https://github.com/iAJue"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/127290936?s=40&v=4",
-          "name": "LateChan",
-          "url": "https://github.com/LateChan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/23579304?s=40&v=4",
-          "name": "Youngxj",
-          "url": "https://github.com/Youngxj"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/209092336?s=40&v=4",
-          "name": "Yngu196",
-          "url": "https://github.com/Yngu196"
-        }
-      ]
-    },
     {
       "title": "RikkaApps/websites",
       "url": "https://github.com/RikkaApps/websites",
@@ -75,7 +11,7 @@
       "language": "Vue",
       "languageColor": "#41b883",
       "stars": "512",
-      "forks": "85,146",
+      "forks": "85,238",
       "addStars": "5",
       "contributors": [
         {
@@ -106,44 +42,12 @@
       ]
     },
     {
-      "title": "CorentinTh/it-tools",
-      "url": "https://github.com/CorentinTh/it-tools",
-      "description": "Collection of handy online tools for developers, with great UX.",
-      "language": "Vue",
-      "languageColor": "#41b883",
-      "stars": "41,660",
-      "forks": "5,684",
-      "addStars": "8",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25065347?s=40&v=4",
-          "name": "CorentinTh",
-          "url": "https://github.com/CorentinTh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8972203?s=40&v=4",
-          "name": "cgoIT",
-          "url": "https://github.com/cgoIT"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29117330?s=40&v=4",
-          "name": "sharevb",
-          "url": "https://github.com/sharevb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33938500?s=40&v=4",
-          "name": "marvin-j97",
-          "url": "https://github.com/marvin-j97"
-        }
-      ]
-    },
-    {
       "title": "FreeTubeApp/FreeTube",
       "url": "https://github.com/FreeTubeApp/FreeTube",
       "description": "An Open Source YouTube app for privacy",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "22,852",
+      "stars": "22,853",
       "forks": "1,682",
       "addStars": "12",
       "contributors": [
@@ -170,104 +74,13 @@
       ]
     },
     {
-      "title": "serversideup/financial-freedom",
-      "url": "https://github.com/serversideup/financial-freedom",
-      "description": "🔥🔥🔥 An open source alternative to Mint, YNAB, and more. Stay on budget and build wealth without sacrificing your privacy.",
-      "language": "Vue",
-      "languageColor": "#41b883",
-      "stars": "2,947",
-      "forks": "217",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3174134?s=40&v=4",
-          "name": "jaydrogers",
-          "url": "https://github.com/jaydrogers"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2365103?s=40&v=4",
-          "name": "danpastori",
-          "url": "https://github.com/danpastori"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4140247?s=40&v=4",
-          "name": "luzpaz",
-          "url": "https://github.com/luzpaz"
-        }
-      ]
-    },
-    {
-      "title": "zyronon/TypeWords",
-      "url": "https://github.com/zyronon/TypeWords",
-      "description": "Practice English, one strike, one step forward",
-      "language": "Vue",
-      "languageColor": "#41b883",
-      "stars": "12,877",
-      "forks": "1,565",
-      "addStars": "6",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19986642?s=40&v=4",
-          "name": "zyronon",
-          "url": "https://github.com/zyronon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/152023695?s=40&v=4",
-          "name": "wysha-object",
-          "url": "https://github.com/wysha-object"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/72185434?s=40&v=4",
-          "name": "SMGoro",
-          "url": "https://github.com/SMGoro"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/189698611?s=40&v=4",
-          "name": "Muxy1108",
-          "url": "https://github.com/Muxy1108"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22068064?s=40&v=4",
-          "name": "hamburgerV",
-          "url": "https://github.com/hamburgerV"
-        }
-      ]
-    },
-    {
-      "title": "aniyomiorg/aniyomi-website",
-      "url": "https://github.com/aniyomiorg/aniyomi-website",
-      "description": "website for aniyomi",
-      "language": "Vue",
-      "languageColor": "#41b883",
-      "stars": "243",
-      "forks": "1,310",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10836780?s=40&v=4",
-          "name": "Soitora",
-          "url": "https://github.com/Soitora"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4098258?s=40&v=4",
-          "name": "arkon",
-          "url": "https://github.com/arkon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6576096?s=40&v=4",
-          "name": "ghostbear",
-          "url": "https://github.com/ghostbear"
-        }
-      ]
-    },
-    {
       "title": "docmirror/dev-sidecar",
       "url": "https://github.com/docmirror/dev-sidecar",
       "description": "开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "25,729",
-      "forks": "3,111",
+      "stars": "25,736",
+      "forks": "3,112",
       "addStars": "26",
       "contributors": [
         {
@@ -293,39 +106,125 @@
       ]
     },
     {
-      "title": "ruxailab/RUXAILAB",
-      "url": "https://github.com/ruxailab/RUXAILAB",
-      "description": "RUXAILAB - The Remote User eXperience Artificial Intelligence LAB",
+      "title": "lissy93/dashy",
+      "url": "https://github.com/lissy93/dashy",
+      "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "212",
-      "forks": "444",
-      "addStars": "1",
+      "stars": "27,356",
+      "forks": "1,998",
+      "addStars": "13",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/43211581?s=40&v=4",
-          "name": "KarinePistili",
-          "url": "https://github.com/KarinePistili"
+          "avatar": "https://avatars.githubusercontent.com/u/1862727?s=40&v=4",
+          "name": "lissy93",
+          "url": "https://github.com/lissy93"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/128351990?s=40&v=4",
-          "name": "jvJUCA",
-          "url": "https://github.com/jvJUCA"
+          "avatar": "https://avatars.githubusercontent.com/u/87835202?s=40&v=4",
+          "name": "liss-bot",
+          "url": "https://github.com/liss-bot"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7767051?s=40&v=4",
-          "name": "marcgc21",
-          "url": "https://github.com/marcgc21"
+          "avatar": "https://avatars.githubusercontent.com/u/96661824?s=40&v=4",
+          "name": "CrazyWolf13",
+          "url": "https://github.com/CrazyWolf13"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/84098213?s=40&v=4",
-          "name": "JulioManoel",
-          "url": "https://github.com/JulioManoel"
+          "avatar": "https://avatars.githubusercontent.com/u/220757921?s=40&v=4",
+          "name": "aspenyang",
+          "url": "https://github.com/aspenyang"
+        }
+      ]
+    },
+    {
+      "title": "meltano/hub",
+      "url": "https://github.com/meltano/hub",
+      "description": "The single source of truth for all Meltano plugins, including all available Singer Taps and Targets: https://hub.meltano.com",
+      "language": "Vue",
+      "languageColor": "#41b883",
+      "stars": "66",
+      "forks": "111",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/27376735?s=40&v=4",
+          "name": "pnadolny13",
+          "url": "https://github.com/pnadolny13"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/52574362?s=40&v=4",
-          "name": "leoruas",
-          "url": "https://github.com/leoruas"
+          "avatar": "https://avatars.githubusercontent.com/u/16805946?s=40&v=4",
+          "name": "edgarrmondragon",
+          "url": "https://github.com/edgarrmondragon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/60552974?s=40&v=4",
+          "name": "ReubenFrankel",
+          "url": "https://github.com/ReubenFrankel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/159434?s=40&v=4",
+          "name": "DouweM",
+          "url": "https://github.com/DouweM"
+        }
+      ]
+    },
+    {
+      "title": "vuejs/docs",
+      "url": "https://github.com/vuejs/docs",
+      "description": "📄 Documentation for Vue 3",
+      "language": "Vue",
+      "languageColor": "#41b883",
+      "stars": "3,248",
+      "forks": "5,066",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/499550?s=40&v=4",
+          "name": "yyx990803",
+          "url": "https://github.com/yyx990803"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65301168?s=40&v=4",
+          "name": "skirtles-code",
+          "url": "https://github.com/skirtles-code"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18719025?s=40&v=4",
+          "name": "NataliaTepluhina",
+          "url": "https://github.com/NataliaTepluhina"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4836334?s=40&v=4",
+          "name": "bencodezen",
+          "url": "https://github.com/bencodezen"
+        }
+      ]
+    },
+    {
+      "title": "OpenListTeam/OpenList-Desktop",
+      "url": "https://github.com/OpenListTeam/OpenList-Desktop",
+      "description": "A desktop application for OpenList",
+      "language": "Vue",
+      "languageColor": "#41b883",
+      "stars": "1,667",
+      "forks": "86",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/96409857?s=40&v=4",
+          "name": "Kuingsmile",
+          "url": "https://github.com/Kuingsmile"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/69945917?s=40&v=4",
+          "name": "Suyunmeng",
+          "url": "https://github.com/Suyunmeng"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
+          "name": "actions-user",
+          "url": "https://github.com/actions-user"
         }
       ]
     },
@@ -335,7 +234,7 @@
       "description": "Utility for mass-downloading LRC synced lyrics for your offline music library.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "3,527",
+      "stars": "3,528",
       "forks": "141",
       "addStars": "6",
       "contributors": [
@@ -367,76 +266,61 @@
       ]
     },
     {
-      "title": "primefaces/primevue",
-      "url": "https://github.com/primefaces/primevue",
-      "description": "Next Generation Vue UI Component Library",
+      "title": "vueComponent/ant-design-vue",
+      "url": "https://github.com/vueComponent/ant-design-vue",
+      "description": "🌈 An enterprise-class UI components based on Ant Design and Vue. 🐜",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "14,442",
-      "forks": "1,794",
-      "addStars": "2",
+      "stars": "21,776",
+      "forks": "3,881",
+      "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32294991?s=40&v=4",
-          "name": "tugcekucukoglu",
-          "url": "https://github.com/tugcekucukoglu"
+          "avatar": "https://avatars.githubusercontent.com/u/6937879?s=40&v=4",
+          "name": "tangjinzhou",
+          "url": "https://github.com/tangjinzhou"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/686247?s=40&v=4",
-          "name": "cagataycivici",
-          "url": "https://github.com/cagataycivici"
+          "avatar": "https://avatars.githubusercontent.com/u/4122593?s=40&v=4",
+          "name": "wangxueliang",
+          "url": "https://github.com/wangxueliang"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11868120?s=40&v=4",
-          "name": "mertsincan",
-          "url": "https://github.com/mertsincan"
+          "avatar": "https://avatars.githubusercontent.com/u/31695475?s=40&v=4",
+          "name": "Amour1688",
+          "url": "https://github.com/Amour1688"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/45143524?s=40&v=4",
-          "name": "bahadirsofuoglu",
-          "url": "https://github.com/bahadirsofuoglu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19997575?s=40&v=4",
-          "name": "yigitfindikli",
-          "url": "https://github.com/yigitfindikli"
+          "avatar": "https://avatars.githubusercontent.com/u/8555127?s=40&v=4",
+          "name": "zkwolf",
+          "url": "https://github.com/zkwolf"
         }
       ]
     },
     {
-      "title": "inovector/mixpost",
-      "url": "https://github.com/inovector/mixpost",
-      "description": "Open source, self-hosted social media management and scheduler. Publish to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server.",
+      "title": "aniyomiorg/aniyomi-website",
+      "url": "https://github.com/aniyomiorg/aniyomi-website",
+      "description": "website for aniyomi",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "4,111",
-      "forks": "629",
-      "addStars": "6",
+      "stars": "243",
+      "forks": "1,310",
+      "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3392129?s=40&v=4",
-          "name": "lao9s",
-          "url": "https://github.com/lao9s"
+          "avatar": "https://avatars.githubusercontent.com/u/10836780?s=40&v=4",
+          "name": "Soitora",
+          "url": "https://github.com/Soitora"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/31407549?s=40&v=4",
-          "name": "taoufikmedouany",
-          "url": "https://github.com/taoufikmedouany"
+          "avatar": "https://avatars.githubusercontent.com/u/4098258?s=40&v=4",
+          "name": "arkon",
+          "url": "https://github.com/arkon"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6324047?s=40&v=4",
-          "name": "uhlhosting",
-          "url": "https://github.com/uhlhosting"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20880048?s=40&v=4",
-          "name": "nkfilis",
-          "url": "https://github.com/nkfilis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/204255766?s=40&v=4",
-          "name": "kirill-inovector",
-          "url": "https://github.com/kirill-inovector"
+          "avatar": "https://avatars.githubusercontent.com/u/6576096?s=40&v=4",
+          "name": "ghostbear",
+          "url": "https://github.com/ghostbear"
         }
       ]
     },
@@ -473,76 +357,76 @@
       ]
     },
     {
-      "title": "chaitin/xray",
-      "url": "https://github.com/chaitin/xray",
-      "description": "一款长亭自研的完善的安全评估工具，支持常见 web 安全问题扫描和自定义 poc | 使用之前务必先阅读文档",
+      "title": "inovector/mixpost",
+      "url": "https://github.com/inovector/mixpost",
+      "description": "Open source, self-hosted social media management and scheduler. Publish to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "11,828",
-      "forks": "1,871",
-      "addStars": "4",
+      "stars": "4,112",
+      "forks": "629",
+      "addStars": "6",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4939404?s=40&v=4",
-          "name": "virusdefender",
-          "url": "https://github.com/virusdefender"
+          "avatar": "https://avatars.githubusercontent.com/u/3392129?s=40&v=4",
+          "name": "lao9s",
+          "url": "https://github.com/lao9s"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20637881?s=40&v=4",
-          "name": "zema1",
-          "url": "https://github.com/zema1"
+          "avatar": "https://avatars.githubusercontent.com/u/31407549?s=40&v=4",
+          "name": "taoufikmedouany",
+          "url": "https://github.com/taoufikmedouany"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/55220445?s=40&v=4",
-          "name": "smile-jpg",
-          "url": "https://github.com/smile-jpg"
+          "avatar": "https://avatars.githubusercontent.com/u/6324047?s=40&v=4",
+          "name": "uhlhosting",
+          "url": "https://github.com/uhlhosting"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5711185?s=40&v=4",
-          "name": "phith0n",
-          "url": "https://github.com/phith0n"
+          "avatar": "https://avatars.githubusercontent.com/u/20880048?s=40&v=4",
+          "name": "nkfilis",
+          "url": "https://github.com/nkfilis"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16130449?s=40&v=4",
-          "name": "harris2015",
-          "url": "https://github.com/harris2015"
+          "avatar": "https://avatars.githubusercontent.com/u/204255766?s=40&v=4",
+          "name": "kirill-inovector",
+          "url": "https://github.com/kirill-inovector"
         }
       ]
     },
     {
-      "title": "advplyr/audiobookshelf-app",
-      "url": "https://github.com/advplyr/audiobookshelf-app",
-      "description": "Mobile application for Audiobookshelf",
+      "title": "markterence/discord-quest-completer",
+      "url": "https://github.com/markterence/discord-quest-completer",
+      "description": "A Windows desktop application to complete quests on Discord without installing the full actual games.",
       "language": "Vue",
       "languageColor": "#41b883",
-      "stars": "2,906",
-      "forks": "551",
-      "addStars": "1",
+      "stars": "1,074",
+      "forks": "106",
+      "addStars": "2",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/67830747?s=40&v=4",
-          "name": "advplyr",
-          "url": "https://github.com/advplyr"
+          "avatar": "https://avatars.githubusercontent.com/u/2003215?s=40&v=4",
+          "name": "markterence",
+          "url": "https://github.com/markterence"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1143112?s=40&v=4",
-          "name": "ronaldheft",
-          "url": "https://github.com/ronaldheft"
+          "avatar": "https://avatars.githubusercontent.com/u/48086737?s=40&v=4",
+          "name": "adamhlt",
+          "url": "https://github.com/adamhlt"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5686638?s=40&v=4",
-          "name": "nichwall",
-          "url": "https://github.com/nichwall"
+          "avatar": "https://avatars.githubusercontent.com/u/3268576?s=40&v=4",
+          "name": "jaredcat",
+          "url": "https://github.com/jaredcat"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/176467594?s=40&v=4",
-          "name": "Cotignac",
-          "url": "https://github.com/Cotignac"
+          "avatar": "https://avatars.githubusercontent.com/u/83020021?s=40&v=4",
+          "name": "Clay990",
+          "url": "https://github.com/Clay990"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/49640416?s=40&v=4",
-          "name": "rasmuslos",
-          "url": "https://github.com/rasmuslos"
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
         }
       ]
     }

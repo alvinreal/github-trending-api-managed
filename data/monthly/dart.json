@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "ccch1mneyyy/dsh-Go",
@@ -10,8 +10,8 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "89,222",
-      "forks": "3,648",
+      "stars": "89,627",
+      "forks": "3,655",
       "addStars": "54,919",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "107,914",
-      "forks": "6,369",
+      "stars": "107,976",
+      "forks": "6,377",
       "addStars": "6,389",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,542",
+      "stars": "31,547",
       "forks": "2,058",
       "addStars": "889",
       "contributors": [
@@ -111,13 +111,50 @@
       ]
     },
     {
+      "title": "InlitX/GymMane",
+      "url": "https://github.com/InlitX/GymMane",
+      "description": "Offline gym log for Android. No account, no ads, no internet.",
+      "language": "Dart",
+      "languageColor": "#00B4AB",
+      "stars": "2,892",
+      "forks": "338",
+      "addStars": "861",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/193412982?s=40&v=4",
+          "name": "InlitX",
+          "url": "https://github.com/InlitX"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/207860?s=40&v=4",
+          "name": "jbinder",
+          "url": "https://github.com/jbinder"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/49823690?s=40&v=4",
+          "name": "Marcos6226",
+          "url": "https://github.com/Marcos6226"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/126305432?s=40&v=4",
+          "name": "9DYnastY",
+          "url": "https://github.com/9DYnastY"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/96311297?s=40&v=4",
+          "name": "rfbnr",
+          "url": "https://github.com/rfbnr"
+        }
+      ]
+    },
+    {
       "title": "ImranR98/Obtainium",
       "url": "https://github.com/ImranR98/Obtainium",
       "description": "Get Android app updates straight from the source.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "23,412",
-      "forks": "811",
+      "stars": "23,424",
+      "forks": "812",
       "addStars": "1,355",
       "contributors": [
         {
@@ -144,43 +181,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/114265068?s=40&v=4",
           "name": "re7gog",
           "url": "https://github.com/re7gog"
-        }
-      ]
-    },
-    {
-      "title": "bggRGjQaUbCoE/PiliPlus",
-      "url": "https://github.com/bggRGjQaUbCoE/PiliPlus",
-      "description": "PiliPlus",
-      "language": "Dart",
-      "languageColor": "#00B4AB",
-      "stars": "23,092",
-      "forks": "2,034",
-      "addStars": "1,615",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/114972867?s=40&v=4",
-          "name": "bggRGjQaUbCoE",
-          "url": "https://github.com/bggRGjQaUbCoE"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25545225?s=40&v=4",
-          "name": "guozhigq",
-          "url": "https://github.com/guozhigq"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17450420?s=40&v=4",
-          "name": "orz12",
-          "url": "https://github.com/orz12"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/107370289?s=40&v=4",
-          "name": "My-Responsitories",
-          "url": "https://github.com/My-Responsitories"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89803422?s=40&v=4",
-          "name": "VillagerTom",
-          "url": "https://github.com/VillagerTom"
         }
       ]
     },
@@ -217,39 +217,39 @@
       ]
     },
     {
-      "title": "InlitX/GymMane",
-      "url": "https://github.com/InlitX/GymMane",
-      "description": "Offline gym log for Android. No account, no ads, no internet.",
+      "title": "bggRGjQaUbCoE/PiliPlus",
+      "url": "https://github.com/bggRGjQaUbCoE/PiliPlus",
+      "description": "PiliPlus",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,890",
-      "forks": "336",
-      "addStars": "861",
+      "stars": "23,102",
+      "forks": "2,038",
+      "addStars": "1,615",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/193412982?s=40&v=4",
-          "name": "InlitX",
-          "url": "https://github.com/InlitX"
+          "avatar": "https://avatars.githubusercontent.com/u/114972867?s=40&v=4",
+          "name": "bggRGjQaUbCoE",
+          "url": "https://github.com/bggRGjQaUbCoE"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/207860?s=40&v=4",
-          "name": "jbinder",
-          "url": "https://github.com/jbinder"
+          "avatar": "https://avatars.githubusercontent.com/u/25545225?s=40&v=4",
+          "name": "guozhigq",
+          "url": "https://github.com/guozhigq"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/49823690?s=40&v=4",
-          "name": "Marcos6226",
-          "url": "https://github.com/Marcos6226"
+          "avatar": "https://avatars.githubusercontent.com/u/17450420?s=40&v=4",
+          "name": "orz12",
+          "url": "https://github.com/orz12"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/126305432?s=40&v=4",
-          "name": "9DYnastY",
-          "url": "https://github.com/9DYnastY"
+          "avatar": "https://avatars.githubusercontent.com/u/107370289?s=40&v=4",
+          "name": "My-Responsitories",
+          "url": "https://github.com/My-Responsitories"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/96311297?s=40&v=4",
-          "name": "rfbnr",
-          "url": "https://github.com/rfbnr"
+          "avatar": "https://avatars.githubusercontent.com/u/89803422?s=40&v=4",
+          "name": "VillagerTom",
+          "url": "https://github.com/VillagerTom"
         }
       ]
     },
@@ -259,8 +259,8 @@
       "description": "💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,530",
-      "forks": "637",
+      "stars": "9,535",
+      "forks": "638",
       "addStars": "450",
       "contributors": [
         {
@@ -286,50 +286,13 @@
       ]
     },
     {
-      "title": "KaringX/clashmi",
-      "url": "https://github.com/KaringX/clashmi",
-      "description": "Clash Mihomo for iOS/MacOS/Android/Windows/Linux",
-      "language": "Dart",
-      "languageColor": "#00B4AB",
-      "stars": "11,587",
-      "forks": "712",
-      "addStars": "746",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/167741400?s=40&v=4",
-          "name": "GooRingX",
-          "url": "https://github.com/GooRingX"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/151888327?s=40&v=4",
-          "name": "ElonJunior",
-          "url": "https://github.com/ElonJunior"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/106743707?s=40&v=4",
-          "name": "aisaniya",
-          "url": "https://github.com/aisaniya"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10363352?s=40&v=4",
-          "name": "Goooler",
-          "url": "https://github.com/Goooler"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/90051303?s=40&v=4",
-          "name": "qinpeizhan",
-          "url": "https://github.com/qinpeizhan"
-        }
-      ]
-    },
-    {
       "title": "OpenStrap/edge",
       "url": "https://github.com/OpenStrap/edge",
       "description": "App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,306",
-      "forks": "253",
+      "stars": "1,308",
+      "forks": "254",
       "addStars": "310",
       "contributors": [
         {
@@ -360,13 +323,45 @@
       ]
     },
     {
+      "title": "qfw66/xiugou-tv",
+      "url": "https://github.com/qfw66/xiugou-tv",
+      "description": "修狗TV · Tvbox电脑版 Windows 桌面端影视聚合播放器",
+      "language": "Dart",
+      "languageColor": "#00B4AB",
+      "stars": "809",
+      "forks": "99",
+      "addStars": "424",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/108940206?s=40&v=4",
+          "name": "qfw66",
+          "url": "https://github.com/qfw66"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25142345?s=40&v=4",
+          "name": "lm317379829",
+          "url": "https://github.com/lm317379829"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89133686?s=40&v=4",
+          "name": "angusdevgo",
+          "url": "https://github.com/angusdevgo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70122596?s=40&v=4",
+          "name": "digiprospector",
+          "url": "https://github.com/digiprospector"
+        }
+      ]
+    },
+    {
       "title": "Chevey339/kelivo",
       "url": "https://github.com/Chevey339/kelivo",
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,273",
-      "forks": "627",
+      "stars": "5,278",
+      "forks": "626",
       "addStars": "453",
       "contributors": [
         {
@@ -393,70 +388,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/145245150?s=40&v=4",
           "name": "XiaoBuHaly",
           "url": "https://github.com/XiaoBuHaly"
-        }
-      ]
-    },
-    {
-      "title": "Kyosee/VeneraX",
-      "url": "https://github.com/Kyosee/VeneraX",
-      "description": "基于 Venera 增强的跨平台漫画阅读器，支持 AI 翻译、鸿蒙系统及更多功能。 | An enhanced, cross-platform comic reader based on Venera, featuring AI translation, HarmonyOS support, and more.",
-      "language": "Dart",
-      "languageColor": "#00B4AB",
-      "stars": "1,601",
-      "forks": "59",
-      "addStars": "485",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/67669799?s=40&v=4",
-          "name": "wgh136",
-          "url": "https://github.com/wgh136"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5360841?s=40&v=4",
-          "name": "Kyosee",
-          "url": "https://github.com/Kyosee"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/239976302?s=40&v=4",
-          "name": "ynyxx",
-          "url": "https://github.com/ynyxx"
-        }
-      ]
-    },
-    {
-      "title": "Spyou/Zangetsu",
-      "url": "https://github.com/Spyou/Zangetsu",
-      "description": "Free, open-source app for anime, movies, series, manga and light novels — on Android, Android TV and iOS.. AppleTv(beta) Windows(beta) .",
-      "language": "Dart",
-      "languageColor": "#00B4AB",
-      "stars": "749",
-      "forks": "88",
-      "addStars": "149",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/88382789?s=40&v=4",
-          "name": "Spyou",
-          "url": "https://github.com/Spyou"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/362623287?s=40&v=4",
-          "name": "frmewtwo",
-          "url": "https://github.com/frmewtwo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/138057562?s=40&v=4",
-          "name": "Serenity-MIST",
-          "url": "https://github.com/Serenity-MIST"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
         }
       ]
     },
@@ -498,12 +429,98 @@
       ]
     },
     {
+      "title": "Spyou/Zangetsu",
+      "url": "https://github.com/Spyou/Zangetsu",
+      "description": "Free, open-source app for anime, movies, series, manga and light novels — on Android, Android TV and iOS.. AppleTv(beta) Windows(beta) .",
+      "language": "Dart",
+      "languageColor": "#00B4AB",
+      "stars": "749",
+      "forks": "89",
+      "addStars": "149",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/88382789?s=40&v=4",
+          "name": "Spyou",
+          "url": "https://github.com/Spyou"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/362623287?s=40&v=4",
+          "name": "frmewtwo",
+          "url": "https://github.com/frmewtwo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/138057562?s=40&v=4",
+          "name": "Serenity-MIST",
+          "url": "https://github.com/Serenity-MIST"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "Kyosee/VeneraX",
+      "url": "https://github.com/Kyosee/VeneraX",
+      "description": "基于 Venera 增强的跨平台漫画阅读器，支持 AI 翻译、鸿蒙系统及更多功能。 | An enhanced, cross-platform comic reader based on Venera, featuring AI translation, HarmonyOS support, and more.",
+      "language": "Dart",
+      "languageColor": "#00B4AB",
+      "stars": "1,610",
+      "forks": "60",
+      "addStars": "485",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/67669799?s=40&v=4",
+          "name": "wgh136",
+          "url": "https://github.com/wgh136"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5360841?s=40&v=4",
+          "name": "Kyosee",
+          "url": "https://github.com/Kyosee"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/239976302?s=40&v=4",
+          "name": "ynyxx",
+          "url": "https://github.com/ynyxx"
+        }
+      ]
+    },
+    {
+      "title": "jameskokoska/Cashew",
+      "url": "https://github.com/jameskokoska/Cashew",
+      "description": "💸 An app created to help users manage a budget and purchases",
+      "language": "Dart",
+      "languageColor": "#00B4AB",
+      "stars": "4,968",
+      "forks": "912",
+      "addStars": "127",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50821962?s=40&v=4",
+          "name": "jameskokoska",
+          "url": "https://github.com/jameskokoska"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20618460?s=40&v=4",
+          "name": "YuYing-Liang",
+          "url": "https://github.com/YuYing-Liang"
+        }
+      ]
+    },
+    {
       "title": "ComicSparks/jasmine",
       "url": "https://github.com/ComicSparks/jasmine",
       "description": "JM漫画全平台客户端。支持Ai上色。A comic browser，support Android / iOS / MacOS / Windows / Linux.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,873",
+      "stars": "5,874",
       "forks": "383",
       "addStars": "253",
       "contributors": [
@@ -525,56 +542,12 @@
       ]
     },
     {
-      "title": "jameskokoska/Cashew",
-      "url": "https://github.com/jameskokoska/Cashew",
-      "description": "💸 An app created to help users manage a budget and purchases",
-      "language": "Dart",
-      "languageColor": "#00B4AB",
-      "stars": "4,967",
-      "forks": "911",
-      "addStars": "127",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/50821962?s=40&v=4",
-          "name": "jameskokoska",
-          "url": "https://github.com/jameskokoska"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20618460?s=40&v=4",
-          "name": "YuYing-Liang",
-          "url": "https://github.com/YuYing-Liang"
-        }
-      ]
-    },
-    {
-      "title": "Begzar/BegzarApp",
-      "url": "https://github.com/Begzar/BegzarApp",
-      "description": "Begzar, is a vpn software made for internet freedom.",
-      "language": "Dart",
-      "languageColor": "#00B4AB",
-      "stars": "745",
-      "forks": "61",
-      "addStars": "45",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/185405785?s=40&v=4",
-          "name": "Begzar",
-          "url": "https://github.com/Begzar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/160428781?s=40&v=4",
-          "name": "PsrkGrmez",
-          "url": "https://github.com/PsrkGrmez"
-        }
-      ]
-    },
-    {
       "title": "Moonfin-Client/Moonfin-Core",
       "url": "https://github.com/Moonfin-Client/Moonfin-Core",
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,527",
+      "stars": "1,529",
       "forks": "316",
       "addStars": "306",
       "contributors": [

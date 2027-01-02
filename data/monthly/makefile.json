@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Monthly Trending",
   "description": "Monthly Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "openwrt/packages",
@@ -48,7 +48,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "2,923",
-      "forks": "1,238",
+      "forks": "1,239",
       "addStars": "48",
       "contributors": [
         {
@@ -85,7 +85,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "1,247",
-      "forks": "926",
+      "forks": "927",
       "addStars": "13",
       "contributors": [
         {
@@ -112,38 +112,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/6019796?s=40&v=4",
           "name": "5u623l20",
           "url": "https://github.com/5u623l20"
-        }
-      ]
-    },
-    {
-      "title": "ashishb/android-security-awesome",
-      "url": "https://github.com/ashishb/android-security-awesome",
-      "description": "A collection of android security related resources",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "9,951",
-      "forks": "1,614",
-      "addStars": "93",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/389236?s=40&v=4",
-          "name": "ashishb",
-          "url": "https://github.com/ashishb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
-          "name": "shanraisshan",
-          "url": "https://github.com/shanraisshan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3399929?s=40&v=4",
-          "name": "Jiezhi",
-          "url": "https://github.com/Jiezhi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1929316?s=40&v=4",
-          "name": "aquaritus",
-          "url": "https://github.com/aquaritus"
         }
       ]
     },
@@ -185,6 +153,75 @@
       ]
     },
     {
+      "title": "NetBSD/pkgsrc",
+      "url": "https://github.com/NetBSD/pkgsrc",
+      "description": "Automatic conversion of the NetBSD pkgsrc CVS module, use with care",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "412",
+      "forks": "206",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2221844?s=40&v=4",
+          "name": "0-wiz-0",
+          "url": "https://github.com/0-wiz-0"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/296817?s=40&v=4",
+          "name": "jsonn",
+          "url": "https://github.com/jsonn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/364226?s=40&v=4",
+          "name": "ryoon",
+          "url": "https://github.com/ryoon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29542929?s=40&v=4",
+          "name": "alarixnia",
+          "url": "https://github.com/alarixnia"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/90570748?s=40&v=4",
+          "name": "0323pin",
+          "url": "https://github.com/0323pin"
+        }
+      ]
+    },
+    {
+      "title": "ashishb/android-security-awesome",
+      "url": "https://github.com/ashishb/android-security-awesome",
+      "description": "A collection of android security related resources",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "9,952",
+      "forks": "1,614",
+      "addStars": "93",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/389236?s=40&v=4",
+          "name": "ashishb",
+          "url": "https://github.com/ashishb"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
+          "name": "shanraisshan",
+          "url": "https://github.com/shanraisshan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3399929?s=40&v=4",
+          "name": "Jiezhi",
+          "url": "https://github.com/Jiezhi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1929316?s=40&v=4",
+          "name": "aquaritus",
+          "url": "https://github.com/aquaritus"
+        }
+      ]
+    },
+    {
       "title": "adriannovegil/awesome-observability",
       "url": "https://github.com/adriannovegil/awesome-observability",
       "description": "Awesome observability page",
@@ -222,45 +259,13 @@
       ]
     },
     {
-      "title": "open-telemetry/opentelemetry-proto",
-      "url": "https://github.com/open-telemetry/opentelemetry-proto",
-      "description": "OpenTelemetry protocol (OTLP) specification and Protobuf definitions",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "840",
-      "forks": "332",
-      "addStars": "9",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4194920?s=40&v=4",
-          "name": "tigrannajaryan",
-          "url": "https://github.com/tigrannajaryan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1373887?s=40&v=4",
-          "name": "bogdandrutu",
-          "url": "https://github.com/bogdandrutu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/699369?s=40&v=4",
-          "name": "estolfo",
-          "url": "https://github.com/estolfo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29006?s=40&v=4",
-          "name": "jsuereth",
-          "url": "https://github.com/jsuereth"
-        }
-      ]
-    },
-    {
       "title": "SynoCommunity/spksrc",
       "url": "https://github.com/SynoCommunity/spksrc",
       "description": "Cross compilation framework to create native packages for the Synology's NAS",
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "3,244",
-      "forks": "1,304",
+      "forks": "1,303",
       "addStars": "20",
       "contributors": [
         {
@@ -323,39 +328,34 @@
       ]
     },
     {
-      "title": "dbt-labs/dbt-utils",
-      "url": "https://github.com/dbt-labs/dbt-utils",
-      "description": "Utility functions for dbt projects.",
+      "title": "open-telemetry/opentelemetry-proto",
+      "url": "https://github.com/open-telemetry/opentelemetry-proto",
+      "description": "OpenTelemetry protocol (OTLP) specification and Protobuf definitions",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "1,852",
-      "forks": "657",
-      "addStars": "16",
+      "stars": "840",
+      "forks": "332",
+      "addStars": "9",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1541139?s=40&v=4",
-          "name": "drewbanin",
-          "url": "https://github.com/drewbanin"
+          "avatar": "https://avatars.githubusercontent.com/u/4194920?s=40&v=4",
+          "name": "tigrannajaryan",
+          "url": "https://github.com/tigrannajaryan"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/44704949?s=40&v=4",
-          "name": "dbeatty10",
-          "url": "https://github.com/dbeatty10"
+          "avatar": "https://avatars.githubusercontent.com/u/1373887?s=40&v=4",
+          "name": "bogdandrutu",
+          "url": "https://github.com/bogdandrutu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7335046?s=40&v=4",
-          "name": "joellabes",
-          "url": "https://github.com/joellabes"
+          "avatar": "https://avatars.githubusercontent.com/u/699369?s=40&v=4",
+          "name": "estolfo",
+          "url": "https://github.com/estolfo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20294432?s=40&v=4",
-          "name": "clrcrl",
-          "url": "https://github.com/clrcrl"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13897643?s=40&v=4",
-          "name": "jtcohen6",
-          "url": "https://github.com/jtcohen6"
+          "avatar": "https://avatars.githubusercontent.com/u/29006?s=40&v=4",
+          "name": "jsuereth",
+          "url": "https://github.com/jsuereth"
         }
       ]
     },
@@ -393,6 +393,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/758738?s=40&v=4",
           "name": "stefansaraev",
           "url": "https://github.com/stefansaraev"
+        }
+      ]
+    },
+    {
+      "title": "dbt-labs/dbt-utils",
+      "url": "https://github.com/dbt-labs/dbt-utils",
+      "description": "Utility functions for dbt projects.",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "1,852",
+      "forks": "657",
+      "addStars": "16",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1541139?s=40&v=4",
+          "name": "drewbanin",
+          "url": "https://github.com/drewbanin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44704949?s=40&v=4",
+          "name": "dbeatty10",
+          "url": "https://github.com/dbeatty10"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7335046?s=40&v=4",
+          "name": "joellabes",
+          "url": "https://github.com/joellabes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20294432?s=40&v=4",
+          "name": "clrcrl",
+          "url": "https://github.com/clrcrl"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13897643?s=40&v=4",
+          "name": "jtcohen6",
+          "url": "https://github.com/jtcohen6"
         }
       ]
     },
@@ -476,7 +513,7 @@
       "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "296",
+      "stars": "299",
       "forks": "26",
       "addStars": "84",
       "contributors": [
@@ -504,6 +541,80 @@
           "avatar": "https://avatars.githubusercontent.com/u/130028816?s=40&v=4",
           "name": "CYPHER8848",
           "url": "https://github.com/CYPHER8848"
+        }
+      ]
+    },
+    {
+      "title": "qmk/qmk_userspace",
+      "url": "https://github.com/qmk/qmk_userspace",
+      "description": "Userspace for the open-source QMK keyboard firmware.",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "197",
+      "forks": "2,886",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2985843?s=40&v=4",
+          "name": "tzarc",
+          "url": "https://github.com/tzarc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63959?s=40&v=4",
+          "name": "peterjc",
+          "url": "https://github.com/peterjc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/616082?s=40&v=4",
+          "name": "sigprof",
+          "url": "https://github.com/sigprof"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/690135?s=40&v=4",
+          "name": "kroleg",
+          "url": "https://github.com/kroleg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2642266?s=40&v=4",
+          "name": "cskeeters",
+          "url": "https://github.com/cskeeters"
+        }
+      ]
+    },
+    {
+      "title": "sidpalas/devops-directive-docker-course",
+      "url": "https://github.com/sidpalas/devops-directive-docker-course",
+      "description": "Companion repo for complete Docker course",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "3,411",
+      "forks": "2,583",
+      "addStars": "18",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1320389?s=40&v=4",
+          "name": "sidpalas",
+          "url": "https://github.com/sidpalas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37427?s=40&v=4",
+          "name": "torgoton",
+          "url": "https://github.com/torgoton"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2363326?s=40&v=4",
+          "name": "kkzxak47",
+          "url": "https://github.com/kkzxak47"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66020208?s=40&v=4",
+          "name": "mesmith027",
+          "url": "https://github.com/mesmith027"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/77709772?s=40&v=4",
+          "name": "abdelhaqelamraoui",
+          "url": "https://github.com/abdelhaqelamraoui"
         }
       ]
     },
@@ -578,80 +689,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/116610?s=40&v=4",
           "name": "petski",
           "url": "https://github.com/petski"
-        }
-      ]
-    },
-    {
-      "title": "qmk/qmk_userspace",
-      "url": "https://github.com/qmk/qmk_userspace",
-      "description": "Userspace for the open-source QMK keyboard firmware.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "197",
-      "forks": "2,887",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2985843?s=40&v=4",
-          "name": "tzarc",
-          "url": "https://github.com/tzarc"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63959?s=40&v=4",
-          "name": "peterjc",
-          "url": "https://github.com/peterjc"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/616082?s=40&v=4",
-          "name": "sigprof",
-          "url": "https://github.com/sigprof"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/690135?s=40&v=4",
-          "name": "kroleg",
-          "url": "https://github.com/kroleg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2642266?s=40&v=4",
-          "name": "cskeeters",
-          "url": "https://github.com/cskeeters"
-        }
-      ]
-    },
-    {
-      "title": "sidpalas/devops-directive-docker-course",
-      "url": "https://github.com/sidpalas/devops-directive-docker-course",
-      "description": "Companion repo for complete Docker course",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "3,411",
-      "forks": "2,583",
-      "addStars": "18",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1320389?s=40&v=4",
-          "name": "sidpalas",
-          "url": "https://github.com/sidpalas"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37427?s=40&v=4",
-          "name": "torgoton",
-          "url": "https://github.com/torgoton"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2363326?s=40&v=4",
-          "name": "kkzxak47",
-          "url": "https://github.com/kkzxak47"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/66020208?s=40&v=4",
-          "name": "mesmith027",
-          "url": "https://github.com/mesmith027"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/77709772?s=40&v=4",
-          "name": "abdelhaqelamraoui",
-          "url": "https://github.com/abdelhaqelamraoui"
         }
       ]
     },

@@ -3,7 +3,45 @@
     <title>GitHub Perl Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Perl Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
+    <item>
+      <title>Perl/perl5</title>
+      <link>https://github.com/Perl/perl5</link>
+      <description>🐪 The Perl programming language</description>
+      <guid>https://github.com/Perl/perl5</guid>
+      <language>Perl</language>
+      <languageColor>#0298c3</languageColor>
+      <stars>2,382</stars>
+      <forks>681</forks>
+      <addStars>3</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/106911?s=40&amp;v=4</avatar>
+          <name>khwilliamson</name>
+          <url>https://github.com/khwilliamson</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/223441?s=40&amp;v=4</avatar>
+          <name>jhi</name>
+          <url>https://github.com/jhi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/56631196?s=40&amp;v=4</avatar>
+          <name>nwc10</name>
+          <url>https://github.com/nwc10</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8632853?s=40&amp;v=4</avatar>
+          <name>iabyn</name>
+          <url>https://github.com/iabyn</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/51701?s=40&amp;v=4</avatar>
+          <name>rgs</name>
+          <url>https://github.com/rgs</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>inverse-inc/packetfence</title>
       <link>https://github.com/inverse-inc/packetfence</link>
@@ -119,40 +157,78 @@
       </contributors>
     </item>
     <item>
-      <title>Perl/perl5</title>
-      <link>https://github.com/Perl/perl5</link>
-      <description>🐪 The Perl programming language</description>
-      <guid>https://github.com/Perl/perl5</guid>
+      <title>manwar/perlweeklychallenge-club</title>
+      <link>https://github.com/manwar/perlweeklychallenge-club</link>
+      <description>Knowledge base for The Weekly Challenge club members using Perl, Raku, Ada, APL, Awk, Bash, BASIC, Bc, Befunge-93, Bourne Shell, BQN, Brainfuck, C3, C, CESIL, C++, C#, Clojure, COBOL, Coconut, Crystal, D, Dart, Dc, Elm, Emacs Lisp, Erlang, Excel VBA, Fennel, Fish, Forth, Fortran, Gembase, GNAT, Go, Haskell, Haxe, HTML, Idris, IO, J, Janet, Java,…</description>
+      <guid>https://github.com/manwar/perlweeklychallenge-club</guid>
       <language>Perl</language>
       <languageColor>#0298c3</languageColor>
-      <stars>2,382</stars>
-      <forks>681</forks>
-      <addStars>3</addStars>
+      <stars>221</stars>
+      <forks>353</forks>
+      <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/106911?s=40&amp;v=4</avatar>
-          <name>khwilliamson</name>
-          <url>https://github.com/khwilliamson</url>
+          <avatar>https://avatars.githubusercontent.com/u/681195?s=40&amp;v=4</avatar>
+          <name>manwar</name>
+          <url>https://github.com/manwar</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/223441?s=40&amp;v=4</avatar>
-          <name>jhi</name>
-          <url>https://github.com/jhi</url>
+          <avatar>https://avatars.githubusercontent.com/u/28217714?s=40&amp;v=4</avatar>
+          <name>jo-37</name>
+          <url>https://github.com/jo-37</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/56631196?s=40&amp;v=4</avatar>
-          <name>nwc10</name>
-          <url>https://github.com/nwc10</url>
+          <avatar>https://avatars.githubusercontent.com/u/6222212?s=40&amp;v=4</avatar>
+          <name>drbaggy</name>
+          <url>https://github.com/drbaggy</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8632853?s=40&amp;v=4</avatar>
-          <name>iabyn</name>
-          <url>https://github.com/iabyn</url>
+          <avatar>https://avatars.githubusercontent.com/u/53903062?s=40&amp;v=4</avatar>
+          <name>andemark</name>
+          <url>https://github.com/andemark</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/51701?s=40&amp;v=4</avatar>
-          <name>rgs</name>
-          <url>https://github.com/rgs</url>
+          <avatar>https://avatars.githubusercontent.com/u/813664?s=40&amp;v=4</avatar>
+          <name>fluca1978</name>
+          <url>https://github.com/fluca1978</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>theos/logos</title>
+      <link>https://github.com/theos/logos</link>
+      <description>Preprocessor that simplifies Objective-C hooking.</description>
+      <guid>https://github.com/theos/logos</guid>
+      <language>Perl</language>
+      <languageColor>#0298c3</languageColor>
+      <stars>247</stars>
+      <forks>41</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/189190?s=40&amp;v=4</avatar>
+          <name>DHowett</name>
+          <url>https://github.com/DHowett</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/142515?s=40&amp;v=4</avatar>
+          <name>rpetrich</name>
+          <url>https://github.com/rpetrich</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/773309?s=40&amp;v=4</avatar>
+          <name>kirb</name>
+          <url>https://github.com/kirb</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1142354?s=40&amp;v=4</avatar>
+          <name>uroboro</name>
+          <url>https://github.com/uroboro</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/67040127?s=40&amp;v=4</avatar>
+          <name>L1ghtmann</name>
+          <url>https://github.com/L1ghtmann</url>
         </contributor>
       </contributors>
     </item>
@@ -163,8 +239,8 @@
       <guid>https://github.com/Difegue/LANraragi</guid>
       <language>Perl</language>
       <languageColor>#0298c3</languageColor>
-      <stars>3,186</stars>
-      <forks>238</forks>
+      <stars>3,187</stars>
+      <forks>239</forks>
       <addStars>7</addStars>
       <contributors>
         <contributor>
@@ -233,40 +309,40 @@
       </contributors>
     </item>
     <item>
-      <title>xcat2/xcat-core</title>
-      <link>https://github.com/xcat2/xcat-core</link>
-      <description>Code repo for xCAT core packages</description>
-      <guid>https://github.com/xcat2/xcat-core</guid>
+      <title>holzschu/a-shell</title>
+      <link>https://github.com/holzschu/a-shell</link>
+      <description>A terminal for iOS, with multiple windows</description>
+      <guid>https://github.com/holzschu/a-shell</guid>
       <language>Perl</language>
       <languageColor>#0298c3</languageColor>
-      <stars>403</stars>
-      <forks>184</forks>
-      <addStars>0</addStars>
+      <stars>4,131</stars>
+      <forks>253</forks>
+      <addStars>20</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/392820?s=40&amp;v=4</avatar>
-          <name>dhilst</name>
-          <url>https://github.com/dhilst</url>
+          <avatar>https://avatars.githubusercontent.com/u/1814380?s=40&amp;v=4</avatar>
+          <name>N-Holzschuch</name>
+          <url>https://github.com/N-Holzschuch</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2031761?s=40&amp;v=4</avatar>
-          <name>viniciusferrao</name>
-          <url>https://github.com/viniciusferrao</url>
+          <avatar>https://avatars.githubusercontent.com/u/47463752?s=40&amp;v=4</avatar>
+          <name>demrom</name>
+          <url>https://github.com/demrom</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16106630?s=40&amp;v=4</avatar>
-          <name>gurevichmark</name>
-          <url>https://github.com/gurevichmark</url>
+          <avatar>https://avatars.githubusercontent.com/u/8070736?s=40&amp;v=4</avatar>
+          <name>holzschu</name>
+          <url>https://github.com/holzschu</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10049070?s=40&amp;v=4</avatar>
-          <name>whowutwut</name>
-          <url>https://github.com/whowutwut</url>
+          <avatar>https://avatars.githubusercontent.com/u/46334387?s=40&amp;v=4</avatar>
+          <name>personalizedrefrigerator</name>
+          <url>https://github.com/personalizedrefrigerator</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5668922?s=40&amp;v=4</avatar>
-          <name>immarvin</name>
-          <url>https://github.com/immarvin</url>
+          <avatar>https://avatars.githubusercontent.com/u/601636?s=40&amp;v=4</avatar>
+          <name>kkebo</name>
+          <url>https://github.com/kkebo</url>
         </contributor>
       </contributors>
     </item>
@@ -309,51 +385,13 @@
       </contributors>
     </item>
     <item>
-      <title>holzschu/a-shell</title>
-      <link>https://github.com/holzschu/a-shell</link>
-      <description>A terminal for iOS, with multiple windows</description>
-      <guid>https://github.com/holzschu/a-shell</guid>
-      <language>Perl</language>
-      <languageColor>#0298c3</languageColor>
-      <stars>4,130</stars>
-      <forks>253</forks>
-      <addStars>20</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1814380?s=40&amp;v=4</avatar>
-          <name>N-Holzschuch</name>
-          <url>https://github.com/N-Holzschuch</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/47463752?s=40&amp;v=4</avatar>
-          <name>demrom</name>
-          <url>https://github.com/demrom</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8070736?s=40&amp;v=4</avatar>
-          <name>holzschu</name>
-          <url>https://github.com/holzschu</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/46334387?s=40&amp;v=4</avatar>
-          <name>personalizedrefrigerator</name>
-          <url>https://github.com/personalizedrefrigerator</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/601636?s=40&amp;v=4</avatar>
-          <name>kkebo</name>
-          <url>https://github.com/kkebo</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>brendangregg/FlameGraph</title>
       <link>https://github.com/brendangregg/FlameGraph</link>
       <description>Stack trace visualizer</description>
       <guid>https://github.com/brendangregg/FlameGraph</guid>
       <language>Perl</language>
       <languageColor>#0298c3</languageColor>
-      <stars>19,901</stars>
+      <stars>19,903</stars>
       <forks>2,111</forks>
       <addStars>17</addStars>
       <contributors>
@@ -391,8 +429,8 @@
       <guid>https://github.com/exiftool/exiftool</guid>
       <language>Perl</language>
       <languageColor>#0298c3</languageColor>
-      <stars>5,517</stars>
-      <forks>529</forks>
+      <stars>5,518</stars>
+      <forks>531</forks>
       <addStars>43</addStars>
       <contributors>
         <contributor>
@@ -408,40 +446,40 @@
       </contributors>
     </item>
     <item>
-      <title>nginx/nginx-tests</title>
-      <link>https://github.com/nginx/nginx-tests</link>
-      <description>Test suite for nginx.</description>
-      <guid>https://github.com/nginx/nginx-tests</guid>
+      <title>xcat2/xcat-core</title>
+      <link>https://github.com/xcat2/xcat-core</link>
+      <description>Code repo for xCAT core packages</description>
+      <guid>https://github.com/xcat2/xcat-core</guid>
       <language>Perl</language>
       <languageColor>#0298c3</languageColor>
-      <stars>139</stars>
-      <forks>168</forks>
-      <addStars>1</addStars>
+      <stars>403</stars>
+      <forks>184</forks>
+      <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/201187?s=40&amp;v=4</avatar>
-          <name>mdounin</name>
-          <url>https://github.com/mdounin</url>
+          <avatar>https://avatars.githubusercontent.com/u/392820?s=40&amp;v=4</avatar>
+          <name>dhilst</name>
+          <url>https://github.com/dhilst</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/105847909?s=40&amp;v=4</avatar>
-          <name>pluknet</name>
-          <url>https://github.com/pluknet</url>
+          <avatar>https://avatars.githubusercontent.com/u/2031761?s=40&amp;v=4</avatar>
+          <name>viniciusferrao</name>
+          <url>https://github.com/viniciusferrao</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3500611?s=40&amp;v=4</avatar>
-          <name>andrey-zelenkov</name>
-          <url>https://github.com/andrey-zelenkov</url>
+          <avatar>https://avatars.githubusercontent.com/u/16106630?s=40&amp;v=4</avatar>
+          <name>gurevichmark</name>
+          <url>https://github.com/gurevichmark</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1216287?s=40&amp;v=4</avatar>
-          <name>xeioex</name>
-          <url>https://github.com/xeioex</url>
+          <avatar>https://avatars.githubusercontent.com/u/10049070?s=40&amp;v=4</avatar>
+          <name>whowutwut</name>
+          <url>https://github.com/whowutwut</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/108960056?s=40&amp;v=4</avatar>
-          <name>VadimZhestikov</name>
-          <url>https://github.com/VadimZhestikov</url>
+          <avatar>https://avatars.githubusercontent.com/u/5668922?s=40&amp;v=4</avatar>
+          <name>immarvin</name>
+          <url>https://github.com/immarvin</url>
         </contributor>
       </contributors>
     </item>

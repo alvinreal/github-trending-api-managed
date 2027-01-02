@@ -3,7 +3,7 @@
     <title>GitHub Dart Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Dart Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>ccch1mneyyy/dsh-Go</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>89,222</stars>
-      <forks>3,648</forks>
+      <stars>89,627</stars>
+      <forks>3,655</forks>
       <addStars>54,919</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/localsend/localsend</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>107,914</stars>
-      <forks>6,369</forks>
+      <stars>107,976</stars>
+      <forks>6,377</forks>
       <addStars>6,389</addStars>
       <contributors>
         <contributor>
@@ -82,7 +82,7 @@
       <guid>https://github.com/ente/ente</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>31,542</stars>
+      <stars>31,547</stars>
       <forks>2,058</forks>
       <addStars>889</addStars>
       <contributors>
@@ -114,14 +114,52 @@
       </contributors>
     </item>
     <item>
+      <title>InlitX/GymMane</title>
+      <link>https://github.com/InlitX/GymMane</link>
+      <description>Offline gym log for Android. No account, no ads, no internet.</description>
+      <guid>https://github.com/InlitX/GymMane</guid>
+      <language>Dart</language>
+      <languageColor>#00B4AB</languageColor>
+      <stars>2,892</stars>
+      <forks>338</forks>
+      <addStars>861</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/193412982?s=40&amp;v=4</avatar>
+          <name>InlitX</name>
+          <url>https://github.com/InlitX</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/207860?s=40&amp;v=4</avatar>
+          <name>jbinder</name>
+          <url>https://github.com/jbinder</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/49823690?s=40&amp;v=4</avatar>
+          <name>Marcos6226</name>
+          <url>https://github.com/Marcos6226</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/126305432?s=40&amp;v=4</avatar>
+          <name>9DYnastY</name>
+          <url>https://github.com/9DYnastY</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/96311297?s=40&amp;v=4</avatar>
+          <name>rfbnr</name>
+          <url>https://github.com/rfbnr</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>ImranR98/Obtainium</title>
       <link>https://github.com/ImranR98/Obtainium</link>
       <description>Get Android app updates straight from the source.</description>
       <guid>https://github.com/ImranR98/Obtainium</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>23,412</stars>
-      <forks>811</forks>
+      <stars>23,424</stars>
+      <forks>812</forks>
       <addStars>1,355</addStars>
       <contributors>
         <contributor>
@@ -148,44 +186,6 @@
           <avatar>https://avatars.githubusercontent.com/u/114265068?s=40&amp;v=4</avatar>
           <name>re7gog</name>
           <url>https://github.com/re7gog</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>bggRGjQaUbCoE/PiliPlus</title>
-      <link>https://github.com/bggRGjQaUbCoE/PiliPlus</link>
-      <description>PiliPlus</description>
-      <guid>https://github.com/bggRGjQaUbCoE/PiliPlus</guid>
-      <language>Dart</language>
-      <languageColor>#00B4AB</languageColor>
-      <stars>23,092</stars>
-      <forks>2,034</forks>
-      <addStars>1,615</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/114972867?s=40&amp;v=4</avatar>
-          <name>bggRGjQaUbCoE</name>
-          <url>https://github.com/bggRGjQaUbCoE</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25545225?s=40&amp;v=4</avatar>
-          <name>guozhigq</name>
-          <url>https://github.com/guozhigq</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17450420?s=40&amp;v=4</avatar>
-          <name>orz12</name>
-          <url>https://github.com/orz12</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/107370289?s=40&amp;v=4</avatar>
-          <name>My-Responsitories</name>
-          <url>https://github.com/My-Responsitories</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/89803422?s=40&amp;v=4</avatar>
-          <name>VillagerTom</name>
-          <url>https://github.com/VillagerTom</url>
         </contributor>
       </contributors>
     </item>
@@ -223,40 +223,40 @@
       </contributors>
     </item>
     <item>
-      <title>InlitX/GymMane</title>
-      <link>https://github.com/InlitX/GymMane</link>
-      <description>Offline gym log for Android. No account, no ads, no internet.</description>
-      <guid>https://github.com/InlitX/GymMane</guid>
+      <title>bggRGjQaUbCoE/PiliPlus</title>
+      <link>https://github.com/bggRGjQaUbCoE/PiliPlus</link>
+      <description>PiliPlus</description>
+      <guid>https://github.com/bggRGjQaUbCoE/PiliPlus</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>2,890</stars>
-      <forks>336</forks>
-      <addStars>861</addStars>
+      <stars>23,102</stars>
+      <forks>2,038</forks>
+      <addStars>1,615</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/193412982?s=40&amp;v=4</avatar>
-          <name>InlitX</name>
-          <url>https://github.com/InlitX</url>
+          <avatar>https://avatars.githubusercontent.com/u/114972867?s=40&amp;v=4</avatar>
+          <name>bggRGjQaUbCoE</name>
+          <url>https://github.com/bggRGjQaUbCoE</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/207860?s=40&amp;v=4</avatar>
-          <name>jbinder</name>
-          <url>https://github.com/jbinder</url>
+          <avatar>https://avatars.githubusercontent.com/u/25545225?s=40&amp;v=4</avatar>
+          <name>guozhigq</name>
+          <url>https://github.com/guozhigq</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/49823690?s=40&amp;v=4</avatar>
-          <name>Marcos6226</name>
-          <url>https://github.com/Marcos6226</url>
+          <avatar>https://avatars.githubusercontent.com/u/17450420?s=40&amp;v=4</avatar>
+          <name>orz12</name>
+          <url>https://github.com/orz12</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/126305432?s=40&amp;v=4</avatar>
-          <name>9DYnastY</name>
-          <url>https://github.com/9DYnastY</url>
+          <avatar>https://avatars.githubusercontent.com/u/107370289?s=40&amp;v=4</avatar>
+          <name>My-Responsitories</name>
+          <url>https://github.com/My-Responsitories</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/96311297?s=40&amp;v=4</avatar>
-          <name>rfbnr</name>
-          <url>https://github.com/rfbnr</url>
+          <avatar>https://avatars.githubusercontent.com/u/89803422?s=40&amp;v=4</avatar>
+          <name>VillagerTom</name>
+          <url>https://github.com/VillagerTom</url>
         </contributor>
       </contributors>
     </item>
@@ -267,8 +267,8 @@
       <guid>https://github.com/lollipopkit/ServerBox</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>9,530</stars>
-      <forks>637</forks>
+      <stars>9,535</stars>
+      <forks>638</forks>
       <addStars>450</addStars>
       <contributors>
         <contributor>
@@ -294,52 +294,14 @@
       </contributors>
     </item>
     <item>
-      <title>KaringX/clashmi</title>
-      <link>https://github.com/KaringX/clashmi</link>
-      <description>Clash Mihomo for iOS/MacOS/Android/Windows/Linux</description>
-      <guid>https://github.com/KaringX/clashmi</guid>
-      <language>Dart</language>
-      <languageColor>#00B4AB</languageColor>
-      <stars>11,587</stars>
-      <forks>712</forks>
-      <addStars>746</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/167741400?s=40&amp;v=4</avatar>
-          <name>GooRingX</name>
-          <url>https://github.com/GooRingX</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/151888327?s=40&amp;v=4</avatar>
-          <name>ElonJunior</name>
-          <url>https://github.com/ElonJunior</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/106743707?s=40&amp;v=4</avatar>
-          <name>aisaniya</name>
-          <url>https://github.com/aisaniya</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10363352?s=40&amp;v=4</avatar>
-          <name>Goooler</name>
-          <url>https://github.com/Goooler</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/90051303?s=40&amp;v=4</avatar>
-          <name>qinpeizhan</name>
-          <url>https://github.com/qinpeizhan</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>OpenStrap/edge</title>
       <link>https://github.com/OpenStrap/edge</link>
       <description>App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.</description>
       <guid>https://github.com/OpenStrap/edge</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>1,306</stars>
-      <forks>253</forks>
+      <stars>1,308</stars>
+      <forks>254</forks>
       <addStars>310</addStars>
       <contributors>
         <contributor>
@@ -370,14 +332,47 @@
       </contributors>
     </item>
     <item>
+      <title>qfw66/xiugou-tv</title>
+      <link>https://github.com/qfw66/xiugou-tv</link>
+      <description>修狗TV · Tvbox电脑版 Windows 桌面端影视聚合播放器</description>
+      <guid>https://github.com/qfw66/xiugou-tv</guid>
+      <language>Dart</language>
+      <languageColor>#00B4AB</languageColor>
+      <stars>809</stars>
+      <forks>99</forks>
+      <addStars>424</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/108940206?s=40&amp;v=4</avatar>
+          <name>qfw66</name>
+          <url>https://github.com/qfw66</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25142345?s=40&amp;v=4</avatar>
+          <name>lm317379829</name>
+          <url>https://github.com/lm317379829</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/89133686?s=40&amp;v=4</avatar>
+          <name>angusdevgo</name>
+          <url>https://github.com/angusdevgo</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/70122596?s=40&amp;v=4</avatar>
+          <name>digiprospector</name>
+          <url>https://github.com/digiprospector</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>Chevey339/kelivo</title>
       <link>https://github.com/Chevey339/kelivo</link>
       <description>A Flutter LLM Chat Client. Support Mobile &amp; Desktop.</description>
       <guid>https://github.com/Chevey339/kelivo</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>5,273</stars>
-      <forks>627</forks>
+      <stars>5,278</stars>
+      <forks>626</forks>
       <addStars>453</addStars>
       <contributors>
         <contributor>
@@ -404,72 +399,6 @@
           <avatar>https://avatars.githubusercontent.com/u/145245150?s=40&amp;v=4</avatar>
           <name>XiaoBuHaly</name>
           <url>https://github.com/XiaoBuHaly</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>Kyosee/VeneraX</title>
-      <link>https://github.com/Kyosee/VeneraX</link>
-      <description>基于 Venera 增强的跨平台漫画阅读器，支持 AI 翻译、鸿蒙系统及更多功能。 | An enhanced, cross-platform comic reader based on Venera, featuring AI translation, HarmonyOS support, and more.</description>
-      <guid>https://github.com/Kyosee/VeneraX</guid>
-      <language>Dart</language>
-      <languageColor>#00B4AB</languageColor>
-      <stars>1,601</stars>
-      <forks>59</forks>
-      <addStars>485</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/67669799?s=40&amp;v=4</avatar>
-          <name>wgh136</name>
-          <url>https://github.com/wgh136</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5360841?s=40&amp;v=4</avatar>
-          <name>Kyosee</name>
-          <url>https://github.com/Kyosee</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/239976302?s=40&amp;v=4</avatar>
-          <name>ynyxx</name>
-          <url>https://github.com/ynyxx</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>Spyou/Zangetsu</title>
-      <link>https://github.com/Spyou/Zangetsu</link>
-      <description>Free, open-source app for anime, movies, series, manga and light novels — on Android, Android TV and iOS.. AppleTv(beta) Windows(beta) .</description>
-      <guid>https://github.com/Spyou/Zangetsu</guid>
-      <language>Dart</language>
-      <languageColor>#00B4AB</languageColor>
-      <stars>749</stars>
-      <forks>88</forks>
-      <addStars>149</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/88382789?s=40&amp;v=4</avatar>
-          <name>Spyou</name>
-          <url>https://github.com/Spyou</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/362623287?s=40&amp;v=4</avatar>
-          <name>frmewtwo</name>
-          <url>https://github.com/frmewtwo</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/138057562?s=40&amp;v=4</avatar>
-          <name>Serenity-MIST</name>
-          <url>https://github.com/Serenity-MIST</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
         </contributor>
       </contributors>
     </item>
@@ -512,13 +441,102 @@
       </contributors>
     </item>
     <item>
+      <title>Spyou/Zangetsu</title>
+      <link>https://github.com/Spyou/Zangetsu</link>
+      <description>Free, open-source app for anime, movies, series, manga and light novels — on Android, Android TV and iOS.. AppleTv(beta) Windows(beta) .</description>
+      <guid>https://github.com/Spyou/Zangetsu</guid>
+      <language>Dart</language>
+      <languageColor>#00B4AB</languageColor>
+      <stars>749</stars>
+      <forks>89</forks>
+      <addStars>149</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/88382789?s=40&amp;v=4</avatar>
+          <name>Spyou</name>
+          <url>https://github.com/Spyou</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/362623287?s=40&amp;v=4</avatar>
+          <name>frmewtwo</name>
+          <url>https://github.com/frmewtwo</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/138057562?s=40&amp;v=4</avatar>
+          <name>Serenity-MIST</name>
+          <url>https://github.com/Serenity-MIST</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>Kyosee/VeneraX</title>
+      <link>https://github.com/Kyosee/VeneraX</link>
+      <description>基于 Venera 增强的跨平台漫画阅读器，支持 AI 翻译、鸿蒙系统及更多功能。 | An enhanced, cross-platform comic reader based on Venera, featuring AI translation, HarmonyOS support, and more.</description>
+      <guid>https://github.com/Kyosee/VeneraX</guid>
+      <language>Dart</language>
+      <languageColor>#00B4AB</languageColor>
+      <stars>1,610</stars>
+      <forks>60</forks>
+      <addStars>485</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/67669799?s=40&amp;v=4</avatar>
+          <name>wgh136</name>
+          <url>https://github.com/wgh136</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5360841?s=40&amp;v=4</avatar>
+          <name>Kyosee</name>
+          <url>https://github.com/Kyosee</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/239976302?s=40&amp;v=4</avatar>
+          <name>ynyxx</name>
+          <url>https://github.com/ynyxx</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>jameskokoska/Cashew</title>
+      <link>https://github.com/jameskokoska/Cashew</link>
+      <description>💸 An app created to help users manage a budget and purchases</description>
+      <guid>https://github.com/jameskokoska/Cashew</guid>
+      <language>Dart</language>
+      <languageColor>#00B4AB</languageColor>
+      <stars>4,968</stars>
+      <forks>912</forks>
+      <addStars>127</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/50821962?s=40&amp;v=4</avatar>
+          <name>jameskokoska</name>
+          <url>https://github.com/jameskokoska</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20618460?s=40&amp;v=4</avatar>
+          <name>YuYing-Liang</name>
+          <url>https://github.com/YuYing-Liang</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>ComicSparks/jasmine</title>
       <link>https://github.com/ComicSparks/jasmine</link>
       <description>JM漫画全平台客户端。支持Ai上色。A comic browser，support Android / iOS / MacOS / Windows / Linux.</description>
       <guid>https://github.com/ComicSparks/jasmine</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>5,873</stars>
+      <stars>5,874</stars>
       <forks>383</forks>
       <addStars>253</addStars>
       <contributors>
@@ -540,59 +558,13 @@
       </contributors>
     </item>
     <item>
-      <title>jameskokoska/Cashew</title>
-      <link>https://github.com/jameskokoska/Cashew</link>
-      <description>💸 An app created to help users manage a budget and purchases</description>
-      <guid>https://github.com/jameskokoska/Cashew</guid>
-      <language>Dart</language>
-      <languageColor>#00B4AB</languageColor>
-      <stars>4,967</stars>
-      <forks>911</forks>
-      <addStars>127</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/50821962?s=40&amp;v=4</avatar>
-          <name>jameskokoska</name>
-          <url>https://github.com/jameskokoska</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20618460?s=40&amp;v=4</avatar>
-          <name>YuYing-Liang</name>
-          <url>https://github.com/YuYing-Liang</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>Begzar/BegzarApp</title>
-      <link>https://github.com/Begzar/BegzarApp</link>
-      <description>Begzar, is a vpn software made for internet freedom.</description>
-      <guid>https://github.com/Begzar/BegzarApp</guid>
-      <language>Dart</language>
-      <languageColor>#00B4AB</languageColor>
-      <stars>745</stars>
-      <forks>61</forks>
-      <addStars>45</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/185405785?s=40&amp;v=4</avatar>
-          <name>Begzar</name>
-          <url>https://github.com/Begzar</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/160428781?s=40&amp;v=4</avatar>
-          <name>PsrkGrmez</name>
-          <url>https://github.com/PsrkGrmez</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>Moonfin-Client/Moonfin-Core</title>
       <link>https://github.com/Moonfin-Client/Moonfin-Core</link>
       <description>A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows</description>
       <guid>https://github.com/Moonfin-Client/Moonfin-Core</guid>
       <language>Dart</language>
       <languageColor>#00B4AB</languageColor>
-      <stars>1,527</stars>
+      <stars>1,529</stars>
       <forks>316</forks>
       <addStars>306</addStars>
       <contributors>

@@ -2,7 +2,7 @@
   "title": "GitHub Tsql Languages Weekly Trending",
   "description": "Weekly Trending of Tsql Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "DataWithBaraa/sql-ultimate-course",
@@ -23,6 +23,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "microsoft/fhir-server",
+      "url": "https://github.com/microsoft/fhir-server",
+      "description": "A service that implements the FHIR standard",
+      "language": "TSQL",
+      "languageColor": "#e38c00",
+      "stars": "1,408",
+      "forks": "605",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/197221?s=40&v=4",
+          "name": "brendankowitz",
+          "url": "https://github.com/brendankowitz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/95932081?s=40&v=4",
+          "name": "SergeyGaluzo",
+          "url": "https://github.com/SergeyGaluzo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17463554?s=40&v=4",
+          "name": "LTA-Thinking",
+          "url": "https://github.com/LTA-Thinking"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/753437?s=40&v=4",
+          "name": "mikaelweave",
+          "url": "https://github.com/mikaelweave"
         }
       ]
     },
@@ -64,44 +96,12 @@
       ]
     },
     {
-      "title": "microsoft/fhir-server",
-      "url": "https://github.com/microsoft/fhir-server",
-      "description": "A service that implements the FHIR standard",
-      "language": "TSQL",
-      "languageColor": "#e38c00",
-      "stars": "1,408",
-      "forks": "605",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/197221?s=40&v=4",
-          "name": "brendankowitz",
-          "url": "https://github.com/brendankowitz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/95932081?s=40&v=4",
-          "name": "SergeyGaluzo",
-          "url": "https://github.com/SergeyGaluzo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17463554?s=40&v=4",
-          "name": "LTA-Thinking",
-          "url": "https://github.com/LTA-Thinking"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/753437?s=40&v=4",
-          "name": "mikaelweave",
-          "url": "https://github.com/mikaelweave"
-        }
-      ]
-    },
-    {
       "title": "DataWithBaraa/sql-data-warehouse-project",
       "url": "https://github.com/DataWithBaraa/sql-data-warehouse-project",
       "description": "Build a data warehouse in SQL Server from two source systems, a CRM and an ERP, through bronze, silver and gold. The files and scripts of the free full project.",
       "language": "TSQL",
       "languageColor": "#e38c00",
-      "stars": "1,151",
+      "stars": "1,152",
       "forks": "773",
       "addStars": "10",
       "contributors": [

@@ -3,42 +3,60 @@
     <title>GitHub Css Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Css Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
-      <title>kmaasrud/awesome-obsidian</title>
-      <link>https://github.com/kmaasrud/awesome-obsidian</link>
-      <description>🕶️ Awesome stuff for Obsidian</description>
-      <guid>https://github.com/kmaasrud/awesome-obsidian</guid>
+      <title>ryanoasis/nerd-fonts</title>
+      <link>https://github.com/ryanoasis/nerd-fonts</link>
+      <description>Iconic font aggregator, collection, &amp; patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, &amp; more</description>
+      <guid>https://github.com/ryanoasis/nerd-fonts</guid>
       <language>CSS</language>
       <languageColor>#663399</languageColor>
-      <stars>9,637</stars>
-      <forks>454</forks>
-      <addStars>9</addStars>
+      <stars>65,622</stars>
+      <forks>3,980</forks>
+      <addStars>11</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/54394333?s=40&amp;v=4</avatar>
-          <name>kmaasrud</name>
-          <url>https://github.com/kmaasrud</url>
+          <avatar>https://avatars.githubusercontent.com/u/16012374?s=40&amp;v=4</avatar>
+          <name>Finii</name>
+          <url>https://github.com/Finii</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/61631665?s=40&amp;v=4</avatar>
-          <name>konhi</name>
-          <url>https://github.com/konhi</url>
+          <avatar>https://avatars.githubusercontent.com/u/8083459?s=40&amp;v=4</avatar>
+          <name>ryanoasis</name>
+          <url>https://github.com/ryanoasis</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/29872822?s=40&amp;v=4</avatar>
-          <name>tallguyjenks</name>
-          <url>https://github.com/tallguyjenks</url>
+          <avatar>https://avatars.githubusercontent.com/u/4368882?s=40&amp;v=4</avatar>
+          <name>sharkusk</name>
+          <url>https://github.com/sharkusk</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>CreArts-Community/CreArts-Discord</title>
+      <link>https://github.com/CreArts-Community/CreArts-Discord</link>
+      <description>Discord Theme | v3.0.3 | by Corellan</description>
+      <guid>https://github.com/CreArts-Community/CreArts-Discord</guid>
+      <language>CSS</language>
+      <languageColor>#663399</languageColor>
+      <stars>202</stars>
+      <forks>46</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/58918358?s=40&amp;v=4</avatar>
+          <name>CorellanStoma</name>
+          <url>https://github.com/CorellanStoma</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1509989?s=40&amp;v=4</avatar>
-          <name>ScottKillen</name>
-          <url>https://github.com/ScottKillen</url>
+          <avatar>https://avatars.githubusercontent.com/u/29305429?s=40&amp;v=4</avatar>
+          <name>ThePlay3r</name>
+          <url>https://github.com/ThePlay3r</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/48699309?s=40&amp;v=4</avatar>
-          <name>TClark1011</name>
-          <url>https://github.com/TClark1011</url>
+          <avatar>https://avatars.githubusercontent.com/u/38572203?s=40&amp;v=4</avatar>
+          <name>NihonFemStyle</name>
+          <url>https://github.com/NihonFemStyle</url>
         </contributor>
       </contributors>
     </item>
@@ -49,8 +67,8 @@
       <guid>https://github.com/jerrykuku/luci-theme-argon</guid>
       <language>CSS</language>
       <languageColor>#663399</languageColor>
-      <stars>5,780</stars>
-      <forks>954</forks>
+      <stars>5,781</stars>
+      <forks>955</forks>
       <addStars>11</addStars>
       <contributors>
         <contributor>
@@ -76,149 +94,35 @@
       </contributors>
     </item>
     <item>
-      <title>animate-css/animate.css</title>
-      <link>https://github.com/animate-css/animate.css</link>
-      <description>🍿 A cross-browser library of CSS animations. As easy to use as an easy thing.</description>
-      <guid>https://github.com/animate-css/animate.css</guid>
+      <title>fork-commit-merge/fork-commit-merge</title>
+      <link>https://github.com/fork-commit-merge/fork-commit-merge</link>
+      <description>Fork, Commit, Merge. A project designed to help you familiarize yourself with the open source contribution workflow on GitHub!</description>
+      <guid>https://github.com/fork-commit-merge/fork-commit-merge</guid>
       <language>CSS</language>
       <languageColor>#663399</languageColor>
-      <stars>83,194</stars>
-      <forks>15,812</forks>
-      <addStars>9</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/439365?s=40&amp;v=4</avatar>
-          <name>daneden</name>
-          <url>https://github.com/daneden</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5007208?s=40&amp;v=4</avatar>
-          <name>eltonmesquita</name>
-          <url>https://github.com/eltonmesquita</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/75607?s=40&amp;v=4</avatar>
-          <name>suissa</name>
-          <url>https://github.com/suissa</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/15052701?s=40&amp;v=4</avatar>
-          <name>warengonzaga</name>
-          <url>https://github.com/warengonzaga</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>Orange-OpenSource/Orange-Boosted-Bootstrap</title>
-      <link>https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap</link>
-      <description>OUDS Web is an accessible, ergonomic and Orange branded framework based on Orange Unified Design System and Bootstrap</description>
-      <guid>https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap</guid>
-      <language>CSS</language>
-      <languageColor>#663399</languageColor>
-      <stars>234</stars>
-      <forks>63</forks>
+      <stars>536</stars>
+      <forks>2,845</forks>
       <addStars>1</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2890570?s=40&amp;v=4</avatar>
-          <name>ffoodd</name>
-          <url>https://github.com/ffoodd</url>
+          <avatar>https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4</avatar>
+          <name>actions-user</name>
+          <url>https://github.com/actions-user</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11272238?s=40&amp;v=4</avatar>
-          <name>Lausselloic</name>
-          <url>https://github.com/Lausselloic</url>
+          <avatar>https://avatars.githubusercontent.com/u/82566656?s=40&amp;v=4</avatar>
+          <name>nikohoffren</name>
+          <url>https://github.com/nikohoffren</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17381666?s=40&amp;v=4</avatar>
-          <name>julien-deramond</name>
-          <url>https://github.com/julien-deramond</url>
+          <avatar>https://avatars.githubusercontent.com/u/123227543?s=40&amp;v=4</avatar>
+          <name>rajanarahul93</name>
+          <url>https://github.com/rajanarahul93</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/15139360?s=40&amp;v=4</avatar>
-          <name>ygatesoupe</name>
-          <url>https://github.com/ygatesoupe</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/91960143?s=40&amp;v=4</avatar>
-          <name>louismaximepiton</name>
-          <url>https://github.com/louismaximepiton</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>necolas/normalize.css</title>
-      <link>https://github.com/necolas/normalize.css</link>
-      <description>A modern alternative to CSS resets</description>
-      <guid>https://github.com/necolas/normalize.css</guid>
-      <language>CSS</language>
-      <languageColor>#663399</languageColor>
-      <stars>53,461</stars>
-      <forks>10,211</forks>
-      <addStars>3</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/239676?s=40&amp;v=4</avatar>
-          <name>necolas</name>
-          <url>https://github.com/necolas</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/188426?s=40&amp;v=4</avatar>
-          <name>jonathantneal</name>
-          <url>https://github.com/jonathantneal</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/654597?s=40&amp;v=4</avatar>
-          <name>hudochenkov</name>
-          <url>https://github.com/hudochenkov</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/157534?s=40&amp;v=4</avatar>
-          <name>MoOx</name>
-          <url>https://github.com/MoOx</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1223565?s=40&amp;v=4</avatar>
-          <name>alrra</name>
-          <url>https://github.com/alrra</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>picocss/pico</title>
-      <link>https://github.com/picocss/pico</link>
-      <description>Minimal CSS Framework for semantic HTML</description>
-      <guid>https://github.com/picocss/pico</guid>
-      <language>CSS</language>
-      <languageColor>#663399</languageColor>
-      <stars>16,784</stars>
-      <forks>522</forks>
-      <addStars>1</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/23470684?s=40&amp;v=4</avatar>
-          <name>lucaslarroche</name>
-          <url>https://github.com/lucaslarroche</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13364465?s=40&amp;v=4</avatar>
-          <name>KiranMantha</name>
-          <url>https://github.com/KiranMantha</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/43730771?s=40&amp;v=4</avatar>
-          <name>jelmerveen</name>
-          <url>https://github.com/jelmerveen</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8252267?s=40&amp;v=4</avatar>
-          <name>wenkeming</name>
-          <url>https://github.com/wenkeming</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/61280281?s=40&amp;v=4</avatar>
-          <name>tusharnankani</name>
-          <url>https://github.com/tusharnankani</url>
+          <avatar>https://avatars.githubusercontent.com/u/185238919?s=40&amp;v=4</avatar>
+          <name>KubanjaElijahEldred</name>
+          <url>https://github.com/KubanjaElijahEldred</url>
         </contributor>
       </contributors>
     </item>

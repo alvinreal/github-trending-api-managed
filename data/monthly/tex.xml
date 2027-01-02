@@ -3,30 +3,7 @@
     <title>GitHub Tex Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Tex Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
-    <item>
-      <title>gulucaptain/Best-Paper-Writing-Skill</title>
-      <link>https://github.com/gulucaptain/Best-Paper-Writing-Skill</link>
-      <description>[Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experiments in the style of CVPR/ICCV/NeurIPS best papers, distilled from 60 award-winning papers.</description>
-      <guid>https://github.com/gulucaptain/Best-Paper-Writing-Skill</guid>
-      <language>TeX</language>
-      <languageColor>#3D6117</languageColor>
-      <stars>2,237</stars>
-      <forks>133</forks>
-      <addStars>1,061</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/35996667?s=40&amp;v=4</avatar>
-          <name>gulucaptain</name>
-          <url>https://github.com/gulucaptain</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>mikubaka88/CCFA-Skills</title>
       <link>https://github.com/mikubaka88/CCFA-Skills</link>
@@ -34,7 +11,7 @@
       <guid>https://github.com/mikubaka88/CCFA-Skills</guid>
       <language>TeX</language>
       <languageColor>#3D6117</languageColor>
-      <stars>5,833</stars>
+      <stars>5,841</stars>
       <forks>224</forks>
       <addStars>1,309</addStars>
       <contributors>
@@ -62,6 +39,62 @@
           <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
           <name>cursoragent</name>
           <url>https://github.com/cursoragent</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>gulucaptain/Best-Paper-Writing-Skill</title>
+      <link>https://github.com/gulucaptain/Best-Paper-Writing-Skill</link>
+      <description>[Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experiments in the style of CVPR/ICCV/NeurIPS best papers, distilled from 60 award-winning papers.</description>
+      <guid>https://github.com/gulucaptain/Best-Paper-Writing-Skill</guid>
+      <language>TeX</language>
+      <languageColor>#3D6117</languageColor>
+      <stars>2,248</stars>
+      <forks>133</forks>
+      <addStars>1,061</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35996667?s=40&amp;v=4</avatar>
+          <name>gulucaptain</name>
+          <url>https://github.com/gulucaptain</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>egeerardyn/awesome-LaTeX</title>
+      <link>https://github.com/egeerardyn/awesome-LaTeX</link>
+      <description>Curated list of LaTeX awesomeness</description>
+      <guid>https://github.com/egeerardyn/awesome-LaTeX</guid>
+      <language>TeX</language>
+      <languageColor>#3D6117</languageColor>
+      <stars>1,697</stars>
+      <forks>181</forks>
+      <addStars>11</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/177360?s=40&amp;v=4</avatar>
+          <name>egeerardyn</name>
+          <url>https://github.com/egeerardyn</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1366654?s=40&amp;v=4</avatar>
+          <name>koppor</name>
+          <url>https://github.com/koppor</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/181628?s=40&amp;v=4</avatar>
+          <name>nschloe</name>
+          <url>https://github.com/nschloe</url>
         </contributor>
       </contributors>
     </item>
@@ -100,39 +133,6 @@
           <avatar>https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4</avatar>
           <name>codex</name>
           <url>https://github.com/codex</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>egeerardyn/awesome-LaTeX</title>
-      <link>https://github.com/egeerardyn/awesome-LaTeX</link>
-      <description>Curated list of LaTeX awesomeness</description>
-      <guid>https://github.com/egeerardyn/awesome-LaTeX</guid>
-      <language>TeX</language>
-      <languageColor>#3D6117</languageColor>
-      <stars>1,697</stars>
-      <forks>181</forks>
-      <addStars>11</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/177360?s=40&amp;v=4</avatar>
-          <name>egeerardyn</name>
-          <url>https://github.com/egeerardyn</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1366654?s=40&amp;v=4</avatar>
-          <name>koppor</name>
-          <url>https://github.com/koppor</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/181628?s=40&amp;v=4</avatar>
-          <name>nschloe</name>
-          <url>https://github.com/nschloe</url>
         </contributor>
       </contributors>
     </item>

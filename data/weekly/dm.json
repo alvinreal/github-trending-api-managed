@@ -2,45 +2,8 @@
   "title": "GitHub Dm Languages Weekly Trending",
   "description": "Weekly Trending of Dm Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
-    {
-      "title": "citadel-station/citadel-main",
-      "url": "https://github.com/citadel-station/citadel-main",
-      "description": "Repo for the original Citadel Station build that originated from /tg/ code.",
-      "language": "DM",
-      "languageColor": "#447265",
-      "stars": "79",
-      "forks": "379",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26690887?s=40&v=4",
-          "name": "CitadelStationBot",
-          "url": "https://github.com/CitadelStationBot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2003111?s=40&v=4",
-          "name": "silicons",
-          "url": "https://github.com/silicons"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9606363?s=40&v=4",
-          "name": "LetterJay",
-          "url": "https://github.com/LetterJay"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6356337?s=40&v=4",
-          "name": "deathride58",
-          "url": "https://github.com/deathride58"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/42542238?s=40&v=4",
-          "name": "Ghommie",
-          "url": "https://github.com/Ghommie"
-        }
-      ]
-    },
     {
       "title": "vgstation-coders/vgstation13",
       "url": "https://github.com/vgstation-coders/vgstation13",
@@ -75,6 +38,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/7573912?s=40&v=4",
           "name": "DeityLink",
           "url": "https://github.com/DeityLink"
+        }
+      ]
+    },
+    {
+      "title": "citadel-station/citadel-main",
+      "url": "https://github.com/citadel-station/citadel-main",
+      "description": "Repo for the original Citadel Station build that originated from /tg/ code.",
+      "language": "DM",
+      "languageColor": "#447265",
+      "stars": "79",
+      "forks": "379",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26690887?s=40&v=4",
+          "name": "CitadelStationBot",
+          "url": "https://github.com/CitadelStationBot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2003111?s=40&v=4",
+          "name": "silicons",
+          "url": "https://github.com/silicons"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9606363?s=40&v=4",
+          "name": "LetterJay",
+          "url": "https://github.com/LetterJay"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6356337?s=40&v=4",
+          "name": "deathride58",
+          "url": "https://github.com/deathride58"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/42542238?s=40&v=4",
+          "name": "Ghommie",
+          "url": "https://github.com/Ghommie"
         }
       ]
     },
@@ -148,39 +148,39 @@
       ]
     },
     {
-      "title": "TauCetiStation/TauCetiClassic",
-      "url": "https://github.com/TauCetiStation/TauCetiClassic",
-      "description": "Франкенштейн жив",
+      "title": "BeeStation/BeeStation-Hornet",
+      "url": "https://github.com/BeeStation/BeeStation-Hornet",
+      "description": "99.95% station. 0.05% bees",
       "language": "DM",
       "languageColor": "#447265",
-      "stars": "161",
-      "forks": "439",
-      "addStars": "0",
+      "stars": "217",
+      "forks": "730",
+      "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4064061?s=40&v=4",
-          "name": "volas",
-          "url": "https://github.com/volas"
+          "avatar": "https://avatars.githubusercontent.com/u/56381746?s=40&v=4",
+          "name": "ss13-beebot",
+          "url": "https://github.com/ss13-beebot"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1300258?s=40&v=4",
-          "name": "comma",
-          "url": "https://github.com/comma"
+          "avatar": "https://avatars.githubusercontent.com/u/12387510?s=40&v=4",
+          "name": "tgstation-server",
+          "url": "https://github.com/tgstation-server"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8426718?s=40&v=4",
-          "name": "ZVee",
-          "url": "https://github.com/ZVee"
+          "avatar": "https://avatars.githubusercontent.com/u/3827314?s=40&v=4",
+          "name": "Cheridan",
+          "url": "https://github.com/Cheridan"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/17705613?s=40&v=4",
-          "name": "LudwigVonChesterfield",
-          "url": "https://github.com/LudwigVonChesterfield"
+          "avatar": "https://avatars.githubusercontent.com/u/8171642?s=40&v=4",
+          "name": "Cyberboss",
+          "url": "https://github.com/Cyberboss"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2468979?s=40&v=4",
-          "name": "MistakeNot4892",
-          "url": "https://github.com/MistakeNot4892"
+          "avatar": "https://avatars.githubusercontent.com/u/3886584?s=40&v=4",
+          "name": "ChangelingRain",
+          "url": "https://github.com/ChangelingRain"
         }
       ]
     },
@@ -222,24 +222,157 @@
       ]
     },
     {
-      "title": "BeeStation/BeeStation-Hornet",
-      "url": "https://github.com/BeeStation/BeeStation-Hornet",
-      "description": "99.95% station. 0.05% bees",
+      "title": "TauCetiStation/TauCetiClassic",
+      "url": "https://github.com/TauCetiStation/TauCetiClassic",
+      "description": "Франкенштейн жив",
       "language": "DM",
       "languageColor": "#447265",
-      "stars": "217",
-      "forks": "730",
-      "addStars": "1",
+      "stars": "161",
+      "forks": "439",
+      "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/56381746?s=40&v=4",
-          "name": "ss13-beebot",
-          "url": "https://github.com/ss13-beebot"
+          "avatar": "https://avatars.githubusercontent.com/u/4064061?s=40&v=4",
+          "name": "volas",
+          "url": "https://github.com/volas"
         },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1300258?s=40&v=4",
+          "name": "comma",
+          "url": "https://github.com/comma"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8426718?s=40&v=4",
+          "name": "ZVee",
+          "url": "https://github.com/ZVee"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17705613?s=40&v=4",
+          "name": "LudwigVonChesterfield",
+          "url": "https://github.com/LudwigVonChesterfield"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2468979?s=40&v=4",
+          "name": "MistakeNot4892",
+          "url": "https://github.com/MistakeNot4892"
+        }
+      ]
+    },
+    {
+      "title": "Aurorastation/Aurora.3",
+      "url": "https://github.com/Aurorastation/Aurora.3",
+      "description": "The code for Aurorastation's new base, forked from Baystation12.",
+      "language": "DM",
+      "languageColor": "#447265",
+      "stars": "163",
+      "forks": "563",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2468979?s=40&v=4",
+          "name": "MistakeNot4892",
+          "url": "https://github.com/MistakeNot4892"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/496895?s=40&v=4",
+          "name": "PsiOmegaDelta",
+          "url": "https://github.com/PsiOmegaDelta"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1300258?s=40&v=4",
+          "name": "comma",
+          "url": "https://github.com/comma"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
+          "name": "actions-user",
+          "url": "https://github.com/actions-user"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22774890?s=40&v=4",
+          "name": "Geevies",
+          "url": "https://github.com/Geevies"
+        }
+      ]
+    },
+    {
+      "title": "tgstation/tgstation",
+      "url": "https://github.com/tgstation/tgstation",
+      "description": "The /tg/station branch of SS13.",
+      "language": "DM",
+      "languageColor": "#447265",
+      "stars": "1,950",
+      "forks": "5,378",
+      "addStars": "2",
+      "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/12387510?s=40&v=4",
           "name": "tgstation-server",
           "url": "https://github.com/tgstation-server"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/61334995?s=40&v=4",
+          "name": "comfyorange",
+          "url": "https://github.com/comfyorange"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58055496?s=40&v=4",
+          "name": "LemonInTheDark",
+          "url": "https://github.com/LemonInTheDark"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8171642?s=40&v=4",
+          "name": "Cyberboss",
+          "url": "https://github.com/Cyberboss"
+        }
+      ]
+    },
+    {
+      "title": "cmss13-devs/cmss13",
+      "url": "https://github.com/cmss13-devs/cmss13",
+      "description": "Contains the code for CM-SS13",
+      "language": "DM",
+      "languageColor": "#447265",
+      "stars": "176",
+      "forks": "951",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/128137806?s=40&v=4",
+          "name": "cm13-github",
+          "url": "https://github.com/cm13-github"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
+          "name": "actions-user",
+          "url": "https://github.com/actions-user"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66756236?s=40&v=4",
+          "name": "stanalbatross",
+          "url": "https://github.com/stanalbatross"
+        }
+      ]
+    },
+    {
+      "title": "Monkestation/Monkestation2.0",
+      "url": "https://github.com/Monkestation/Monkestation2.0",
+      "description": "A monkestation rebase to TG code",
+      "language": "DM",
+      "languageColor": "#447265",
+      "stars": "97",
+      "forks": "554",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12387510?s=40&v=4",
+          "name": "tgstation-server",
+          "url": "https://github.com/tgstation-server"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/82520990?s=40&v=4",
+          "name": "dwasint",
+          "url": "https://github.com/dwasint"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/3827314?s=40&v=4",
@@ -250,11 +383,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/8171642?s=40&v=4",
           "name": "Cyberboss",
           "url": "https://github.com/Cyberboss"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3886584?s=40&v=4",
-          "name": "ChangelingRain",
-          "url": "https://github.com/ChangelingRain"
         }
       ]
     },
@@ -333,166 +461,6 @@
       ]
     },
     {
-      "title": "Aurorastation/Aurora.3",
-      "url": "https://github.com/Aurorastation/Aurora.3",
-      "description": "The code for Aurorastation's new base, forked from Baystation12.",
-      "language": "DM",
-      "languageColor": "#447265",
-      "stars": "163",
-      "forks": "563",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2468979?s=40&v=4",
-          "name": "MistakeNot4892",
-          "url": "https://github.com/MistakeNot4892"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/496895?s=40&v=4",
-          "name": "PsiOmegaDelta",
-          "url": "https://github.com/PsiOmegaDelta"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1300258?s=40&v=4",
-          "name": "comma",
-          "url": "https://github.com/comma"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
-          "name": "actions-user",
-          "url": "https://github.com/actions-user"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22774890?s=40&v=4",
-          "name": "Geevies",
-          "url": "https://github.com/Geevies"
-        }
-      ]
-    },
-    {
-      "title": "tgstation/tgstation",
-      "url": "https://github.com/tgstation/tgstation",
-      "description": "The /tg/station branch of SS13.",
-      "language": "DM",
-      "languageColor": "#447265",
-      "stars": "1,950",
-      "forks": "5,378",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12387510?s=40&v=4",
-          "name": "tgstation-server",
-          "url": "https://github.com/tgstation-server"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61334995?s=40&v=4",
-          "name": "comfyorange",
-          "url": "https://github.com/comfyorange"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/58055496?s=40&v=4",
-          "name": "LemonInTheDark",
-          "url": "https://github.com/LemonInTheDark"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8171642?s=40&v=4",
-          "name": "Cyberboss",
-          "url": "https://github.com/Cyberboss"
-        }
-      ]
-    },
-    {
-      "title": "Monkestation/Monkestation2.0",
-      "url": "https://github.com/Monkestation/Monkestation2.0",
-      "description": "A monkestation rebase to TG code",
-      "language": "DM",
-      "languageColor": "#447265",
-      "stars": "97",
-      "forks": "554",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12387510?s=40&v=4",
-          "name": "tgstation-server",
-          "url": "https://github.com/tgstation-server"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/82520990?s=40&v=4",
-          "name": "dwasint",
-          "url": "https://github.com/dwasint"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3827314?s=40&v=4",
-          "name": "Cheridan",
-          "url": "https://github.com/Cheridan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8171642?s=40&v=4",
-          "name": "Cyberboss",
-          "url": "https://github.com/Cyberboss"
-        }
-      ]
-    },
-    {
-      "title": "cmss13-devs/cmss13",
-      "url": "https://github.com/cmss13-devs/cmss13",
-      "description": "Contains the code for CM-SS13",
-      "language": "DM",
-      "languageColor": "#447265",
-      "stars": "176",
-      "forks": "951",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/128137806?s=40&v=4",
-          "name": "cm13-github",
-          "url": "https://github.com/cm13-github"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
-          "name": "actions-user",
-          "url": "https://github.com/actions-user"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/66756236?s=40&v=4",
-          "name": "stanalbatross",
-          "url": "https://github.com/stanalbatross"
-        }
-      ]
-    },
-    {
-      "title": "ParadiseSS13/Paradise",
-      "url": "https://github.com/ParadiseSS13/Paradise",
-      "description": "Paradise Station's GitHub main repository.",
-      "language": "DM",
-      "languageColor": "#447265",
-      "stars": "447",
-      "forks": "1,327",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5785200?s=40&v=4",
-          "name": "Fox-McCloud",
-          "url": "https://github.com/Fox-McCloud"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17733569?s=40&v=4",
-          "name": "ParadiseSS13-Bot",
-          "url": "https://github.com/ParadiseSS13-Bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4948622?s=40&v=4",
-          "name": "ZomgPonies",
-          "url": "https://github.com/ZomgPonies"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3009534?s=40&v=4",
-          "name": "mvanalphen",
-          "url": "https://github.com/mvanalphen"
-        }
-      ]
-    },
-    {
       "title": "goonstation/goonstation",
       "url": "https://github.com/goonstation/goonstation",
       "description": "Repository for the Goonstation branch of SS13",
@@ -526,6 +494,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/4741640?s=40&v=4",
           "name": "ZeWaka",
           "url": "https://github.com/ZeWaka"
+        }
+      ]
+    },
+    {
+      "title": "ParadiseSS13/Paradise",
+      "url": "https://github.com/ParadiseSS13/Paradise",
+      "description": "Paradise Station's GitHub main repository.",
+      "language": "DM",
+      "languageColor": "#447265",
+      "stars": "447",
+      "forks": "1,327",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5785200?s=40&v=4",
+          "name": "Fox-McCloud",
+          "url": "https://github.com/Fox-McCloud"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17733569?s=40&v=4",
+          "name": "ParadiseSS13-Bot",
+          "url": "https://github.com/ParadiseSS13-Bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4948622?s=40&v=4",
+          "name": "ZomgPonies",
+          "url": "https://github.com/ZomgPonies"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3009534?s=40&v=4",
+          "name": "mvanalphen",
+          "url": "https://github.com/mvanalphen"
         }
       ]
     }

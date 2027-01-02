@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Weekly Trending",
   "description": "Weekly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "caelestia-dots/shell",
@@ -10,7 +10,7 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,974",
+      "stars": "13,979",
       "forks": "1,093",
       "addStars": "108",
       "contributors": [
@@ -37,12 +37,49 @@
       ]
     },
     {
+      "title": "end-4/dots-hyprland",
+      "url": "https://github.com/end-4/dots-hyprland",
+      "description": "Usability-first dotfiles",
+      "language": "QML",
+      "languageColor": "#44a51c",
+      "stars": "16,988",
+      "forks": "1,465",
+      "addStars": "67",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/97237370?s=40&v=4",
+          "name": "end-4",
+          "url": "https://github.com/end-4"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/129247596?s=40&v=4",
+          "name": "clsty",
+          "url": "https://github.com/clsty"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84292598?s=40&v=4",
+          "name": "jwihardi",
+          "url": "https://github.com/jwihardi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/173799252?s=40&v=4",
+          "name": "vaguesyntax",
+          "url": "https://github.com/vaguesyntax"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45454768?s=40&v=4",
+          "name": "H0mire",
+          "url": "https://github.com/H0mire"
+        }
+      ]
+    },
+    {
       "title": "je00/Vodka",
       "url": "https://github.com/je00/Vodka",
       "description": "VOFA+ Plugins",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "485",
+      "stars": "486",
       "forks": "90",
       "addStars": "3",
       "contributors": [
@@ -60,33 +97,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/31637011?s=40&v=4",
           "name": "panyunmeng",
           "url": "https://github.com/panyunmeng"
-        }
-      ]
-    },
-    {
-      "title": "medium-gh/scancore",
-      "url": "https://github.com/medium-gh/scancore",
-      "description": "Open-source manga and light novel reader with an anime player for Android, Windows, macOS, Linux and iOS. Import Mihon backups, read offline and sync across devices.",
-      "language": "QML",
-      "languageColor": "#44a51c",
-      "stars": "223",
-      "forks": "17",
-      "addStars": "56",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43997367?s=40&v=4",
-          "name": "medriid",
-          "url": "https://github.com/medriid"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45643566?s=40&v=4",
-          "name": "Fpsroxas",
-          "url": "https://github.com/Fpsroxas"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/307901355?s=40&v=4",
-          "name": "Doomguy-BFG9000",
-          "url": "https://github.com/Doomguy-BFG9000"
         }
       ]
     },
@@ -128,6 +138,33 @@
       ]
     },
     {
+      "title": "medium-gh/scancore",
+      "url": "https://github.com/medium-gh/scancore",
+      "description": "Open-source manga and light novel reader with an anime player for Android, Windows, macOS, Linux and iOS. Import Mihon backups, read offline and sync across devices.",
+      "language": "QML",
+      "languageColor": "#44a51c",
+      "stars": "223",
+      "forks": "17",
+      "addStars": "56",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43997367?s=40&v=4",
+          "name": "medriid",
+          "url": "https://github.com/medriid"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45643566?s=40&v=4",
+          "name": "Fpsroxas",
+          "url": "https://github.com/Fpsroxas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/307901355?s=40&v=4",
+          "name": "Doomguy-BFG9000",
+          "url": "https://github.com/Doomguy-BFG9000"
+        }
+      ]
+    },
+    {
       "title": "status-im/status-app",
       "url": "https://github.com/status-im/status-app",
       "description": "Status App client made in Nim & QML",
@@ -165,39 +202,39 @@
       ]
     },
     {
-      "title": "pctrade/end4-pC",
-      "url": "https://github.com/pctrade/end4-pC",
-      "description": "Custom end4",
+      "title": "P3DROVFX/ii-p3drovfx",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx",
+      "description": "a material 3 expressive shell for hyprland based on illogical-impulse",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "4,117",
-      "forks": "282",
-      "addStars": "32",
+      "stars": "376",
+      "forks": "65",
+      "addStars": "21",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/185014097?s=40&v=4",
-          "name": "pctrade",
-          "url": "https://github.com/pctrade"
+          "avatar": "https://avatars.githubusercontent.com/u/97237370?s=40&v=4",
+          "name": "end-4",
+          "url": "https://github.com/end-4"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/168896653?s=40&v=4",
-          "name": "Satoxyan",
-          "url": "https://github.com/Satoxyan"
+          "avatar": "https://avatars.githubusercontent.com/u/85805632?s=40&v=4",
+          "name": "P3DROVFX",
+          "url": "https://github.com/P3DROVFX"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1581944?s=40&v=4",
-          "name": "andyleenz",
-          "url": "https://github.com/andyleenz"
+          "avatar": "https://avatars.githubusercontent.com/u/207917178?s=40&v=4",
+          "name": "Scrimas",
+          "url": "https://github.com/Scrimas"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/159245947?s=40&v=4",
-          "name": "SDcold",
-          "url": "https://github.com/SDcold"
+          "avatar": "https://avatars.githubusercontent.com/u/173799252?s=40&v=4",
+          "name": "vaguesyntax",
+          "url": "https://github.com/vaguesyntax"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/145242435?s=40&v=4",
-          "name": "nvtank",
-          "url": "https://github.com/nvtank"
+          "avatar": "https://avatars.githubusercontent.com/u/129247596?s=40&v=4",
+          "name": "clsty",
+          "url": "https://github.com/clsty"
         }
       ]
     },
@@ -207,7 +244,7 @@
       "description": "A cozy collection of sddm-themes & quickshell lockscreen setups.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "3,414",
+      "stars": "3,415",
       "forks": "146",
       "addStars": "23",
       "contributors": [
@@ -276,39 +313,39 @@
       ]
     },
     {
-      "title": "P3DROVFX/ii-p3drovfx",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx",
-      "description": "a material 3 expressive shell for hyprland based on illogical-impulse",
+      "title": "pctrade/end4-pC",
+      "url": "https://github.com/pctrade/end4-pC",
+      "description": "Custom end4",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "374",
-      "forks": "65",
-      "addStars": "21",
+      "stars": "4,118",
+      "forks": "283",
+      "addStars": "32",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/97237370?s=40&v=4",
-          "name": "end-4",
-          "url": "https://github.com/end-4"
+          "avatar": "https://avatars.githubusercontent.com/u/185014097?s=40&v=4",
+          "name": "pctrade",
+          "url": "https://github.com/pctrade"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/85805632?s=40&v=4",
-          "name": "P3DROVFX",
-          "url": "https://github.com/P3DROVFX"
+          "avatar": "https://avatars.githubusercontent.com/u/168896653?s=40&v=4",
+          "name": "Satoxyan",
+          "url": "https://github.com/Satoxyan"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/207917178?s=40&v=4",
-          "name": "Scrimas",
-          "url": "https://github.com/Scrimas"
+          "avatar": "https://avatars.githubusercontent.com/u/1581944?s=40&v=4",
+          "name": "andyleenz",
+          "url": "https://github.com/andyleenz"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/173799252?s=40&v=4",
-          "name": "vaguesyntax",
-          "url": "https://github.com/vaguesyntax"
+          "avatar": "https://avatars.githubusercontent.com/u/159245947?s=40&v=4",
+          "name": "SDcold",
+          "url": "https://github.com/SDcold"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/129247596?s=40&v=4",
-          "name": "clsty",
-          "url": "https://github.com/clsty"
+          "avatar": "https://avatars.githubusercontent.com/u/145242435?s=40&v=4",
+          "name": "nvtank",
+          "url": "https://github.com/nvtank"
         }
       ]
     },
@@ -331,43 +368,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/64716204?s=40&v=4",
           "name": "davimf721",
           "url": "https://github.com/davimf721"
-        }
-      ]
-    },
-    {
-      "title": "0-ss/MacShell",
-      "url": "https://github.com/0-ss/MacShell",
-      "description": "MacOS Tahoe-like shell for Hyprland",
-      "language": "QML",
-      "languageColor": "#44a51c",
-      "stars": "642",
-      "forks": "68",
-      "addStars": "13",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/186504400?s=40&v=4",
-          "name": "0-ss",
-          "url": "https://github.com/0-ss"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/192828851?s=40&v=4",
-          "name": "vsoultann",
-          "url": "https://github.com/vsoultann"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/206447286?s=40&v=4",
-          "name": "Doffi4",
-          "url": "https://github.com/Doffi4"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/229525379?s=40&v=4",
-          "name": "juanpimg",
-          "url": "https://github.com/juanpimg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/266348710?s=40&v=4",
-          "name": "Adriyache32",
-          "url": "https://github.com/Adriyache32"
         }
       ]
     }

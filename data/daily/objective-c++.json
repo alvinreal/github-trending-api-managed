@@ -2,7 +2,7 @@
   "title": "GitHub Objective-c++ Languages Daily Trending",
   "description": "Daily Trending of Objective-c++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "facebookarchive/AsyncDisplayKit",
@@ -42,39 +42,24 @@
       ]
     },
     {
-      "title": "TextureGroup/Texture",
-      "url": "https://github.com/TextureGroup/Texture",
-      "description": "Smooth asynchronous user interfaces for iOS apps.",
+      "title": "Computershik73/Venetium-iOS",
+      "url": "https://github.com/Computershik73/Venetium-iOS",
+      "description": "Chromium 150 (Blink, V8 with JIT) for jailbroken iOS 5–10: a browser for iPhone, iPad and iPod touch with the look of Chrome for iOS 6",
       "language": "Objective-C++",
       "languageColor": "#6866fb",
-      "stars": "8,189",
-      "forks": "1,309",
-      "addStars": "1",
+      "stars": "42",
+      "forks": "3",
+      "addStars": "5",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/565251?s=40&v=4",
-          "name": "appleguy",
-          "url": "https://github.com/appleguy"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2466893?s=40&v=4",
-          "name": "Adlai-Holler",
-          "url": "https://github.com/Adlai-Holler"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/587874?s=40&v=4",
-          "name": "nguyenhuy",
-          "url": "https://github.com/nguyenhuy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25288?s=40&v=4",
-          "name": "maicki",
-          "url": "https://github.com/maicki"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/90045?s=40&v=4",
-          "name": "garrettmoon",
-          "url": "https://github.com/garrettmoon"
+          "avatar": "https://avatars.githubusercontent.com/u/31623340?s=40&v=4",
+          "name": "Computershik73",
+          "url": "https://github.com/Computershik73"
         }
       ]
     }

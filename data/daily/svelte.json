@@ -2,74 +2,42 @@
   "title": "GitHub Svelte Languages Daily Trending",
   "description": "Daily Trending of Svelte Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
-      "title": "open-webui/open-webui",
-      "url": "https://github.com/open-webui/open-webui",
-      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "title": "imputnet/cobalt",
+      "url": "https://github.com/imputnet/cobalt",
+      "description": "best way to save what you love",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "162,715",
-      "forks": "23,558",
-      "addStars": "86",
+      "stars": "48,436",
+      "forks": "4,390",
+      "addStars": "15",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/25473318?s=40&v=4",
-          "name": "tjbck",
-          "url": "https://github.com/tjbck"
+          "avatar": "https://avatars.githubusercontent.com/u/71202418?s=40&v=4",
+          "name": "wukko",
+          "url": "https://github.com/wukko"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/27028174?s=40&v=4",
-          "name": "Classic298",
-          "url": "https://github.com/Classic298"
+          "avatar": "https://avatars.githubusercontent.com/u/136796770?s=40&v=4",
+          "name": "dumbmoron",
+          "url": "https://github.com/dumbmoron"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/50341825?s=40&v=4",
-          "name": "silentoplayz",
-          "url": "https://github.com/silentoplayz"
+          "avatar": "https://avatars.githubusercontent.com/u/7025343?s=40&v=4",
+          "name": "Snazzah",
+          "url": "https://github.com/Snazzah"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/818368?s=40&v=4",
-          "name": "cheahjs",
-          "url": "https://github.com/cheahjs"
+          "avatar": "https://avatars.githubusercontent.com/u/110288996?s=40&v=4",
+          "name": "lexito-o",
+          "url": "https://github.com/lexito-o"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/17093811?s=40&v=4",
-          "name": "ShirasawaSama",
-          "url": "https://github.com/ShirasawaSama"
-        }
-      ]
-    },
-    {
-      "title": "mylofi/lofi.so",
-      "url": "https://github.com/mylofi/lofi.so",
-      "description": "Home for Sync and Local-first",
-      "language": "Svelte",
-      "languageColor": "#ff3e00",
-      "stars": "27",
-      "forks": "109",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/135310799?s=40&v=4",
-          "name": "Dagmawi-Y",
-          "url": "https://github.com/Dagmawi-Y"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8634344?s=40&v=4",
-          "name": "devYonz",
-          "url": "https://github.com/devYonz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19343?s=40&v=4",
-          "name": "ai",
-          "url": "https://github.com/ai"
+          "avatar": "https://avatars.githubusercontent.com/u/13475823?s=40&v=4",
+          "name": "hyperdefined",
+          "url": "https://github.com/hyperdefined"
         }
       ]
     },
@@ -111,39 +79,135 @@
       ]
     },
     {
-      "title": "MultiMote/niimblue",
-      "url": "https://github.com/MultiMote/niimblue",
-      "description": "🖨 NIIMBOT custom web client/app. Design and print labels with NIIMBOT printers directly from your PC or mobile web browser!",
+      "title": "open-webui/desktop",
+      "url": "https://github.com/open-webui/desktop",
+      "description": "Open WebUI Desktop 🌐",
       "language": "Svelte",
       "languageColor": "#ff3e00",
-      "stars": "918",
-      "forks": "160",
-      "addStars": "2",
+      "stars": "3,507",
+      "forks": "320",
+      "addStars": "6",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8068160?s=40&v=4",
-          "name": "MultiMote",
-          "url": "https://github.com/MultiMote"
+          "avatar": "https://avatars.githubusercontent.com/u/25473318?s=40&v=4",
+          "name": "tjbck",
+          "url": "https://github.com/tjbck"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11673398?s=40&v=4",
-          "name": "xfqz86",
-          "url": "https://github.com/xfqz86"
+          "avatar": "https://avatars.githubusercontent.com/u/27028174?s=40&v=4",
+          "name": "Classic298",
+          "url": "https://github.com/Classic298"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/41920498?s=40&v=4",
-          "name": "mode0192",
-          "url": "https://github.com/mode0192"
+          "avatar": "https://avatars.githubusercontent.com/u/20534082?s=40&v=4",
+          "name": "NN708",
+          "url": "https://github.com/NN708"
+        }
+      ]
+    },
+    {
+      "title": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "language": "Svelte",
+      "languageColor": "#ff3e00",
+      "stars": "162,733",
+      "forks": "23,560",
+      "addStars": "86",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25473318?s=40&v=4",
+          "name": "tjbck",
+          "url": "https://github.com/tjbck"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3757869?s=40&v=4",
-          "name": "biuklija",
-          "url": "https://github.com/biuklija"
+          "avatar": "https://avatars.githubusercontent.com/u/27028174?s=40&v=4",
+          "name": "Classic298",
+          "url": "https://github.com/Classic298"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3816495?s=40&v=4",
-          "name": "jelinj8",
-          "url": "https://github.com/jelinj8"
+          "avatar": "https://avatars.githubusercontent.com/u/50341825?s=40&v=4",
+          "name": "silentoplayz",
+          "url": "https://github.com/silentoplayz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/818368?s=40&v=4",
+          "name": "cheahjs",
+          "url": "https://github.com/cheahjs"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17093811?s=40&v=4",
+          "name": "ShirasawaSama",
+          "url": "https://github.com/ShirasawaSama"
+        }
+      ]
+    },
+    {
+      "title": "satisfactorymodding/SatisfactoryModManager",
+      "url": "https://github.com/satisfactorymodding/SatisfactoryModManager",
+      "description": "A mod manager for easy installation of mods and modloader for Satisfactory",
+      "language": "Svelte",
+      "languageColor": "#ff3e00",
+      "stars": "515",
+      "forks": "101",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19414258?s=40&v=4",
+          "name": "mircearoata",
+          "url": "https://github.com/mircearoata"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25965766?s=40&v=4",
+          "name": "budak7273",
+          "url": "https://github.com/budak7273"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1759390?s=40&v=4",
+          "name": "Vilsol",
+          "url": "https://github.com/Vilsol"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10092376?s=40&v=4",
+          "name": "nick-strohm",
+          "url": "https://github.com/nick-strohm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8899975?s=40&v=4",
+          "name": "mklierman",
+          "url": "https://github.com/mklierman"
+        }
+      ]
+    },
+    {
+      "title": "threlte/threlte",
+      "url": "https://github.com/threlte/threlte",
+      "description": "3D framework for Svelte",
+      "language": "Svelte",
+      "languageColor": "#ff3e00",
+      "stars": "3,382",
+      "forks": "179",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46897060?s=40&v=4",
+          "name": "grischaerbe",
+          "url": "https://github.com/grischaerbe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3834780?s=40&v=4",
+          "name": "michealparks",
+          "url": "https://github.com/michealparks"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5512440?s=40&v=4",
+          "name": "DefinitelyMaybe",
+          "url": "https://github.com/DefinitelyMaybe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16182568?s=40&v=4",
+          "name": "let-josh",
+          "url": "https://github.com/let-josh"
         }
       ]
     }

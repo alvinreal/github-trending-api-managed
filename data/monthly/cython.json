@@ -2,7 +2,7 @@
   "title": "GitHub Cython Languages Monthly Trending",
   "description": "Monthly Trending of Cython Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "TA-Lib/ta-lib-python",
@@ -47,7 +47,7 @@
       "description": "The most widely used Python to C compiler",
       "language": "Cython",
       "languageColor": "#fedf5b",
-      "stars": "10,931",
+      "stars": "10,932",
       "forks": "1,708",
       "addStars": "32",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Ultra fast asyncio event loop.",
       "language": "Cython",
       "languageColor": "#fedf5b",
-      "stars": "11,958",
+      "stars": "11,957",
       "forks": "633",
       "addStars": "16",
       "contributors": [

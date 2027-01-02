@@ -2,7 +2,7 @@
   "title": "GitHub Dockerfile Languages Monthly Trending",
   "description": "Monthly Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "vulhub/vulhub",
@@ -10,7 +10,7 @@
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "21,742",
+      "stars": "21,743",
       "forks": "4,848",
       "addStars": "225",
       "contributors": [
@@ -38,6 +38,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/83867734?s=40&v=4",
           "name": "D3vil0p3r",
           "url": "https://github.com/D3vil0p3r"
+        }
+      ]
+    },
+    {
+      "title": "mikeroyal/Self-Hosting-Guide",
+      "url": "https://github.com/mikeroyal/Self-Hosting-Guide",
+      "description": "Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": "23,948",
+      "forks": "1,191",
+      "addStars": "287",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45159366?s=40&v=4",
+          "name": "mikeroyal",
+          "url": "https://github.com/mikeroyal"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/134135415?s=40&v=4",
+          "name": "ElianaBrininger",
+          "url": "https://github.com/ElianaBrininger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/914224?s=40&v=4",
+          "name": "fiftin",
+          "url": "https://github.com/fiftin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1090838?s=40&v=4",
+          "name": "bsamadi",
+          "url": "https://github.com/bsamadi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2357342?s=40&v=4",
+          "name": "dmayboroda",
+          "url": "https://github.com/dmayboroda"
         }
       ]
     },
@@ -74,50 +111,13 @@
       ]
     },
     {
-      "title": "mikeroyal/Self-Hosting-Guide",
-      "url": "https://github.com/mikeroyal/Self-Hosting-Guide",
-      "description": "Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": "23,945",
-      "forks": "1,188",
-      "addStars": "287",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45159366?s=40&v=4",
-          "name": "mikeroyal",
-          "url": "https://github.com/mikeroyal"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/134135415?s=40&v=4",
-          "name": "ElianaBrininger",
-          "url": "https://github.com/ElianaBrininger"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/914224?s=40&v=4",
-          "name": "fiftin",
-          "url": "https://github.com/fiftin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1090838?s=40&v=4",
-          "name": "bsamadi",
-          "url": "https://github.com/bsamadi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2357342?s=40&v=4",
-          "name": "dmayboroda",
-          "url": "https://github.com/dmayboroda"
-        }
-      ]
-    },
-    {
       "title": "jaywcjlove/awesome-uikit",
       "url": "https://github.com/jaywcjlove/awesome-uikit",
       "description": "Collect JS Frameworks, Web components library and Admin Template.",
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "1,635",
-      "forks": "227",
+      "forks": "226",
       "addStars": "6",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Autoware - the world's leading open-source software project for autonomous driving",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "12,375",
+      "stars": "12,374",
       "forks": "3,759",
       "addStars": "96",
       "contributors": [
@@ -203,6 +203,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/31987104?s=40&v=4",
           "name": "kenji-miyake",
           "url": "https://github.com/kenji-miyake"
+        }
+      ]
+    },
+    {
+      "title": "jaywcjlove/reference",
+      "url": "https://github.com/jaywcjlove/reference",
+      "description": "面向开发者的技术速查清单（Cheat Sheets）集合，整理常见技术、工具与开发流程，帮助快速查阅关键信息，提高开发效率。",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": "15,249",
+      "forks": "2,215",
+      "addStars": "40",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1680273?s=40&v=4",
+          "name": "jaywcjlove",
+          "url": "https://github.com/jaywcjlove"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/82551626?s=40&v=4",
+          "name": "fwqaaq",
+          "url": "https://github.com/fwqaaq"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/78648366?s=40&v=4",
+          "name": "gagan-baghel",
+          "url": "https://github.com/gagan-baghel"
         }
       ]
     },
@@ -249,8 +281,8 @@
       "description": "",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": "2,223",
-      "forks": "1,480",
+      "stars": "2,224",
+      "forks": "1,481",
       "addStars": "338",
       "contributors": [
         {
@@ -281,89 +313,13 @@
       ]
     },
     {
-      "title": "zoltanctoth/dbt-student-repo",
-      "url": "https://github.com/zoltanctoth/dbt-student-repo",
-      "description": "Starter Repository for the Complete dbt Bootcamp Zero to Hero Course",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": "30",
-      "forks": "4,225",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/445752?s=40&v=4",
-          "name": "zoltanctoth",
-          "url": "https://github.com/zoltanctoth"
-        }
-      ]
-    },
-    {
-      "title": "render-examples/mysql",
-      "url": "https://github.com/render-examples/mysql",
-      "description": "MySQL 8.0 and 5.7 on Render",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": "46",
-      "forks": "1,254",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/59905?s=40&v=4",
-          "name": "anurag",
-          "url": "https://github.com/anurag"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/106683122?s=40&v=4",
-          "name": "zach-render",
-          "url": "https://github.com/zach-render"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/66637250?s=40&v=4",
-          "name": "davidmauskop",
-          "url": "https://github.com/davidmauskop"
-        }
-      ]
-    },
-    {
-      "title": "jaywcjlove/reference",
-      "url": "https://github.com/jaywcjlove/reference",
-      "description": "面向开发者的技术速查清单（Cheat Sheets）集合，整理常见技术、工具与开发流程，帮助快速查阅关键信息，提高开发效率。",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": "15,249",
-      "forks": "2,215",
-      "addStars": "40",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1680273?s=40&v=4",
-          "name": "jaywcjlove",
-          "url": "https://github.com/jaywcjlove"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/82551626?s=40&v=4",
-          "name": "fwqaaq",
-          "url": "https://github.com/fwqaaq"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/78648366?s=40&v=4",
-          "name": "gagan-baghel",
-          "url": "https://github.com/gagan-baghel"
-        }
-      ]
-    },
-    {
       "title": "laradock/laradock",
       "url": "https://github.com/laradock/laradock",
       "description": "Full PHP development environment for Docker. Run Laravel, Symfony, CodeIgniter, Phalcon, WordPress, Drupal, Magento, Moodle, or any PHP project with 70+ pre-configured services: Nginx, Apache, PHP-FPM, MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch & more.",
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": "12,667",
-      "forks": "4,275",
+      "forks": "4,276",
       "addStars": "11",
       "contributors": [
         {
@@ -385,6 +341,87 @@
           "avatar": "https://avatars.githubusercontent.com/u/756956?s=40&v=4",
           "name": "winfried-van-loon",
           "url": "https://github.com/winfried-van-loon"
+        }
+      ]
+    },
+    {
+      "title": "zoltanctoth/dbt-student-repo",
+      "url": "https://github.com/zoltanctoth/dbt-student-repo",
+      "description": "Starter Repository for the Complete dbt Bootcamp Zero to Hero Course",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": "30",
+      "forks": "4,224",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/445752?s=40&v=4",
+          "name": "zoltanctoth",
+          "url": "https://github.com/zoltanctoth"
+        }
+      ]
+    },
+    {
+      "title": "render-examples/mysql",
+      "url": "https://github.com/render-examples/mysql",
+      "description": "MySQL 8.0 and 5.7 on Render",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": "46",
+      "forks": "1,253",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59905?s=40&v=4",
+          "name": "anurag",
+          "url": "https://github.com/anurag"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/106683122?s=40&v=4",
+          "name": "zach-render",
+          "url": "https://github.com/zach-render"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66637250?s=40&v=4",
+          "name": "davidmauskop",
+          "url": "https://github.com/davidmauskop"
+        }
+      ]
+    },
+    {
+      "title": "caddyserver/caddy-docker",
+      "url": "https://github.com/caddyserver/caddy-docker",
+      "description": "Source for the official Caddy v2 Docker Image",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": "596",
+      "forks": "97",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2037086?s=40&v=4",
+          "name": "hairyhenderson",
+          "url": "https://github.com/hairyhenderson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2111701?s=40&v=4",
+          "name": "francislavoie",
+          "url": "https://github.com/francislavoie"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2445415?s=40&v=4",
+          "name": "Ilyes512",
+          "url": "https://github.com/Ilyes512"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
+          "name": "renovate-bot",
+          "url": "https://github.com/renovate-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     },
@@ -422,38 +459,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/7462604?s=40&v=4",
           "name": "perrysk-msft",
           "url": "https://github.com/perrysk-msft"
-        }
-      ]
-    },
-    {
-      "title": "k8s-operatorhub/community-operators",
-      "url": "https://github.com/k8s-operatorhub/community-operators",
-      "description": "The canonical source for Kubernetes Operators that are published on OperatorHub.io and part of the default catalog of the Operator Lifecycle Manager.",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": "275",
-      "forks": "811",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/82905295?s=40&v=4",
-          "name": "ack-bot",
-          "url": "https://github.com/ack-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/73172904?s=40&v=4",
-          "name": "mvalarh",
-          "url": "https://github.com/mvalarh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/100235670?s=40&v=4",
-          "name": "quay-devel",
-          "url": "https://github.com/quay-devel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44651360?s=40&v=4",
-          "name": "streamnativebot",
-          "url": "https://github.com/streamnativebot"
         }
       ]
     },

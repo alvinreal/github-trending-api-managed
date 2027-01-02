@@ -2,7 +2,7 @@
   "title": "GitHub Html Languages Weekly Trending",
   "description": "Weekly Trending of Html Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "artemnovitckii/claude-animation-skills",
@@ -10,8 +10,8 @@
       "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "5,112",
-      "forks": "786",
+      "stars": "5,198",
+      "forks": "790",
       "addStars": "1,114",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Paused. Updates: thisnick.me/updates",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "5,859",
-      "forks": "2,390",
+      "stars": "5,862",
+      "forks": "2,392",
       "addStars": "5,200",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "8,766",
+      "stars": "8,774",
       "forks": "408",
       "addStars": "730",
       "contributors": [
@@ -101,109 +101,13 @@
       ]
     },
     {
-      "title": "Unstructured-IO/unstructured",
-      "url": "https://github.com/Unstructured-IO/unstructured",
-      "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models. Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": "16,070",
-      "forks": "1,545",
-      "addStars": "43",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1635179?s=40&v=4",
-          "name": "MthwRobinson",
-          "url": "https://github.com/MthwRobinson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28578599?s=40&v=4",
-          "name": "cragwolfe",
-          "url": "https://github.com/cragwolfe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1208590?s=40&v=4",
-          "name": "ryannikolaidis",
-          "url": "https://github.com/ryannikolaidis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2062718?s=40&v=4",
-          "name": "scanny",
-          "url": "https://github.com/scanny"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9475974?s=40&v=4",
-          "name": "christinestraub",
-          "url": "https://github.com/christinestraub"
-        }
-      ]
-    },
-    {
-      "title": "mohitagw15856/pm-claude-skills",
-      "url": "https://github.com/mohitagw15856/pm-claude-skills",
-      "description": "1,868 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll checks, morning briefs. 21 skills built for always-on agents like Claude Duet. Plain markdown, MIT, in Anthropic's plugin directory. Free in-browser or npx pm-claude-skills add.",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": "1,779",
-      "forks": "323",
-      "addStars": "47",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/119053560?s=40&v=4",
-          "name": "mohitagw15856",
-          "url": "https://github.com/mohitagw15856"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35212698?s=40&v=4",
-          "name": "thejesh23",
-          "url": "https://github.com/thejesh23"
-        }
-      ]
-    },
-    {
-      "title": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": "77,613",
-      "forks": "7,438",
-      "addStars": "1,742",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
-          "name": "shanraisshan",
-          "url": "https://github.com/shanraisshan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1303131?s=40&v=4",
-          "name": "neutmute",
-          "url": "https://github.com/neutmute"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/192189596?s=40&v=4",
-          "name": "shayangd",
-          "url": "https://github.com/shayangd"
-        }
-      ]
-    },
-    {
       "title": "kaankiziltug/logo-design-skill",
       "url": "https://github.com/kaankiziltug/logo-design-skill",
       "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "10,639",
-      "forks": "811",
+      "stars": "10,656",
+      "forks": "814",
       "addStars": "627",
       "contributors": [
         {
@@ -234,12 +138,49 @@
       ]
     },
     {
+      "title": "Unstructured-IO/unstructured",
+      "url": "https://github.com/Unstructured-IO/unstructured",
+      "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models. Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": "16,072",
+      "forks": "1,548",
+      "addStars": "43",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1635179?s=40&v=4",
+          "name": "MthwRobinson",
+          "url": "https://github.com/MthwRobinson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28578599?s=40&v=4",
+          "name": "cragwolfe",
+          "url": "https://github.com/cragwolfe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1208590?s=40&v=4",
+          "name": "ryannikolaidis",
+          "url": "https://github.com/ryannikolaidis"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2062718?s=40&v=4",
+          "name": "scanny",
+          "url": "https://github.com/scanny"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9475974?s=40&v=4",
+          "name": "christinestraub",
+          "url": "https://github.com/christinestraub"
+        }
+      ]
+    },
+    {
       "title": "web-platform-tests/wpt",
       "url": "https://github.com/web-platform-tests/wpt",
       "description": "Test suites for Web platform specs — including WHATWG, W3C, and others",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "6,386",
+      "stars": "6,388",
       "forks": "4,144",
       "addStars": "21",
       "contributors": [
@@ -271,13 +212,40 @@
       ]
     },
     {
+      "title": "mohitagw15856/pm-claude-skills",
+      "url": "https://github.com/mohitagw15856/pm-claude-skills",
+      "description": "1,868 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll checks, morning briefs. 21 skills built for always-on agents like Claude Duet. Plain markdown, MIT, in Anthropic's plugin directory. Free in-browser or npx pm-claude-skills add.",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": "1,779",
+      "forks": "323",
+      "addStars": "47",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/119053560?s=40&v=4",
+          "name": "mohitagw15856",
+          "url": "https://github.com/mohitagw15856"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35212698?s=40&v=4",
+          "name": "thejesh23",
+          "url": "https://github.com/thejesh23"
+        }
+      ]
+    },
+    {
       "title": "kubernetes/website",
       "url": "https://github.com/kubernetes/website",
       "description": "Kubernetes website and documentation repo:",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "5,475",
-      "forks": "15,862",
+      "stars": "5,478",
+      "forks": "15,861",
       "addStars": "13",
       "contributors": [
         {
@@ -299,6 +267,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/5094756?s=40&v=4",
           "name": "tengqm",
           "url": "https://github.com/tengqm"
+        }
+      ]
+    },
+    {
+      "title": "google/fonts",
+      "url": "https://github.com/google/fonts",
+      "description": "Font files available from Google Fonts, and a public issue tracker for all things Google Fonts",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": "21,026",
+      "forks": "3,015",
+      "addStars": "63",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7525512?s=40&v=4",
+          "name": "m4rc1e",
+          "url": "https://github.com/m4rc1e"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/213676?s=40&v=4",
+          "name": "felipesanches",
+          "url": "https://github.com/felipesanches"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64773544?s=40&v=4",
+          "name": "emmamarichal",
+          "url": "https://github.com/emmamarichal"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/261579?s=40&v=4",
+          "name": "davelab6",
+          "url": "https://github.com/davelab6"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12222436?s=40&v=4",
+          "name": "RosaWagner",
+          "url": "https://github.com/RosaWagner"
         }
       ]
     }

@@ -3,7 +3,7 @@
     <title>GitHub Haxe Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Haxe Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>CodenameCrew/CodenameEngine</title>
       <link>https://github.com/CodenameCrew/CodenameEngine</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/CodenameCrew/CodenameEngine</guid>
       <language>Haxe</language>
       <languageColor>#df7900</languageColor>
-      <stars>528</stars>
+      <stars>529</stars>
       <forks>440</forks>
       <addStars>8</addStars>
       <contributors>
@@ -43,6 +43,44 @@
       </contributors>
     </item>
     <item>
+      <title>FunkinCrew/Funkin</title>
+      <link>https://github.com/FunkinCrew/Funkin</link>
+      <description>A rhythm game made with HaxeFlixel</description>
+      <guid>https://github.com/FunkinCrew/Funkin</guid>
+      <language>Haxe</language>
+      <languageColor>#df7900</languageColor>
+      <stars>3,922</stars>
+      <forks>2,677</forks>
+      <addStars>14</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/22229331?s=40&amp;v=4</avatar>
+          <name>ninjamuffin99</name>
+          <url>https://github.com/ninjamuffin99</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4635334?s=40&amp;v=4</avatar>
+          <name>EliteMasterEric</name>
+          <url>https://github.com/EliteMasterEric</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/170126004?s=40&amp;v=4</avatar>
+          <name>Hundrec</name>
+          <url>https://github.com/Hundrec</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/86753001?s=40&amp;v=4</avatar>
+          <name>AbnormalPoof</name>
+          <url>https://github.com/AbnormalPoof</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/77043862?s=40&amp;v=4</avatar>
+          <name>MAJigsaw77</name>
+          <url>https://github.com/MAJigsaw77</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>HaxeFoundation/haxe</title>
       <link>https://github.com/HaxeFoundation/haxe</link>
       <description>Haxe - The Cross-Platform Toolkit</description>
@@ -50,7 +88,7 @@
       <language>Haxe</language>
       <languageColor>#df7900</languageColor>
       <stars>6,997</stars>
-      <forks>734</forks>
+      <forks>735</forks>
       <addStars>8</addStars>
       <contributors>
         <contributor>
@@ -81,40 +119,35 @@
       </contributors>
     </item>
     <item>
-      <title>FunkinCrew/Funkin</title>
-      <link>https://github.com/FunkinCrew/Funkin</link>
-      <description>A rhythm game made with HaxeFlixel</description>
-      <guid>https://github.com/FunkinCrew/Funkin</guid>
+      <title>Snirozu/Funkin-Psych-Online</title>
+      <link>https://github.com/Snirozu/Funkin-Psych-Online</link>
+      <description>Friday Night Funkin' Mod that utilizes Online Features</description>
+      <guid>https://github.com/Snirozu/Funkin-Psych-Online</guid>
       <language>Haxe</language>
       <languageColor>#df7900</languageColor>
-      <stars>3,921</stars>
-      <forks>2,678</forks>
-      <addStars>14</addStars>
+      <stars>117</stars>
+      <forks>103</forks>
+      <addStars>3</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/22229331?s=40&amp;v=4</avatar>
-          <name>ninjamuffin99</name>
-          <url>https://github.com/ninjamuffin99</url>
+          <avatar>https://avatars.githubusercontent.com/u/72814880?s=40&amp;v=4</avatar>
+          <name>Snirozu</name>
+          <url>https://github.com/Snirozu</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4635334?s=40&amp;v=4</avatar>
-          <name>EliteMasterEric</name>
-          <url>https://github.com/EliteMasterEric</url>
+          <avatar>https://avatars.githubusercontent.com/u/89487150?s=40&amp;v=4</avatar>
+          <name>TechnikTil</name>
+          <url>https://github.com/TechnikTil</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/170126004?s=40&amp;v=4</avatar>
-          <name>Hundrec</name>
-          <url>https://github.com/Hundrec</url>
+          <avatar>https://avatars.githubusercontent.com/u/103583353?s=40&amp;v=4</avatar>
+          <name>xenkap</name>
+          <url>https://github.com/xenkap</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/86753001?s=40&amp;v=4</avatar>
-          <name>AbnormalPoof</name>
-          <url>https://github.com/AbnormalPoof</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/77043862?s=40&amp;v=4</avatar>
-          <name>MAJigsaw77</name>
-          <url>https://github.com/MAJigsaw77</url>
+          <avatar>https://avatars.githubusercontent.com/u/120539333?s=40&amp;v=4</avatar>
+          <name>Adrim23</name>
+          <url>https://github.com/Adrim23</url>
         </contributor>
       </contributors>
     </item>
@@ -157,39 +190,6 @@
       </contributors>
     </item>
     <item>
-      <title>Snirozu/Funkin-Psych-Online</title>
-      <link>https://github.com/Snirozu/Funkin-Psych-Online</link>
-      <description>Friday Night Funkin' Mod that utilizes Online Features</description>
-      <guid>https://github.com/Snirozu/Funkin-Psych-Online</guid>
-      <language>Haxe</language>
-      <languageColor>#df7900</languageColor>
-      <stars>117</stars>
-      <forks>103</forks>
-      <addStars>3</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/72814880?s=40&amp;v=4</avatar>
-          <name>Snirozu</name>
-          <url>https://github.com/Snirozu</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/89487150?s=40&amp;v=4</avatar>
-          <name>TechnikTil</name>
-          <url>https://github.com/TechnikTil</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/103583353?s=40&amp;v=4</avatar>
-          <name>xenkap</name>
-          <url>https://github.com/xenkap</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/120539333?s=40&amp;v=4</avatar>
-          <name>Adrim23</name>
-          <url>https://github.com/Adrim23</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>Psych-Slice/P-Slice</title>
       <link>https://github.com/Psych-Slice/P-Slice</link>
       <description/>
@@ -197,7 +197,7 @@
       <language>Haxe</language>
       <languageColor>#df7900</languageColor>
       <stars>190</stars>
-      <forks>171</forks>
+      <forks>170</forks>
       <addStars>4</addStars>
       <contributors>
         <contributor>

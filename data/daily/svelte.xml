@@ -3,75 +3,42 @@
     <title>GitHub Svelte Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Svelte Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
-      <title>open-webui/open-webui</title>
-      <link>https://github.com/open-webui/open-webui</link>
-      <description>User-friendly AI Interface (Supports Ollama, OpenAI API, ...)</description>
-      <guid>https://github.com/open-webui/open-webui</guid>
+      <title>imputnet/cobalt</title>
+      <link>https://github.com/imputnet/cobalt</link>
+      <description>best way to save what you love</description>
+      <guid>https://github.com/imputnet/cobalt</guid>
       <language>Svelte</language>
       <languageColor>#ff3e00</languageColor>
-      <stars>162,715</stars>
-      <forks>23,558</forks>
-      <addStars>86</addStars>
+      <stars>48,436</stars>
+      <forks>4,390</forks>
+      <addStars>15</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25473318?s=40&amp;v=4</avatar>
-          <name>tjbck</name>
-          <url>https://github.com/tjbck</url>
+          <avatar>https://avatars.githubusercontent.com/u/71202418?s=40&amp;v=4</avatar>
+          <name>wukko</name>
+          <url>https://github.com/wukko</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/27028174?s=40&amp;v=4</avatar>
-          <name>Classic298</name>
-          <url>https://github.com/Classic298</url>
+          <avatar>https://avatars.githubusercontent.com/u/136796770?s=40&amp;v=4</avatar>
+          <name>dumbmoron</name>
+          <url>https://github.com/dumbmoron</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/50341825?s=40&amp;v=4</avatar>
-          <name>silentoplayz</name>
-          <url>https://github.com/silentoplayz</url>
+          <avatar>https://avatars.githubusercontent.com/u/7025343?s=40&amp;v=4</avatar>
+          <name>Snazzah</name>
+          <url>https://github.com/Snazzah</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/818368?s=40&amp;v=4</avatar>
-          <name>cheahjs</name>
-          <url>https://github.com/cheahjs</url>
+          <avatar>https://avatars.githubusercontent.com/u/110288996?s=40&amp;v=4</avatar>
+          <name>lexito-o</name>
+          <url>https://github.com/lexito-o</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17093811?s=40&amp;v=4</avatar>
-          <name>ShirasawaSama</name>
-          <url>https://github.com/ShirasawaSama</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>mylofi/lofi.so</title>
-      <link>https://github.com/mylofi/lofi.so</link>
-      <description>Home for Sync and Local-first</description>
-      <guid>https://github.com/mylofi/lofi.so</guid>
-      <language>Svelte</language>
-      <languageColor>#ff3e00</languageColor>
-      <stars>27</stars>
-      <forks>109</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/135310799?s=40&amp;v=4</avatar>
-          <name>Dagmawi-Y</name>
-          <url>https://github.com/Dagmawi-Y</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8634344?s=40&amp;v=4</avatar>
-          <name>devYonz</name>
-          <url>https://github.com/devYonz</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19343?s=40&amp;v=4</avatar>
-          <name>ai</name>
-          <url>https://github.com/ai</url>
+          <avatar>https://avatars.githubusercontent.com/u/13475823?s=40&amp;v=4</avatar>
+          <name>hyperdefined</name>
+          <url>https://github.com/hyperdefined</url>
         </contributor>
       </contributors>
     </item>
@@ -114,40 +81,139 @@
       </contributors>
     </item>
     <item>
-      <title>MultiMote/niimblue</title>
-      <link>https://github.com/MultiMote/niimblue</link>
-      <description>🖨 NIIMBOT custom web client/app. Design and print labels with NIIMBOT printers directly from your PC or mobile web browser!</description>
-      <guid>https://github.com/MultiMote/niimblue</guid>
+      <title>open-webui/desktop</title>
+      <link>https://github.com/open-webui/desktop</link>
+      <description>Open WebUI Desktop 🌐</description>
+      <guid>https://github.com/open-webui/desktop</guid>
       <language>Svelte</language>
       <languageColor>#ff3e00</languageColor>
-      <stars>918</stars>
-      <forks>160</forks>
-      <addStars>2</addStars>
+      <stars>3,507</stars>
+      <forks>320</forks>
+      <addStars>6</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8068160?s=40&amp;v=4</avatar>
-          <name>MultiMote</name>
-          <url>https://github.com/MultiMote</url>
+          <avatar>https://avatars.githubusercontent.com/u/25473318?s=40&amp;v=4</avatar>
+          <name>tjbck</name>
+          <url>https://github.com/tjbck</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11673398?s=40&amp;v=4</avatar>
-          <name>xfqz86</name>
-          <url>https://github.com/xfqz86</url>
+          <avatar>https://avatars.githubusercontent.com/u/27028174?s=40&amp;v=4</avatar>
+          <name>Classic298</name>
+          <url>https://github.com/Classic298</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/41920498?s=40&amp;v=4</avatar>
-          <name>mode0192</name>
-          <url>https://github.com/mode0192</url>
+          <avatar>https://avatars.githubusercontent.com/u/20534082?s=40&amp;v=4</avatar>
+          <name>NN708</name>
+          <url>https://github.com/NN708</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>open-webui/open-webui</title>
+      <link>https://github.com/open-webui/open-webui</link>
+      <description>User-friendly AI Interface (Supports Ollama, OpenAI API, ...)</description>
+      <guid>https://github.com/open-webui/open-webui</guid>
+      <language>Svelte</language>
+      <languageColor>#ff3e00</languageColor>
+      <stars>162,733</stars>
+      <forks>23,560</forks>
+      <addStars>86</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25473318?s=40&amp;v=4</avatar>
+          <name>tjbck</name>
+          <url>https://github.com/tjbck</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3757869?s=40&amp;v=4</avatar>
-          <name>biuklija</name>
-          <url>https://github.com/biuklija</url>
+          <avatar>https://avatars.githubusercontent.com/u/27028174?s=40&amp;v=4</avatar>
+          <name>Classic298</name>
+          <url>https://github.com/Classic298</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3816495?s=40&amp;v=4</avatar>
-          <name>jelinj8</name>
-          <url>https://github.com/jelinj8</url>
+          <avatar>https://avatars.githubusercontent.com/u/50341825?s=40&amp;v=4</avatar>
+          <name>silentoplayz</name>
+          <url>https://github.com/silentoplayz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/818368?s=40&amp;v=4</avatar>
+          <name>cheahjs</name>
+          <url>https://github.com/cheahjs</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17093811?s=40&amp;v=4</avatar>
+          <name>ShirasawaSama</name>
+          <url>https://github.com/ShirasawaSama</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>satisfactorymodding/SatisfactoryModManager</title>
+      <link>https://github.com/satisfactorymodding/SatisfactoryModManager</link>
+      <description>A mod manager for easy installation of mods and modloader for Satisfactory</description>
+      <guid>https://github.com/satisfactorymodding/SatisfactoryModManager</guid>
+      <language>Svelte</language>
+      <languageColor>#ff3e00</languageColor>
+      <stars>515</stars>
+      <forks>101</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19414258?s=40&amp;v=4</avatar>
+          <name>mircearoata</name>
+          <url>https://github.com/mircearoata</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25965766?s=40&amp;v=4</avatar>
+          <name>budak7273</name>
+          <url>https://github.com/budak7273</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1759390?s=40&amp;v=4</avatar>
+          <name>Vilsol</name>
+          <url>https://github.com/Vilsol</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10092376?s=40&amp;v=4</avatar>
+          <name>nick-strohm</name>
+          <url>https://github.com/nick-strohm</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8899975?s=40&amp;v=4</avatar>
+          <name>mklierman</name>
+          <url>https://github.com/mklierman</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>threlte/threlte</title>
+      <link>https://github.com/threlte/threlte</link>
+      <description>3D framework for Svelte</description>
+      <guid>https://github.com/threlte/threlte</guid>
+      <language>Svelte</language>
+      <languageColor>#ff3e00</languageColor>
+      <stars>3,382</stars>
+      <forks>179</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/46897060?s=40&amp;v=4</avatar>
+          <name>grischaerbe</name>
+          <url>https://github.com/grischaerbe</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3834780?s=40&amp;v=4</avatar>
+          <name>michealparks</name>
+          <url>https://github.com/michealparks</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5512440?s=40&amp;v=4</avatar>
+          <name>DefinitelyMaybe</name>
+          <url>https://github.com/DefinitelyMaybe</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16182568?s=40&amp;v=4</avatar>
+          <name>let-josh</name>
+          <url>https://github.com/let-josh</url>
         </contributor>
       </contributors>
     </item>

@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Monthly Trending",
   "description": "Monthly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "karpathy/llm.c",
@@ -10,7 +10,7 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "31,844",
+      "stars": "31,846",
       "forks": "3,883",
       "addStars": "287",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "7,216",
-      "forks": "2,099",
+      "stars": "7,219",
+      "forks": "2,101",
       "addStars": "178",
       "contributors": [
         {
@@ -153,13 +153,45 @@
       ]
     },
     {
+      "title": "NVIDIA/cuCollections",
+      "url": "https://github.com/NVIDIA/cuCollections",
+      "description": "",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": "682",
+      "forks": "126",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12716979?s=40&v=4",
+          "name": "PointKernel",
+          "url": "https://github.com/PointKernel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15221289?s=40&v=4",
+          "name": "jrhemstad",
+          "url": "https://github.com/jrhemstad"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2955913?s=40&v=4",
+          "name": "sleeepyjack",
+          "url": "https://github.com/sleeepyjack"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/215756?s=40&v=4",
+          "name": "robertmaynard",
+          "url": "https://github.com/robertmaynard"
+        }
+      ]
+    },
+    {
       "title": "deepseek-ai/DeepEP",
       "url": "https://github.com/deepseek-ai/DeepEP",
       "description": "DeepEP: an efficient expert-parallel communication library",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "10,568",
-      "forks": "1,603",
+      "forks": "1,604",
       "addStars": "91",
       "contributors": [
         {
@@ -186,43 +218,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/37924463?s=40&v=4",
           "name": "polarstormx",
           "url": "https://github.com/polarstormx"
-        }
-      ]
-    },
-    {
-      "title": "thu-ml/SageAttention",
-      "url": "https://github.com/thu-ml/SageAttention",
-      "description": "[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models.",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": "4,064",
-      "forks": "595",
-      "addStars": "38",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/59364182?s=40&v=4",
-          "name": "jt-zhang",
-          "url": "https://github.com/jt-zhang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/110245937?s=40&v=4",
-          "name": "jason-huang03",
-          "url": "https://github.com/jason-huang03"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38180676?s=40&v=4",
-          "name": "whx1003",
-          "url": "https://github.com/whx1003"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37583905?s=40&v=4",
-          "name": "XiaomingXu1995",
-          "url": "https://github.com/XiaomingXu1995"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2712115?s=40&v=4",
-          "name": "guilhermeleobas",
-          "url": "https://github.com/guilhermeleobas"
         }
       ]
     },

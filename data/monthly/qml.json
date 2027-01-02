@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Monthly Trending",
   "description": "Monthly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "Sn3akyy1/lucid",
@@ -10,7 +10,7 @@
       "description": "A dynamic desktop shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "599",
+      "stars": "603",
       "forks": "40",
       "addStars": "193",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,974",
+      "stars": "13,979",
       "forks": "1,093",
       "addStars": "442",
       "contributors": [
@@ -148,12 +148,49 @@
       ]
     },
     {
+      "title": "end-4/dots-hyprland",
+      "url": "https://github.com/end-4/dots-hyprland",
+      "description": "Usability-first dotfiles",
+      "language": "QML",
+      "languageColor": "#44a51c",
+      "stars": "16,988",
+      "forks": "1,465",
+      "addStars": "284",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/97237370?s=40&v=4",
+          "name": "end-4",
+          "url": "https://github.com/end-4"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/129247596?s=40&v=4",
+          "name": "clsty",
+          "url": "https://github.com/clsty"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84292598?s=40&v=4",
+          "name": "jwihardi",
+          "url": "https://github.com/jwihardi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/173799252?s=40&v=4",
+          "name": "vaguesyntax",
+          "url": "https://github.com/vaguesyntax"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45454768?s=40&v=4",
+          "name": "H0mire",
+          "url": "https://github.com/H0mire"
+        }
+      ]
+    },
+    {
       "title": "barry-ran/QuickDesk",
       "url": "https://github.com/barry-ran/QuickDesk",
       "description": "QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "696",
+      "stars": "697",
       "forks": "113",
       "addStars": "84",
       "contributors": [
@@ -185,7 +222,7 @@
       "description": "A cozy collection of sddm-themes & quickshell lockscreen setups.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "3,414",
+      "stars": "3,415",
       "forks": "146",
       "addStars": "220",
       "contributors": [
@@ -217,49 +254,12 @@
       ]
     },
     {
-      "title": "end-4/dots-hyprland",
-      "url": "https://github.com/end-4/dots-hyprland",
-      "description": "Usability-first dotfiles",
-      "language": "QML",
-      "languageColor": "#44a51c",
-      "stars": "16,988",
-      "forks": "1,464",
-      "addStars": "284",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/97237370?s=40&v=4",
-          "name": "end-4",
-          "url": "https://github.com/end-4"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/129247596?s=40&v=4",
-          "name": "clsty",
-          "url": "https://github.com/clsty"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/84292598?s=40&v=4",
-          "name": "jwihardi",
-          "url": "https://github.com/jwihardi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/173799252?s=40&v=4",
-          "name": "vaguesyntax",
-          "url": "https://github.com/vaguesyntax"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45454768?s=40&v=4",
-          "name": "H0mire",
-          "url": "https://github.com/H0mire"
-        }
-      ]
-    },
-    {
       "title": "Swordfish90/cool-retro-term",
       "url": "https://github.com/Swordfish90/cool-retro-term",
       "description": "A good looking terminal emulator which mimics the old cathode display...",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "26,657",
+      "stars": "26,658",
       "forks": "1,058",
       "addStars": "79",
       "contributors": [
@@ -291,39 +291,39 @@
       ]
     },
     {
-      "title": "0-ss/MacShell",
-      "url": "https://github.com/0-ss/MacShell",
-      "description": "MacOS Tahoe-like shell for Hyprland",
+      "title": "ilyamiro/serpantinum",
+      "url": "https://github.com/ilyamiro/serpantinum",
+      "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "642",
-      "forks": "68",
-      "addStars": "191",
+      "stars": "8,182",
+      "forks": "414",
+      "addStars": "343",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/186504400?s=40&v=4",
-          "name": "0-ss",
-          "url": "https://github.com/0-ss"
+          "avatar": "https://avatars.githubusercontent.com/u/142908366?s=40&v=4",
+          "name": "ilyamiro",
+          "url": "https://github.com/ilyamiro"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/192828851?s=40&v=4",
-          "name": "vsoultann",
-          "url": "https://github.com/vsoultann"
+          "avatar": "https://avatars.githubusercontent.com/u/48689803?s=40&v=4",
+          "name": "TheRinder2",
+          "url": "https://github.com/TheRinder2"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/206447286?s=40&v=4",
-          "name": "Doffi4",
-          "url": "https://github.com/Doffi4"
+          "avatar": "https://avatars.githubusercontent.com/u/224089015?s=40&v=4",
+          "name": "gouthamkrishnap",
+          "url": "https://github.com/gouthamkrishnap"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/229525379?s=40&v=4",
-          "name": "juanpimg",
-          "url": "https://github.com/juanpimg"
+          "avatar": "https://avatars.githubusercontent.com/u/151051379?s=40&v=4",
+          "name": "Pigeon78",
+          "url": "https://github.com/Pigeon78"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/266348710?s=40&v=4",
-          "name": "Adriyache32",
-          "url": "https://github.com/Adriyache32"
+          "avatar": "https://avatars.githubusercontent.com/u/179175113?s=40&v=4",
+          "name": "kranks-uga",
+          "url": "https://github.com/kranks-uga"
         }
       ]
     }

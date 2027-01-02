@@ -2,7 +2,7 @@
   "title": "GitHub Erlang Languages Monthly Trending",
   "description": "Monthly Trending of Erlang Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "erlang/otp",
@@ -10,8 +10,8 @@
       "description": "Erlang/OTP",
       "language": "Erlang",
       "languageColor": "#B83998",
-      "stars": "12,350",
-      "forks": "3,205",
+      "stars": "12,351",
+      "forks": "3,207",
       "addStars": "39",
       "contributors": [
         {
@@ -85,7 +85,7 @@
       "language": "Erlang",
       "languageColor": "#B83998",
       "stars": "17,039",
-      "forks": "2,610",
+      "forks": "2,609",
       "addStars": "93",
       "contributors": [
         {
@@ -149,43 +149,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/68608970?s=40&v=4",
           "name": "mths1",
           "url": "https://github.com/mths1"
-        }
-      ]
-    },
-    {
-      "title": "processone/ejabberd",
-      "url": "https://github.com/processone/ejabberd",
-      "description": "Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Server)",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": "6,773",
-      "forks": "1,551",
-      "addStars": "21",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/96807?s=40&v=4",
-          "name": "badlop",
-          "url": "https://github.com/badlop"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61998?s=40&v=4",
-          "name": "prefiks",
-          "url": "https://github.com/prefiks"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/71850?s=40&v=4",
-          "name": "weiss",
-          "url": "https://github.com/weiss"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1354311?s=40&v=4",
-          "name": "alexeyshch",
-          "url": "https://github.com/alexeyshch"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/743187?s=40&v=4",
-          "name": "cromain",
-          "url": "https://github.com/cromain"
         }
       ]
     }

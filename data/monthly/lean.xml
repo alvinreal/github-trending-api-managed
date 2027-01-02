@@ -3,7 +3,7 @@
     <title>GitHub Lean Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Lean Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>leanprover-community/mathlib4</title>
       <link>https://github.com/leanprover-community/mathlib4</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/leanprover-community/mathlib4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>4,975</stars>
+      <stars>4,979</stars>
       <forks>2,169</forks>
       <addStars>254</addStars>
       <contributors>
@@ -49,7 +49,7 @@
       <guid>https://github.com/leanprover/lean4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>11,363</stars>
+      <stars>11,367</stars>
       <forks>1,272</forks>
       <addStars>797</addStars>
       <contributors>
@@ -125,7 +125,7 @@
       <guid>https://github.com/anthropics/formal-math</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>2,635</stars>
+      <stars>2,636</stars>
       <forks>315</forks>
       <addStars>1,072</addStars>
       <contributors>
@@ -164,7 +164,7 @@
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
       <stars>1,012</stars>
-      <forks>318</forks>
+      <forks>319</forks>
       <addStars>98</addStars>
       <contributors>
         <contributor>
@@ -309,40 +309,40 @@
       </contributors>
     </item>
     <item>
-      <title>leanprover-community/aesop</title>
-      <link>https://github.com/leanprover-community/aesop</link>
-      <description>White-box automation for Lean 4</description>
-      <guid>https://github.com/leanprover-community/aesop</guid>
+      <title>leanprover-community/batteries</title>
+      <link>https://github.com/leanprover-community/batteries</link>
+      <description>The "batteries included" extended library for the Lean programming language and theorem prover</description>
+      <guid>https://github.com/leanprover-community/batteries</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>430</stars>
-      <forks>66</forks>
-      <addStars>9</addStars>
+      <stars>453</stars>
+      <forks>187</forks>
+      <addStars>10</addStars>
       <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/529014?s=40&amp;v=4</avatar>
-          <name>JLimperg</name>
-          <url>https://github.com/JLimperg</url>
-        </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
           <name>kim-em</name>
           <url>https://github.com/kim-em</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/109126?s=40&amp;v=4</avatar>
-          <name>Kha</name>
-          <url>https://github.com/Kha</url>
+          <avatar>https://avatars.githubusercontent.com/u/868588?s=40&amp;v=4</avatar>
+          <name>digama0</name>
+          <url>https://github.com/digama0</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/235307?s=40&amp;v=4</avatar>
-          <name>kmill</name>
-          <url>https://github.com/kmill</url>
+          <avatar>https://avatars.githubusercontent.com/u/3247514?s=40&amp;v=4</avatar>
+          <name>fgdorais</name>
+          <url>https://github.com/fgdorais</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11077553?s=40&amp;v=4</avatar>
-          <name>Garmelon</name>
-          <url>https://github.com/Garmelon</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/425260?s=40&amp;v=4</avatar>
+          <name>eric-wieser</name>
+          <url>https://github.com/eric-wieser</url>
         </contributor>
       </contributors>
     </item>
@@ -381,44 +381,6 @@
           <avatar>https://avatars.githubusercontent.com/u/6596305?s=40&amp;v=4</avatar>
           <name>lecopivo</name>
           <url>https://github.com/lecopivo</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>leanprover-community/batteries</title>
-      <link>https://github.com/leanprover-community/batteries</link>
-      <description>The "batteries included" extended library for the Lean programming language and theorem prover</description>
-      <guid>https://github.com/leanprover-community/batteries</guid>
-      <language>Lean</language>
-      <languageColor>#3d6ac9</languageColor>
-      <stars>453</stars>
-      <forks>187</forks>
-      <addStars>10</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
-          <name>kim-em</name>
-          <url>https://github.com/kim-em</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/868588?s=40&amp;v=4</avatar>
-          <name>digama0</name>
-          <url>https://github.com/digama0</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3247514?s=40&amp;v=4</avatar>
-          <name>fgdorais</name>
-          <url>https://github.com/fgdorais</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/425260?s=40&amp;v=4</avatar>
-          <name>eric-wieser</name>
-          <url>https://github.com/eric-wieser</url>
         </contributor>
       </contributors>
     </item>
@@ -537,6 +499,44 @@
       </contributors>
     </item>
     <item>
+      <title>leanprover-community/aesop</title>
+      <link>https://github.com/leanprover-community/aesop</link>
+      <description>White-box automation for Lean 4</description>
+      <guid>https://github.com/leanprover-community/aesop</guid>
+      <language>Lean</language>
+      <languageColor>#3d6ac9</languageColor>
+      <stars>430</stars>
+      <forks>66</forks>
+      <addStars>9</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/529014?s=40&amp;v=4</avatar>
+          <name>JLimperg</name>
+          <url>https://github.com/JLimperg</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
+          <name>kim-em</name>
+          <url>https://github.com/kim-em</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/109126?s=40&amp;v=4</avatar>
+          <name>Kha</name>
+          <url>https://github.com/Kha</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/235307?s=40&amp;v=4</avatar>
+          <name>kmill</name>
+          <url>https://github.com/kmill</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11077553?s=40&amp;v=4</avatar>
+          <name>Garmelon</name>
+          <url>https://github.com/Garmelon</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>leanprover-community/import-graph</title>
       <link>https://github.com/leanprover-community/import-graph</link>
       <description>Tool to analyse the import structure of lean projects.</description>
@@ -604,6 +604,44 @@
           <avatar>https://avatars.githubusercontent.com/u/3010534?s=40&amp;v=4</avatar>
           <name>Selmar</name>
           <url>https://github.com/Selmar</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>cslib-community/cslib-frontier</title>
+      <link>https://github.com/cslib-community/cslib-frontier</link>
+      <description>A frontier formalization of all of theoretical computer science built atop CSLib.</description>
+      <guid>https://github.com/cslib-community/cslib-frontier</guid>
+      <language>Lean</language>
+      <languageColor>#3d6ac9</languageColor>
+      <stars>123</stars>
+      <forks>98</forks>
+      <addStars>44</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10200200?s=40&amp;v=4</avatar>
+          <name>SamuelSchlesinger</name>
+          <url>https://github.com/SamuelSchlesinger</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/142473042?s=40&amp;v=4</avatar>
+          <name>dysfunctor</name>
+          <url>https://github.com/dysfunctor</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17099055?s=40&amp;v=4</avatar>
+          <name>schoppmp</name>
+          <url>https://github.com/schoppmp</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/306128062?s=40&amp;v=4</avatar>
+          <name>chris-ai1</name>
+          <url>https://github.com/chris-ai1</url>
         </contributor>
       </contributors>
     </item>

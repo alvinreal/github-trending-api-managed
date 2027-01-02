@@ -3,108 +3,42 @@
     <title>GitHub Php Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Php Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
-      <title>MISP/MISP</title>
-      <link>https://github.com/MISP/MISP</link>
-      <description>MISP (core software) - Open Source Threat Intelligence and Sharing Platform</description>
-      <guid>https://github.com/MISP/MISP</guid>
+      <title>monicahq/monica</title>
+      <link>https://github.com/monicahq/monica</link>
+      <description>Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.</description>
+      <guid>https://github.com/monicahq/monica</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>6,839</stars>
-      <forks>1,729</forks>
-      <addStars>3</addStars>
+      <stars>26,676</stars>
+      <forks>2,731</forks>
+      <addStars>149</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3668672?s=40&amp;v=4</avatar>
-          <name>iglocska</name>
-          <url>https://github.com/iglocska</url>
+          <avatar>https://avatars.githubusercontent.com/u/61099?s=40&amp;v=4</avatar>
+          <name>djaiss</name>
+          <url>https://github.com/djaiss</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6977223?s=40&amp;v=4</avatar>
-          <name>mokaddem</name>
-          <url>https://github.com/mokaddem</url>
+          <avatar>https://avatars.githubusercontent.com/u/25419741?s=40&amp;v=4</avatar>
+          <name>asbiin</name>
+          <url>https://github.com/asbiin</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/163343?s=40&amp;v=4</avatar>
-          <name>JakubOnderka</name>
-          <url>https://github.com/JakubOnderka</url>
+          <avatar>https://avatars.githubusercontent.com/u/8873695?s=40&amp;v=4</avatar>
+          <name>sylvainmetayer</name>
+          <url>https://github.com/sylvainmetayer</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/30158500?s=40&amp;v=4</avatar>
+          <name>vinnyvinnyvinny</name>
+          <url>https://github.com/vinnyvinnyvinny</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16307976?s=40&amp;v=4</avatar>
-          <name>chrisr3d</name>
-          <url>https://github.com/chrisr3d</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>Part-DB/Part-DB-server</title>
-      <link>https://github.com/Part-DB/Part-DB-server</link>
-      <description>Part-DB is an Open source inventory management system for your electronic components</description>
-      <guid>https://github.com/Part-DB/Part-DB-server</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>1,907</stars>
-      <forks>289</forks>
-      <addStars>4</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5410681?s=40&amp;v=4</avatar>
-          <name>jbtronics</name>
-          <url>https://github.com/jbtronics</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/125830696?s=40&amp;v=4</avatar>
-          <name>barisgit</name>
-          <url>https://github.com/barisgit</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/83708424?s=40&amp;v=4</avatar>
-          <name>d-buchmann</name>
-          <url>https://github.com/d-buchmann</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>openemr/openemr</title>
-      <link>https://github.com/openemr/openemr</link>
-      <description>The most popular open source electronic health records and medical practice management solution.</description>
-      <guid>https://github.com/openemr/openemr</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>5,749</stars>
-      <forks>3,218</forks>
-      <addStars>1</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/278968?s=40&amp;v=4</avatar>
-          <name>bradymiller</name>
-          <url>https://github.com/bradymiller</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1566303?s=40&amp;v=4</avatar>
-          <name>kojiromike</name>
-          <url>https://github.com/kojiromike</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5618372?s=40&amp;v=4</avatar>
-          <name>stephenwaite</name>
-          <url>https://github.com/stephenwaite</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1859985?s=40&amp;v=4</avatar>
-          <name>sjpadgett</name>
-          <url>https://github.com/sjpadgett</url>
         </contributor>
       </contributors>
     </item>
@@ -116,7 +50,7 @@
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
       <stars>13,588</stars>
-      <forks>1,683</forks>
+      <forks>1,684</forks>
       <addStars>2</addStars>
       <contributors>
         <contributor>
@@ -147,154 +81,177 @@
       </contributors>
     </item>
     <item>
-      <title>FreshRSS/FreshRSS</title>
-      <link>https://github.com/FreshRSS/FreshRSS</link>
-      <description>A free, self-hostable news aggregator…</description>
-      <guid>https://github.com/FreshRSS/FreshRSS</guid>
+      <title>ellite/Wallos</title>
+      <link>https://github.com/ellite/Wallos</link>
+      <description>Wallos: Open-source, self-hostable personal subscription tracker. Visualize your recurring expenses, manage your budget, and save money.</description>
+      <guid>https://github.com/ellite/Wallos</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>16,937</stars>
-      <forks>1,476</forks>
-      <addStars>14</addStars>
+      <stars>9,089</stars>
+      <forks>505</forks>
+      <addStars>6</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1008324?s=40&amp;v=4</avatar>
-          <name>Alkarex</name>
-          <url>https://github.com/Alkarex</url>
+          <avatar>https://avatars.githubusercontent.com/u/3831180?s=40&amp;v=4</avatar>
+          <name>ellite</name>
+          <url>https://github.com/ellite</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1436309?s=40&amp;v=4</avatar>
-          <name>marienfressinaud</name>
-          <url>https://github.com/marienfressinaud</url>
+          <avatar>https://avatars.githubusercontent.com/u/134448024?s=40&amp;v=4</avatar>
+          <name>thorstenhornung1</name>
+          <url>https://github.com/thorstenhornung1</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1645099?s=40&amp;v=4</avatar>
-          <name>math-GH</name>
-          <url>https://github.com/math-GH</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3056148?s=40&amp;v=4</avatar>
-          <name>aledeg</name>
-          <url>https://github.com/aledeg</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/205687958?s=40&amp;v=4</avatar>
-          <name>Inverle</name>
-          <url>https://github.com/Inverle</url>
+          <avatar>https://avatars.githubusercontent.com/u/8505845?s=40&amp;v=4</avatar>
+          <name>NodeJSmith</name>
+          <url>https://github.com/NodeJSmith</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>craftcms/cms</title>
-      <link>https://github.com/craftcms/cms</link>
-      <description>Build bespoke content experiences with Craft.</description>
-      <guid>https://github.com/craftcms/cms</guid>
+      <title>PHPOffice/PhpSpreadsheet</title>
+      <link>https://github.com/PHPOffice/PhpSpreadsheet</link>
+      <description>A pure PHP library for reading and writing spreadsheet files</description>
+      <guid>https://github.com/PHPOffice/PhpSpreadsheet</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>3,636</stars>
-      <forks>729</forks>
-      <addStars>0</addStars>
+      <stars>14,023</stars>
+      <forks>3,700</forks>
+      <addStars>2</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/47792?s=40&amp;v=4</avatar>
-          <name>brandonkelly</name>
-          <url>https://github.com/brandonkelly</url>
+          <avatar>https://avatars.githubusercontent.com/u/10341515?s=40&amp;v=4</avatar>
+          <name>oleibman</name>
+          <url>https://github.com/oleibman</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/83238715?s=40&amp;v=4</avatar>
-          <name>shinybrad</name>
-          <url>https://github.com/shinybrad</url>
+          <avatar>https://avatars.githubusercontent.com/u/72603?s=40&amp;v=4</avatar>
+          <name>PowerKiKi</name>
+          <url>https://github.com/PowerKiKi</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/61869?s=40&amp;v=4</avatar>
-          <name>angrybrad</name>
-          <url>https://github.com/angrybrad</url>
+          <avatar>https://avatars.githubusercontent.com/u/770298?s=40&amp;v=4</avatar>
+          <name>MarkBaker</name>
+          <url>https://github.com/MarkBaker</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1891118?s=40&amp;v=4</avatar>
-          <name>andris-sevcenko</name>
-          <url>https://github.com/andris-sevcenko</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2911900?s=40&amp;v=4</avatar>
-          <name>benjamindavid</name>
-          <url>https://github.com/benjamindavid</url>
+          <avatar>https://avatars.githubusercontent.com/u/33116358?s=40&amp;v=4</avatar>
+          <name>traviscibot</name>
+          <url>https://github.com/traviscibot</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>krayin/laravel-crm</title>
-      <link>https://github.com/krayin/laravel-crm</link>
-      <description>Krayin CRM is Free &amp; Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.</description>
-      <guid>https://github.com/krayin/laravel-crm</guid>
+      <title>symfony/symfony</title>
+      <link>https://github.com/symfony/symfony</link>
+      <description>The Symfony PHP framework</description>
+      <guid>https://github.com/symfony/symfony</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>24,480</stars>
-      <forks>1,730</forks>
-      <addStars>7</addStars>
+      <stars>31,512</stars>
+      <forks>10,070</forks>
+      <addStars>2</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/39991107?s=40&amp;v=4</avatar>
-          <name>jitendra-webkul</name>
-          <url>https://github.com/jitendra-webkul</url>
+          <avatar>https://avatars.githubusercontent.com/u/243674?s=40&amp;v=4</avatar>
+          <name>nicolas-grekas</name>
+          <url>https://github.com/nicolas-grekas</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/121420732?s=40&amp;v=4</avatar>
-          <name>suraj-webkul</name>
-          <url>https://github.com/suraj-webkul</url>
+          <avatar>https://avatars.githubusercontent.com/u/47313?s=40&amp;v=4</avatar>
+          <name>fabpot</name>
+          <url>https://github.com/fabpot</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/68321766?s=40&amp;v=4</avatar>
-          <name>devansh-webkul</name>
-          <url>https://github.com/devansh-webkul</url>
+          <avatar>https://avatars.githubusercontent.com/u/1957048?s=40&amp;v=4</avatar>
+          <name>xabbuh</name>
+          <url>https://github.com/xabbuh</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/107629725?s=40&amp;v=4</avatar>
-          <name>VikassWebkul214254</name>
-          <url>https://github.com/VikassWebkul214254</url>
+          <avatar>https://avatars.githubusercontent.com/u/1506493?s=40&amp;v=4</avatar>
+          <name>derrabus</name>
+          <url>https://github.com/derrabus</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/121868701?s=40&amp;v=4</avatar>
-          <name>shivendra-webkul</name>
-          <url>https://github.com/shivendra-webkul</url>
+          <avatar>https://avatars.githubusercontent.com/u/7502063?s=40&amp;v=4</avatar>
+          <name>chalasr</name>
+          <url>https://github.com/chalasr</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>filamentphp/filament</title>
-      <link>https://github.com/filamentphp/filament</link>
-      <description>An open-source framework for building polished, maintainable business software with Laravel.</description>
-      <guid>https://github.com/filamentphp/filament</guid>
+      <title>composer/composer</title>
+      <link>https://github.com/composer/composer</link>
+      <description>Dependency Manager for PHP</description>
+      <guid>https://github.com/composer/composer</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>32,821</stars>
-      <forks>4,299</forks>
-      <addStars>8</addStars>
+      <stars>29,606</stars>
+      <forks>4,900</forks>
+      <addStars>3</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/41773797?s=40&amp;v=4</avatar>
-          <name>danharrin</name>
-          <url>https://github.com/danharrin</url>
+          <avatar>https://avatars.githubusercontent.com/u/183678?s=40&amp;v=4</avatar>
+          <name>Seldaek</name>
+          <url>https://github.com/Seldaek</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/44533235?s=40&amp;v=4</avatar>
-          <name>zepfietje</name>
-          <url>https://github.com/zepfietje</url>
+          <avatar>https://avatars.githubusercontent.com/u/154844?s=40&amp;v=4</avatar>
+          <name>naderman</name>
+          <url>https://github.com/naderman</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/881938?s=40&amp;v=4</avatar>
-          <name>ryanscherler</name>
-          <url>https://github.com/ryanscherler</url>
+          <avatar>https://avatars.githubusercontent.com/u/21414?s=40&amp;v=4</avatar>
+          <name>alcohol</name>
+          <url>https://github.com/alcohol</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/41837763?s=40&amp;v=4</avatar>
-          <name>ryangjchandler</name>
-          <url>https://github.com/ryangjchandler</url>
+          <avatar>https://avatars.githubusercontent.com/u/88061?s=40&amp;v=4</avatar>
+          <name>igorw</name>
+          <url>https://github.com/igorw</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59207045?s=40&amp;v=4</avatar>
-          <name>ralphjsmit</name>
-          <url>https://github.com/ralphjsmit</url>
+          <avatar>https://avatars.githubusercontent.com/u/442056?s=40&amp;v=4</avatar>
+          <name>glaubinix</name>
+          <url>https://github.com/glaubinix</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>sebastianbergmann/phpunit</title>
+      <link>https://github.com/sebastianbergmann/phpunit</link>
+      <description>The PHP Unit Testing framework.</description>
+      <guid>https://github.com/sebastianbergmann/phpunit</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>20,077</stars>
+      <forks>2,203</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25218?s=40&amp;v=4</avatar>
+          <name>sebastianbergmann</name>
+          <url>https://github.com/sebastianbergmann</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/605483?s=40&amp;v=4</avatar>
+          <name>localheinz</name>
+          <url>https://github.com/localheinz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/306525?s=40&amp;v=4</avatar>
+          <name>whatthejeff</name>
+          <url>https://github.com/whatthejeff</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/111333?s=40&amp;v=4</avatar>
+          <name>theseer</name>
+          <url>https://github.com/theseer</url>
         </contributor>
       </contributors>
     </item>
@@ -305,7 +262,7 @@
       <guid>https://github.com/Leantime/leantime</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>12,296</stars>
+      <stars>12,298</stars>
       <forks>1,216</forks>
       <addStars>5</addStars>
       <contributors>
@@ -337,73 +294,334 @@
       </contributors>
     </item>
     <item>
-      <title>PHPMailer/PHPMailer</title>
-      <link>https://github.com/PHPMailer/PHPMailer</link>
-      <description>The classic email sending library for PHP</description>
-      <guid>https://github.com/PHPMailer/PHPMailer</guid>
+      <title>alextselegidis/easyappointments</title>
+      <link>https://github.com/alextselegidis/easyappointments</link>
+      <description>📅 Easy!Appointments - Self Hosted Appointment Scheduler</description>
+      <guid>https://github.com/alextselegidis/easyappointments</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>22,357</stars>
-      <forks>9,760</forks>
-      <addStars>1</addStars>
+      <stars>4,604</stars>
+      <forks>1,613</forks>
+      <addStars>8</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81561?s=40&amp;v=4</avatar>
-          <name>Synchro</name>
-          <url>https://github.com/Synchro</url>
+          <avatar>https://avatars.githubusercontent.com/u/4527441?s=40&amp;v=4</avatar>
+          <name>alextselegidis</name>
+          <url>https://github.com/alextselegidis</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/663378?s=40&amp;v=4</avatar>
-          <name>jrfnl</name>
-          <url>https://github.com/jrfnl</url>
+          <avatar>https://avatars.githubusercontent.com/u/3807312?s=40&amp;v=4</avatar>
+          <name>popod</name>
+          <url>https://github.com/popod</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/84076?s=40&amp;v=4</avatar>
-          <name>jimjag</name>
-          <url>https://github.com/jimjag</url>
+          <avatar>https://avatars.githubusercontent.com/u/1390644?s=40&amp;v=4</avatar>
+          <name>sudwebdesign</name>
+          <url>https://github.com/sudwebdesign</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/224787?s=40&amp;v=4</avatar>
-          <name>SirLouen</name>
-          <url>https://github.com/SirLouen</url>
+          <avatar>https://avatars.githubusercontent.com/u/38721222?s=40&amp;v=4</avatar>
+          <name>oxteam</name>
+          <url>https://github.com/oxteam</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>glpi-project/glpi</title>
-      <link>https://github.com/glpi-project/glpi</link>
-      <description>GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.</description>
-      <guid>https://github.com/glpi-project/glpi</guid>
+      <title>laravel/framework</title>
+      <link>https://github.com/laravel/framework</link>
+      <description>Laravel is a web application framework with expressive, elegant syntax.</description>
+      <guid>https://github.com/laravel/framework</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>6,796</stars>
-      <forks>1,943</forks>
+      <stars>35,435</stars>
+      <forks>12,140</forks>
+      <addStars>2</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/463230?s=40&amp;v=4</avatar>
+          <name>taylorotwell</name>
+          <url>https://github.com/taylorotwell</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2829600?s=40&amp;v=4</avatar>
+          <name>GrahamCampbell</name>
+          <url>https://github.com/GrahamCampbell</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/594614?s=40&amp;v=4</avatar>
+          <name>driesvints</name>
+          <url>https://github.com/driesvints</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12684601?s=40&amp;v=4</avatar>
+          <name>TBlindaruk</name>
+          <url>https://github.com/TBlindaruk</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4332182?s=40&amp;v=4</avatar>
+          <name>themsaid</name>
+          <url>https://github.com/themsaid</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>openemr/openemr</title>
+      <link>https://github.com/openemr/openemr</link>
+      <description>The most popular open source electronic health records and medical practice management solution.</description>
+      <guid>https://github.com/openemr/openemr</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>5,751</stars>
+      <forks>3,221</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/278968?s=40&amp;v=4</avatar>
+          <name>bradymiller</name>
+          <url>https://github.com/bradymiller</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1566303?s=40&amp;v=4</avatar>
+          <name>kojiromike</name>
+          <url>https://github.com/kojiromike</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5618372?s=40&amp;v=4</avatar>
+          <name>stephenwaite</name>
+          <url>https://github.com/stephenwaite</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1859985?s=40&amp;v=4</avatar>
+          <name>sjpadgett</name>
+          <url>https://github.com/sjpadgett</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>grokability/snipe-it</title>
+      <link>https://github.com/grokability/snipe-it</link>
+      <description>A free open source IT asset/license management system</description>
+      <guid>https://github.com/grokability/snipe-it</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>15,454</stars>
+      <forks>4,145</forks>
+      <addStars>8</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/197404?s=40&amp;v=4</avatar>
+          <name>snipe</name>
+          <url>https://github.com/snipe</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1141514?s=40&amp;v=4</avatar>
+          <name>marcusmoore</name>
+          <url>https://github.com/marcusmoore</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/47435081?s=40&amp;v=4</avatar>
+          <name>Godmartinz</name>
+          <url>https://github.com/Godmartinz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/36335?s=40&amp;v=4</avatar>
+          <name>uberbrady</name>
+          <url>https://github.com/uberbrady</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7305753?s=40&amp;v=4</avatar>
+          <name>spencerrlongg</name>
+          <url>https://github.com/spencerrlongg</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>nikic/PHP-Parser</title>
+      <link>https://github.com/nikic/PHP-Parser</link>
+      <description>A PHP parser written in PHP</description>
+      <guid>https://github.com/nikic/PHP-Parser</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>17,472</stars>
+      <forks>1,158</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/216080?s=40&amp;v=4</avatar>
+          <name>nikic</name>
+          <url>https://github.com/nikic</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/924196?s=40&amp;v=4</avatar>
+          <name>TomasVotruba</name>
+          <url>https://github.com/TomasVotruba</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16328050?s=40&amp;v=4</avatar>
+          <name>carusogabriel</name>
+          <url>https://github.com/carusogabriel</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/104888?s=40&amp;v=4</avatar>
+          <name>ondrejmirtes</name>
+          <url>https://github.com/ondrejmirtes</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/120441?s=40&amp;v=4</avatar>
+          <name>staabm</name>
+          <url>https://github.com/staabm</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>aws/aws-sdk-php</title>
+      <link>https://github.com/aws/aws-sdk-php</link>
+      <description>Official repository of the AWS SDK for PHP (@awsforphp)</description>
+      <guid>https://github.com/aws/aws-sdk-php</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>6,211</stars>
+      <forks>1,257</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/43144014?s=40&amp;v=4</avatar>
+          <name>aws-sdk-php-automation</name>
+          <url>https://github.com/aws-sdk-php-automation</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/190930?s=40&amp;v=4</avatar>
+          <name>mtdowling</name>
+          <url>https://github.com/mtdowling</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/107867?s=40&amp;v=4</avatar>
+          <name>jeremeamia</name>
+          <url>https://github.com/jeremeamia</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/705500?s=40&amp;v=4</avatar>
+          <name>jeskew</name>
+          <url>https://github.com/jeskew</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/60306702?s=40&amp;v=4</avatar>
+          <name>stobrien89</name>
+          <url>https://github.com/stobrien89</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>krayin/laravel-crm</title>
+      <link>https://github.com/krayin/laravel-crm</link>
+      <description>Krayin CRM is Free &amp; Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.</description>
+      <guid>https://github.com/krayin/laravel-crm</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>24,483</stars>
+      <forks>1,730</forks>
+      <addStars>7</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/39991107?s=40&amp;v=4</avatar>
+          <name>jitendra-webkul</name>
+          <url>https://github.com/jitendra-webkul</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/121420732?s=40&amp;v=4</avatar>
+          <name>suraj-webkul</name>
+          <url>https://github.com/suraj-webkul</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/68321766?s=40&amp;v=4</avatar>
+          <name>devansh-webkul</name>
+          <url>https://github.com/devansh-webkul</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/107629725?s=40&amp;v=4</avatar>
+          <name>VikassWebkul214254</name>
+          <url>https://github.com/VikassWebkul214254</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/121868701?s=40&amp;v=4</avatar>
+          <name>shivendra-webkul</name>
+          <url>https://github.com/shivendra-webkul</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>invoiceninja/invoiceninja</title>
+      <link>https://github.com/invoiceninja/invoiceninja</link>
+      <description>A source-available invoice, quote, project and time-tracking app built with Laravel</description>
+      <guid>https://github.com/invoiceninja/invoiceninja</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>10,854</stars>
+      <forks>2,905</forks>
+      <addStars>10</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5827962?s=40&amp;v=4</avatar>
+          <name>turbo124</name>
+          <url>https://github.com/turbo124</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4629496?s=40&amp;v=4</avatar>
+          <name>hillelcoren</name>
+          <url>https://github.com/hillelcoren</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13711415?s=40&amp;v=4</avatar>
+          <name>beganovich</name>
+          <url>https://github.com/beganovich</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/28981528?s=40&amp;v=4</avatar>
+          <name>LarsK1</name>
+          <url>https://github.com/LarsK1</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/52678724?s=40&amp;v=4</avatar>
+          <name>paulwer</name>
+          <url>https://github.com/paulwer</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>bagisto/bagisto</title>
+      <link>https://github.com/bagisto/bagisto</link>
+      <description>Open Source eCommerce &amp; Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs</description>
+      <guid>https://github.com/bagisto/bagisto</guid>
+      <language>PHP</language>
+      <languageColor>#4F5D95</languageColor>
+      <stars>28,735</stars>
+      <forks>3,468</forks>
       <addStars>4</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4816762?s=40&amp;v=4</avatar>
-          <name>moyooo</name>
-          <url>https://github.com/moyooo</url>
+          <avatar>https://avatars.githubusercontent.com/u/39991107?s=40&amp;v=4</avatar>
+          <name>jitendra-webkul</name>
+          <url>https://github.com/jitendra-webkul</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/33253653?s=40&amp;v=4</avatar>
-          <name>cedric-anne</name>
-          <url>https://github.com/cedric-anne</url>
+          <avatar>https://avatars.githubusercontent.com/u/68321766?s=40&amp;v=4</avatar>
+          <name>devansh-webkul</name>
+          <url>https://github.com/devansh-webkul</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/224733?s=40&amp;v=4</avatar>
-          <name>trasher</name>
-          <url>https://github.com/trasher</url>
+          <avatar>https://avatars.githubusercontent.com/u/121868701?s=40&amp;v=4</avatar>
+          <name>shivendra-webkul</name>
+          <url>https://github.com/shivendra-webkul</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17678637?s=40&amp;v=4</avatar>
-          <name>cconard96</name>
-          <url>https://github.com/cconard96</url>
+          <avatar>https://avatars.githubusercontent.com/u/121479029?s=40&amp;v=4</avatar>
+          <name>amit-webkul</name>
+          <url>https://github.com/amit-webkul</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/418844?s=40&amp;v=4</avatar>
-          <name>orthagh</name>
-          <url>https://github.com/orthagh</url>
+          <avatar>https://avatars.githubusercontent.com/u/41140572?s=40&amp;v=4</avatar>
+          <name>prashant-webkul</name>
+          <url>https://github.com/prashant-webkul</url>
         </contributor>
       </contributors>
     </item>
@@ -446,154 +664,40 @@
       </contributors>
     </item>
     <item>
-      <title>larastan/larastan</title>
-      <link>https://github.com/larastan/larastan</link>
-      <description>⚗️ Adds code analysis to Laravel improving developer productivity and code quality.</description>
-      <guid>https://github.com/larastan/larastan</guid>
+      <title>WordPress/wordpress-develop</title>
+      <link>https://github.com/WordPress/wordpress-develop</link>
+      <description>WordPress Develop, Git-ified. Synced from git://develop.git.wordpress.org/, including branches and tags! This repository is just a mirror of the WordPress subversion repository. Please include a link to a pre-existing ticket on https://core.trac.wordpress.org/ with every pull request.</description>
+      <guid>https://github.com/WordPress/wordpress-develop</guid>
       <language>PHP</language>
       <languageColor>#4F5D95</languageColor>
-      <stars>6,572</stars>
-      <forks>569</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1574232?s=40&amp;v=4</avatar>
-          <name>canvural</name>
-          <url>https://github.com/canvural</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5457236?s=40&amp;v=4</avatar>
-          <name>nunomaduro</name>
-          <url>https://github.com/nunomaduro</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/952007?s=40&amp;v=4</avatar>
-          <name>szepeviktor</name>
-          <url>https://github.com/szepeviktor</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4176520?s=40&amp;v=4</avatar>
-          <name>calebdw</name>
-          <url>https://github.com/calebdw</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6588838?s=40&amp;v=4</avatar>
-          <name>Daanra</name>
-          <url>https://github.com/Daanra</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>monicahq/monica</title>
-      <link>https://github.com/monicahq/monica</link>
-      <description>Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.</description>
-      <guid>https://github.com/monicahq/monica</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>26,530</stars>
-      <forks>2,723</forks>
-      <addStars>149</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/61099?s=40&amp;v=4</avatar>
-          <name>djaiss</name>
-          <url>https://github.com/djaiss</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25419741?s=40&amp;v=4</avatar>
-          <name>asbiin</name>
-          <url>https://github.com/asbiin</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8873695?s=40&amp;v=4</avatar>
-          <name>sylvainmetayer</name>
-          <url>https://github.com/sylvainmetayer</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/30158500?s=40&amp;v=4</avatar>
-          <name>vinnyvinnyvinny</name>
-          <url>https://github.com/vinnyvinnyvinny</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>opensourcepos/opensourcepos</title>
-      <link>https://github.com/opensourcepos/opensourcepos</link>
-      <description>Open Source Point of Sale is a web based point of sale application written in PHP using CodeIgniter framework. It uses MySQL as the data back end and has a Bootstrap 3 based user interface. If you like this project, please give it a star! Doing so helps maintain Popular OSS status for the project.</description>
-      <guid>https://github.com/opensourcepos/opensourcepos</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>4,585</stars>
-      <forks>2,703</forks>
+      <stars>3,545</stars>
+      <forks>3,857</forks>
       <addStars>2</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/576234?s=40&amp;v=4</avatar>
-          <name>jekkos</name>
-          <url>https://github.com/jekkos</url>
+          <avatar>https://avatars.githubusercontent.com/u/2047747?s=40&amp;v=4</avatar>
+          <name>ryanboren</name>
+          <url>https://github.com/ryanboren</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/636048?s=40&amp;v=4</avatar>
-          <name>daN4cat</name>
-          <url>https://github.com/daN4cat</url>
+          <avatar>https://avatars.githubusercontent.com/u/144512?s=40&amp;v=4</avatar>
+          <name>SergeyBiryukov</name>
+          <url>https://github.com/SergeyBiryukov</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17935339?s=40&amp;v=4</avatar>
-          <name>objecttothis</name>
-          <url>https://github.com/objecttothis</url>
+          <avatar>https://avatars.githubusercontent.com/u/272784?s=40&amp;v=4</avatar>
+          <name>nacin</name>
+          <url>https://github.com/nacin</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/26513147?s=40&amp;v=4</avatar>
-          <name>WebShells</name>
-          <url>https://github.com/WebShells</url>
+          <avatar>https://avatars.githubusercontent.com/u/743931?s=40&amp;v=4</avatar>
+          <name>azaozz</name>
+          <url>https://github.com/azaozz</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10962177?s=40&amp;v=4</avatar>
-          <name>odiea</name>
-          <url>https://github.com/odiea</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>aonez/Keka</title>
-      <link>https://github.com/aonez/Keka</link>
-      <description>The macOS &amp; iOS file archiver</description>
-      <guid>https://github.com/aonez/Keka</guid>
-      <language>PHP</language>
-      <languageColor>#4F5D95</languageColor>
-      <stars>7,869</stars>
-      <forks>313</forks>
-      <addStars>7</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/480163?s=40&amp;v=4</avatar>
-          <name>aonez</name>
-          <url>https://github.com/aonez</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/45030625?s=40&amp;v=4</avatar>
-          <name>VinBoiSoft</name>
-          <url>https://github.com/VinBoiSoft</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11850067?s=40&amp;v=4</avatar>
-          <name>Marc66</name>
-          <url>https://github.com/Marc66</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7405522?s=40&amp;v=4</avatar>
-          <name>maxsky</name>
-          <url>https://github.com/maxsky</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2024256?s=40&amp;v=4</avatar>
-          <name>vitu</name>
-          <url>https://github.com/vitu</url>
+          <avatar>https://avatars.githubusercontent.com/u/52932?s=40&amp;v=4</avatar>
+          <name>staylor</name>
+          <url>https://github.com/staylor</url>
         </contributor>
       </contributors>
     </item>

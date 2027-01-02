@@ -3,7 +3,7 @@
     <title>GitHub Clojure Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Clojure Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>penpot/penpot</title>
       <link>https://github.com/penpot/penpot</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/penpot/penpot</guid>
       <language>Clojure</language>
       <languageColor>#db5855</languageColor>
-      <stars>64,053</stars>
-      <forks>4,638</forks>
+      <stars>64,063</stars>
+      <forks>4,639</forks>
       <addStars>323</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/logseq/logseq</guid>
       <language>Clojure</language>
       <languageColor>#db5855</languageColor>
-      <stars>46,128</stars>
+      <stars>46,129</stars>
       <forks>2,942</forks>
       <addStars>102</addStars>
       <contributors>
@@ -119,40 +119,25 @@
       </contributors>
     </item>
     <item>
-      <title>clj-kondo/clj-kondo</title>
-      <link>https://github.com/clj-kondo/clj-kondo</link>
-      <description>Static analyzer and linter for Clojure code that sparks joy</description>
-      <guid>https://github.com/clj-kondo/clj-kondo</guid>
+      <title>miniforge-ai/miniforge</title>
+      <link>https://github.com/miniforge-ai/miniforge</link>
+      <description>Open source runtime that governs AI coding agents: what each agent can reach, what a change must pass, and what may be merged or deployed</description>
+      <guid>https://github.com/miniforge-ai/miniforge</guid>
       <language>Clojure</language>
       <languageColor>#db5855</languageColor>
-      <stars>1,879</stars>
-      <forks>314</forks>
-      <addStars>2</addStars>
+      <stars>61</stars>
+      <forks>3</forks>
+      <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/284934?s=40&amp;v=4</avatar>
-          <name>borkdude</name>
-          <url>https://github.com/borkdude</url>
+          <avatar>https://avatars.githubusercontent.com/u/185141895?s=40&amp;v=4</avatar>
+          <name>H31MDALLR</name>
+          <url>https://github.com/H31MDALLR</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7820865?s=40&amp;v=4</avatar>
-          <name>ericdallo</name>
-          <url>https://github.com/ericdallo</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/23078744?s=40&amp;v=4</avatar>
-          <name>jramosg</name>
-          <url>https://github.com/jramosg</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/967328?s=40&amp;v=4</avatar>
-          <name>lread</name>
-          <url>https://github.com/lread</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/33435574?s=40&amp;v=4</avatar>
-          <name>tomdl89</name>
-          <url>https://github.com/tomdl89</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
       </contributors>
     </item>
@@ -195,6 +180,44 @@
       </contributors>
     </item>
     <item>
+      <title>clj-kondo/clj-kondo</title>
+      <link>https://github.com/clj-kondo/clj-kondo</link>
+      <description>Static analyzer and linter for Clojure code that sparks joy</description>
+      <guid>https://github.com/clj-kondo/clj-kondo</guid>
+      <language>Clojure</language>
+      <languageColor>#db5855</languageColor>
+      <stars>1,879</stars>
+      <forks>313</forks>
+      <addStars>2</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/284934?s=40&amp;v=4</avatar>
+          <name>borkdude</name>
+          <url>https://github.com/borkdude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7820865?s=40&amp;v=4</avatar>
+          <name>ericdallo</name>
+          <url>https://github.com/ericdallo</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/23078744?s=40&amp;v=4</avatar>
+          <name>jramosg</name>
+          <url>https://github.com/jramosg</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/967328?s=40&amp;v=4</avatar>
+          <name>lread</name>
+          <url>https://github.com/lread</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/33435574?s=40&amp;v=4</avatar>
+          <name>tomdl89</name>
+          <url>https://github.com/tomdl89</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>babashka/babashka</title>
       <link>https://github.com/babashka/babashka</link>
       <description>Native, fast starting Clojure interpreter for scripting</description>
@@ -233,13 +256,51 @@
       </contributors>
     </item>
     <item>
+      <title>mtgred/netrunner</title>
+      <link>https://github.com/mtgred/netrunner</link>
+      <description/>
+      <guid>https://github.com/mtgred/netrunner</guid>
+      <language>Clojure</language>
+      <languageColor>#db5855</languageColor>
+      <stars>994</stars>
+      <forks>427</forks>
+      <addStars>2</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/603677?s=40&amp;v=4</avatar>
+          <name>NoahTheDuke</name>
+          <url>https://github.com/NoahTheDuke</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9095245?s=40&amp;v=4</avatar>
+          <name>NBKelly</name>
+          <url>https://github.com/NBKelly</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/284114?s=40&amp;v=4</avatar>
+          <name>mtgred</name>
+          <url>https://github.com/mtgred</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10083341?s=40&amp;v=4</avatar>
+          <name>nealterrell</name>
+          <url>https://github.com/nealterrell</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/47226?s=40&amp;v=4</avatar>
+          <name>jwarwick</name>
+          <url>https://github.com/jwarwick</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>metabase/metabase</title>
       <link>https://github.com/metabase/metabase</link>
       <description>The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data 📊</description>
       <guid>https://github.com/metabase/metabase</guid>
       <language>Clojure</language>
       <languageColor>#db5855</languageColor>
-      <stars>51,213</stars>
+      <stars>51,214</stars>
       <forks>7,182</forks>
       <addStars>107</addStars>
       <contributors>
@@ -267,44 +328,6 @@
           <avatar>https://avatars.githubusercontent.com/u/8542534?s=40&amp;v=4</avatar>
           <name>ranquild</name>
           <url>https://github.com/ranquild</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>replikativ/datahike</title>
-      <link>https://github.com/replikativ/datahike</link>
-      <description>Versioned, fast, distributed Datalog engine for everyone.</description>
-      <guid>https://github.com/replikativ/datahike</guid>
-      <language>Clojure</language>
-      <languageColor>#db5855</languageColor>
-      <stars>1,894</stars>
-      <forks>120</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2884416?s=40&amp;v=4</avatar>
-          <name>whilo</name>
-          <url>https://github.com/whilo</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2056178?s=40&amp;v=4</avatar>
-          <name>kordano</name>
-          <url>https://github.com/kordano</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/285292?s=40&amp;v=4</avatar>
-          <name>tonsky</name>
-          <url>https://github.com/tonsky</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11461?s=40&amp;v=4</avatar>
-          <name>grischoun</name>
-          <url>https://github.com/grischoun</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/52293389?s=40&amp;v=4</avatar>
-          <name>jsmassa</name>
-          <url>https://github.com/jsmassa</url>
         </contributor>
       </contributors>
     </item>

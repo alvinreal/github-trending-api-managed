@@ -3,42 +3,42 @@
     <title>GitHub Matlab Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Matlab Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
-      <title>chebfun/chebfun</title>
-      <link>https://github.com/chebfun/chebfun</link>
-      <description>Chebfun: numerical computing with functions.</description>
-      <guid>https://github.com/chebfun/chebfun</guid>
+      <title>spm/spm</title>
+      <link>https://github.com/spm/spm</link>
+      <description>SPM (Statistical Parametric Mapping) - Development Version</description>
+      <guid>https://github.com/spm/spm</guid>
       <language>MATLAB</language>
       <languageColor>#e16737</languageColor>
-      <stars>689</stars>
-      <forks>166</forks>
+      <stars>228</stars>
+      <forks>64</forks>
       <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2035010?s=40&amp;v=4</avatar>
-          <name>nickhale</name>
-          <url>https://github.com/nickhale</url>
+          <avatar>https://avatars.githubusercontent.com/u/5950855?s=40&amp;v=4</avatar>
+          <name>gllmflndn</name>
+          <url>https://github.com/gllmflndn</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3543429?s=40&amp;v=4</avatar>
-          <name>asgeirbirkis</name>
-          <url>https://github.com/asgeirbirkis</url>
+          <avatar>https://avatars.githubusercontent.com/u/5950819?s=40&amp;v=4</avatar>
+          <name>SPMcentral</name>
+          <url>https://github.com/SPMcentral</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1814063?s=40&amp;v=4</avatar>
-          <name>ajt60gaibb</name>
-          <url>https://github.com/ajt60gaibb</url>
+          <avatar>https://avatars.githubusercontent.com/u/11646203?s=40&amp;v=4</avatar>
+          <name>JohnAshburner</name>
+          <url>https://github.com/JohnAshburner</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3380006?s=40&amp;v=4</avatar>
-          <name>aaustin141</name>
-          <url>https://github.com/aaustin141</url>
+          <avatar>https://avatars.githubusercontent.com/u/62791783?s=40&amp;v=4</avatar>
+          <name>Friston</name>
+          <url>https://github.com/Friston</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/890964?s=40&amp;v=4</avatar>
-          <name>mhsnjvd</name>
-          <url>https://github.com/mhsnjvd</url>
+          <avatar>https://avatars.githubusercontent.com/u/14932031?s=40&amp;v=4</avatar>
+          <name>tierneytim</name>
+          <url>https://github.com/tierneytim</url>
         </contributor>
       </contributors>
     </item>

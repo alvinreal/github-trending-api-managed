@@ -2,7 +2,7 @@
   "title": "GitHub Markdown Languages Monthly Trending",
   "description": "Monthly Trending of Markdown Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "mdn/content",
@@ -10,8 +10,8 @@
       "description": "The official source for MDN Web Docs content. Home to over 14,000 pages of documentation about HTML, CSS, JS, HTTP, Web APIs, and more.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "11,258",
-      "forks": "23,337",
+      "stars": "11,259",
+      "forks": "23,338",
       "addStars": "96",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Collaborative cheatsheets for console commands 📚.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "64,564",
-      "forks": "5,718",
+      "stars": "64,568",
+      "forks": "5,721",
       "addStars": "356",
       "contributors": [
         {
@@ -85,7 +85,7 @@
       "language": "Markdown",
       "languageColor": "#083fa1",
       "stars": "4,722",
-      "forks": "8,667",
+      "forks": "8,666",
       "addStars": "29",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Skills for Designers and Engineers.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "69,998",
-      "forks": "4,286",
+      "stars": "70,062",
+      "forks": "4,289",
       "addStars": "8,331",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "🎮 📝 A list of Game Development resources to make magic happen.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "18,184",
-      "forks": "1,567",
+      "stars": "18,187",
+      "forks": "1,569",
       "addStars": "296",
       "contributors": [
         {
@@ -232,8 +232,8 @@
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "572,959",
-      "forks": "53,372",
+      "stars": "573,030",
+      "forks": "53,376",
       "addStars": "7,311",
       "contributors": [
         {
@@ -265,7 +265,7 @@
       "language": "Markdown",
       "languageColor": "#083fa1",
       "stars": "6,010",
-      "forks": "5,470",
+      "forks": "5,471",
       "addStars": "22",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "3,873",
+      "stars": "3,875",
       "forks": "494",
       "addStars": "316",
       "contributors": [
@@ -328,49 +328,12 @@
       ]
     },
     {
-      "title": "OAI/OpenAPI-Specification",
-      "url": "https://github.com/OAI/OpenAPI-Specification",
-      "description": "The OpenAPI Specification Repository",
-      "language": "Markdown",
-      "languageColor": "#083fa1",
-      "stars": "31,376",
-      "forks": "9,128",
-      "addStars": "72",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/951576?s=40&v=4",
-          "name": "ralfhandl",
-          "url": "https://github.com/ralfhandl"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2358015?s=40&v=4",
-          "name": "handrews",
-          "url": "https://github.com/handrews"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/241629?s=40&v=4",
-          "name": "webron",
-          "url": "https://github.com/webron"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/249413?s=40&v=4",
-          "name": "fehguy",
-          "url": "https://github.com/fehguy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/172607?s=40&v=4",
-          "name": "lornajane",
-          "url": "https://github.com/lornajane"
-        }
-      ]
-    },
-    {
       "title": "promptdriven/pdd",
       "url": "https://github.com/promptdriven/pdd",
       "description": "Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "1,942",
+      "stars": "1,948",
       "forks": "89",
       "addStars": "730",
       "contributors": [
@@ -407,8 +370,8 @@
       "description": "A collection of agent skills that help you build great interfaces.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "14,876",
-      "forks": "604",
+      "stars": "14,886",
+      "forks": "605",
       "addStars": "1,750",
       "contributors": [
         {
@@ -488,6 +451,43 @@
       ]
     },
     {
+      "title": "adambard/learnxinyminutes-docs",
+      "url": "https://github.com/adambard/learnxinyminutes-docs",
+      "description": "Code documentation written as code! How novel and totally my idea!",
+      "language": "Markdown",
+      "languageColor": "#083fa1",
+      "stars": "12,408",
+      "forks": "3,731",
+      "addStars": "30",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/515720?s=40&v=4",
+          "name": "adambard",
+          "url": "https://github.com/adambard"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199499?s=40&v=4",
+          "name": "vendethiel",
+          "url": "https://github.com/vendethiel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11337492?s=40&v=4",
+          "name": "divayprakash",
+          "url": "https://github.com/divayprakash"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2041082?s=40&v=4",
+          "name": "levibostian",
+          "url": "https://github.com/levibostian"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5687998?s=40&v=4",
+          "name": "verhovsky",
+          "url": "https://github.com/verhovsky"
+        }
+      ]
+    },
+    {
       "title": "rust-lang/rfcs",
       "url": "https://github.com/rust-lang/rfcs",
       "description": "RFCs for changes to Rust",
@@ -530,7 +530,7 @@
       "description": "Free domain registration and practical DNS learning resources for everyone.",
       "language": "Markdown",
       "languageColor": "#083fa1",
-      "stars": "213,080",
+      "stars": "213,103",
       "forks": "4,771",
       "addStars": "4,130",
       "contributors": [
@@ -543,80 +543,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/67411716?s=40&v=4",
           "name": "AnkitKrYadav",
           "url": "https://github.com/AnkitKrYadav"
-        }
-      ]
-    },
-    {
-      "title": "adambard/learnxinyminutes-docs",
-      "url": "https://github.com/adambard/learnxinyminutes-docs",
-      "description": "Code documentation written as code! How novel and totally my idea!",
-      "language": "Markdown",
-      "languageColor": "#083fa1",
-      "stars": "12,409",
-      "forks": "3,731",
-      "addStars": "30",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/515720?s=40&v=4",
-          "name": "adambard",
-          "url": "https://github.com/adambard"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199499?s=40&v=4",
-          "name": "vendethiel",
-          "url": "https://github.com/vendethiel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11337492?s=40&v=4",
-          "name": "divayprakash",
-          "url": "https://github.com/divayprakash"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2041082?s=40&v=4",
-          "name": "levibostian",
-          "url": "https://github.com/levibostian"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5687998?s=40&v=4",
-          "name": "verhovsky",
-          "url": "https://github.com/verhovsky"
-        }
-      ]
-    },
-    {
-      "title": "raphamorim/awesome-canvas",
-      "url": "https://github.com/raphamorim/awesome-canvas",
-      "description": "A curated list of awesome HTML5 Canvas with examples, related articles and posts.",
-      "language": "Markdown",
-      "languageColor": "#083fa1",
-      "stars": "1,884",
-      "forks": "225",
-      "addStars": "7",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3630346?s=40&v=4",
-          "name": "raphamorim",
-          "url": "https://github.com/raphamorim"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/398893?s=40&v=4",
-          "name": "zenorocha",
-          "url": "https://github.com/zenorocha"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/486818?s=40&v=4",
-          "name": "dogancelik",
-          "url": "https://github.com/dogancelik"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2017625?s=40&v=4",
-          "name": "kuldipem",
-          "url": "https://github.com/kuldipem"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3338508?s=40&v=4",
-          "name": "ifdiego",
-          "url": "https://github.com/ifdiego"
         }
       ]
     }

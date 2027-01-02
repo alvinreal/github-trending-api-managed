@@ -2,7 +2,7 @@
   "title": "GitHub Objective-c Languages Daily Trending",
   "description": "Daily Trending of Objective-c Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "opa334/TrollStore",
@@ -10,9 +10,9 @@
       "description": "Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "23,188",
-      "forks": "1,773",
-      "addStars": "34",
+      "stars": "23,209",
+      "forks": "1,775",
+      "addStars": "70",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18235760?s=40&v=4",
@@ -42,12 +42,246 @@
       ]
     },
     {
+      "title": "darlinghq/darling",
+      "url": "https://github.com/darlinghq/darling",
+      "description": "Darwin/macOS emulation layer for Linux",
+      "language": "Objective-C",
+      "languageColor": "#438eff",
+      "stars": "14,147",
+      "forks": "616",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/878801?s=40&v=4",
+          "name": "LubosD",
+          "url": "https://github.com/LubosD"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/95209?s=40&v=4",
+          "name": "cristim",
+          "url": "https://github.com/cristim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11756574?s=40&v=4",
+          "name": "facekapow",
+          "url": "https://github.com/facekapow"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3105794?s=40&v=4",
+          "name": "CuriousTommy",
+          "url": "https://github.com/CuriousTommy"
+        }
+      ]
+    },
+    {
+      "title": "noah-nuebling/mac-mouse-fix",
+      "url": "https://github.com/noah-nuebling/mac-mouse-fix",
+      "description": "Mac Mouse Fix - Make Your $10 Mouse Better Than an Apple Trackpad!",
+      "language": "Objective-C",
+      "languageColor": "#438eff",
+      "stars": "11,423",
+      "forks": "496",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/40808343?s=40&v=4",
+          "name": "noah-nuebling",
+          "url": "https://github.com/noah-nuebling"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45519323?s=40&v=4",
+          "name": "jeongtae",
+          "url": "https://github.com/jeongtae"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19650585?s=40&v=4",
+          "name": "nghlt",
+          "url": "https://github.com/nghlt"
+        }
+      ]
+    },
+    {
+      "title": "CocoaLumberjack/CocoaLumberjack",
+      "url": "https://github.com/CocoaLumberjack/CocoaLumberjack",
+      "description": "A fast & simple, yet powerful & flexible logging framework for macOS, iOS, tvOS, watchOS and visionOS",
+      "language": "Objective-C",
+      "languageColor": "#438eff",
+      "stars": "13,330",
+      "forks": "2,264",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1689782?s=40&v=4",
+          "name": "ffried",
+          "url": "https://github.com/ffried"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/154913?s=40&v=4",
+          "name": "bpoplauschi",
+          "url": "https://github.com/bpoplauschi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1261982?s=40&v=4",
+          "name": "rivera-ernesto",
+          "url": "https://github.com/rivera-ernesto"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/304604?s=40&v=4",
+          "name": "robbiehanson",
+          "url": "https://github.com/robbiehanson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5669641?s=40&v=4",
+          "name": "sushichop",
+          "url": "https://github.com/sushichop"
+        }
+      ]
+    },
+    {
+      "title": "uber/ios-snapshot-test-case",
+      "url": "https://github.com/uber/ios-snapshot-test-case",
+      "description": "Snapshot view unit tests for iOS",
+      "language": "Objective-C",
+      "languageColor": "#438eff",
+      "stars": "1,867",
+      "forks": "229",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/470797?s=40&v=4",
+          "name": "alanzeino",
+          "url": "https://github.com/alanzeino"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32656?s=40&v=4",
+          "name": "dstnbrkr",
+          "url": "https://github.com/dstnbrkr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/185995?s=40&v=4",
+          "name": "nscoding",
+          "url": "https://github.com/nscoding"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/759730?s=40&v=4",
+          "name": "pietbrauer",
+          "url": "https://github.com/pietbrauer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/195724?s=40&v=4",
+          "name": "x2on",
+          "url": "https://github.com/x2on"
+        }
+      ]
+    },
+    {
+      "title": "SoCuul/SCInsta",
+      "url": "https://github.com/SoCuul/SCInsta",
+      "description": "A feature-rich tweak for Instagram on iOS!",
+      "language": "Objective-C",
+      "languageColor": "#438eff",
+      "stars": "912",
+      "forks": "3,468",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63339559?s=40&v=4",
+          "name": "SoCuul",
+          "url": "https://github.com/SoCuul"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7897668?s=40&v=4",
+          "name": "zeuikli",
+          "url": "https://github.com/zeuikli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109937991?s=40&v=4",
+          "name": "asdfzxcvbn",
+          "url": "https://github.com/asdfzxcvbn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31299470?s=40&v=4",
+          "name": "BandarHL",
+          "url": "https://github.com/BandarHL"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12538482?s=40&v=4",
+          "name": "jithatsonei",
+          "url": "https://github.com/jithatsonei"
+        }
+      ]
+    },
+    {
+      "title": "SVGKit/SVGKit",
+      "url": "https://github.com/SVGKit/SVGKit",
+      "description": "Display and interact with SVG Images on iOS / OS X, using native rendering (CoreAnimation)",
+      "language": "Objective-C",
+      "languageColor": "#438eff",
+      "stars": "4,587",
+      "forks": "1,118",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/292345?s=40&v=4",
+          "name": "adamgit",
+          "url": "https://github.com/adamgit"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/352830?s=40&v=4",
+          "name": "dgileadi",
+          "url": "https://github.com/dgileadi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6919743?s=40&v=4",
+          "name": "dreampiggy",
+          "url": "https://github.com/dreampiggy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5883925?s=40&v=4",
+          "name": "greghe",
+          "url": "https://github.com/greghe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/297435?s=40&v=4",
+          "name": "seltzered",
+          "url": "https://github.com/seltzered"
+        }
+      ]
+    },
+    {
+      "title": "iodefog/VipVideo",
+      "url": "https://github.com/iodefog/VipVideo",
+      "description": "这是一个Mac/Windows聚合App，聚合常见电视/视频/音乐/小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，红果、河马短剧，bilibili、美剧、韩剧、日剧、网易云音乐、腾讯音乐、酷狗音乐、喜马拉雅、起点、七猫、有声小说等",
+      "language": "Objective-C",
+      "languageColor": "#438eff",
+      "stars": "6,638",
+      "forks": "750",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4490832?s=40&v=4",
+          "name": "iodefog",
+          "url": "https://github.com/iodefog"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/256495311?s=40&v=4",
+          "name": "lihl-dz",
+          "url": "https://github.com/lihl-dz"
+        }
+      ]
+    },
+    {
       "title": "kolbicz/Cyanide",
       "url": "https://github.com/kolbicz/Cyanide",
       "description": "iOS tweak runner for kernel research, focused on Kolbicz-maintained tweaks and built on the DarkSword kernel primitive.",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "287",
+      "stars": "288",
       "forks": "46",
       "addStars": "8",
       "contributors": [
@@ -79,446 +313,113 @@
       ]
     },
     {
-      "title": "openid/AppAuth-iOS",
-      "url": "https://github.com/openid/AppAuth-iOS",
-      "description": "iOS and macOS SDK for communicating with OAuth 2.0 and OpenID Connect providers.",
+      "title": "erikdoe/ocmock",
+      "url": "https://github.com/erikdoe/ocmock",
+      "description": "Mock objects for Objective-C",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "2,052",
-      "forks": "866",
+      "stars": "2,162",
+      "forks": "606",
       "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/445150?s=40&v=4",
-          "name": "WilliamDenniss",
-          "url": "https://github.com/WilliamDenniss"
+          "avatar": "https://avatars.githubusercontent.com/u/954026?s=40&v=4",
+          "name": "erikdoe",
+          "url": "https://github.com/erikdoe"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/115107835?s=40&v=4",
-          "name": "w-goog",
-          "url": "https://github.com/w-goog"
+          "avatar": "https://avatars.githubusercontent.com/u/320201?s=40&v=4",
+          "name": "dmaclach",
+          "url": "https://github.com/dmaclach"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/102201?s=40&v=4",
-          "name": "petea",
-          "url": "https://github.com/petea"
+          "avatar": "https://avatars.githubusercontent.com/u/408449?s=40&v=4",
+          "name": "madsolar8582",
+          "url": "https://github.com/madsolar8582"
         },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3465275?s=40&v=4",
-          "name": "julienbodet",
-          "url": "https://github.com/julienbodet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4029922?s=40&v=4",
-          "name": "mdmathias",
-          "url": "https://github.com/mdmathias"
-        }
-      ]
-    },
-    {
-      "title": "Tunnelblick/Tunnelblick",
-      "url": "https://github.com/Tunnelblick/Tunnelblick",
-      "description": "The official Tunnelblick website is at https://tunnelblick.net; the official Tunnelblick GitHub repository is at https://github.com/Tunnelblick",
-      "language": "Objective-C",
-      "languageColor": "#438eff",
-      "stars": "3,321",
-      "forks": "382",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/127273?s=40&v=4",
-          "name": "jkbullard",
-          "url": "https://github.com/jkbullard"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1413412?s=40&v=4",
-          "name": "SebTardif",
-          "url": "https://github.com/SebTardif"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/50885454?s=40&v=4",
-          "name": "tmthecoder",
-          "url": "https://github.com/tmthecoder"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1190754?s=40&v=4",
-          "name": "Bo98",
-          "url": "https://github.com/Bo98"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26371?s=40&v=4",
-          "name": "m5o",
-          "url": "https://github.com/m5o"
-        }
-      ]
-    },
-    {
-      "title": "BranchMetrics/ios-branch-sdk-spm",
-      "url": "https://github.com/BranchMetrics/ios-branch-sdk-spm",
-      "description": "Branch iOS SDK Swift Package Manager distribution",
-      "language": "Objective-C",
-      "languageColor": "#438eff",
-      "stars": "28",
-      "forks": "19",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/121951?s=40&v=4",
-          "name": "jdee",
-          "url": "https://github.com/jdee"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/93544270?s=40&v=4",
-          "name": "NidhiDixit09",
-          "url": "https://github.com/NidhiDixit09"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43450805?s=40&v=4",
-          "name": "echo-branch",
-          "url": "https://github.com/echo-branch"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/88689850?s=40&v=4",
-          "name": "nsingh-branch",
-          "url": "https://github.com/nsingh-branch"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/201809353?s=40&v=4",
-          "name": "jason-litton-branch",
-          "url": "https://github.com/jason-litton-branch"
-        }
-      ]
-    },
-    {
-      "title": "google/GoogleDataTransport",
-      "url": "https://github.com/google/GoogleDataTransport",
-      "description": "",
-      "language": "Objective-C",
-      "languageColor": "#438eff",
-      "stars": "62",
-      "forks": "54",
-      "addStars": "0",
-      "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/73870?s=40&v=4",
           "name": "paulb777",
           "url": "https://github.com/paulb777"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1082754?s=40&v=4",
-          "name": "mikehaney24",
-          "url": "https://github.com/mikehaney24"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36927374?s=40&v=4",
-          "name": "ncooke3",
-          "url": "https://github.com/ncooke3"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1841926?s=40&v=4",
-          "name": "maksymmalyhin",
-          "url": "https://github.com/maksymmalyhin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1097316?s=40&v=4",
-          "name": "ryanwilson",
-          "url": "https://github.com/ryanwilson"
+          "avatar": "https://avatars.githubusercontent.com/u/627231?s=40&v=4",
+          "name": "matrush",
+          "url": "https://github.com/matrush"
         }
       ]
     },
     {
-      "title": "objective-see/LuLu",
-      "url": "https://github.com/objective-see/LuLu",
-      "description": "LuLu is the free open-source macOS firewall",
+      "title": "geode-sdk/ios-launcher",
+      "url": "https://github.com/geode-sdk/ios-launcher",
+      "description": "Manages installing and launching Geometry Dash for iOS",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "14,009",
-      "forks": "654",
-      "addStars": "8",
+      "stars": "817",
+      "forks": "317",
+      "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11327812?s=40&v=4",
-          "name": "objective-see",
-          "url": "https://github.com/objective-see"
+          "avatar": "https://avatars.githubusercontent.com/u/17692105?s=40&v=4",
+          "name": "FireMario211",
+          "url": "https://github.com/FireMario211"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/425310?s=40&v=4",
-          "name": "benjaminach",
-          "url": "https://github.com/benjaminach"
+          "avatar": "https://avatars.githubusercontent.com/u/68702247?s=40&v=4",
+          "name": "slideglide",
+          "url": "https://github.com/slideglide"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/102541954?s=40&v=4",
-          "name": "Pixel-Master",
-          "url": "https://github.com/Pixel-Master"
+          "avatar": "https://avatars.githubusercontent.com/u/78933889?s=40&v=4",
+          "name": "marlenemeows",
+          "url": "https://github.com/marlenemeows"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2769571?s=40&v=4",
-          "name": "bitigchi",
-          "url": "https://github.com/bitigchi"
+          "avatar": "https://avatars.githubusercontent.com/u/144827025?s=40&v=4",
+          "name": "danovium",
+          "url": "https://github.com/danovium"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4863594?s=40&v=4",
-          "name": "haroondilshad",
-          "url": "https://github.com/haroondilshad"
+          "avatar": "https://avatars.githubusercontent.com/u/45172705?s=40&v=4",
+          "name": "altalk23",
+          "url": "https://github.com/altalk23"
         }
       ]
     },
     {
-      "title": "google/promises",
-      "url": "https://github.com/google/promises",
-      "description": "Promises is a modern framework that provides a synchronization construct for Swift and Objective-C.",
+      "title": "realm/realm-swift",
+      "url": "https://github.com/realm/realm-swift",
+      "description": "Realm is a mobile database: a replacement for Core Data & SQLite",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "3,828",
-      "forks": "318",
+      "stars": "16,604",
+      "forks": "2,226",
       "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/426434?s=40&v=4",
-          "name": "shoumikhin",
-          "url": "https://github.com/shoumikhin"
+          "avatar": "https://avatars.githubusercontent.com/u/408944?s=40&v=4",
+          "name": "tgoyne",
+          "url": "https://github.com/tgoyne"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4423897?s=40&v=4",
-          "name": "ykjchen",
-          "url": "https://github.com/ykjchen"
+          "avatar": "https://avatars.githubusercontent.com/u/474794?s=40&v=4",
+          "name": "jpsim",
+          "url": "https://github.com/jpsim"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/36927374?s=40&v=4",
-          "name": "ncooke3",
-          "url": "https://github.com/ncooke3"
+          "avatar": "https://avatars.githubusercontent.com/u/250144?s=40&v=4",
+          "name": "alazier",
+          "url": "https://github.com/alazier"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/33097365?s=40&v=4",
-          "name": "dmace2",
-          "url": "https://github.com/dmace2"
+          "avatar": "https://avatars.githubusercontent.com/u/54825?s=40&v=4",
+          "name": "bdash",
+          "url": "https://github.com/bdash"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/470?s=40&v=4",
-          "name": "eric",
-          "url": "https://github.com/eric"
-        }
-      ]
-    },
-    {
-      "title": "SDWebImage/SDWebImage",
-      "url": "https://github.com/SDWebImage/SDWebImage",
-      "description": "Asynchronous image downloader with cache support as a UIImageView category",
-      "language": "Objective-C",
-      "languageColor": "#438eff",
-      "stars": "25,608",
-      "forks": "5,950",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6919743?s=40&v=4",
-          "name": "dreampiggy",
-          "url": "https://github.com/dreampiggy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/154913?s=40&v=4",
-          "name": "bpoplauschi",
-          "url": "https://github.com/bpoplauschi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5061845?s=40&v=4",
-          "name": "zhongwuzw",
-          "url": "https://github.com/zhongwuzw"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29303030?s=40&v=4",
-          "name": "kinarobin",
-          "url": "https://github.com/kinarobin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1748458?s=40&v=4",
-          "name": "mythodeia",
-          "url": "https://github.com/mythodeia"
-        }
-      ]
-    },
-    {
-      "title": "newmarcel/KeepingYouAwake",
-      "url": "https://github.com/newmarcel/KeepingYouAwake",
-      "description": "Prevents your Mac from going to sleep.",
-      "language": "Objective-C",
-      "languageColor": "#438eff",
-      "stars": "7,160",
-      "forks": "290",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/406920?s=40&v=4",
-          "name": "newmarcel",
-          "url": "https://github.com/newmarcel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/874004?s=40&v=4",
-          "name": "alexandreleroux",
-          "url": "https://github.com/alexandreleroux"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25234506?s=40&v=4",
-          "name": "JacobSchriver",
-          "url": "https://github.com/JacobSchriver"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15073177?s=40&v=4",
-          "name": "Eitot",
-          "url": "https://github.com/Eitot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/196331?s=40&v=4",
-          "name": "Nosrac",
-          "url": "https://github.com/Nosrac"
-        }
-      ]
-    },
-    {
-      "title": "google/gtm-session-fetcher",
-      "url": "https://github.com/google/gtm-session-fetcher",
-      "description": "Google Toolbox for Mac - Session Fetcher",
-      "language": "Objective-C",
-      "languageColor": "#438eff",
-      "stars": "293",
-      "forks": "201",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5279928?s=40&v=4",
-          "name": "thomasvl",
-          "url": "https://github.com/thomasvl"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1154401?s=40&v=4",
-          "name": "mwyman",
-          "url": "https://github.com/mwyman"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
-          "name": "renovate-bot",
-          "url": "https://github.com/renovate-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/689198?s=40&v=4",
-          "name": "sergiocampama",
-          "url": "https://github.com/sergiocampama"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/671827?s=40&v=4",
-          "name": "bhamiltoncx",
-          "url": "https://github.com/bhamiltoncx"
-        }
-      ]
-    },
-    {
-      "title": "Alinto/sogo",
-      "url": "https://github.com/Alinto/sogo",
-      "description": "SOGo is a very fast and scalable modern collaboration suite (groupware). It offers calendaring, address book management, and a full-featured Webmail client along with resource sharing and permission handling. It also makes use of documented standards (IMAP, CalDAV, CardDAV, etc.) and thereby provides native connectivity (without plugins) to many…",
-      "language": "Objective-C",
-      "languageColor": "#438eff",
-      "stars": "2,205",
-      "forks": "348",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1088448?s=40&v=4",
-          "name": "cgx",
-          "url": "https://github.com/cgx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1616141?s=40&v=4",
-          "name": "extrafu",
-          "url": "https://github.com/extrafu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/58397619?s=40&v=4",
-          "name": "QHivert",
-          "url": "https://github.com/QHivert"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2700902?s=40&v=4",
-          "name": "WoodySlum",
-          "url": "https://github.com/WoodySlum"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2365261?s=40&v=4",
-          "name": "jraby",
-          "url": "https://github.com/jraby"
-        }
-      ]
-    },
-    {
-      "title": "google/GoogleUtilities",
-      "url": "https://github.com/google/GoogleUtilities",
-      "description": "",
-      "language": "Objective-C",
-      "languageColor": "#438eff",
-      "stars": "138",
-      "forks": "87",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/73870?s=40&v=4",
-          "name": "paulb777",
-          "url": "https://github.com/paulb777"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36927374?s=40&v=4",
-          "name": "ncooke3",
-          "url": "https://github.com/ncooke3"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1841926?s=40&v=4",
-          "name": "maksymmalyhin",
-          "url": "https://github.com/maksymmalyhin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1097316?s=40&v=4",
-          "name": "ryanwilson",
-          "url": "https://github.com/ryanwilson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3010484?s=40&v=4",
-          "name": "andrewheard",
-          "url": "https://github.com/andrewheard"
-        }
-      ]
-    },
-    {
-      "title": "darlinghq/darling",
-      "url": "https://github.com/darlinghq/darling",
-      "description": "Darwin/macOS emulation layer for Linux",
-      "language": "Objective-C",
-      "languageColor": "#438eff",
-      "stars": "14,143",
-      "forks": "616",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/878801?s=40&v=4",
-          "name": "LubosD",
-          "url": "https://github.com/LubosD"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/95209?s=40&v=4",
-          "name": "cristim",
-          "url": "https://github.com/cristim"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11756574?s=40&v=4",
-          "name": "facekapow",
-          "url": "https://github.com/facekapow"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3105794?s=40&v=4",
-          "name": "CuriousTommy",
-          "url": "https://github.com/CuriousTommy"
+          "avatar": "https://avatars.githubusercontent.com/u/1946610?s=40&v=4",
+          "name": "segiddins",
+          "url": "https://github.com/segiddins"
         }
       ]
     }

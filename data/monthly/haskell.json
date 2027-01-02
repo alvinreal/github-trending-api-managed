@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Monthly Trending",
   "description": "Monthly Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "simplex-chat/simplex-chat",
@@ -10,8 +10,8 @@
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "19,987",
-      "forks": "1,293",
+      "stars": "19,989",
+      "forks": "1,295",
       "addStars": "244",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Dockerfile linter, validate inline bash, written in Haskell",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "12,641",
+      "stars": "12,644",
       "forks": "537",
       "addStars": "98",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "40,707",
-      "forks": "2,019",
+      "stars": "40,714",
+      "forks": "2,020",
       "addStars": "336",
       "contributors": [
         {
@@ -117,7 +117,7 @@
       "language": "Haskell",
       "languageColor": "#5e5086",
       "stars": "2,337",
-      "forks": "97",
+      "forks": "98",
       "addStars": "180",
       "contributors": [
         {
@@ -180,7 +180,7 @@
       "description": "The core component that is used to participate in a Cardano decentralised blockchain.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "3,171",
+      "stars": "3,170",
       "forks": "760",
       "addStars": "2",
       "contributors": [
@@ -240,43 +240,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/154037463?s=40&v=4",
           "name": "Rulas25",
           "url": "https://github.com/Rulas25"
-        }
-      ]
-    },
-    {
-      "title": "jgm/pandoc",
-      "url": "https://github.com/jgm/pandoc",
-      "description": "Universal markup converter",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": "47,470",
-      "forks": "4,104",
-      "addStars": "510",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3044?s=40&v=4",
-          "name": "jgm",
-          "url": "https://github.com/jgm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/507994?s=40&v=4",
-          "name": "tarleb",
-          "url": "https://github.com/tarleb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/835121?s=40&v=4",
-          "name": "jkr",
-          "url": "https://github.com/jkr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1216657?s=40&v=4",
-          "name": "mpickering",
-          "url": "https://github.com/mpickering"
         }
       ]
     },
@@ -355,12 +318,49 @@
       ]
     },
     {
+      "title": "jgm/pandoc",
+      "url": "https://github.com/jgm/pandoc",
+      "description": "Universal markup converter",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "47,473",
+      "forks": "4,103",
+      "addStars": "510",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3044?s=40&v=4",
+          "name": "jgm",
+          "url": "https://github.com/jgm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/507994?s=40&v=4",
+          "name": "tarleb",
+          "url": "https://github.com/tarleb"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/835121?s=40&v=4",
+          "name": "jkr",
+          "url": "https://github.com/jkr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1216657?s=40&v=4",
+          "name": "mpickering",
+          "url": "https://github.com/mpickering"
+        }
+      ]
+    },
+    {
       "title": "purescript/purescript",
       "url": "https://github.com/purescript/purescript",
       "description": "A strongly-typed language that compiles to JavaScript",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "8,943",
+      "stars": "8,944",
       "forks": "578",
       "addStars": "13",
       "contributors": [

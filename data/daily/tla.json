@@ -2,39 +2,6 @@
   "title": "GitHub Tla Languages Daily Trending",
   "description": "Daily Trending of Tla Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
-  "items": [
-    {
-      "title": "aidenybai/tla-ts",
-      "url": "https://github.com/aidenybai/tla-ts",
-      "description": "Formally verified TypeScript",
-      "language": "TLA",
-      "languageColor": "#4b0079",
-      "stars": "1,666",
-      "forks": "58",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38025074?s=40&v=4",
-          "name": "aidenybai",
-          "url": "https://github.com/aidenybai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/941075?s=40&v=4",
-          "name": "luisrudge",
-          "url": "https://github.com/luisrudge"
-        }
-      ]
-    }
-  ]
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
+  "items": []
 }

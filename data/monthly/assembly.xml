@@ -3,7 +3,7 @@
     <title>GitHub Assembly Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Assembly Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>aws/aws-lc</title>
       <link>https://github.com/aws/aws-lc</link>
@@ -49,8 +49,8 @@
       <guid>https://github.com/openhwfoundation/cva6</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>3,274</stars>
-      <forks>1,098</forks>
+      <stars>3,275</stars>
+      <forks>1,099</forks>
       <addStars>54</addStars>
       <contributors>
         <contributor>
@@ -88,7 +88,7 @@
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
       <stars>435</stars>
-      <forks>238</forks>
+      <forks>239</forks>
       <addStars>13</addStars>
       <contributors>
         <contributor>
@@ -110,6 +110,44 @@
           <avatar>https://avatars.githubusercontent.com/u/1070920?s=40&amp;v=4</avatar>
           <name>sbinet</name>
           <url>https://github.com/sbinet</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>BLAKE3-team/BLAKE3</title>
+      <link>https://github.com/BLAKE3-team/BLAKE3</link>
+      <description>the official Rust and C implementations of the BLAKE3 cryptographic hash function</description>
+      <guid>https://github.com/BLAKE3-team/BLAKE3</guid>
+      <language>Assembly</language>
+      <languageColor>#6E4C13</languageColor>
+      <stars>6,604</stars>
+      <forks>511</forks>
+      <addStars>74</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/860932?s=40&amp;v=4</avatar>
+          <name>oconnor663</name>
+          <url>https://github.com/oconnor663</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1407263?s=40&amp;v=4</avatar>
+          <name>sneves</name>
+          <url>https://github.com/sneves</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3204810?s=40&amp;v=4</avatar>
+          <name>veorq</name>
+          <url>https://github.com/veorq</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5796962?s=40&amp;v=4</avatar>
+          <name>BurningEnlightenment</name>
+          <url>https://github.com/BurningEnlightenment</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13936020?s=40&amp;v=4</avatar>
+          <name>mkrupcale</name>
+          <url>https://github.com/mkrupcale</url>
         </contributor>
       </contributors>
     </item>
@@ -180,40 +218,40 @@
       </contributors>
     </item>
     <item>
-      <title>BLAKE3-team/BLAKE3</title>
-      <link>https://github.com/BLAKE3-team/BLAKE3</link>
-      <description>the official Rust and C implementations of the BLAKE3 cryptographic hash function</description>
-      <guid>https://github.com/BLAKE3-team/BLAKE3</guid>
+      <title>fdemusso/OpenCarin</title>
+      <link>https://github.com/fdemusso/OpenCarin</link>
+      <description>Open-source reverse-engineering and map compilation toolkit for Philips/VDO CARiN navigation databases (BMW MK3/MK4, Renault, VDO Dayton)</description>
+      <guid>https://github.com/fdemusso/OpenCarin</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>6,604</stars>
-      <forks>511</forks>
-      <addStars>74</addStars>
+      <stars>21</stars>
+      <forks>5</forks>
+      <addStars>9</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/860932?s=40&amp;v=4</avatar>
-          <name>oconnor663</name>
-          <url>https://github.com/oconnor663</url>
+          <avatar>https://avatars.githubusercontent.com/u/88336744?s=40&amp;v=4</avatar>
+          <name>fdemusso</name>
+          <url>https://github.com/fdemusso</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1407263?s=40&amp;v=4</avatar>
-          <name>sneves</name>
-          <url>https://github.com/sneves</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3204810?s=40&amp;v=4</avatar>
-          <name>veorq</name>
-          <url>https://github.com/veorq</url>
+          <avatar>https://avatars.githubusercontent.com/u/1594644?s=40&amp;v=4</avatar>
+          <name>electricduck</name>
+          <url>https://github.com/electricduck</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5796962?s=40&amp;v=4</avatar>
-          <name>BurningEnlightenment</name>
-          <url>https://github.com/BurningEnlightenment</url>
+          <avatar>https://avatars.githubusercontent.com/u/67762807?s=40&amp;v=4</avatar>
+          <name>Tintom1</name>
+          <url>https://github.com/Tintom1</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13936020?s=40&amp;v=4</avatar>
-          <name>mkrupcale</name>
-          <url>https://github.com/mkrupcale</url>
+          <avatar>https://avatars.githubusercontent.com/u/3715013?s=40&amp;v=4</avatar>
+          <name>dmcallejo</name>
+          <url>https://github.com/dmcallejo</url>
         </contributor>
       </contributors>
     </item>
@@ -289,13 +327,51 @@
       </contributors>
     </item>
     <item>
+      <title>ebitengine/purego</title>
+      <link>https://github.com/ebitengine/purego</link>
+      <description>A library for calling C functions from Go without Cgo</description>
+      <guid>https://github.com/ebitengine/purego</guid>
+      <language>Assembly</language>
+      <languageColor>#6E4C13</languageColor>
+      <stars>4,227</stars>
+      <forks>152</forks>
+      <addStars>88</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10792661?s=40&amp;v=4</avatar>
+          <name>TotallyGamerJet</name>
+          <url>https://github.com/TotallyGamerJet</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16950?s=40&amp;v=4</avatar>
+          <name>hajimehoshi</name>
+          <url>https://github.com/hajimehoshi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3747816?s=40&amp;v=4</avatar>
+          <name>qmuntal</name>
+          <url>https://github.com/qmuntal</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20224954?s=40&amp;v=4</avatar>
+          <name>gdams</name>
+          <url>https://github.com/gdams</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>pret/pokecrystal</title>
       <link>https://github.com/pret/pokecrystal</link>
       <description>Disassembly of Pokémon Crystal</description>
       <guid>https://github.com/pret/pokecrystal</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>2,587</stars>
+      <stars>2,588</stars>
       <forks>1,021</forks>
       <addStars>29</addStars>
       <contributors>
@@ -323,44 +399,6 @@
           <avatar>https://avatars.githubusercontent.com/u/1895773?s=40&amp;v=4</avatar>
           <name>PikalaxALT</name>
           <url>https://github.com/PikalaxALT</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>ebitengine/purego</title>
-      <link>https://github.com/ebitengine/purego</link>
-      <description>A library for calling C functions from Go without Cgo</description>
-      <guid>https://github.com/ebitengine/purego</guid>
-      <language>Assembly</language>
-      <languageColor>#6E4C13</languageColor>
-      <stars>4,227</stars>
-      <forks>151</forks>
-      <addStars>88</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10792661?s=40&amp;v=4</avatar>
-          <name>TotallyGamerJet</name>
-          <url>https://github.com/TotallyGamerJet</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16950?s=40&amp;v=4</avatar>
-          <name>hajimehoshi</name>
-          <url>https://github.com/hajimehoshi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3747816?s=40&amp;v=4</avatar>
-          <name>qmuntal</name>
-          <url>https://github.com/qmuntal</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20224954?s=40&amp;v=4</avatar>
-          <name>gdams</name>
-          <url>https://github.com/gdams</url>
         </contributor>
       </contributors>
     </item>
@@ -479,44 +517,6 @@
       </contributors>
     </item>
     <item>
-      <title>ThirteenAG/GTAIV.EFLC.FusionFix</title>
-      <link>https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix</link>
-      <description>This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition</description>
-      <guid>https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix</guid>
-      <language>Assembly</language>
-      <languageColor>#6E4C13</languageColor>
-      <stars>3,897</stars>
-      <forks>146</forks>
-      <addStars>189</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4904157?s=40&amp;v=4</avatar>
-          <name>ThirteenAG</name>
-          <url>https://github.com/ThirteenAG</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/133570309?s=40&amp;v=4</avatar>
-          <name>1heart2</name>
-          <url>https://github.com/1heart2</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/26576858?s=40&amp;v=4</avatar>
-          <name>MagicAl6244225</name>
-          <url>https://github.com/MagicAl6244225</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/133058741?s=40&amp;v=4</avatar>
-          <name>Parallellines0451</name>
-          <url>https://github.com/Parallellines0451</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/41953894?s=40&amp;v=4</avatar>
-          <name>sTc2201</name>
-          <url>https://github.com/sTc2201</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>hiteshchoudhary/open-source-contribution</title>
       <link>https://github.com/hiteshchoudhary/open-source-contribution</link>
       <description>A repo to contribute in open source via README only. A dream repo for open source beginner</description>
@@ -551,6 +551,44 @@
           <avatar>https://avatars.githubusercontent.com/u/84187671?s=40&amp;v=4</avatar>
           <name>You218</name>
           <url>https://github.com/You218</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>ThirteenAG/GTAIV.EFLC.FusionFix</title>
+      <link>https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix</link>
+      <description>This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition</description>
+      <guid>https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix</guid>
+      <language>Assembly</language>
+      <languageColor>#6E4C13</languageColor>
+      <stars>3,899</stars>
+      <forks>146</forks>
+      <addStars>189</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4904157?s=40&amp;v=4</avatar>
+          <name>ThirteenAG</name>
+          <url>https://github.com/ThirteenAG</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/133570309?s=40&amp;v=4</avatar>
+          <name>1heart2</name>
+          <url>https://github.com/1heart2</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/26576858?s=40&amp;v=4</avatar>
+          <name>MagicAl6244225</name>
+          <url>https://github.com/MagicAl6244225</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/133058741?s=40&amp;v=4</avatar>
+          <name>Parallellines0451</name>
+          <url>https://github.com/Parallellines0451</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/41953894?s=40&amp;v=4</avatar>
+          <name>sTc2201</name>
+          <url>https://github.com/sTc2201</url>
         </contributor>
       </contributors>
     </item>

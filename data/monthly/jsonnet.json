@@ -2,7 +2,7 @@
   "title": "GitHub Jsonnet Languages Monthly Trending",
   "description": "Monthly Trending of Jsonnet Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "argoproj/argocd-example-apps",
@@ -11,7 +11,7 @@
       "language": "Jsonnet",
       "languageColor": "#0064bd",
       "stars": "2,224",
-      "forks": "10,757",
+      "forks": "10,759",
       "addStars": "16",
       "contributors": [
         {
@@ -74,38 +74,6 @@
       ]
     },
     {
-      "title": "google/jsonnet",
-      "url": "https://github.com/google/jsonnet",
-      "description": "Jsonnet - The data templating language",
-      "language": "Jsonnet",
-      "languageColor": "#0064bd",
-      "stars": "7,615",
-      "forks": "491",
-      "addStars": "14",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/168158?s=40&v=4",
-          "name": "sparkprime",
-          "url": "https://github.com/sparkprime"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/115749?s=40&v=4",
-          "name": "johnbartholomew",
-          "url": "https://github.com/johnbartholomew"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/683828?s=40&v=4",
-          "name": "sbarzowski",
-          "url": "https://github.com/sbarzowski"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5283042?s=40&v=4",
-          "name": "davidzchen",
-          "url": "https://github.com/davidzchen"
-        }
-      ]
-    },
-    {
       "title": "prometheus-operator/kube-prometheus",
       "url": "https://github.com/prometheus-operator/kube-prometheus",
       "description": "Use Prometheus to monitor Kubernetes and applications running on Kubernetes",
@@ -134,6 +102,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/85787986?s=40&v=4",
           "name": "prom-op-bot",
           "url": "https://github.com/prom-op-bot"
+        }
+      ]
+    },
+    {
+      "title": "google/jsonnet",
+      "url": "https://github.com/google/jsonnet",
+      "description": "Jsonnet - The data templating language",
+      "language": "Jsonnet",
+      "languageColor": "#0064bd",
+      "stars": "7,615",
+      "forks": "491",
+      "addStars": "14",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/168158?s=40&v=4",
+          "name": "sparkprime",
+          "url": "https://github.com/sparkprime"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/115749?s=40&v=4",
+          "name": "johnbartholomew",
+          "url": "https://github.com/johnbartholomew"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/683828?s=40&v=4",
+          "name": "sbarzowski",
+          "url": "https://github.com/sbarzowski"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5283042?s=40&v=4",
+          "name": "davidzchen",
+          "url": "https://github.com/davidzchen"
         }
       ]
     }

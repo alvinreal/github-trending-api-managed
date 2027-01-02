@@ -3,7 +3,7 @@
     <title>GitHub Cuda Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Cuda Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>karpathy/llm.c</title>
       <link>https://github.com/karpathy/llm.c</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/karpathy/llm.c</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>31,844</stars>
+      <stars>31,846</stars>
       <forks>3,883</forks>
       <addStars>287</addStars>
       <contributors>
@@ -49,8 +49,8 @@
       <guid>https://github.com/flashinfer-ai/flashinfer</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>7,216</stars>
-      <forks>2,099</forks>
+      <stars>7,219</stars>
+      <forks>2,101</forks>
       <addStars>178</addStars>
       <contributors>
         <contributor>
@@ -157,6 +157,39 @@
       </contributors>
     </item>
     <item>
+      <title>NVIDIA/cuCollections</title>
+      <link>https://github.com/NVIDIA/cuCollections</link>
+      <description/>
+      <guid>https://github.com/NVIDIA/cuCollections</guid>
+      <language>Cuda</language>
+      <languageColor>#3A4E3A</languageColor>
+      <stars>682</stars>
+      <forks>126</forks>
+      <addStars>3</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12716979?s=40&amp;v=4</avatar>
+          <name>PointKernel</name>
+          <url>https://github.com/PointKernel</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/15221289?s=40&amp;v=4</avatar>
+          <name>jrhemstad</name>
+          <url>https://github.com/jrhemstad</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2955913?s=40&amp;v=4</avatar>
+          <name>sleeepyjack</name>
+          <url>https://github.com/sleeepyjack</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/215756?s=40&amp;v=4</avatar>
+          <name>robertmaynard</name>
+          <url>https://github.com/robertmaynard</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>deepseek-ai/DeepEP</title>
       <link>https://github.com/deepseek-ai/DeepEP</link>
       <description>DeepEP: an efficient expert-parallel communication library</description>
@@ -164,7 +197,7 @@
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
       <stars>10,568</stars>
-      <forks>1,603</forks>
+      <forks>1,604</forks>
       <addStars>91</addStars>
       <contributors>
         <contributor>
@@ -191,44 +224,6 @@
           <avatar>https://avatars.githubusercontent.com/u/37924463?s=40&amp;v=4</avatar>
           <name>polarstormx</name>
           <url>https://github.com/polarstormx</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>thu-ml/SageAttention</title>
-      <link>https://github.com/thu-ml/SageAttention</link>
-      <description>[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models.</description>
-      <guid>https://github.com/thu-ml/SageAttention</guid>
-      <language>Cuda</language>
-      <languageColor>#3A4E3A</languageColor>
-      <stars>4,064</stars>
-      <forks>595</forks>
-      <addStars>38</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59364182?s=40&amp;v=4</avatar>
-          <name>jt-zhang</name>
-          <url>https://github.com/jt-zhang</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/110245937?s=40&amp;v=4</avatar>
-          <name>jason-huang03</name>
-          <url>https://github.com/jason-huang03</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/38180676?s=40&amp;v=4</avatar>
-          <name>whx1003</name>
-          <url>https://github.com/whx1003</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/37583905?s=40&amp;v=4</avatar>
-          <name>XiaomingXu1995</name>
-          <url>https://github.com/XiaomingXu1995</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2712115?s=40&amp;v=4</avatar>
-          <name>guilhermeleobas</name>
-          <url>https://github.com/guilhermeleobas</url>
         </contributor>
       </contributors>
     </item>

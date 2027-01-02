@@ -3,7 +3,7 @@
     <title>GitHub Shell Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Shell Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>wondelai/skills</title>
       <link>https://github.com/wondelai/skills</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/wondelai/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>5,144</stars>
-      <forks>455</forks>
+      <stars>5,171</stars>
+      <forks>456</forks>
       <addStars>1,111</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/Donchitos/Claude-Code-Game-Studios</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>45,500</stars>
-      <forks>6,095</forks>
+      <stars>45,549</stars>
+      <forks>6,106</forks>
       <addStars>1,064</addStars>
       <contributors>
         <contributor>
@@ -67,8 +67,8 @@
       <guid>https://github.com/mattpocock/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>365,272</stars>
-      <forks>30,878</forks>
+      <stars>365,652</stars>
+      <forks>30,908</forks>
       <addStars>7,615</addStars>
       <contributors>
         <contributor>
@@ -89,52 +89,14 @@
       </contributors>
     </item>
     <item>
-      <title>nvm-sh/nvm</title>
-      <link>https://github.com/nvm-sh/nvm</link>
-      <description>Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.</description>
-      <guid>https://github.com/nvm-sh/nvm</guid>
-      <language>Shell</language>
-      <languageColor>#89e051</languageColor>
-      <stars>96,915</stars>
-      <forks>10,725</forks>
-      <addStars>262</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/45469?s=40&amp;v=4</avatar>
-          <name>ljharb</name>
-          <url>https://github.com/ljharb</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3691490?s=40&amp;v=4</avatar>
-          <name>PeterDaveHello</name>
-          <url>https://github.com/PeterDaveHello</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/89353?s=40&amp;v=4</avatar>
-          <name>creationix</name>
-          <url>https://github.com/creationix</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/351038?s=40&amp;v=4</avatar>
-          <name>koenpunt</name>
-          <url>https://github.com/koenpunt</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2123375?s=40&amp;v=4</avatar>
-          <name>lukechilds</name>
-          <url>https://github.com/lukechilds</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>EpicGames/unreal-engine-skills-for-claude-code-plugin</title>
       <link>https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin</link>
       <description/>
       <guid>https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>2,320</stars>
-      <forks>272</forks>
+      <stars>2,321</stars>
+      <forks>273</forks>
       <addStars>66</addStars>
       <contributors>
         <contributor>
@@ -160,112 +122,13 @@
       </contributors>
     </item>
     <item>
-      <title>Marker284/yandex-station-extended</title>
-      <link>https://github.com/Marker284/yandex-station-extended</link>
-      <description/>
-      <guid>https://github.com/Marker284/yandex-station-extended</guid>
-      <language>Shell</language>
-      <languageColor>#89e051</languageColor>
-      <stars>1,441</stars>
-      <forks>191</forks>
-      <addStars>86</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/73433822?s=40&amp;v=4</avatar>
-          <name>Marker284</name>
-          <url>https://github.com/Marker284</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/53399258?s=40&amp;v=4</avatar>
-          <name>RandomTNT</name>
-          <url>https://github.com/RandomTNT</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6128858?s=40&amp;v=4</avatar>
-          <name>SHAREN</name>
-          <url>https://github.com/SHAREN</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>armbian/build</title>
-      <link>https://github.com/armbian/build</link>
-      <description>The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers.</description>
-      <guid>https://github.com/armbian/build</guid>
-      <language>Shell</language>
-      <languageColor>#89e051</languageColor>
-      <stars>5,638</stars>
-      <forks>3,357</forks>
-      <addStars>23</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6281704?s=40&amp;v=4</avatar>
-          <name>igorpecovnik</name>
-          <url>https://github.com/igorpecovnik</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/639959?s=40&amp;v=4</avatar>
-          <name>rpardini</name>
-          <url>https://github.com/rpardini</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/14262690?s=40&amp;v=4</avatar>
-          <name>zador-blood-stained</name>
-          <url>https://github.com/zador-blood-stained</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3305006?s=40&amp;v=4</avatar>
-          <name>EvilOlaf</name>
-          <url>https://github.com/EvilOlaf</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9724344?s=40&amp;v=4</avatar>
-          <name>martinayotte</name>
-          <url>https://github.com/martinayotte</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>yetone/alma-releases</title>
-      <link>https://github.com/yetone/alma-releases</link>
-      <description/>
-      <guid>https://github.com/yetone/alma-releases</guid>
-      <language>Shell</language>
-      <languageColor>#89e051</languageColor>
-      <stars>878</stars>
-      <forks>31</forks>
-      <addStars>51</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1206493?s=40&amp;v=4</avatar>
-          <name>yetone</name>
-          <url>https://github.com/yetone</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/65483435?s=40&amp;v=4</avatar>
-          <name>reneleonhardt</name>
-          <url>https://github.com/reneleonhardt</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>pi-hole/pi-hole</title>
       <link>https://github.com/pi-hole/pi-hole</link>
       <description>A black hole for Internet advertisements</description>
       <guid>https://github.com/pi-hole/pi-hole</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>63,234</stars>
+      <stars>63,248</stars>
       <forks>3,452</forks>
       <addStars>214</addStars>
       <contributors>
@@ -297,25 +160,129 @@
       </contributors>
     </item>
     <item>
-      <title>wolfi-dev/os</title>
-      <link>https://github.com/wolfi-dev/os</link>
-      <description>Main package repository for production Wolfi images</description>
-      <guid>https://github.com/wolfi-dev/os</guid>
+      <title>nvm-sh/nvm</title>
+      <link>https://github.com/nvm-sh/nvm</link>
+      <description>Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.</description>
+      <guid>https://github.com/nvm-sh/nvm</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>1,332</stars>
-      <forks>465</forks>
-      <addStars>4</addStars>
+      <stars>96,915</stars>
+      <forks>10,726</forks>
+      <addStars>262</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/121097084?s=40&amp;v=4</avatar>
-          <name>wolfi-bot</name>
-          <url>https://github.com/wolfi-bot</url>
+          <avatar>https://avatars.githubusercontent.com/u/45469?s=40&amp;v=4</avatar>
+          <name>ljharb</name>
+          <url>https://github.com/ljharb</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1015125?s=40&amp;v=4</avatar>
-          <name>ajayk</name>
-          <url>https://github.com/ajayk</url>
+          <avatar>https://avatars.githubusercontent.com/u/3691490?s=40&amp;v=4</avatar>
+          <name>PeterDaveHello</name>
+          <url>https://github.com/PeterDaveHello</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/89353?s=40&amp;v=4</avatar>
+          <name>creationix</name>
+          <url>https://github.com/creationix</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/351038?s=40&amp;v=4</avatar>
+          <name>koenpunt</name>
+          <url>https://github.com/koenpunt</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2123375?s=40&amp;v=4</avatar>
+          <name>lukechilds</name>
+          <url>https://github.com/lukechilds</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>Marker284/yandex-station-extended</title>
+      <link>https://github.com/Marker284/yandex-station-extended</link>
+      <description/>
+      <guid>https://github.com/Marker284/yandex-station-extended</guid>
+      <language>Shell</language>
+      <languageColor>#89e051</languageColor>
+      <stars>1,443</stars>
+      <forks>191</forks>
+      <addStars>86</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/73433822?s=40&amp;v=4</avatar>
+          <name>Marker284</name>
+          <url>https://github.com/Marker284</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/53399258?s=40&amp;v=4</avatar>
+          <name>RandomTNT</name>
+          <url>https://github.com/RandomTNT</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6128858?s=40&amp;v=4</avatar>
+          <name>SHAREN</name>
+          <url>https://github.com/SHAREN</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>assafdori/bypass-mdm</title>
+      <link>https://github.com/assafdori/bypass-mdm</link>
+      <description>Bypass MDM Setup for MacOS, up to MacOS Golden Gate.</description>
+      <guid>https://github.com/assafdori/bypass-mdm</guid>
+      <language>Shell</language>
+      <languageColor>#89e051</languageColor>
+      <stars>2,858</stars>
+      <forks>646</forks>
+      <addStars>75</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/83507910?s=40&amp;v=4</avatar>
+          <name>assafdori</name>
+          <url>https://github.com/assafdori</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>ophub/amlogic-s9xxx-armbian</title>
+      <link>https://github.com/ophub/amlogic-s9xxx-armbian</link>
+      <description>Supports running Armbian on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc.</description>
+      <guid>https://github.com/ophub/amlogic-s9xxx-armbian</guid>
+      <language>Shell</language>
+      <languageColor>#89e051</languageColor>
+      <stars>10,521</stars>
+      <forks>3,337</forks>
+      <addStars>32</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/68696949?s=40&amp;v=4</avatar>
+          <name>ophub</name>
+          <url>https://github.com/ophub</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25471437?s=40&amp;v=4</avatar>
+          <name>13584452567</name>
+          <url>https://github.com/13584452567</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5279290?s=40&amp;v=4</avatar>
+          <name>dy008</name>
+          <url>https://github.com/dy008</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/104582100?s=40&amp;v=4</avatar>
+          <name>livelier</name>
+          <url>https://github.com/livelier</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/170060165?s=40&amp;v=4</avatar>
+          <name>andyfanybo</name>
+          <url>https://github.com/andyfanybo</url>
         </contributor>
       </contributors>
     </item>
@@ -326,8 +293,8 @@
       <guid>https://github.com/obra/superpowers</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>347,112</stars>
-      <forks>30,761</forks>
+      <stars>347,227</stars>
+      <forks>30,772</forks>
       <addStars>3,563</addStars>
       <contributors>
         <contributor>
@@ -354,6 +321,110 @@
           <avatar>https://avatars.githubusercontent.com/u/19286898?s=40&amp;v=4</avatar>
           <name>arimu1</name>
           <url>https://github.com/arimu1</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>ClickHouse/ClickBench</title>
+      <link>https://github.com/ClickHouse/ClickBench</link>
+      <description>ClickBench: a Benchmark For Analytical Databases</description>
+      <guid>https://github.com/ClickHouse/ClickBench</guid>
+      <language>Shell</language>
+      <languageColor>#89e051</languageColor>
+      <stars>1,206</stars>
+      <forks>368</forks>
+      <addStars>6</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/18581488?s=40&amp;v=4</avatar>
+          <name>alexey-milovidov</name>
+          <url>https://github.com/alexey-milovidov</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/100446237?s=40&amp;v=4</avatar>
+          <name>rschu1ze</name>
+          <url>https://github.com/rschu1ze</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/342581467?s=40&amp;v=4</avatar>
+          <name>Techpriester</name>
+          <url>https://github.com/Techpriester</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>ohmyzsh/ohmyzsh</title>
+      <link>https://github.com/ohmyzsh/ohmyzsh</link>
+      <description>🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.</description>
+      <guid>https://github.com/ohmyzsh/ohmyzsh</guid>
+      <language>Shell</language>
+      <languageColor>#89e051</languageColor>
+      <stars>191,943</stars>
+      <forks>26,474</forks>
+      <addStars>344</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1441704?s=40&amp;v=4</avatar>
+          <name>mcornella</name>
+          <url>https://github.com/mcornella</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/257?s=40&amp;v=4</avatar>
+          <name>robbyrussell</name>
+          <url>https://github.com/robbyrussell</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/66907184?s=40&amp;v=4</avatar>
+          <name>carlosala</name>
+          <url>https://github.com/carlosala</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2618447?s=40&amp;v=4</avatar>
+          <name>apjanke</name>
+          <url>https://github.com/apjanke</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>AOSC-Dev/aosc-os-abbs</title>
+      <link>https://github.com/AOSC-Dev/aosc-os-abbs</link>
+      <description>ABBS/ACBS tree for AOSC OS package metadata, build configuration, scripts, and patches</description>
+      <guid>https://github.com/AOSC-Dev/aosc-os-abbs</guid>
+      <language>Shell</language>
+      <languageColor>#89e051</languageColor>
+      <stars>194</stars>
+      <forks>165</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5006263?s=40&amp;v=4</avatar>
+          <name>MingcongBai</name>
+          <url>https://github.com/MingcongBai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19554922?s=40&amp;v=4</avatar>
+          <name>eatradish</name>
+          <url>https://github.com/eatradish</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/153448459?s=40&amp;v=4</avatar>
+          <name>aosc-buildit-bot</name>
+          <url>https://github.com/aosc-buildit-bot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6829345?s=40&amp;v=4</avatar>
+          <name>liushuyu</name>
+          <url>https://github.com/liushuyu</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/62790279?s=40&amp;v=4</avatar>
+          <name>stydxm</name>
+          <url>https://github.com/stydxm</url>
         </contributor>
       </contributors>
     </item>

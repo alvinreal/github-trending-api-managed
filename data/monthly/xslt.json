@@ -2,7 +2,7 @@
   "title": "GitHub Xslt Languages Monthly Trending",
   "description": "Monthly Trending of Xslt Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "LOLBAS-Project/LOLBAS",
@@ -10,7 +10,7 @@
       "description": "Living Off The Land Binaries And Scripts - (LOLBins and LOLScripts)",
       "language": "XSLT",
       "languageColor": "#EB8CEB",
-      "stars": "9,107",
+      "stars": "9,108",
       "forks": "1,213",
       "addStars": "152",
       "contributors": [
@@ -48,7 +48,7 @@
       "language": "XSLT",
       "languageColor": "#EB8CEB",
       "stars": "536",
-      "forks": "260",
+      "forks": "261",
       "addStars": "35",
       "contributors": [
         {
@@ -75,38 +75,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "usnistgov/OSCAL",
-      "url": "https://github.com/usnistgov/OSCAL",
-      "description": "Open Security Controls Assessment Language (OSCAL)",
-      "language": "XSLT",
-      "languageColor": "#EB8CEB",
-      "stars": "996",
-      "forks": "270",
-      "addStars": "18",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1588228?s=40&v=4",
-          "name": "wendellpiez",
-          "url": "https://github.com/wendellpiez"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/94922603?s=40&v=4",
-          "name": "aj-stein-nist",
-          "url": "https://github.com/aj-stein-nist"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28259895?s=40&v=4",
-          "name": "brian-ruf",
-          "url": "https://github.com/brian-ruf"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/174642?s=40&v=4",
-          "name": "bradh",
-          "url": "https://github.com/bradh"
         }
       ]
     }

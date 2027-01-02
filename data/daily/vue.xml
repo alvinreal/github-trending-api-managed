@@ -3,73 +3,7 @@
     <title>GitHub Vue Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Vue Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
-    <item>
-      <title>lissy93/dashy</title>
-      <link>https://github.com/lissy93/dashy</link>
-      <description>🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!</description>
-      <guid>https://github.com/lissy93/dashy</guid>
-      <language>Vue</language>
-      <languageColor>#41b883</languageColor>
-      <stars>27,353</stars>
-      <forks>1,998</forks>
-      <addStars>13</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1862727?s=40&amp;v=4</avatar>
-          <name>lissy93</name>
-          <url>https://github.com/lissy93</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/87835202?s=40&amp;v=4</avatar>
-          <name>liss-bot</name>
-          <url>https://github.com/liss-bot</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/96661824?s=40&amp;v=4</avatar>
-          <name>CrazyWolf13</name>
-          <url>https://github.com/CrazyWolf13</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/220757921?s=40&amp;v=4</avatar>
-          <name>aspenyang</name>
-          <url>https://github.com/aspenyang</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>MoeKoeMusic/MoeKoeMusic</title>
-      <link>https://github.com/MoeKoeMusic/MoeKoeMusic</link>
-      <description>一款开源简洁高颜值的酷狗第三方客户端 An open-source, concise, and aesthetically pleasing third-party client for KuGou that supports Windows / macOS / Linux / Web</description>
-      <guid>https://github.com/MoeKoeMusic/MoeKoeMusic</guid>
-      <language>Vue</language>
-      <languageColor>#41b883</languageColor>
-      <stars>7,523</stars>
-      <forks>482</forks>
-      <addStars>10</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32321958?s=40&amp;v=4</avatar>
-          <name>iAJue</name>
-          <url>https://github.com/iAJue</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/127290936?s=40&amp;v=4</avatar>
-          <name>LateChan</name>
-          <url>https://github.com/LateChan</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/23579304?s=40&amp;v=4</avatar>
-          <name>Youngxj</name>
-          <url>https://github.com/Youngxj</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/209092336?s=40&amp;v=4</avatar>
-          <name>Yngu196</name>
-          <url>https://github.com/Yngu196</url>
-        </contributor>
-      </contributors>
-    </item>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>RikkaApps/websites</title>
       <link>https://github.com/RikkaApps/websites</link>
@@ -78,7 +12,7 @@
       <language>Vue</language>
       <languageColor>#41b883</languageColor>
       <stars>512</stars>
-      <forks>85,146</forks>
+      <forks>85,238</forks>
       <addStars>5</addStars>
       <contributors>
         <contributor>
@@ -109,46 +43,13 @@
       </contributors>
     </item>
     <item>
-      <title>CorentinTh/it-tools</title>
-      <link>https://github.com/CorentinTh/it-tools</link>
-      <description>Collection of handy online tools for developers, with great UX.</description>
-      <guid>https://github.com/CorentinTh/it-tools</guid>
-      <language>Vue</language>
-      <languageColor>#41b883</languageColor>
-      <stars>41,660</stars>
-      <forks>5,684</forks>
-      <addStars>8</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25065347?s=40&amp;v=4</avatar>
-          <name>CorentinTh</name>
-          <url>https://github.com/CorentinTh</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8972203?s=40&amp;v=4</avatar>
-          <name>cgoIT</name>
-          <url>https://github.com/cgoIT</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/29117330?s=40&amp;v=4</avatar>
-          <name>sharevb</name>
-          <url>https://github.com/sharevb</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/33938500?s=40&amp;v=4</avatar>
-          <name>marvin-j97</name>
-          <url>https://github.com/marvin-j97</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>FreeTubeApp/FreeTube</title>
       <link>https://github.com/FreeTubeApp/FreeTube</link>
       <description>An Open Source YouTube app for privacy</description>
       <guid>https://github.com/FreeTubeApp/FreeTube</guid>
       <language>Vue</language>
       <languageColor>#41b883</languageColor>
-      <stars>22,852</stars>
+      <stars>22,853</stars>
       <forks>1,682</forks>
       <addStars>12</addStars>
       <contributors>
@@ -175,108 +76,14 @@
       </contributors>
     </item>
     <item>
-      <title>serversideup/financial-freedom</title>
-      <link>https://github.com/serversideup/financial-freedom</link>
-      <description>🔥🔥🔥 An open source alternative to Mint, YNAB, and more. Stay on budget and build wealth without sacrificing your privacy.</description>
-      <guid>https://github.com/serversideup/financial-freedom</guid>
-      <language>Vue</language>
-      <languageColor>#41b883</languageColor>
-      <stars>2,947</stars>
-      <forks>217</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3174134?s=40&amp;v=4</avatar>
-          <name>jaydrogers</name>
-          <url>https://github.com/jaydrogers</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2365103?s=40&amp;v=4</avatar>
-          <name>danpastori</name>
-          <url>https://github.com/danpastori</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4140247?s=40&amp;v=4</avatar>
-          <name>luzpaz</name>
-          <url>https://github.com/luzpaz</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>zyronon/TypeWords</title>
-      <link>https://github.com/zyronon/TypeWords</link>
-      <description>Practice English, one strike, one step forward</description>
-      <guid>https://github.com/zyronon/TypeWords</guid>
-      <language>Vue</language>
-      <languageColor>#41b883</languageColor>
-      <stars>12,877</stars>
-      <forks>1,565</forks>
-      <addStars>6</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19986642?s=40&amp;v=4</avatar>
-          <name>zyronon</name>
-          <url>https://github.com/zyronon</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/152023695?s=40&amp;v=4</avatar>
-          <name>wysha-object</name>
-          <url>https://github.com/wysha-object</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/72185434?s=40&amp;v=4</avatar>
-          <name>SMGoro</name>
-          <url>https://github.com/SMGoro</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/189698611?s=40&amp;v=4</avatar>
-          <name>Muxy1108</name>
-          <url>https://github.com/Muxy1108</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/22068064?s=40&amp;v=4</avatar>
-          <name>hamburgerV</name>
-          <url>https://github.com/hamburgerV</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>aniyomiorg/aniyomi-website</title>
-      <link>https://github.com/aniyomiorg/aniyomi-website</link>
-      <description>website for aniyomi</description>
-      <guid>https://github.com/aniyomiorg/aniyomi-website</guid>
-      <language>Vue</language>
-      <languageColor>#41b883</languageColor>
-      <stars>243</stars>
-      <forks>1,310</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10836780?s=40&amp;v=4</avatar>
-          <name>Soitora</name>
-          <url>https://github.com/Soitora</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4098258?s=40&amp;v=4</avatar>
-          <name>arkon</name>
-          <url>https://github.com/arkon</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6576096?s=40&amp;v=4</avatar>
-          <name>ghostbear</name>
-          <url>https://github.com/ghostbear</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>docmirror/dev-sidecar</title>
       <link>https://github.com/docmirror/dev-sidecar</link>
       <description>开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速</description>
       <guid>https://github.com/docmirror/dev-sidecar</guid>
       <language>Vue</language>
       <languageColor>#41b883</languageColor>
-      <stars>25,729</stars>
-      <forks>3,111</forks>
+      <stars>25,736</stars>
+      <forks>3,112</forks>
       <addStars>26</addStars>
       <contributors>
         <contributor>
@@ -302,40 +109,129 @@
       </contributors>
     </item>
     <item>
-      <title>ruxailab/RUXAILAB</title>
-      <link>https://github.com/ruxailab/RUXAILAB</link>
-      <description>RUXAILAB - The Remote User eXperience Artificial Intelligence LAB</description>
-      <guid>https://github.com/ruxailab/RUXAILAB</guid>
+      <title>lissy93/dashy</title>
+      <link>https://github.com/lissy93/dashy</link>
+      <description>🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!</description>
+      <guid>https://github.com/lissy93/dashy</guid>
       <language>Vue</language>
       <languageColor>#41b883</languageColor>
-      <stars>212</stars>
-      <forks>444</forks>
-      <addStars>1</addStars>
+      <stars>27,356</stars>
+      <forks>1,998</forks>
+      <addStars>13</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/43211581?s=40&amp;v=4</avatar>
-          <name>KarinePistili</name>
-          <url>https://github.com/KarinePistili</url>
+          <avatar>https://avatars.githubusercontent.com/u/1862727?s=40&amp;v=4</avatar>
+          <name>lissy93</name>
+          <url>https://github.com/lissy93</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/128351990?s=40&amp;v=4</avatar>
-          <name>jvJUCA</name>
-          <url>https://github.com/jvJUCA</url>
+          <avatar>https://avatars.githubusercontent.com/u/87835202?s=40&amp;v=4</avatar>
+          <name>liss-bot</name>
+          <url>https://github.com/liss-bot</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7767051?s=40&amp;v=4</avatar>
-          <name>marcgc21</name>
-          <url>https://github.com/marcgc21</url>
+          <avatar>https://avatars.githubusercontent.com/u/96661824?s=40&amp;v=4</avatar>
+          <name>CrazyWolf13</name>
+          <url>https://github.com/CrazyWolf13</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/84098213?s=40&amp;v=4</avatar>
-          <name>JulioManoel</name>
-          <url>https://github.com/JulioManoel</url>
+          <avatar>https://avatars.githubusercontent.com/u/220757921?s=40&amp;v=4</avatar>
+          <name>aspenyang</name>
+          <url>https://github.com/aspenyang</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>meltano/hub</title>
+      <link>https://github.com/meltano/hub</link>
+      <description>The single source of truth for all Meltano plugins, including all available Singer Taps and Targets: https://hub.meltano.com</description>
+      <guid>https://github.com/meltano/hub</guid>
+      <language>Vue</language>
+      <languageColor>#41b883</languageColor>
+      <stars>66</stars>
+      <forks>111</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/27376735?s=40&amp;v=4</avatar>
+          <name>pnadolny13</name>
+          <url>https://github.com/pnadolny13</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/52574362?s=40&amp;v=4</avatar>
-          <name>leoruas</name>
-          <url>https://github.com/leoruas</url>
+          <avatar>https://avatars.githubusercontent.com/u/16805946?s=40&amp;v=4</avatar>
+          <name>edgarrmondragon</name>
+          <url>https://github.com/edgarrmondragon</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/60552974?s=40&amp;v=4</avatar>
+          <name>ReubenFrankel</name>
+          <url>https://github.com/ReubenFrankel</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/159434?s=40&amp;v=4</avatar>
+          <name>DouweM</name>
+          <url>https://github.com/DouweM</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>vuejs/docs</title>
+      <link>https://github.com/vuejs/docs</link>
+      <description>📄 Documentation for Vue 3</description>
+      <guid>https://github.com/vuejs/docs</guid>
+      <language>Vue</language>
+      <languageColor>#41b883</languageColor>
+      <stars>3,248</stars>
+      <forks>5,066</forks>
+      <addStars>2</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/499550?s=40&amp;v=4</avatar>
+          <name>yyx990803</name>
+          <url>https://github.com/yyx990803</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/65301168?s=40&amp;v=4</avatar>
+          <name>skirtles-code</name>
+          <url>https://github.com/skirtles-code</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/18719025?s=40&amp;v=4</avatar>
+          <name>NataliaTepluhina</name>
+          <url>https://github.com/NataliaTepluhina</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4836334?s=40&amp;v=4</avatar>
+          <name>bencodezen</name>
+          <url>https://github.com/bencodezen</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>OpenListTeam/OpenList-Desktop</title>
+      <link>https://github.com/OpenListTeam/OpenList-Desktop</link>
+      <description>A desktop application for OpenList</description>
+      <guid>https://github.com/OpenListTeam/OpenList-Desktop</guid>
+      <language>Vue</language>
+      <languageColor>#41b883</languageColor>
+      <stars>1,667</stars>
+      <forks>86</forks>
+      <addStars>4</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/96409857?s=40&amp;v=4</avatar>
+          <name>Kuingsmile</name>
+          <url>https://github.com/Kuingsmile</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/69945917?s=40&amp;v=4</avatar>
+          <name>Suyunmeng</name>
+          <url>https://github.com/Suyunmeng</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4</avatar>
+          <name>actions-user</name>
+          <url>https://github.com/actions-user</url>
         </contributor>
       </contributors>
     </item>
@@ -346,7 +242,7 @@
       <guid>https://github.com/tranxuanthang/lrcget</guid>
       <language>Vue</language>
       <languageColor>#41b883</languageColor>
-      <stars>3,527</stars>
+      <stars>3,528</stars>
       <forks>141</forks>
       <addStars>6</addStars>
       <contributors>
@@ -378,78 +274,63 @@
       </contributors>
     </item>
     <item>
-      <title>primefaces/primevue</title>
-      <link>https://github.com/primefaces/primevue</link>
-      <description>Next Generation Vue UI Component Library</description>
-      <guid>https://github.com/primefaces/primevue</guid>
+      <title>vueComponent/ant-design-vue</title>
+      <link>https://github.com/vueComponent/ant-design-vue</link>
+      <description>🌈 An enterprise-class UI components based on Ant Design and Vue. 🐜</description>
+      <guid>https://github.com/vueComponent/ant-design-vue</guid>
       <language>Vue</language>
       <languageColor>#41b883</languageColor>
-      <stars>14,442</stars>
-      <forks>1,794</forks>
-      <addStars>2</addStars>
+      <stars>21,776</stars>
+      <forks>3,881</forks>
+      <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32294991?s=40&amp;v=4</avatar>
-          <name>tugcekucukoglu</name>
-          <url>https://github.com/tugcekucukoglu</url>
+          <avatar>https://avatars.githubusercontent.com/u/6937879?s=40&amp;v=4</avatar>
+          <name>tangjinzhou</name>
+          <url>https://github.com/tangjinzhou</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/686247?s=40&amp;v=4</avatar>
-          <name>cagataycivici</name>
-          <url>https://github.com/cagataycivici</url>
+          <avatar>https://avatars.githubusercontent.com/u/4122593?s=40&amp;v=4</avatar>
+          <name>wangxueliang</name>
+          <url>https://github.com/wangxueliang</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11868120?s=40&amp;v=4</avatar>
-          <name>mertsincan</name>
-          <url>https://github.com/mertsincan</url>
+          <avatar>https://avatars.githubusercontent.com/u/31695475?s=40&amp;v=4</avatar>
+          <name>Amour1688</name>
+          <url>https://github.com/Amour1688</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/45143524?s=40&amp;v=4</avatar>
-          <name>bahadirsofuoglu</name>
-          <url>https://github.com/bahadirsofuoglu</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19997575?s=40&amp;v=4</avatar>
-          <name>yigitfindikli</name>
-          <url>https://github.com/yigitfindikli</url>
+          <avatar>https://avatars.githubusercontent.com/u/8555127?s=40&amp;v=4</avatar>
+          <name>zkwolf</name>
+          <url>https://github.com/zkwolf</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>inovector/mixpost</title>
-      <link>https://github.com/inovector/mixpost</link>
-      <description>Open source, self-hosted social media management and scheduler. Publish to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server.</description>
-      <guid>https://github.com/inovector/mixpost</guid>
+      <title>aniyomiorg/aniyomi-website</title>
+      <link>https://github.com/aniyomiorg/aniyomi-website</link>
+      <description>website for aniyomi</description>
+      <guid>https://github.com/aniyomiorg/aniyomi-website</guid>
       <language>Vue</language>
       <languageColor>#41b883</languageColor>
-      <stars>4,111</stars>
-      <forks>629</forks>
-      <addStars>6</addStars>
+      <stars>243</stars>
+      <forks>1,310</forks>
+      <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3392129?s=40&amp;v=4</avatar>
-          <name>lao9s</name>
-          <url>https://github.com/lao9s</url>
+          <avatar>https://avatars.githubusercontent.com/u/10836780?s=40&amp;v=4</avatar>
+          <name>Soitora</name>
+          <url>https://github.com/Soitora</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/31407549?s=40&amp;v=4</avatar>
-          <name>taoufikmedouany</name>
-          <url>https://github.com/taoufikmedouany</url>
+          <avatar>https://avatars.githubusercontent.com/u/4098258?s=40&amp;v=4</avatar>
+          <name>arkon</name>
+          <url>https://github.com/arkon</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6324047?s=40&amp;v=4</avatar>
-          <name>uhlhosting</name>
-          <url>https://github.com/uhlhosting</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20880048?s=40&amp;v=4</avatar>
-          <name>nkfilis</name>
-          <url>https://github.com/nkfilis</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/204255766?s=40&amp;v=4</avatar>
-          <name>kirill-inovector</name>
-          <url>https://github.com/kirill-inovector</url>
+          <avatar>https://avatars.githubusercontent.com/u/6576096?s=40&amp;v=4</avatar>
+          <name>ghostbear</name>
+          <url>https://github.com/ghostbear</url>
         </contributor>
       </contributors>
     </item>
@@ -487,78 +368,78 @@
       </contributors>
     </item>
     <item>
-      <title>chaitin/xray</title>
-      <link>https://github.com/chaitin/xray</link>
-      <description>一款长亭自研的完善的安全评估工具，支持常见 web 安全问题扫描和自定义 poc | 使用之前务必先阅读文档</description>
-      <guid>https://github.com/chaitin/xray</guid>
+      <title>inovector/mixpost</title>
+      <link>https://github.com/inovector/mixpost</link>
+      <description>Open source, self-hosted social media management and scheduler. Publish to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server.</description>
+      <guid>https://github.com/inovector/mixpost</guid>
       <language>Vue</language>
       <languageColor>#41b883</languageColor>
-      <stars>11,828</stars>
-      <forks>1,871</forks>
-      <addStars>4</addStars>
+      <stars>4,112</stars>
+      <forks>629</forks>
+      <addStars>6</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4939404?s=40&amp;v=4</avatar>
-          <name>virusdefender</name>
-          <url>https://github.com/virusdefender</url>
+          <avatar>https://avatars.githubusercontent.com/u/3392129?s=40&amp;v=4</avatar>
+          <name>lao9s</name>
+          <url>https://github.com/lao9s</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20637881?s=40&amp;v=4</avatar>
-          <name>zema1</name>
-          <url>https://github.com/zema1</url>
+          <avatar>https://avatars.githubusercontent.com/u/31407549?s=40&amp;v=4</avatar>
+          <name>taoufikmedouany</name>
+          <url>https://github.com/taoufikmedouany</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/55220445?s=40&amp;v=4</avatar>
-          <name>smile-jpg</name>
-          <url>https://github.com/smile-jpg</url>
+          <avatar>https://avatars.githubusercontent.com/u/6324047?s=40&amp;v=4</avatar>
+          <name>uhlhosting</name>
+          <url>https://github.com/uhlhosting</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5711185?s=40&amp;v=4</avatar>
-          <name>phith0n</name>
-          <url>https://github.com/phith0n</url>
+          <avatar>https://avatars.githubusercontent.com/u/20880048?s=40&amp;v=4</avatar>
+          <name>nkfilis</name>
+          <url>https://github.com/nkfilis</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16130449?s=40&amp;v=4</avatar>
-          <name>harris2015</name>
-          <url>https://github.com/harris2015</url>
+          <avatar>https://avatars.githubusercontent.com/u/204255766?s=40&amp;v=4</avatar>
+          <name>kirill-inovector</name>
+          <url>https://github.com/kirill-inovector</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>advplyr/audiobookshelf-app</title>
-      <link>https://github.com/advplyr/audiobookshelf-app</link>
-      <description>Mobile application for Audiobookshelf</description>
-      <guid>https://github.com/advplyr/audiobookshelf-app</guid>
+      <title>markterence/discord-quest-completer</title>
+      <link>https://github.com/markterence/discord-quest-completer</link>
+      <description>A Windows desktop application to complete quests on Discord without installing the full actual games.</description>
+      <guid>https://github.com/markterence/discord-quest-completer</guid>
       <language>Vue</language>
       <languageColor>#41b883</languageColor>
-      <stars>2,906</stars>
-      <forks>551</forks>
-      <addStars>1</addStars>
+      <stars>1,074</stars>
+      <forks>106</forks>
+      <addStars>2</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/67830747?s=40&amp;v=4</avatar>
-          <name>advplyr</name>
-          <url>https://github.com/advplyr</url>
+          <avatar>https://avatars.githubusercontent.com/u/2003215?s=40&amp;v=4</avatar>
+          <name>markterence</name>
+          <url>https://github.com/markterence</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1143112?s=40&amp;v=4</avatar>
-          <name>ronaldheft</name>
-          <url>https://github.com/ronaldheft</url>
+          <avatar>https://avatars.githubusercontent.com/u/48086737?s=40&amp;v=4</avatar>
+          <name>adamhlt</name>
+          <url>https://github.com/adamhlt</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5686638?s=40&amp;v=4</avatar>
-          <name>nichwall</name>
-          <url>https://github.com/nichwall</url>
+          <avatar>https://avatars.githubusercontent.com/u/3268576?s=40&amp;v=4</avatar>
+          <name>jaredcat</name>
+          <url>https://github.com/jaredcat</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/176467594?s=40&amp;v=4</avatar>
-          <name>Cotignac</name>
-          <url>https://github.com/Cotignac</url>
+          <avatar>https://avatars.githubusercontent.com/u/83020021?s=40&amp;v=4</avatar>
+          <name>Clay990</name>
+          <url>https://github.com/Clay990</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/49640416?s=40&amp;v=4</avatar>
-          <name>rasmuslos</name>
-          <url>https://github.com/rasmuslos</url>
+          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
+          <name>cursoragent</name>
+          <url>https://github.com/cursoragent</url>
         </contributor>
       </contributors>
     </item>

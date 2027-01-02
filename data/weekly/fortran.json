@@ -2,7 +2,7 @@
   "title": "GitHub Fortran Languages Weekly Trending",
   "description": "Weekly Trending of Fortran Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "GEOS-ESM/MAPL",
@@ -111,6 +111,154 @@
       ]
     },
     {
+      "title": "Reference-LAPACK/lapack",
+      "url": "https://github.com/Reference-LAPACK/lapack",
+      "description": "LAPACK development repository",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": "1,936",
+      "forks": "542",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1789628?s=40&v=4",
+          "name": "langou",
+          "url": "https://github.com/langou"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/23096186?s=40&v=4",
+          "name": "ACSimon33",
+          "url": "https://github.com/ACSimon33"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16517625?s=40&v=4",
+          "name": "weslleyspereira",
+          "url": "https://github.com/weslleyspereira"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1015908?s=40&v=4",
+          "name": "scr2016",
+          "url": "https://github.com/scr2016"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16792376?s=40&v=4",
+          "name": "julielangou",
+          "url": "https://github.com/julielangou"
+        }
+      ]
+    },
+    {
+      "title": "OpenFAST/openfast",
+      "url": "https://github.com/OpenFAST/openfast",
+      "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": "1,008",
+      "forks": "567",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6108781?s=40&v=4",
+          "name": "bjonkman",
+          "url": "https://github.com/bjonkman"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2745453?s=40&v=4",
+          "name": "andrew-platt",
+          "url": "https://github.com/andrew-platt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13797903?s=40&v=4",
+          "name": "rafmudaf",
+          "url": "https://github.com/rafmudaf"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4530253?s=40&v=4",
+          "name": "deslaughter",
+          "url": "https://github.com/deslaughter"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1318316?s=40&v=4",
+          "name": "ebranlard",
+          "url": "https://github.com/ebranlard"
+        }
+      ]
+    },
+    {
+      "title": "ElmerCSC/elmerfem",
+      "url": "https://github.com/ElmerCSC/elmerfem",
+      "description": "Official git repository of Elmer FEM software",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": "1,875",
+      "forks": "432",
+      "addStars": "32",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6664192?s=40&v=4",
+          "name": "raback",
+          "url": "https://github.com/raback"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10917604?s=40&v=4",
+          "name": "mmalinen",
+          "url": "https://github.com/mmalinen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10937930?s=40&v=4",
+          "name": "juharu",
+          "url": "https://github.com/juharu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/975622?s=40&v=4",
+          "name": "ettaka",
+          "url": "https://github.com/ettaka"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7487289?s=40&v=4",
+          "name": "juhanikataja",
+          "url": "https://github.com/juhanikataja"
+        }
+      ]
+    },
+    {
+      "title": "fortran-lang/fpm",
+      "url": "https://github.com/fortran-lang/fpm",
+      "description": "Fortran Package Manager (fpm)",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": "1,095",
+      "forks": "168",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11460684?s=40&v=4",
+          "name": "perazz",
+          "url": "https://github.com/perazz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26024234?s=40&v=4",
+          "name": "LKedward",
+          "url": "https://github.com/LKedward"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29845229?s=40&v=4",
+          "name": "urbanjost",
+          "url": "https://github.com/urbanjost"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28669218?s=40&v=4",
+          "name": "awvwgk",
+          "url": "https://github.com/awvwgk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43783196?s=40&v=4",
+          "name": "minhqdao",
+          "url": "https://github.com/minhqdao"
+        }
+      ]
+    },
+    {
       "title": "E3SM-Project/E3SM",
       "url": "https://github.com/E3SM-Project/E3SM",
       "description": "Energy Exascale Earth System Model source code. NOTE: use \"maint\" branches for your work. Head of master is not validated.",
@@ -148,113 +296,39 @@
       ]
     },
     {
-      "title": "OpenFAST/openfast",
-      "url": "https://github.com/OpenFAST/openfast",
-      "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
+      "title": "JuliaPackaging/Yggdrasil",
+      "url": "https://github.com/JuliaPackaging/Yggdrasil",
+      "description": "Collection of builder repositories for BinaryBuilder.jl",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": "1,008",
-      "forks": "566",
-      "addStars": "4",
+      "stars": "412",
+      "forks": "831",
+      "addStars": "2",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6108781?s=40&v=4",
-          "name": "bjonkman",
-          "url": "https://github.com/bjonkman"
+          "avatar": "https://avatars.githubusercontent.com/u/765740?s=40&v=4",
+          "name": "giordano",
+          "url": "https://github.com/giordano"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2745453?s=40&v=4",
-          "name": "andrew-platt",
-          "url": "https://github.com/andrew-platt"
+          "avatar": "https://avatars.githubusercontent.com/u/213514?s=40&v=4",
+          "name": "eschnett",
+          "url": "https://github.com/eschnett"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13797903?s=40&v=4",
-          "name": "rafmudaf",
-          "url": "https://github.com/rafmudaf"
+          "avatar": "https://avatars.githubusercontent.com/u/383068?s=40&v=4",
+          "name": "maleadt",
+          "url": "https://github.com/maleadt"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4530253?s=40&v=4",
-          "name": "deslaughter",
-          "url": "https://github.com/deslaughter"
+          "avatar": "https://avatars.githubusercontent.com/u/130920?s=40&v=4",
+          "name": "staticfloat",
+          "url": "https://github.com/staticfloat"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1318316?s=40&v=4",
-          "name": "ebranlard",
-          "url": "https://github.com/ebranlard"
-        }
-      ]
-    },
-    {
-      "title": "ESCOMP/CTSM",
-      "url": "https://github.com/ESCOMP/CTSM",
-      "description": "Community Terrestrial Systems Model (includes the Community Land Model of CESM)",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": "363",
-      "forks": "374",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11545792?s=40&v=4",
-          "name": "ekluzek",
-          "url": "https://github.com/ekluzek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10454527?s=40&v=4",
-          "name": "samsrabin",
-          "url": "https://github.com/samsrabin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35322900?s=40&v=4",
-          "name": "slevis-lmwg",
-          "url": "https://github.com/slevis-lmwg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6266741?s=40&v=4",
-          "name": "billsacks",
-          "url": "https://github.com/billsacks"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7565064?s=40&v=4",
-          "name": "glemieux",
-          "url": "https://github.com/glemieux"
-        }
-      ]
-    },
-    {
-      "title": "Reference-LAPACK/lapack",
-      "url": "https://github.com/Reference-LAPACK/lapack",
-      "description": "LAPACK development repository",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": "1,936",
-      "forks": "539",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1789628?s=40&v=4",
-          "name": "langou",
-          "url": "https://github.com/langou"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/23096186?s=40&v=4",
-          "name": "ACSimon33",
-          "url": "https://github.com/ACSimon33"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16517625?s=40&v=4",
-          "name": "weslleyspereira",
-          "url": "https://github.com/weslleyspereira"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1015908?s=40&v=4",
-          "name": "scr2016",
-          "url": "https://github.com/scr2016"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16792376?s=40&v=4",
-          "name": "julielangou",
-          "url": "https://github.com/julielangou"
+          "avatar": "https://avatars.githubusercontent.com/u/145258?s=40&v=4",
+          "name": "vchuravy",
+          "url": "https://github.com/vchuravy"
         }
       ]
     },
@@ -292,43 +366,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/8231111?s=40&v=4",
           "name": "xuchongang",
           "url": "https://github.com/xuchongang"
-        }
-      ]
-    },
-    {
-      "title": "ElmerCSC/elmerfem",
-      "url": "https://github.com/ElmerCSC/elmerfem",
-      "description": "Official git repository of Elmer FEM software",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": "1,873",
-      "forks": "432",
-      "addStars": "32",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6664192?s=40&v=4",
-          "name": "raback",
-          "url": "https://github.com/raback"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10917604?s=40&v=4",
-          "name": "mmalinen",
-          "url": "https://github.com/mmalinen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10937930?s=40&v=4",
-          "name": "juharu",
-          "url": "https://github.com/juharu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/975622?s=40&v=4",
-          "name": "ettaka",
-          "url": "https://github.com/ettaka"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7487289?s=40&v=4",
-          "name": "juhanikataja",
-          "url": "https://github.com/juhanikataja"
         }
       ]
     }

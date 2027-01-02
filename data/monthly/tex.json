@@ -2,37 +2,15 @@
   "title": "GitHub Tex Languages Monthly Trending",
   "description": "Monthly Trending of Tex Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
-    {
-      "title": "gulucaptain/Best-Paper-Writing-Skill",
-      "url": "https://github.com/gulucaptain/Best-Paper-Writing-Skill",
-      "description": "[Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experiments in the style of CVPR/ICCV/NeurIPS best papers, distilled from 60 award-winning papers.",
-      "language": "TeX",
-      "languageColor": "#3D6117",
-      "stars": "2,237",
-      "forks": "133",
-      "addStars": "1,061",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35996667?s=40&v=4",
-          "name": "gulucaptain",
-          "url": "https://github.com/gulucaptain"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
     {
       "title": "mikubaka88/CCFA-Skills",
       "url": "https://github.com/mikubaka88/CCFA-Skills",
       "description": "A skill family for shaping the research storyline of CCF-A papers.",
       "language": "TeX",
       "languageColor": "#3D6117",
-      "stars": "5,833",
+      "stars": "5,841",
       "forks": "224",
       "addStars": "1,309",
       "contributors": [
@@ -60,6 +38,60 @@
           "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
           "name": "cursoragent",
           "url": "https://github.com/cursoragent"
+        }
+      ]
+    },
+    {
+      "title": "gulucaptain/Best-Paper-Writing-Skill",
+      "url": "https://github.com/gulucaptain/Best-Paper-Writing-Skill",
+      "description": "[Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experiments in the style of CVPR/ICCV/NeurIPS best papers, distilled from 60 award-winning papers.",
+      "language": "TeX",
+      "languageColor": "#3D6117",
+      "stars": "2,248",
+      "forks": "133",
+      "addStars": "1,061",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35996667?s=40&v=4",
+          "name": "gulucaptain",
+          "url": "https://github.com/gulucaptain"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "egeerardyn/awesome-LaTeX",
+      "url": "https://github.com/egeerardyn/awesome-LaTeX",
+      "description": "Curated list of LaTeX awesomeness",
+      "language": "TeX",
+      "languageColor": "#3D6117",
+      "stars": "1,697",
+      "forks": "181",
+      "addStars": "11",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/177360?s=40&v=4",
+          "name": "egeerardyn",
+          "url": "https://github.com/egeerardyn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1366654?s=40&v=4",
+          "name": "koppor",
+          "url": "https://github.com/koppor"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/181628?s=40&v=4",
+          "name": "nschloe",
+          "url": "https://github.com/nschloe"
         }
       ]
     },
@@ -97,38 +129,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
           "name": "codex",
           "url": "https://github.com/codex"
-        }
-      ]
-    },
-    {
-      "title": "egeerardyn/awesome-LaTeX",
-      "url": "https://github.com/egeerardyn/awesome-LaTeX",
-      "description": "Curated list of LaTeX awesomeness",
-      "language": "TeX",
-      "languageColor": "#3D6117",
-      "stars": "1,697",
-      "forks": "181",
-      "addStars": "11",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/177360?s=40&v=4",
-          "name": "egeerardyn",
-          "url": "https://github.com/egeerardyn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1366654?s=40&v=4",
-          "name": "koppor",
-          "url": "https://github.com/koppor"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/181628?s=40&v=4",
-          "name": "nschloe",
-          "url": "https://github.com/nschloe"
         }
       ]
     }

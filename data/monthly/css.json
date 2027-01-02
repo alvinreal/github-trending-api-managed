@@ -2,7 +2,7 @@
   "title": "GitHub Css Languages Monthly Trending",
   "description": "Monthly Trending of Css Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "XiaomingX/ai-money-maker-handbook",
@@ -10,8 +10,8 @@
       "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "14,252",
-      "forks": "1,272",
+      "stars": "14,267",
+      "forks": "1,273",
       "addStars": "5,875",
       "contributors": [
         {
@@ -27,7 +27,7 @@
       "description": "Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, & more",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "65,619",
+      "stars": "65,622",
       "forks": "3,980",
       "addStars": "378",
       "contributors": [
@@ -54,8 +54,8 @@
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "74,254",
-      "forks": "4,403",
+      "stars": "74,295",
+      "forks": "4,409",
       "addStars": "10,220",
       "contributors": [
         {
@@ -91,8 +91,8 @@
       "description": "Argon is a clean and tidy OpenWrt LuCI theme that allows users to customize their login interface with images or videos. It also supports automatic and manual switching between light and dark modes.",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "5,780",
-      "forks": "954",
+      "stars": "5,781",
+      "forks": "955",
       "addStars": "127",
       "contributors": [
         {
@@ -114,6 +114,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/2673520?s=40&v=4",
           "name": "McGiverGim",
           "url": "https://github.com/McGiverGim"
+        }
+      ]
+    },
+    {
+      "title": "hkhcoder/vprofile-project",
+      "url": "https://github.com/hkhcoder/vprofile-project",
+      "description": "",
+      "language": "CSS",
+      "languageColor": "#663399",
+      "stars": "1,530",
+      "forks": "8,261",
+      "addStars": "29",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/137309866?s=40&v=4",
+          "name": "hkhcoder",
+          "url": "https://github.com/hkhcoder"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46835275?s=40&v=4",
+          "name": "devopshydclub",
+          "url": "https://github.com/devopshydclub"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/147797447?s=40&v=4",
+          "name": "devops4sure",
+          "url": "https://github.com/devops4sure"
         }
       ]
     },
@@ -151,33 +178,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/23207079?s=40&v=4",
           "name": "Jiyang00",
           "url": "https://github.com/Jiyang00"
-        }
-      ]
-    },
-    {
-      "title": "hkhcoder/vprofile-project",
-      "url": "https://github.com/hkhcoder/vprofile-project",
-      "description": "",
-      "language": "CSS",
-      "languageColor": "#663399",
-      "stars": "1,530",
-      "forks": "8,257",
-      "addStars": "29",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/137309866?s=40&v=4",
-          "name": "hkhcoder",
-          "url": "https://github.com/hkhcoder"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/46835275?s=40&v=4",
-          "name": "devopshydclub",
-          "url": "https://github.com/devopshydclub"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/147797447?s=40&v=4",
-          "name": "devops4sure",
-          "url": "https://github.com/devops4sure"
         }
       ]
     },
@@ -225,7 +225,7 @@
       "language": "CSS",
       "languageColor": "#663399",
       "stars": "394",
-      "forks": "298",
+      "forks": "299",
       "addStars": "7",
       "contributors": [
         {
@@ -298,8 +298,8 @@
       "description": "🍿 A cross-browser library of CSS animations. As easy to use as an easy thing.",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "83,194",
-      "forks": "15,812",
+      "stars": "83,197",
+      "forks": "15,811",
       "addStars": "214",
       "contributors": [
         {
@@ -325,50 +325,13 @@
       ]
     },
     {
-      "title": "thewhiteh4t/seeker",
-      "url": "https://github.com/thewhiteh4t/seeker",
-      "description": "Accurately Locate Smartphones using Social Engineering",
-      "language": "CSS",
-      "languageColor": "#663399",
-      "stars": "10,539",
-      "forks": "2,361",
-      "addStars": "152",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36354846?s=40&v=4",
-          "name": "thewhiteh4t",
-          "url": "https://github.com/thewhiteh4t"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11071770?s=40&v=4",
-          "name": "Resousse",
-          "url": "https://github.com/Resousse"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89315818?s=40&v=4",
-          "name": "a7maadf",
-          "url": "https://github.com/a7maadf"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32103950?s=40&v=4",
-          "name": "MasterDevX",
-          "url": "https://github.com/MasterDevX"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/30162978?s=40&v=4",
-          "name": "thehappydinoa",
-          "url": "https://github.com/thehappydinoa"
-        }
-      ]
-    },
-    {
       "title": "alex-shpak/hugo-book",
       "url": "https://github.com/alex-shpak/hugo-book",
       "description": "Hugo documentation theme as simple as plain book",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "4,124",
-      "forks": "1,307",
+      "stars": "4,123",
+      "forks": "1,308",
       "addStars": "21",
       "contributors": [
         {
@@ -404,7 +367,7 @@
       "description": "50+ mini web projects using HTML, CSS & JS",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "40,597",
+      "stars": "40,598",
       "forks": "9,669",
       "addStars": "48",
       "contributors": [
@@ -436,13 +399,50 @@
       ]
     },
     {
+      "title": "vinceliuice/WhiteSur-gtk-theme",
+      "url": "https://github.com/vinceliuice/WhiteSur-gtk-theme",
+      "description": "MacOS like theme for all gtk based desktops",
+      "language": "CSS",
+      "languageColor": "#663399",
+      "stars": "9,543",
+      "forks": "737",
+      "addStars": "101",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7604295?s=40&v=4",
+          "name": "vinceliuice",
+          "url": "https://github.com/vinceliuice"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6300910?s=40&v=4",
+          "name": "stormbeforesunsetbee",
+          "url": "https://github.com/stormbeforesunsetbee"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/108715053?s=40&v=4",
+          "name": "zzxxchen",
+          "url": "https://github.com/zzxxchen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/71726270?s=40&v=4",
+          "name": "afpfernandes",
+          "url": "https://github.com/afpfernandes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6800453?s=40&v=4",
+          "name": "AdamXweb",
+          "url": "https://github.com/AdamXweb"
+        }
+      ]
+    },
+    {
       "title": "noctalia-dev/community-templates",
       "url": "https://github.com/noctalia-dev/community-templates",
       "description": "Community templates",
       "language": "CSS",
       "languageColor": "#663399",
       "stars": "83",
-      "forks": "143",
+      "forks": "145",
       "addStars": "17",
       "contributors": [
         {
@@ -469,33 +469,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/103715457?s=40&v=4",
           "name": "phoropter",
           "url": "https://github.com/phoropter"
-        }
-      ]
-    },
-    {
-      "title": "zarazhangrui/codebase-to-course",
-      "url": "https://github.com/zarazhangrui/codebase-to-course",
-      "description": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.",
-      "language": "CSS",
-      "languageColor": "#663399",
-      "stars": "5,956",
-      "forks": "583",
-      "addStars": "134",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/153693696?s=40&v=4",
-          "name": "zarazhangrui",
-          "url": "https://github.com/zarazhangrui"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/57465570?s=40&v=4",
-          "name": "oil-oil",
-          "url": "https://github.com/oil-oil"
         }
       ]
     }

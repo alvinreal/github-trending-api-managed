@@ -2,16 +2,53 @@
   "title": "GitHub Odin Languages Weekly Trending",
   "description": "Weekly Trending of Odin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
+    {
+      "title": "cristicretu/diri",
+      "url": "https://github.com/cristicretu/diri",
+      "description": "The real Claude Code, Codex and Gemini, on your own accounts, in one native app that opens in 80 ms.",
+      "language": "Odin",
+      "languageColor": "#60AFFE",
+      "stars": "652",
+      "forks": "50",
+      "addStars": "9",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45521157?s=40&v=4",
+          "name": "cristicretu",
+          "url": "https://github.com/cristicretu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/140257965?s=40&v=4",
+          "name": "alexapvl",
+          "url": "https://github.com/alexapvl"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/146859576?s=40&v=4",
+          "name": "mihaicristianfarcas",
+          "url": "https://github.com/mihaicristianfarcas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/240005137?s=40&v=4",
+          "name": "ilqqy",
+          "url": "https://github.com/ilqqy"
+        }
+      ]
+    },
     {
       "title": "odin-lang/Odin",
       "url": "https://github.com/odin-lang/Odin",
       "description": "Odin Programming Language",
       "language": "Odin",
       "languageColor": "#60AFFE",
-      "stars": "12,661",
-      "forks": "1,219",
+      "stars": "12,662",
+      "forks": "1,221",
       "addStars": "58",
       "contributors": [
         {
@@ -42,19 +79,19 @@
       ]
     },
     {
-      "title": "cristicretu/diri",
-      "url": "https://github.com/cristicretu/diri",
-      "description": "The real Claude Code, Codex and Gemini, on your own accounts, in one native app that opens in 80 ms.",
+      "title": "pluk-inc/markdown-preview",
+      "url": "https://github.com/pluk-inc/markdown-preview",
+      "description": "A simple Markdown viewer for reading .md files",
       "language": "Odin",
       "languageColor": "#60AFFE",
-      "stars": "651",
-      "forks": "49",
-      "addStars": "9",
+      "stars": "3,249",
+      "forks": "162",
+      "addStars": "48",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/45521157?s=40&v=4",
-          "name": "cristicretu",
-          "url": "https://github.com/cristicretu"
+          "avatar": "https://avatars.githubusercontent.com/u/25294487?s=40&v=4",
+          "name": "mfauzaan",
+          "url": "https://github.com/mfauzaan"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -62,19 +99,19 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/140257965?s=40&v=4",
-          "name": "alexapvl",
-          "url": "https://github.com/alexapvl"
+          "avatar": "https://avatars.githubusercontent.com/u/128109461?s=40&v=4",
+          "name": "kota113",
+          "url": "https://github.com/kota113"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/146859576?s=40&v=4",
-          "name": "mihaicristianfarcas",
-          "url": "https://github.com/mihaicristianfarcas"
+          "avatar": "https://avatars.githubusercontent.com/u/406234?s=40&v=4",
+          "name": "inquinity",
+          "url": "https://github.com/inquinity"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/240005137?s=40&v=4",
-          "name": "ilqqy",
-          "url": "https://github.com/ilqqy"
+          "avatar": "https://avatars.githubusercontent.com/u/181473813?s=40&v=4",
+          "name": "wzz6423",
+          "url": "https://github.com/wzz6423"
         }
       ]
     },
@@ -112,43 +149,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/83937331?s=40&v=4",
           "name": "AzureZee",
           "url": "https://github.com/AzureZee"
-        }
-      ]
-    },
-    {
-      "title": "pluk-inc/markdown-preview",
-      "url": "https://github.com/pluk-inc/markdown-preview",
-      "description": "A simple Markdown viewer for reading .md files",
-      "language": "Odin",
-      "languageColor": "#60AFFE",
-      "stars": "3,247",
-      "forks": "161",
-      "addStars": "48",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25294487?s=40&v=4",
-          "name": "mfauzaan",
-          "url": "https://github.com/mfauzaan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/128109461?s=40&v=4",
-          "name": "kota113",
-          "url": "https://github.com/kota113"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/406234?s=40&v=4",
-          "name": "inquinity",
-          "url": "https://github.com/inquinity"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/181473813?s=40&v=4",
-          "name": "wzz6423",
-          "url": "https://github.com/wzz6423"
         }
       ]
     }

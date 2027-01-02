@@ -3,7 +3,73 @@
     <title>GitHub Swift Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Swift Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
+    <item>
+      <title>finnmckenty/NTSCRT</title>
+      <link>https://github.com/finnmckenty/NTSCRT</link>
+      <description>VHS, CRT, NTSC and glitch effects for video and images, with fine control over every stage. Mac and Windows.</description>
+      <guid>https://github.com/finnmckenty/NTSCRT</guid>
+      <language>Swift</language>
+      <languageColor>#F05138</languageColor>
+      <stars>1,040</stars>
+      <forks>63</forks>
+      <addStars>23</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/97977268?s=40&amp;v=4</avatar>
+          <name>finnmckenty</name>
+          <url>https://github.com/finnmckenty</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/162672813?s=40&amp;v=4</avatar>
+          <name>fuxkspecial</name>
+          <url>https://github.com/fuxkspecial</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>seemoo-lab/openhaystack</title>
+      <link>https://github.com/seemoo-lab/openhaystack</link>
+      <description>Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.</description>
+      <guid>https://github.com/seemoo-lab/openhaystack</guid>
+      <language>Swift</language>
+      <languageColor>#F05138</languageColor>
+      <stars>15,527</stars>
+      <forks>818</forks>
+      <addStars>84</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5541715?s=40&amp;v=4</avatar>
+          <name>schmittner</name>
+          <url>https://github.com/schmittner</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3126229?s=40&amp;v=4</avatar>
+          <name>Sn0wfreezeDev</name>
+          <url>https://github.com/Sn0wfreezeDev</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/82781994?s=40&amp;v=4</avatar>
+          <name>sebinbash</name>
+          <url>https://github.com/sebinbash</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/26263044?s=40&amp;v=4</avatar>
+          <name>MaxGranzow</name>
+          <url>https://github.com/MaxGranzow</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4534203?s=40&amp;v=4</avatar>
+          <name>tomasharkema</name>
+          <url>https://github.com/tomasharkema</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>onehumanbeing/esp32-iphone-agent</title>
       <link>https://github.com/onehumanbeing/esp32-iphone-agent</link>
@@ -11,8 +77,8 @@
       <guid>https://github.com/onehumanbeing/esp32-iphone-agent</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>6,763</stars>
-      <forks>938</forks>
+      <stars>6,785</stars>
+      <forks>939</forks>
       <addStars>56</addStars>
       <contributors>
         <contributor>
@@ -43,20 +109,58 @@
       </contributors>
     </item>
     <item>
-      <title>Lakr233/vphone-cli</title>
-      <link>https://github.com/Lakr233/vphone-cli</link>
-      <description>Run a virtual iPhone on an Apple Silicon Mac.</description>
-      <guid>https://github.com/Lakr233/vphone-cli</guid>
+      <title>maxgoedjen/secretive</title>
+      <link>https://github.com/maxgoedjen/secretive</link>
+      <description>Protect your SSH keys with your Mac's Secure Enclave</description>
+      <guid>https://github.com/maxgoedjen/secretive</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>17,865</stars>
-      <forks>2,091</forks>
-      <addStars>27</addStars>
+      <stars>9,872</stars>
+      <forks>276</forks>
+      <addStars>24</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25259084?s=40&amp;v=4</avatar>
-          <name>Lakr233</name>
-          <url>https://github.com/Lakr233</url>
+          <avatar>https://avatars.githubusercontent.com/u/342665?s=40&amp;v=4</avatar>
+          <name>maxgoedjen</name>
+          <url>https://github.com/maxgoedjen</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/136101?s=40&amp;v=4</avatar>
+          <name>mxswd</name>
+          <url>https://github.com/mxswd</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6213818?s=40&amp;v=4</avatar>
+          <name>alongotv</name>
+          <url>https://github.com/alongotv</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11256051?s=40&amp;v=4</avatar>
+          <name>mtardy</name>
+          <url>https://github.com/mtardy</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/24569379?s=40&amp;v=4</avatar>
+          <name>paulhdk</name>
+          <url>https://github.com/paulhdk</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>TelegramMessenger/Telegram-iOS</title>
+      <link>https://github.com/TelegramMessenger/Telegram-iOS</link>
+      <description>Telegram-iOS</description>
+      <guid>https://github.com/TelegramMessenger/Telegram-iOS</guid>
+      <language>Swift</language>
+      <languageColor>#F05138</languageColor>
+      <stars>9,802</stars>
+      <forks>3,724</forks>
+      <addStars>10</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/491013?s=40&amp;v=4</avatar>
+          <name>laktyushin</name>
+          <url>https://github.com/laktyushin</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -64,70 +168,70 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13096985?s=40&amp;v=4</avatar>
-          <name>0xJacky</name>
-          <url>https://github.com/0xJacky</url>
+          <avatar>https://avatars.githubusercontent.com/u/1260850?s=40&amp;v=4</avatar>
+          <name>overtake</name>
+          <url>https://github.com/overtake</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19415570?s=40&amp;v=4</avatar>
-          <name>zqxwce</name>
-          <url>https://github.com/zqxwce</url>
+          <avatar>https://avatars.githubusercontent.com/u/34466874?s=40&amp;v=4</avatar>
+          <name>smohantty</name>
+          <url>https://github.com/smohantty</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/22845248?s=40&amp;v=4</avatar>
-          <name>mpass99</name>
-          <url>https://github.com/mpass99</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>home-assistant/iOS</title>
-      <link>https://github.com/home-assistant/iOS</link>
-      <description>📱 Home Assistant for Apple platforms</description>
-      <guid>https://github.com/home-assistant/iOS</guid>
-      <language>Swift</language>
-      <languageColor>#F05138</languageColor>
-      <stars>2,465</stars>
-      <forks>608</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5808343?s=40&amp;v=4</avatar>
-          <name>bgoncal</name>
-          <url>https://github.com/bgoncal</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/18516?s=40&amp;v=4</avatar>
-          <name>robbiet480</name>
-          <url>https://github.com/robbiet480</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/74188?s=40&amp;v=4</avatar>
-          <name>zacwest</name>
-          <url>https://github.com/zacwest</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/23041403?s=40&amp;v=4</avatar>
-          <name>homeassistant</name>
-          <url>https://github.com/homeassistant</url>
+          <avatar>https://avatars.githubusercontent.com/u/45112094?s=40&amp;v=4</avatar>
+          <name>dfiosrunner</name>
+          <url>https://github.com/dfiosrunner</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>robbietilton/Compositor</title>
-      <link>https://github.com/robbietilton/Compositor</link>
-      <description>The Photoshop alternative for Mac</description>
-      <guid>https://github.com/robbietilton/Compositor</guid>
+      <title>bagumamartin/BitChord</title>
+      <link>https://github.com/bagumamartin/BitChord</link>
+      <description>A modern YouTube music client with clean aesthetics inspired from Apple Music.</description>
+      <guid>https://github.com/bagumamartin/BitChord</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>19,588</stars>
-      <forks>1,945</forks>
-      <addStars>25</addStars>
+      <stars>113</stars>
+      <forks>30</forks>
+      <addStars>5</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1269226?s=40&amp;v=4</avatar>
-          <name>robbietilton</name>
-          <url>https://github.com/robbietilton</url>
+          <avatar>https://avatars.githubusercontent.com/u/92020053?s=40&amp;v=4</avatar>
+          <name>bagumamartin</name>
+          <url>https://github.com/bagumamartin</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17501732?s=40&amp;v=4</avatar>
+          <name>Daltonganger</name>
+          <url>https://github.com/Daltonganger</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/210101196?s=40&amp;v=4</avatar>
+          <name>mastercoder26</name>
+          <url>https://github.com/mastercoder26</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/160729040?s=40&amp;v=4</avatar>
+          <name>tanishworks</name>
+          <url>https://github.com/tanishworks</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>Saffsanity/sill</title>
+      <link>https://github.com/Saffsanity/sill</link>
+      <description>Any window from your Mac, live on your iPhone or iPad. Touch, Apple Pencil, trackpad and keys. Free, open source, no servers.</description>
+      <guid>https://github.com/Saffsanity/sill</guid>
+      <language>Swift</language>
+      <languageColor>#F05138</languageColor>
+      <stars>5,765</stars>
+      <forks>398</forks>
+      <addStars>49</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19507835?s=40&amp;v=4</avatar>
+          <name>Saffsanity</name>
+          <url>https://github.com/Saffsanity</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -135,95 +239,209 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/61111039?s=40&amp;v=4</avatar>
-          <name>Cengokill</name>
-          <url>https://github.com/Cengokill</url>
+          <avatar>https://avatars.githubusercontent.com/u/212419906?s=40&amp;v=4</avatar>
+          <name>addhumal</name>
+          <url>https://github.com/addhumal</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/24369497?s=40&amp;v=4</avatar>
-          <name>tadin123</name>
-          <url>https://github.com/tadin123</url>
+          <avatar>https://avatars.githubusercontent.com/u/60159540?s=40&amp;v=4</avatar>
+          <name>Code-Tomato</name>
+          <url>https://github.com/Code-Tomato</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/126993133?s=40&amp;v=4</avatar>
-          <name>MyronKoch</name>
-          <url>https://github.com/MyronKoch</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>ZingerLittleBee/Heeler</title>
-      <link>https://github.com/ZingerLittleBee/Heeler</link>
-      <description>iPhone &amp; iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.</description>
-      <guid>https://github.com/ZingerLittleBee/Heeler</guid>
-      <language>Swift</language>
-      <languageColor>#F05138</languageColor>
-      <stars>1,120</stars>
-      <forks>139</forks>
-      <addStars>13</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/33377263?s=40&amp;v=4</avatar>
-          <name>ZingerLittleBee</name>
-          <url>https://github.com/ZingerLittleBee</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8692093?s=40&amp;v=4</avatar>
-          <name>kpham123</name>
-          <url>https://github.com/kpham123</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/73650860?s=40&amp;v=4</avatar>
-          <name>shreshthkapai</name>
-          <url>https://github.com/shreshthkapai</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/36722596?s=40&amp;v=4</avatar>
-          <name>abhi12299</name>
-          <url>https://github.com/abhi12299</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4106735?s=40&amp;v=4</avatar>
-          <name>qbus00</name>
-          <url>https://github.com/qbus00</url>
+          <avatar>https://avatars.githubusercontent.com/u/36090375?s=40&amp;v=4</avatar>
+          <name>HunterAhlquist</name>
+          <url>https://github.com/HunterAhlquist</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>nikitabobko/AeroSpace</title>
-      <link>https://github.com/nikitabobko/AeroSpace</link>
-      <description>AeroSpace is an i3-like tiling window manager for macOS</description>
-      <guid>https://github.com/nikitabobko/AeroSpace</guid>
+      <title>yonaskolb/XcodeGen</title>
+      <link>https://github.com/yonaskolb/XcodeGen</link>
+      <description>A Swift command line tool for generating your Xcode project</description>
+      <guid>https://github.com/yonaskolb/XcodeGen</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>24,246</stars>
-      <forks>906</forks>
-      <addStars>12</addStars>
+      <stars>9,078</stars>
+      <forks>944</forks>
+      <addStars>5</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20517828?s=40&amp;v=4</avatar>
-          <name>nikitabobko</name>
-          <url>https://github.com/nikitabobko</url>
+          <avatar>https://avatars.githubusercontent.com/u/2393781?s=40&amp;v=4</avatar>
+          <name>yonaskolb</name>
+          <url>https://github.com/yonaskolb</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/758096?s=40&amp;v=4</avatar>
-          <name>mobile-ar</name>
-          <url>https://github.com/mobile-ar</url>
+          <avatar>https://avatars.githubusercontent.com/u/11702759?s=40&amp;v=4</avatar>
+          <name>kateinoigakukun</name>
+          <url>https://github.com/kateinoigakukun</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/616784?s=40&amp;v=4</avatar>
-          <name>rickyz</name>
-          <url>https://github.com/rickyz</url>
+          <avatar>https://avatars.githubusercontent.com/u/158658?s=40&amp;v=4</avatar>
+          <name>brentleyjones</name>
+          <url>https://github.com/brentleyjones</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9119973?s=40&amp;v=4</avatar>
-          <name>jakenvac</name>
-          <url>https://github.com/jakenvac</url>
+          <avatar>https://avatars.githubusercontent.com/u/13707872?s=40&amp;v=4</avatar>
+          <name>freddi-kit</name>
+          <url>https://github.com/freddi-kit</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4019880?s=40&amp;v=4</avatar>
-          <name>Henkru</name>
-          <url>https://github.com/Henkru</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>claration/feather</title>
+      <link>https://github.com/claration/feather</link>
+      <description>Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.</description>
+      <guid>https://github.com/claration/feather</guid>
+      <language>Swift</language>
+      <languageColor>#F05138</languageColor>
+      <stars>5,568</stars>
+      <forks>562</forks>
+      <addStars>11</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/97859147?s=40&amp;v=4</avatar>
+          <name>claration</name>
+          <url>https://github.com/claration</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/80683081?s=40&amp;v=4</avatar>
+          <name>Nyasami</name>
+          <url>https://github.com/Nyasami</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/27273303?s=40&amp;v=4</avatar>
+          <name>marcinmajsc</name>
+          <url>https://github.com/marcinmajsc</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/106995604?s=40&amp;v=4</avatar>
+          <name>arm64x</name>
+          <url>https://github.com/arm64x</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1440616?s=40&amp;v=4</avatar>
+          <name>ismailcarlik</name>
+          <url>https://github.com/ismailcarlik</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>apple/coreai-models</title>
+      <link>https://github.com/apple/coreai-models</link>
+      <description>Model export recipes, Python primitives, and Swift runtime utilities for on-device AI</description>
+      <guid>https://github.com/apple/coreai-models</guid>
+      <language>Swift</language>
+      <languageColor>#F05138</languageColor>
+      <stars>2,468</stars>
+      <forks>303</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1967328?s=40&amp;v=4</avatar>
+          <name>stikves</name>
+          <url>https://github.com/stikves</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/60484318?s=40&amp;v=4</avatar>
+          <name>carinapeng</name>
+          <url>https://github.com/carinapeng</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/59463423?s=40&amp;v=4</avatar>
+          <name>kevchengcodes</name>
+          <url>https://github.com/kevchengcodes</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35608981?s=40&amp;v=4</avatar>
+          <name>tjia1818</name>
+          <url>https://github.com/tjia1818</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/34315738?s=40&amp;v=4</avatar>
+          <name>Lewis300</name>
+          <url>https://github.com/Lewis300</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>wquguru/cicada</title>
+      <link>https://github.com/wquguru/cicada</link>
+      <description>知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.</description>
+      <guid>https://github.com/wquguru/cicada</guid>
+      <language>Swift</language>
+      <languageColor>#F05138</languageColor>
+      <stars>5,050</stars>
+      <forks>821</forks>
+      <addStars>26</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/209866177?s=40&amp;v=4</avatar>
+          <name>wquguru</name>
+          <url>https://github.com/wquguru</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/15886616?s=40&amp;v=4</avatar>
+          <name>longshines</name>
+          <url>https://github.com/longshines</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/43454459?s=40&amp;v=4</avatar>
+          <name>dt-jegomez</name>
+          <url>https://github.com/dt-jegomez</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/107311717?s=40&amp;v=4</avatar>
+          <name>Ali1995A</name>
+          <url>https://github.com/Ali1995A</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>rileytestut/Delta</title>
+      <link>https://github.com/rileytestut/Delta</link>
+      <description>Delta is an all-in-one classic video game emulator for non-jailbroken iOS devices.</description>
+      <guid>https://github.com/rileytestut/Delta</guid>
+      <language>Swift</language>
+      <languageColor>#F05138</languageColor>
+      <stars>6,362</stars>
+      <forks>521</forks>
+      <addStars>5</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/705880?s=40&amp;v=4</avatar>
+          <name>rileytestut</name>
+          <url>https://github.com/rileytestut</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/15572604?s=40&amp;v=4</avatar>
+          <name>caroline-moore</name>
+          <url>https://github.com/caroline-moore</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16480055?s=40&amp;v=4</avatar>
+          <name>npek</name>
+          <url>https://github.com/npek</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/99302292?s=40&amp;v=4</avatar>
+          <name>shanegillio</name>
+          <url>https://github.com/shanegillio</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11569019?s=40&amp;v=4</avatar>
+          <name>adamgrushan</name>
+          <url>https://github.com/adamgrushan</url>
         </contributor>
       </contributors>
     </item>
@@ -266,63 +484,78 @@
       </contributors>
     </item>
     <item>
-      <title>DataDog/dd-sdk-ios</title>
-      <link>https://github.com/DataDog/dd-sdk-ios</link>
-      <description>Datadog SDK for iOS - Swift and Objective-C.</description>
-      <guid>https://github.com/DataDog/dd-sdk-ios</guid>
+      <title>XITRIX/iTorrent</title>
+      <link>https://github.com/XITRIX/iTorrent</link>
+      <description>Torrent client for iOS 16+</description>
+      <guid>https://github.com/XITRIX/iTorrent</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>291</stars>
-      <forks>180</forks>
-      <addStars>0</addStars>
+      <stars>3,495</stars>
+      <forks>328</forks>
+      <addStars>9</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2358722?s=40&amp;v=4</avatar>
-          <name>ncreated</name>
-          <url>https://github.com/ncreated</url>
+          <avatar>https://avatars.githubusercontent.com/u/9553519?s=40&amp;v=4</avatar>
+          <name>XITRIX</name>
+          <url>https://github.com/XITRIX</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6815992?s=40&amp;v=4</avatar>
-          <name>maxep</name>
-          <url>https://github.com/maxep</url>
+          <avatar>https://avatars.githubusercontent.com/u/109819193?s=40&amp;v=4</avatar>
+          <name>yaptx</name>
+          <url>https://github.com/yaptx</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6953112?s=40&amp;v=4</avatar>
-          <name>maciejburda</name>
-          <url>https://github.com/maciejburda</url>
+          <avatar>https://avatars.githubusercontent.com/u/96150975?s=40&amp;v=4</avatar>
+          <name>Deci8BelioS</name>
+          <url>https://github.com/Deci8BelioS</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/373190?s=40&amp;v=4</avatar>
-          <name>gonzalezreal</name>
-          <url>https://github.com/gonzalezreal</url>
+          <avatar>https://avatars.githubusercontent.com/u/125987288?s=40&amp;v=4</avatar>
+          <name>nijinekoyo</name>
+          <url>https://github.com/nijinekoyo</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/54357674?s=40&amp;v=4</avatar>
-          <name>barboraplasovska</name>
-          <url>https://github.com/barboraplasovska</url>
+          <avatar>https://avatars.githubusercontent.com/u/349471053?s=40&amp;v=4</avatar>
+          <name>kotravan95</name>
+          <url>https://github.com/kotravan95</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>ChrisMack32/Locus</title>
-      <link>https://github.com/ChrisMack32/Locus</link>
-      <description>Free open-source iPhone location teleport (MIT)</description>
-      <guid>https://github.com/ChrisMack32/Locus</guid>
+      <title>Lakr233/vphone-cli</title>
+      <link>https://github.com/Lakr233/vphone-cli</link>
+      <description>Run a virtual iPhone on an Apple Silicon Mac.</description>
+      <guid>https://github.com/Lakr233/vphone-cli</guid>
       <language>Swift</language>
       <languageColor>#F05138</languageColor>
-      <stars>877</stars>
-      <forks>159</forks>
-      <addStars>3</addStars>
+      <stars>17,870</stars>
+      <forks>2,094</forks>
+      <addStars>27</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/87084058?s=40&amp;v=4</avatar>
-          <name>ChrisMack32</name>
-          <url>https://github.com/ChrisMack32</url>
+          <avatar>https://avatars.githubusercontent.com/u/25259084?s=40&amp;v=4</avatar>
+          <name>Lakr233</name>
+          <url>https://github.com/Lakr233</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
-          <name>cursoragent</name>
-          <url>https://github.com/cursoragent</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13096985?s=40&amp;v=4</avatar>
+          <name>0xJacky</name>
+          <url>https://github.com/0xJacky</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19415570?s=40&amp;v=4</avatar>
+          <name>zqxwce</name>
+          <url>https://github.com/zqxwce</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/22845248?s=40&amp;v=4</avatar>
+          <name>mpass99</name>
+          <url>https://github.com/mpass99</url>
         </contributor>
       </contributors>
     </item>

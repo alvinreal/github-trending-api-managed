@@ -2,7 +2,7 @@
   "title": "GitHub Shell Languages Weekly Trending",
   "description": "Weekly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "wondelai/skills",
@@ -10,8 +10,8 @@
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "5,144",
-      "forks": "455",
+      "stars": "5,171",
+      "forks": "456",
       "addStars": "1,111",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "45,500",
-      "forks": "6,095",
+      "stars": "45,549",
+      "forks": "6,106",
       "addStars": "1,064",
       "contributors": [
         {
@@ -64,8 +64,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "365,272",
-      "forks": "30,878",
+      "stars": "365,652",
+      "forks": "30,908",
       "addStars": "7,615",
       "contributors": [
         {
@@ -86,50 +86,13 @@
       ]
     },
     {
-      "title": "nvm-sh/nvm",
-      "url": "https://github.com/nvm-sh/nvm",
-      "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": "96,915",
-      "forks": "10,725",
-      "addStars": "262",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45469?s=40&v=4",
-          "name": "ljharb",
-          "url": "https://github.com/ljharb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3691490?s=40&v=4",
-          "name": "PeterDaveHello",
-          "url": "https://github.com/PeterDaveHello"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89353?s=40&v=4",
-          "name": "creationix",
-          "url": "https://github.com/creationix"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/351038?s=40&v=4",
-          "name": "koenpunt",
-          "url": "https://github.com/koenpunt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2123375?s=40&v=4",
-          "name": "lukechilds",
-          "url": "https://github.com/lukechilds"
-        }
-      ]
-    },
-    {
       "title": "EpicGames/unreal-engine-skills-for-claude-code-plugin",
       "url": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin",
       "description": "",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "2,320",
-      "forks": "272",
+      "stars": "2,321",
+      "forks": "273",
       "addStars": "66",
       "contributors": [
         {
@@ -155,108 +118,12 @@
       ]
     },
     {
-      "title": "Marker284/yandex-station-extended",
-      "url": "https://github.com/Marker284/yandex-station-extended",
-      "description": "",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": "1,441",
-      "forks": "191",
-      "addStars": "86",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/73433822?s=40&v=4",
-          "name": "Marker284",
-          "url": "https://github.com/Marker284"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/53399258?s=40&v=4",
-          "name": "RandomTNT",
-          "url": "https://github.com/RandomTNT"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6128858?s=40&v=4",
-          "name": "SHAREN",
-          "url": "https://github.com/SHAREN"
-        }
-      ]
-    },
-    {
-      "title": "armbian/build",
-      "url": "https://github.com/armbian/build",
-      "description": "The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": "5,638",
-      "forks": "3,357",
-      "addStars": "23",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6281704?s=40&v=4",
-          "name": "igorpecovnik",
-          "url": "https://github.com/igorpecovnik"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/639959?s=40&v=4",
-          "name": "rpardini",
-          "url": "https://github.com/rpardini"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14262690?s=40&v=4",
-          "name": "zador-blood-stained",
-          "url": "https://github.com/zador-blood-stained"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3305006?s=40&v=4",
-          "name": "EvilOlaf",
-          "url": "https://github.com/EvilOlaf"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9724344?s=40&v=4",
-          "name": "martinayotte",
-          "url": "https://github.com/martinayotte"
-        }
-      ]
-    },
-    {
-      "title": "yetone/alma-releases",
-      "url": "https://github.com/yetone/alma-releases",
-      "description": "",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": "878",
-      "forks": "31",
-      "addStars": "51",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1206493?s=40&v=4",
-          "name": "yetone",
-          "url": "https://github.com/yetone"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65483435?s=40&v=4",
-          "name": "reneleonhardt",
-          "url": "https://github.com/reneleonhardt"
-        }
-      ]
-    },
-    {
       "title": "pi-hole/pi-hole",
       "url": "https://github.com/pi-hole/pi-hole",
       "description": "A black hole for Internet advertisements",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "63,234",
+      "stars": "63,248",
       "forks": "3,452",
       "addStars": "214",
       "contributors": [
@@ -288,24 +155,125 @@
       ]
     },
     {
-      "title": "wolfi-dev/os",
-      "url": "https://github.com/wolfi-dev/os",
-      "description": "Main package repository for production Wolfi images",
+      "title": "nvm-sh/nvm",
+      "url": "https://github.com/nvm-sh/nvm",
+      "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "1,332",
-      "forks": "465",
-      "addStars": "4",
+      "stars": "96,915",
+      "forks": "10,726",
+      "addStars": "262",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/121097084?s=40&v=4",
-          "name": "wolfi-bot",
-          "url": "https://github.com/wolfi-bot"
+          "avatar": "https://avatars.githubusercontent.com/u/45469?s=40&v=4",
+          "name": "ljharb",
+          "url": "https://github.com/ljharb"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1015125?s=40&v=4",
-          "name": "ajayk",
-          "url": "https://github.com/ajayk"
+          "avatar": "https://avatars.githubusercontent.com/u/3691490?s=40&v=4",
+          "name": "PeterDaveHello",
+          "url": "https://github.com/PeterDaveHello"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89353?s=40&v=4",
+          "name": "creationix",
+          "url": "https://github.com/creationix"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/351038?s=40&v=4",
+          "name": "koenpunt",
+          "url": "https://github.com/koenpunt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2123375?s=40&v=4",
+          "name": "lukechilds",
+          "url": "https://github.com/lukechilds"
+        }
+      ]
+    },
+    {
+      "title": "Marker284/yandex-station-extended",
+      "url": "https://github.com/Marker284/yandex-station-extended",
+      "description": "",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": "1,443",
+      "forks": "191",
+      "addStars": "86",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/73433822?s=40&v=4",
+          "name": "Marker284",
+          "url": "https://github.com/Marker284"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/53399258?s=40&v=4",
+          "name": "RandomTNT",
+          "url": "https://github.com/RandomTNT"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6128858?s=40&v=4",
+          "name": "SHAREN",
+          "url": "https://github.com/SHAREN"
+        }
+      ]
+    },
+    {
+      "title": "assafdori/bypass-mdm",
+      "url": "https://github.com/assafdori/bypass-mdm",
+      "description": "Bypass MDM Setup for MacOS, up to MacOS Golden Gate.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": "2,858",
+      "forks": "646",
+      "addStars": "75",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/83507910?s=40&v=4",
+          "name": "assafdori",
+          "url": "https://github.com/assafdori"
+        }
+      ]
+    },
+    {
+      "title": "ophub/amlogic-s9xxx-armbian",
+      "url": "https://github.com/ophub/amlogic-s9xxx-armbian",
+      "description": "Supports running Armbian on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": "10,521",
+      "forks": "3,337",
+      "addStars": "32",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/68696949?s=40&v=4",
+          "name": "ophub",
+          "url": "https://github.com/ophub"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25471437?s=40&v=4",
+          "name": "13584452567",
+          "url": "https://github.com/13584452567"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5279290?s=40&v=4",
+          "name": "dy008",
+          "url": "https://github.com/dy008"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/104582100?s=40&v=4",
+          "name": "livelier",
+          "url": "https://github.com/livelier"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/170060165?s=40&v=4",
+          "name": "andyfanybo",
+          "url": "https://github.com/andyfanybo"
         }
       ]
     },
@@ -315,8 +283,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "347,112",
-      "forks": "30,761",
+      "stars": "347,227",
+      "forks": "30,772",
       "addStars": "3,563",
       "contributors": [
         {
@@ -343,6 +311,107 @@
           "avatar": "https://avatars.githubusercontent.com/u/19286898?s=40&v=4",
           "name": "arimu1",
           "url": "https://github.com/arimu1"
+        }
+      ]
+    },
+    {
+      "title": "ClickHouse/ClickBench",
+      "url": "https://github.com/ClickHouse/ClickBench",
+      "description": "ClickBench: a Benchmark For Analytical Databases",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": "1,206",
+      "forks": "368",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18581488?s=40&v=4",
+          "name": "alexey-milovidov",
+          "url": "https://github.com/alexey-milovidov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/100446237?s=40&v=4",
+          "name": "rschu1ze",
+          "url": "https://github.com/rschu1ze"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/342581467?s=40&v=4",
+          "name": "Techpriester",
+          "url": "https://github.com/Techpriester"
+        }
+      ]
+    },
+    {
+      "title": "ohmyzsh/ohmyzsh",
+      "url": "https://github.com/ohmyzsh/ohmyzsh",
+      "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": "191,943",
+      "forks": "26,474",
+      "addStars": "344",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1441704?s=40&v=4",
+          "name": "mcornella",
+          "url": "https://github.com/mcornella"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/257?s=40&v=4",
+          "name": "robbyrussell",
+          "url": "https://github.com/robbyrussell"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66907184?s=40&v=4",
+          "name": "carlosala",
+          "url": "https://github.com/carlosala"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2618447?s=40&v=4",
+          "name": "apjanke",
+          "url": "https://github.com/apjanke"
+        }
+      ]
+    },
+    {
+      "title": "AOSC-Dev/aosc-os-abbs",
+      "url": "https://github.com/AOSC-Dev/aosc-os-abbs",
+      "description": "ABBS/ACBS tree for AOSC OS package metadata, build configuration, scripts, and patches",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": "194",
+      "forks": "165",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5006263?s=40&v=4",
+          "name": "MingcongBai",
+          "url": "https://github.com/MingcongBai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19554922?s=40&v=4",
+          "name": "eatradish",
+          "url": "https://github.com/eatradish"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/153448459?s=40&v=4",
+          "name": "aosc-buildit-bot",
+          "url": "https://github.com/aosc-buildit-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6829345?s=40&v=4",
+          "name": "liushuyu",
+          "url": "https://github.com/liushuyu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/62790279?s=40&v=4",
+          "name": "stydxm",
+          "url": "https://github.com/stydxm"
         }
       ]
     }

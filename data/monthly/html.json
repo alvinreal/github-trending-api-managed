@@ -2,7 +2,7 @@
   "title": "GitHub Html Languages Monthly Trending",
   "description": "Monthly Trending of Html Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "artemnovitckii/claude-animation-skills",
@@ -10,8 +10,8 @@
       "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "5,112",
-      "forks": "786",
+      "stars": "5,198",
+      "forks": "790",
       "addStars": "3,323",
       "contributors": [
         {
@@ -42,40 +42,13 @@
       ]
     },
     {
-      "title": "MengTo/Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": "15,039",
-      "forks": "1,518",
-      "addStars": "6,186",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1065452?s=40&v=4",
-          "name": "MengTo",
-          "url": "https://github.com/MengTo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
-          "name": "codex",
-          "url": "https://github.com/codex"
-        }
-      ]
-    },
-    {
       "title": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "77,613",
-      "forks": "7,438",
+      "stars": "77,657",
+      "forks": "7,439",
       "addStars": "8,161",
       "contributors": [
         {
@@ -101,12 +74,66 @@
       ]
     },
     {
+      "title": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": "15,064",
+      "forks": "1,519",
+      "addStars": "6,186",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1065452?s=40&v=4",
+          "name": "MengTo",
+          "url": "https://github.com/MengTo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
+          "name": "codex",
+          "url": "https://github.com/codex"
+        }
+      ]
+    },
+    {
+      "title": "open-knowledge-format/open-knowledge-format",
+      "url": "https://github.com/open-knowledge-format/open-knowledge-format",
+      "description": "",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": "984",
+      "forks": "62",
+      "addStars": "565",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56897870?s=40&v=4",
+          "name": "firat-elbey",
+          "url": "https://github.com/firat-elbey"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/27458719?s=40&v=4",
+          "name": "amirhormati",
+          "url": "https://github.com/amirhormati"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "Jakubantalik/transitions.dev",
       "url": "https://github.com/Jakubantalik/transitions.dev",
       "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "8,766",
+      "stars": "8,774",
       "forks": "408",
       "addStars": "2,162",
       "contributors": [
@@ -133,8 +160,8 @@
       "description": "🎓 Path to a free self-taught education in Computer Science!",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "214,229",
-      "forks": "26,601",
+      "stars": "214,237",
+      "forks": "26,602",
       "addStars": "2,851",
       "contributors": [
         {
@@ -170,8 +197,8 @@
       "description": "Font files available from Google Fonts, and a public issue tracker for all things Google Fonts",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "21,021",
-      "forks": "3,014",
+      "stars": "21,026",
+      "forks": "3,015",
       "addStars": "214",
       "contributors": [
         {
@@ -202,29 +229,34 @@
       ]
     },
     {
-      "title": "open-knowledge-format/open-knowledge-format",
-      "url": "https://github.com/open-knowledge-format/open-knowledge-format",
-      "description": "",
+      "title": "home-assistant/home-assistant.io",
+      "url": "https://github.com/home-assistant/home-assistant.io",
+      "description": "📘 Home Assistant User documentation",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "983",
-      "forks": "62",
-      "addStars": "565",
+      "stars": "10,524",
+      "forks": "9,000",
+      "addStars": "250",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/56897870?s=40&v=4",
-          "name": "firat-elbey",
-          "url": "https://github.com/firat-elbey"
+          "avatar": "https://avatars.githubusercontent.com/u/195327?s=40&v=4",
+          "name": "frenck",
+          "url": "https://github.com/frenck"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/27458719?s=40&v=4",
-          "name": "amirhormati",
-          "url": "https://github.com/amirhormati"
+          "avatar": "https://avatars.githubusercontent.com/u/38767475?s=40&v=4",
+          "name": "c0ffeeca7",
+          "url": "https://github.com/c0ffeeca7"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/116184?s=40&v=4",
+          "name": "fabaff",
+          "url": "https://github.com/fabaff"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1444314?s=40&v=4",
+          "name": "balloob",
+          "url": "https://github.com/balloob"
         }
       ]
     },
@@ -234,7 +266,7 @@
       "description": "Here is a dlssg for RTX30 Series GPU",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "6,618",
+      "stars": "6,624",
       "forks": "298",
       "addStars": "1,188",
       "contributors": [
@@ -261,44 +293,12 @@
       ]
     },
     {
-      "title": "home-assistant/home-assistant.io",
-      "url": "https://github.com/home-assistant/home-assistant.io",
-      "description": "📘 Home Assistant User documentation",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": "10,518",
-      "forks": "8,996",
-      "addStars": "250",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/195327?s=40&v=4",
-          "name": "frenck",
-          "url": "https://github.com/frenck"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38767475?s=40&v=4",
-          "name": "c0ffeeca7",
-          "url": "https://github.com/c0ffeeca7"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/116184?s=40&v=4",
-          "name": "fabaff",
-          "url": "https://github.com/fabaff"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1444314?s=40&v=4",
-          "name": "balloob",
-          "url": "https://github.com/balloob"
-        }
-      ]
-    },
-    {
       "title": "web-platform-tests/wpt",
       "url": "https://github.com/web-platform-tests/wpt",
       "description": "Test suites for Web platform specs — including WHATWG, W3C, and others",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "6,386",
+      "stars": "6,388",
       "forks": "4,144",
       "addStars": "65",
       "contributors": [
@@ -335,8 +335,8 @@
       "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models. Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "16,070",
-      "forks": "1,545",
+      "stars": "16,072",
+      "forks": "1,548",
       "addStars": "288",
       "contributors": [
         {
@@ -363,65 +363,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/9475974?s=40&v=4",
           "name": "christinestraub",
           "url": "https://github.com/christinestraub"
-        }
-      ]
-    },
-    {
-      "title": "borghei/Claude-Skills",
-      "url": "https://github.com/borghei/Claude-Skills",
-      "description": "411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": "1,460",
-      "forks": "271",
-      "addStars": "220",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6253296?s=40&v=4",
-          "name": "borghei",
-          "url": "https://github.com/borghei"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16793087?s=40&v=4",
-          "name": "weemax",
-          "url": "https://github.com/weemax"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1841272?s=40&v=4",
-          "name": "popey",
-          "url": "https://github.com/popey"
-        }
-      ]
-    },
-    {
-      "title": "Ale7208/Geometry-Dash-Webport",
-      "url": "https://github.com/Ale7208/Geometry-Dash-Webport",
-      "description": "Geometry Dash Webport. Play directly in your browser without installing the original game. Offline play is supported with a downloaded copy. Bug reports and feedback are welcome! Read README.md for more information.",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": "72",
-      "forks": "109",
-      "addStars": "44",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/250756208?s=40&v=4",
-          "name": "Ale7208",
-          "url": "https://github.com/Ale7208"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/201248601?s=40&v=4",
-          "name": "CloudCompile",
-          "url": "https://github.com/CloudCompile"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/346142162?s=40&v=4",
-          "name": "Endless-GMD",
-          "url": "https://github.com/Endless-GMD"
         }
       ]
     },
@@ -458,7 +399,7 @@
       "description": "AI Agent 学习路线与资料库收集",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "10,506",
+      "stars": "10,513",
       "forks": "1,035",
       "addStars": "902",
       "contributors": [
@@ -490,34 +431,29 @@
       ]
     },
     {
-      "title": "ProletRevDicta/Prolet",
-      "url": "https://github.com/ProletRevDicta/Prolet",
-      "description": "Historical documents (in Chinese) about the GPCR (Thanks Comrade RC MR HR etc.)",
+      "title": "Ale7208/Geometry-Dash-Webport",
+      "url": "https://github.com/Ale7208/Geometry-Dash-Webport",
+      "description": "Geometry Dash Webport. Play directly in your browser without installing the original game. Offline play is supported with a downloaded copy. Bug reports and feedback are welcome! Read README.md for more information.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "2,066",
-      "forks": "508",
-      "addStars": "129",
+      "stars": "72",
+      "forks": "109",
+      "addStars": "44",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/61592054?s=40&v=4",
-          "name": "ProletRevDicta",
-          "url": "https://github.com/ProletRevDicta"
+          "avatar": "https://avatars.githubusercontent.com/u/250756208?s=40&v=4",
+          "name": "Ale7208",
+          "url": "https://github.com/Ale7208"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/155137779?s=40&v=4",
-          "name": "CiangCing14",
-          "url": "https://github.com/CiangCing14"
+          "avatar": "https://avatars.githubusercontent.com/u/201248601?s=40&v=4",
+          "name": "CloudCompile",
+          "url": "https://github.com/CloudCompile"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/116600479?s=40&v=4",
-          "name": "hubred-rev",
-          "url": "https://github.com/hubred-rev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/30200581?s=40&v=4",
-          "name": "hyliang96",
-          "url": "https://github.com/hyliang96"
+          "avatar": "https://avatars.githubusercontent.com/u/346142162?s=40&v=4",
+          "name": "Endless-GMD",
+          "url": "https://github.com/Endless-GMD"
         }
       ]
     }

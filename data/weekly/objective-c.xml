@@ -3,7 +3,7 @@
     <title>GitHub Objective-c Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Objective-c Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>darlinghq/darling</title>
       <link>https://github.com/darlinghq/darling</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/darlinghq/darling</guid>
       <language>Objective-C</language>
       <languageColor>#438eff</languageColor>
-      <stars>14,143</stars>
+      <stars>14,147</stars>
       <forks>616</forks>
       <addStars>54</addStars>
       <contributors>
@@ -49,8 +49,8 @@
       <guid>https://github.com/opa334/TrollStore</guid>
       <language>Objective-C</language>
       <languageColor>#438eff</languageColor>
-      <stars>23,188</stars>
-      <forks>1,773</forks>
+      <stars>23,209</stars>
+      <forks>1,775</forks>
       <addStars>147</addStars>
       <contributors>
         <contributor>
@@ -87,7 +87,7 @@
       <guid>https://github.com/nfzerox/VirtualMacOniPad</guid>
       <language>Objective-C</language>
       <languageColor>#438eff</languageColor>
-      <stars>2,303</stars>
+      <stars>2,304</stars>
       <forks>125</forks>
       <addStars>91</addStars>
       <contributors>
@@ -119,51 +119,13 @@
       </contributors>
     </item>
     <item>
-      <title>sparkle-project/Sparkle</title>
-      <link>https://github.com/sparkle-project/Sparkle</link>
-      <description>A software update framework for macOS</description>
-      <guid>https://github.com/sparkle-project/Sparkle</guid>
-      <language>Objective-C</language>
-      <languageColor>#438eff</languageColor>
-      <stars>10,141</stars>
-      <forks>1,168</forks>
-      <addStars>39</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/857267?s=40&amp;v=4</avatar>
-          <name>zorgiepoo</name>
-          <url>https://github.com/zorgiepoo</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/72159?s=40&amp;v=4</avatar>
-          <name>kornelski</name>
-          <url>https://github.com/kornelski</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2771?s=40&amp;v=4</avatar>
-          <name>andymatuschak</name>
-          <url>https://github.com/andymatuschak</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1312511?s=40&amp;v=4</avatar>
-          <name>jakepetroules</name>
-          <url>https://github.com/jakepetroules</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/159138?s=40&amp;v=4</avatar>
-          <name>uliwitness</name>
-          <url>https://github.com/uliwitness</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>34306/FilzaJailed27</title>
       <link>https://github.com/34306/FilzaJailed27</link>
       <description>FilzaJailed27, support iOS 17.0-26.0.1 &amp; 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)</description>
       <guid>https://github.com/34306/FilzaJailed27</guid>
       <language>Objective-C</language>
       <languageColor>#438eff</languageColor>
-      <stars>916</stars>
+      <stars>917</stars>
       <forks>112</forks>
       <addStars>370</addStars>
       <contributors>
@@ -190,25 +152,106 @@
       </contributors>
     </item>
     <item>
-      <title>iodefog/VipVideo</title>
-      <link>https://github.com/iodefog/VipVideo</link>
-      <description>这是一个Mac/Windows聚合App，聚合常见电视/视频/音乐/小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，红果、河马短剧，bilibili、美剧、韩剧、日剧、网易云音乐、腾讯音乐、酷狗音乐、喜马拉雅、起点、七猫、有声小说等</description>
-      <guid>https://github.com/iodefog/VipVideo</guid>
+      <title>noah-nuebling/mac-mouse-fix</title>
+      <link>https://github.com/noah-nuebling/mac-mouse-fix</link>
+      <description>Mac Mouse Fix - Make Your $10 Mouse Better Than an Apple Trackpad!</description>
+      <guid>https://github.com/noah-nuebling/mac-mouse-fix</guid>
       <language>Objective-C</language>
       <languageColor>#438eff</languageColor>
-      <stars>6,634</stars>
-      <forks>750</forks>
-      <addStars>69</addStars>
+      <stars>11,423</stars>
+      <forks>496</forks>
+      <addStars>35</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4490832?s=40&amp;v=4</avatar>
-          <name>iodefog</name>
-          <url>https://github.com/iodefog</url>
+          <avatar>https://avatars.githubusercontent.com/u/40808343?s=40&amp;v=4</avatar>
+          <name>noah-nuebling</name>
+          <url>https://github.com/noah-nuebling</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/256495311?s=40&amp;v=4</avatar>
-          <name>lihl-dz</name>
-          <url>https://github.com/lihl-dz</url>
+          <avatar>https://avatars.githubusercontent.com/u/45519323?s=40&amp;v=4</avatar>
+          <name>jeongtae</name>
+          <url>https://github.com/jeongtae</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19650585?s=40&amp;v=4</avatar>
+          <name>nghlt</name>
+          <url>https://github.com/nghlt</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>NeoFreeBird/app</title>
+      <link>https://github.com/NeoFreeBird/app</link>
+      <description>A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications.</description>
+      <guid>https://github.com/NeoFreeBird/app</guid>
+      <language>Objective-C</language>
+      <languageColor>#438eff</languageColor>
+      <stars>2,414</stars>
+      <forks>258</forks>
+      <addStars>73</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/252493356?s=40&amp;v=4</avatar>
+          <name>orionblur</name>
+          <url>https://github.com/orionblur</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/96298432?s=40&amp;v=4</avatar>
+          <name>actuallyaridan</name>
+          <url>https://github.com/actuallyaridan</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/108613931?s=40&amp;v=4</avatar>
+          <name>nyathea</name>
+          <url>https://github.com/nyathea</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/172171055?s=40&amp;v=4</avatar>
+          <name>timi2506</name>
+          <url>https://github.com/timi2506</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/235445911?s=40&amp;v=4</avatar>
+          <name>so-5699</name>
+          <url>https://github.com/so-5699</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>material-components/material-components-ios</title>
+      <link>https://github.com/material-components/material-components-ios</link>
+      <description>[In maintenance mode] Modular and customizable Material Design UI components for iOS</description>
+      <guid>https://github.com/material-components/material-components-ios</guid>
+      <language>Objective-C</language>
+      <languageColor>#438eff</languageColor>
+      <stars>4,752</stars>
+      <forks>958</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/943565?s=40&amp;v=4</avatar>
+          <name>randallli</name>
+          <url>https://github.com/randallli</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/742162?s=40&amp;v=4</avatar>
+          <name>ajsecord</name>
+          <url>https://github.com/ajsecord</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4066863?s=40&amp;v=4</avatar>
+          <name>yarneo</name>
+          <url>https://github.com/yarneo</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/45670?s=40&amp;v=4</avatar>
+          <name>jverkoey</name>
+          <url>https://github.com/jverkoey</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7131294?s=40&amp;v=4</avatar>
+          <name>codeman7</name>
+          <url>https://github.com/codeman7</url>
         </contributor>
       </contributors>
     </item>
@@ -219,8 +262,8 @@
       <guid>https://github.com/SoCuul/SCInsta</guid>
       <language>Objective-C</language>
       <languageColor>#438eff</languageColor>
-      <stars>913</stars>
-      <forks>3,467</forks>
+      <stars>912</stars>
+      <forks>3,468</forks>
       <addStars>16</addStars>
       <contributors>
         <contributor>
@@ -251,53 +294,40 @@
       </contributors>
     </item>
     <item>
-      <title>noah-nuebling/mac-mouse-fix</title>
-      <link>https://github.com/noah-nuebling/mac-mouse-fix</link>
-      <description>Mac Mouse Fix - Make Your $10 Mouse Better Than an Apple Trackpad!</description>
-      <guid>https://github.com/noah-nuebling/mac-mouse-fix</guid>
+      <title>sparkle-project/Sparkle</title>
+      <link>https://github.com/sparkle-project/Sparkle</link>
+      <description>A software update framework for macOS</description>
+      <guid>https://github.com/sparkle-project/Sparkle</guid>
       <language>Objective-C</language>
       <languageColor>#438eff</languageColor>
-      <stars>11,423</stars>
-      <forks>497</forks>
-      <addStars>35</addStars>
+      <stars>10,142</stars>
+      <forks>1,168</forks>
+      <addStars>39</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/40808343?s=40&amp;v=4</avatar>
-          <name>noah-nuebling</name>
-          <url>https://github.com/noah-nuebling</url>
+          <avatar>https://avatars.githubusercontent.com/u/857267?s=40&amp;v=4</avatar>
+          <name>zorgiepoo</name>
+          <url>https://github.com/zorgiepoo</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/45519323?s=40&amp;v=4</avatar>
-          <name>jeongtae</name>
-          <url>https://github.com/jeongtae</url>
+          <avatar>https://avatars.githubusercontent.com/u/72159?s=40&amp;v=4</avatar>
+          <name>kornelski</name>
+          <url>https://github.com/kornelski</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19650585?s=40&amp;v=4</avatar>
-          <name>nghlt</name>
-          <url>https://github.com/nghlt</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>dompling/LC-SS-widget-export</title>
-      <link>https://github.com/dompling/LC-SS-widget-export</link>
-      <description>LC + LCFloatingMenu</description>
-      <guid>https://github.com/dompling/LC-SS-widget-export</guid>
-      <language>Objective-C</language>
-      <languageColor>#438eff</languageColor>
-      <stars>425</stars>
-      <forks>26</forks>
-      <addStars>50</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/23498579?s=40&amp;v=4</avatar>
-          <name>dompling</name>
-          <url>https://github.com/dompling</url>
+          <avatar>https://avatars.githubusercontent.com/u/2771?s=40&amp;v=4</avatar>
+          <name>andymatuschak</name>
+          <url>https://github.com/andymatuschak</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59136159?s=40&amp;v=4</avatar>
-          <name>githubdulong</name>
-          <url>https://github.com/githubdulong</url>
+          <avatar>https://avatars.githubusercontent.com/u/1312511?s=40&amp;v=4</avatar>
+          <name>jakepetroules</name>
+          <url>https://github.com/jakepetroules</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/159138?s=40&amp;v=4</avatar>
+          <name>uliwitness</name>
+          <url>https://github.com/uliwitness</url>
         </contributor>
       </contributors>
     </item>
@@ -340,6 +370,44 @@
       </contributors>
     </item>
     <item>
+      <title>moonlight-stream/moonlight-ios</title>
+      <link>https://github.com/moonlight-stream/moonlight-ios</link>
+      <description>GameStream client for iOS/tvOS</description>
+      <guid>https://github.com/moonlight-stream/moonlight-ios</guid>
+      <language>Objective-C</language>
+      <languageColor>#438eff</languageColor>
+      <stars>1,775</stars>
+      <forks>830</forks>
+      <addStars>14</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2695644?s=40&amp;v=4</avatar>
+          <name>cgutman</name>
+          <url>https://github.com/cgutman</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2956634?s=40&amp;v=4</avatar>
+          <name>dwaxemberg</name>
+          <url>https://github.com/dwaxemberg</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/401388?s=40&amp;v=4</avatar>
+          <name>ascagnel</name>
+          <url>https://github.com/ascagnel</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2971112?s=40&amp;v=4</avatar>
+          <name>mzyy94</name>
+          <url>https://github.com/mzyy94</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/207343792?s=40&amp;v=4</avatar>
+          <name>JR-Yu6197</name>
+          <url>https://github.com/JR-Yu6197</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>SVProgressHUD/SVProgressHUD</title>
       <link>https://github.com/SVProgressHUD/SVProgressHUD</link>
       <description>A clean and lightweight progress HUD for your iOS and tvOS app.</description>
@@ -378,40 +446,63 @@
       </contributors>
     </item>
     <item>
-      <title>NeoFreeBird/app</title>
-      <link>https://github.com/NeoFreeBird/app</link>
-      <description>A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications.</description>
-      <guid>https://github.com/NeoFreeBird/app</guid>
+      <title>WenchaoD/FSCalendar</title>
+      <link>https://github.com/WenchaoD/FSCalendar</link>
+      <description>A fully customizable iOS calendar library, compatible with Objective-C and Swift</description>
+      <guid>https://github.com/WenchaoD/FSCalendar</guid>
       <language>Objective-C</language>
       <languageColor>#438eff</languageColor>
-      <stars>2,407</stars>
-      <forks>257</forks>
-      <addStars>73</addStars>
+      <stars>10,621</stars>
+      <forks>1,934</forks>
+      <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/252493356?s=40&amp;v=4</avatar>
-          <name>orionblur</name>
-          <url>https://github.com/orionblur</url>
+          <avatar>https://avatars.githubusercontent.com/u/53171768?s=40&amp;v=4</avatar>
+          <name>pju-dawn</name>
+          <url>https://github.com/pju-dawn</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/96298432?s=40&amp;v=4</avatar>
-          <name>actuallyaridan</name>
-          <url>https://github.com/actuallyaridan</url>
+          <avatar>https://avatars.githubusercontent.com/u/337963?s=40&amp;v=4</avatar>
+          <name>gemmakbarlow</name>
+          <url>https://github.com/gemmakbarlow</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/108613931?s=40&amp;v=4</avatar>
-          <name>nyathea</name>
-          <url>https://github.com/nyathea</url>
+          <avatar>https://avatars.githubusercontent.com/u/5381246?s=40&amp;v=4</avatar>
+          <name>zbencz3</name>
+          <url>https://github.com/zbencz3</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/172171055?s=40&amp;v=4</avatar>
-          <name>timi2506</name>
-          <url>https://github.com/timi2506</url>
+          <avatar>https://avatars.githubusercontent.com/u/1685486?s=40&amp;v=4</avatar>
+          <name>Ded77</name>
+          <url>https://github.com/Ded77</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/235445911?s=40&amp;v=4</avatar>
-          <name>so-5699</name>
-          <url>https://github.com/so-5699</url>
+          <avatar>https://avatars.githubusercontent.com/u/5808283?s=40&amp;v=4</avatar>
+          <name>sochalewski</name>
+          <url>https://github.com/sochalewski</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>dompling/LC-SS-widget-export</title>
+      <link>https://github.com/dompling/LC-SS-widget-export</link>
+      <description>LC + LCFloatingMenu</description>
+      <guid>https://github.com/dompling/LC-SS-widget-export</guid>
+      <language>Objective-C</language>
+      <languageColor>#438eff</languageColor>
+      <stars>425</stars>
+      <forks>27</forks>
+      <addStars>50</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/23498579?s=40&amp;v=4</avatar>
+          <name>dompling</name>
+          <url>https://github.com/dompling</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/59136159?s=40&amp;v=4</avatar>
+          <name>githubdulong</name>
+          <url>https://github.com/githubdulong</url>
         </contributor>
       </contributors>
     </item>
@@ -454,78 +545,40 @@
       </contributors>
     </item>
     <item>
-      <title>moonlight-stream/moonlight-ios</title>
-      <link>https://github.com/moonlight-stream/moonlight-ios</link>
-      <description>GameStream client for iOS/tvOS</description>
-      <guid>https://github.com/moonlight-stream/moonlight-ios</guid>
+      <title>openid/AppAuth-iOS</title>
+      <link>https://github.com/openid/AppAuth-iOS</link>
+      <description>iOS and macOS SDK for communicating with OAuth 2.0 and OpenID Connect providers.</description>
+      <guid>https://github.com/openid/AppAuth-iOS</guid>
       <language>Objective-C</language>
       <languageColor>#438eff</languageColor>
-      <stars>1,775</stars>
-      <forks>828</forks>
-      <addStars>14</addStars>
+      <stars>2,052</stars>
+      <forks>866</forks>
+      <addStars>2</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2695644?s=40&amp;v=4</avatar>
-          <name>cgutman</name>
-          <url>https://github.com/cgutman</url>
+          <avatar>https://avatars.githubusercontent.com/u/445150?s=40&amp;v=4</avatar>
+          <name>WilliamDenniss</name>
+          <url>https://github.com/WilliamDenniss</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2956634?s=40&amp;v=4</avatar>
-          <name>dwaxemberg</name>
-          <url>https://github.com/dwaxemberg</url>
+          <avatar>https://avatars.githubusercontent.com/u/115107835?s=40&amp;v=4</avatar>
+          <name>w-goog</name>
+          <url>https://github.com/w-goog</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/401388?s=40&amp;v=4</avatar>
-          <name>ascagnel</name>
-          <url>https://github.com/ascagnel</url>
+          <avatar>https://avatars.githubusercontent.com/u/102201?s=40&amp;v=4</avatar>
+          <name>petea</name>
+          <url>https://github.com/petea</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2971112?s=40&amp;v=4</avatar>
-          <name>mzyy94</name>
-          <url>https://github.com/mzyy94</url>
+          <avatar>https://avatars.githubusercontent.com/u/3465275?s=40&amp;v=4</avatar>
+          <name>julienbodet</name>
+          <url>https://github.com/julienbodet</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/207343792?s=40&amp;v=4</avatar>
-          <name>JR-Yu6197</name>
-          <url>https://github.com/JR-Yu6197</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>seedds/nxnative</title>
-      <link>https://github.com/seedds/nxnative</link>
-      <description>Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)</description>
-      <guid>https://github.com/seedds/nxnative</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>18,395</stars>
-      <forks>3,394</forks>
-      <addStars>230</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3463322?s=40&amp;v=4</avatar>
-          <name>seedds</name>
-          <url>https://github.com/seedds</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4012041?s=40&amp;v=4</avatar>
-          <name>thehobbit85</name>
-          <url>https://github.com/thehobbit85</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/34629096?s=40&amp;v=4</avatar>
-          <name>v0lumehi</name>
-          <url>https://github.com/v0lumehi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/119880649?s=40&amp;v=4</avatar>
-          <name>santissimoo</name>
-          <url>https://github.com/santissimoo</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/34929160?s=40&amp;v=4</avatar>
-          <name>dpadr</name>
-          <url>https://github.com/dpadr</url>
+          <avatar>https://avatars.githubusercontent.com/u/4029922?s=40&amp;v=4</avatar>
+          <name>mdmathias</name>
+          <url>https://github.com/mdmathias</url>
         </contributor>
       </contributors>
     </item>

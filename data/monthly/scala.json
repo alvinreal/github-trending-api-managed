@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Monthly Trending",
   "description": "Monthly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "apache/spark",
@@ -10,7 +10,7 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "44,886",
+      "stars": "44,888",
       "forks": "29,598",
       "addStars": "314",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "19,255",
-      "forks": "2,894",
+      "stars": "19,256",
+      "forks": "2,895",
       "addStars": "218",
       "contributors": [
         {
@@ -153,39 +153,29 @@
       ]
     },
     {
-      "title": "JohnSnowLabs/spark-nlp",
-      "url": "https://github.com/JohnSnowLabs/spark-nlp",
-      "description": "State of the Art Natural Language Processing",
+      "title": "microsoft/SynapseML",
+      "url": "https://github.com/microsoft/SynapseML",
+      "description": "Simple and Distributed Machine Learning Python Library porting ML algorithms for Spark",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "4,165",
-      "forks": "742",
-      "addStars": "10",
+      "stars": "5,268",
+      "forks": "876",
+      "addStars": "8",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5762953?s=40&v=4",
-          "name": "maziyarpanahi",
-          "url": "https://github.com/maziyarpanahi"
+          "avatar": "https://avatars.githubusercontent.com/u/6456637?s=40&v=4",
+          "name": "mhamilton723",
+          "url": "https://github.com/mhamilton723"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/69839085?s=40&v=4",
-          "name": "murat-gunay",
-          "url": "https://github.com/murat-gunay"
+          "avatar": "https://avatars.githubusercontent.com/u/82044803?s=40&v=4",
+          "name": "serena-ruan",
+          "url": "https://github.com/serena-ruan"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/69344247?s=40&v=4",
-          "name": "gadde5300",
-          "url": "https://github.com/gadde5300"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/27952699?s=40&v=4",
-          "name": "saif-ellafi",
-          "url": "https://github.com/saif-ellafi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37355249?s=40&v=4",
-          "name": "danilojsl",
-          "url": "https://github.com/danilojsl"
+          "avatar": "https://avatars.githubusercontent.com/u/16433904?s=40&v=4",
+          "name": "ranadeepsingh",
+          "url": "https://github.com/ranadeepsingh"
         }
       ]
     },
@@ -227,43 +217,6 @@
       ]
     },
     {
-      "title": "scala-native/scala-native",
-      "url": "https://github.com/scala-native/scala-native",
-      "description": "Your favorite language gets closer to bare metal.",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "4,728",
-      "forks": "413",
-      "addStars": "19",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19353690?s=40&v=4",
-          "name": "WojciechMazur",
-          "url": "https://github.com/WojciechMazur"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/320966?s=40&v=4",
-          "name": "densh",
-          "url": "https://github.com/densh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12221035?s=40&v=4",
-          "name": "LeeTibbert",
-          "url": "https://github.com/LeeTibbert"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/933058?s=40&v=4",
-          "name": "ekrich",
-          "url": "https://github.com/ekrich"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7529386?s=40&v=4",
-          "name": "kitbellew",
-          "url": "https://github.com/kitbellew"
-        }
-      ]
-    },
-    {
       "title": "delta-io/delta",
       "url": "https://github.com/delta-io/delta",
       "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
@@ -297,6 +250,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/1000778?s=40&v=4",
           "name": "zsxwing",
           "url": "https://github.com/zsxwing"
+        }
+      ]
+    },
+    {
+      "title": "scala-native/scala-native",
+      "url": "https://github.com/scala-native/scala-native",
+      "description": "Your favorite language gets closer to bare metal.",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "4,728",
+      "forks": "413",
+      "addStars": "19",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19353690?s=40&v=4",
+          "name": "WojciechMazur",
+          "url": "https://github.com/WojciechMazur"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/320966?s=40&v=4",
+          "name": "densh",
+          "url": "https://github.com/densh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12221035?s=40&v=4",
+          "name": "LeeTibbert",
+          "url": "https://github.com/LeeTibbert"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/933058?s=40&v=4",
+          "name": "ekrich",
+          "url": "https://github.com/ekrich"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7529386?s=40&v=4",
+          "name": "kitbellew",
+          "url": "https://github.com/kitbellew"
         }
       ]
     },
@@ -338,50 +328,13 @@
       ]
     },
     {
-      "title": "apache/incubator-s2graph",
-      "url": "https://github.com/apache/incubator-s2graph",
-      "description": "Mirror of Apache S2Graph (Incubating)",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "268",
-      "forks": "65",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1264825?s=40&v=4",
-          "name": "SteamShon",
-          "url": "https://github.com/SteamShon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1726920?s=40&v=4",
-          "name": "hsleep",
-          "url": "https://github.com/hsleep"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1182522?s=40&v=4",
-          "name": "daewon",
-          "url": "https://github.com/daewon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1416696?s=40&v=4",
-          "name": "ijsong",
-          "url": "https://github.com/ijsong"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/897143?s=40&v=4",
-          "name": "elric-k",
-          "url": "https://github.com/elric-k"
-        }
-      ]
-    },
-    {
       "title": "apache/kyuubi",
       "url": "https://github.com/apache/kyuubi",
       "description": "Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses.",
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "2,388",
-      "forks": "1,065",
+      "forks": "1,066",
       "addStars": "7",
       "contributors": [
         {
@@ -417,7 +370,7 @@
       "description": "ZIO — A type-safe, composable library for async and concurrent programming in Scala",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "4,453",
+      "stars": "4,454",
       "forks": "1,608",
       "addStars": "19",
       "contributors": [
@@ -440,6 +393,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/67301607?s=40&v=4",
           "name": "kyri-petrou",
           "url": "https://github.com/kyri-petrou"
+        }
+      ]
+    },
+    {
+      "title": "apache/incubator-s2graph",
+      "url": "https://github.com/apache/incubator-s2graph",
+      "description": "Mirror of Apache S2Graph (Incubating)",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "268",
+      "forks": "65",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1264825?s=40&v=4",
+          "name": "SteamShon",
+          "url": "https://github.com/SteamShon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1726920?s=40&v=4",
+          "name": "hsleep",
+          "url": "https://github.com/hsleep"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1182522?s=40&v=4",
+          "name": "daewon",
+          "url": "https://github.com/daewon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1416696?s=40&v=4",
+          "name": "ijsong",
+          "url": "https://github.com/ijsong"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/897143?s=40&v=4",
+          "name": "elric-k",
+          "url": "https://github.com/elric-k"
         }
       ]
     },
@@ -560,7 +550,7 @@
       "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "74,164",
+      "stars": "74,161",
       "forks": "13,189",
       "addStars": "140",
       "contributors": [
@@ -662,7 +652,7 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "1,336",
-      "forks": "442",
+      "forks": "443",
       "addStars": "6",
       "contributors": [
         {
@@ -684,65 +674,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/6855576?s=40&v=4",
           "name": "mbutrovich",
           "url": "https://github.com/mbutrovich"
-        }
-      ]
-    },
-    {
-      "title": "chipsalliance/chisel",
-      "url": "https://github.com/chipsalliance/chisel",
-      "description": "Chisel: A Modern Hardware Design Language",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "4,867",
-      "forks": "675",
-      "addStars": "24",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8584418?s=40&v=4",
-          "name": "jackkoenig",
-          "url": "https://github.com/jackkoenig"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1018530?s=40&v=4",
-          "name": "seldridge",
-          "url": "https://github.com/seldridge"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6845888?s=40&v=4",
-          "name": "ucbjrl",
-          "url": "https://github.com/ucbjrl"
-        }
-      ]
-    },
-    {
-      "title": "gatling/gatling",
-      "url": "https://github.com/gatling/gatling",
-      "description": "Modern Load Testing as Code",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "6,981",
-      "forks": "1,209",
-      "addStars": "17",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/849197?s=40&v=4",
-          "name": "slandelle",
-          "url": "https://github.com/slandelle"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1514127?s=40&v=4",
-          "name": "pdalpra",
-          "url": "https://github.com/pdalpra"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/294333?s=40&v=4",
-          "name": "rsertelon",
-          "url": "https://github.com/rsertelon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/600102?s=40&v=4",
-          "name": "nremond",
-          "url": "https://github.com/nremond"
         }
       ]
     },
@@ -784,39 +715,61 @@
       ]
     },
     {
-      "title": "orbeon/orbeon-forms",
-      "url": "https://github.com/orbeon/orbeon-forms",
-      "description": "Orbeon Forms - Build, run, and manage web forms on-premises or in the cloud.",
+      "title": "gatling/gatling",
+      "url": "https://github.com/gatling/gatling",
+      "description": "Modern Load Testing as Code",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "543",
-      "forks": "213",
-      "addStars": "1",
+      "stars": "6,981",
+      "forks": "1,209",
+      "addStars": "17",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/105769?s=40&v=4",
-          "name": "ebruchez",
-          "url": "https://github.com/ebruchez"
+          "avatar": "https://avatars.githubusercontent.com/u/849197?s=40&v=4",
+          "name": "slandelle",
+          "url": "https://github.com/slandelle"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/106961?s=40&v=4",
-          "name": "avernet",
-          "url": "https://github.com/avernet"
+          "avatar": "https://avatars.githubusercontent.com/u/1514127?s=40&v=4",
+          "name": "pdalpra",
+          "url": "https://github.com/pdalpra"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1003397?s=40&v=4",
-          "name": "obruchez",
-          "url": "https://github.com/obruchez"
+          "avatar": "https://avatars.githubusercontent.com/u/294333?s=40&v=4",
+          "name": "rsertelon",
+          "url": "https://github.com/rsertelon"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/105775?s=40&v=4",
-          "name": "orbeon",
-          "url": "https://github.com/orbeon"
+          "avatar": "https://avatars.githubusercontent.com/u/600102?s=40&v=4",
+          "name": "nremond",
+          "url": "https://github.com/nremond"
+        }
+      ]
+    },
+    {
+      "title": "chipsalliance/chisel",
+      "url": "https://github.com/chipsalliance/chisel",
+      "description": "Chisel: A Modern Hardware Design Language",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "4,867",
+      "forks": "675",
+      "addStars": "24",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8584418?s=40&v=4",
+          "name": "jackkoenig",
+          "url": "https://github.com/jackkoenig"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/109022?s=40&v=4",
-          "name": "evlist",
-          "url": "https://github.com/evlist"
+          "avatar": "https://avatars.githubusercontent.com/u/1018530?s=40&v=4",
+          "name": "seldridge",
+          "url": "https://github.com/seldridge"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6845888?s=40&v=4",
+          "name": "ucbjrl",
+          "url": "https://github.com/ucbjrl"
         }
       ]
     },
@@ -854,6 +807,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/125719918?s=40&v=4",
           "name": "mengw15",
           "url": "https://github.com/mengw15"
+        }
+      ]
+    },
+    {
+      "title": "orbeon/orbeon-forms",
+      "url": "https://github.com/orbeon/orbeon-forms",
+      "description": "Orbeon Forms - Build, run, and manage web forms on-premises or in the cloud.",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "543",
+      "forks": "213",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/105769?s=40&v=4",
+          "name": "ebruchez",
+          "url": "https://github.com/ebruchez"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/106961?s=40&v=4",
+          "name": "avernet",
+          "url": "https://github.com/avernet"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1003397?s=40&v=4",
+          "name": "obruchez",
+          "url": "https://github.com/obruchez"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/105775?s=40&v=4",
+          "name": "orbeon",
+          "url": "https://github.com/orbeon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109022?s=40&v=4",
+          "name": "evlist",
+          "url": "https://github.com/evlist"
         }
       ]
     }

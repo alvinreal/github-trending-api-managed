@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Monthly Trending",
   "description": "Monthly Trending of Nix Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:43:02 GMT",
+  "pubDate": "Sat, 02 Jan 2027 13:18:18 GMT",
   "items": [
     {
       "title": "NixOS/nixpkgs",
@@ -10,8 +10,8 @@
       "description": "Nix Packages collection & NixOS",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "27,504",
-      "forks": "21,301",
+      "stars": "27,508",
+      "forks": "21,308",
       "addStars": "521",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Manage a user environment using Nix [maintainer=@khaneliman, @rycee]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "10,682",
-      "forks": "2,561",
+      "stars": "10,683",
+      "forks": "2,562",
       "addStars": "131",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Manage your macOS using Nix",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "6,192",
+      "stars": "6,193",
       "forks": "692",
       "addStars": "94",
       "contributors": [
@@ -175,8 +175,8 @@
       "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "2,465",
-      "forks": "389",
+      "stars": "2,466",
+      "forks": "390",
       "addStars": "122",
       "contributors": [
         {
@@ -202,7 +202,7 @@
       "description": "Atomic secret provisioning for NixOS based on sops",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "3,378",
+      "stars": "3,379",
       "forks": "252",
       "addStars": "73",
       "contributors": [
@@ -251,49 +251,12 @@
       ]
     },
     {
-      "title": "NixOS/infra",
-      "url": "https://github.com/NixOS/infra",
-      "description": "Infrastructure as Code for the NixOS.org ecosystem [maintainers=@mweinelt, @Mic92, @arianvp, @vcunat, @jfly]",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": "394",
-      "forks": "163",
-      "addStars": "6",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1148549?s=40&v=4",
-          "name": "edolstra",
-          "url": "https://github.com/edolstra"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/131599?s=40&v=4",
-          "name": "mweinelt",
-          "url": "https://github.com/mweinelt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/76716?s=40&v=4",
-          "name": "grahamc",
-          "url": "https://github.com/grahamc"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/96200?s=40&v=4",
-          "name": "Mic92",
-          "url": "https://github.com/Mic92"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1785925?s=40&v=4",
-          "name": "vcunat",
-          "url": "https://github.com/vcunat"
-        }
-      ]
-    },
-    {
       "title": "supabase/postgres",
       "url": "https://github.com/supabase/postgres",
       "description": "PostgreSQL with extensions and Supabase stuff",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "1,814",
+      "stars": "1,815",
       "forks": "293",
       "addStars": "6",
       "contributors": [

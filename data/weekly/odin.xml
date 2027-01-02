@@ -3,7 +3,45 @@
     <title>GitHub Odin Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Odin Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
+    <item>
+      <title>cristicretu/diri</title>
+      <link>https://github.com/cristicretu/diri</link>
+      <description>The real Claude Code, Codex and Gemini, on your own accounts, in one native app that opens in 80 ms.</description>
+      <guid>https://github.com/cristicretu/diri</guid>
+      <language>Odin</language>
+      <languageColor>#60AFFE</languageColor>
+      <stars>652</stars>
+      <forks>50</forks>
+      <addStars>9</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/45521157?s=40&amp;v=4</avatar>
+          <name>cristicretu</name>
+          <url>https://github.com/cristicretu</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/140257965?s=40&amp;v=4</avatar>
+          <name>alexapvl</name>
+          <url>https://github.com/alexapvl</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/146859576?s=40&amp;v=4</avatar>
+          <name>mihaicristianfarcas</name>
+          <url>https://github.com/mihaicristianfarcas</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/240005137?s=40&amp;v=4</avatar>
+          <name>ilqqy</name>
+          <url>https://github.com/ilqqy</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>odin-lang/Odin</title>
       <link>https://github.com/odin-lang/Odin</link>
@@ -11,8 +49,8 @@
       <guid>https://github.com/odin-lang/Odin</guid>
       <language>Odin</language>
       <languageColor>#60AFFE</languageColor>
-      <stars>12,661</stars>
-      <forks>1,219</forks>
+      <stars>12,662</stars>
+      <forks>1,221</forks>
       <addStars>58</addStars>
       <contributors>
         <contributor>
@@ -43,20 +81,20 @@
       </contributors>
     </item>
     <item>
-      <title>cristicretu/diri</title>
-      <link>https://github.com/cristicretu/diri</link>
-      <description>The real Claude Code, Codex and Gemini, on your own accounts, in one native app that opens in 80 ms.</description>
-      <guid>https://github.com/cristicretu/diri</guid>
+      <title>pluk-inc/markdown-preview</title>
+      <link>https://github.com/pluk-inc/markdown-preview</link>
+      <description>A simple Markdown viewer for reading .md files</description>
+      <guid>https://github.com/pluk-inc/markdown-preview</guid>
       <language>Odin</language>
       <languageColor>#60AFFE</languageColor>
-      <stars>651</stars>
-      <forks>49</forks>
-      <addStars>9</addStars>
+      <stars>3,249</stars>
+      <forks>162</forks>
+      <addStars>48</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/45521157?s=40&amp;v=4</avatar>
-          <name>cristicretu</name>
-          <url>https://github.com/cristicretu</url>
+          <avatar>https://avatars.githubusercontent.com/u/25294487?s=40&amp;v=4</avatar>
+          <name>mfauzaan</name>
+          <url>https://github.com/mfauzaan</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -64,19 +102,19 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/140257965?s=40&amp;v=4</avatar>
-          <name>alexapvl</name>
-          <url>https://github.com/alexapvl</url>
+          <avatar>https://avatars.githubusercontent.com/u/128109461?s=40&amp;v=4</avatar>
+          <name>kota113</name>
+          <url>https://github.com/kota113</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/146859576?s=40&amp;v=4</avatar>
-          <name>mihaicristianfarcas</name>
-          <url>https://github.com/mihaicristianfarcas</url>
+          <avatar>https://avatars.githubusercontent.com/u/406234?s=40&amp;v=4</avatar>
+          <name>inquinity</name>
+          <url>https://github.com/inquinity</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/240005137?s=40&amp;v=4</avatar>
-          <name>ilqqy</name>
-          <url>https://github.com/ilqqy</url>
+          <avatar>https://avatars.githubusercontent.com/u/181473813?s=40&amp;v=4</avatar>
+          <name>wzz6423</name>
+          <url>https://github.com/wzz6423</url>
         </contributor>
       </contributors>
     </item>
@@ -115,44 +153,6 @@
           <avatar>https://avatars.githubusercontent.com/u/83937331?s=40&amp;v=4</avatar>
           <name>AzureZee</name>
           <url>https://github.com/AzureZee</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>pluk-inc/markdown-preview</title>
-      <link>https://github.com/pluk-inc/markdown-preview</link>
-      <description>A simple Markdown viewer for reading .md files</description>
-      <guid>https://github.com/pluk-inc/markdown-preview</guid>
-      <language>Odin</language>
-      <languageColor>#60AFFE</languageColor>
-      <stars>3,247</stars>
-      <forks>161</forks>
-      <addStars>48</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25294487?s=40&amp;v=4</avatar>
-          <name>mfauzaan</name>
-          <url>https://github.com/mfauzaan</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/128109461?s=40&amp;v=4</avatar>
-          <name>kota113</name>
-          <url>https://github.com/kota113</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/406234?s=40&amp;v=4</avatar>
-          <name>inquinity</name>
-          <url>https://github.com/inquinity</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/181473813?s=40&amp;v=4</avatar>
-          <name>wzz6423</name>
-          <url>https://github.com/wzz6423</url>
         </contributor>
       </contributors>
     </item>

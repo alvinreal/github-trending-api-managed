@@ -3,7 +3,7 @@
     <title>GitHub C++ Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of C++ Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>jesdga95/basalt</title>
       <link>https://github.com/jesdga95/basalt</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/jesdga95/basalt</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>11,716</stars>
-      <forks>2,084</forks>
+      <stars>11,769</stars>
+      <forks>2,096</forks>
       <addStars>9,088</addStars>
       <contributors>
         <contributor>
@@ -43,52 +43,14 @@
       </contributors>
     </item>
     <item>
-      <title>bitcoin/bitcoin</title>
-      <link>https://github.com/bitcoin/bitcoin</link>
-      <description>Bitcoin Core integration/staging tree</description>
-      <guid>https://github.com/bitcoin/bitcoin</guid>
-      <language>C++</language>
-      <languageColor>#f34b7d</languageColor>
-      <stars>92,610</stars>
-      <forks>39,621</forks>
-      <addStars>2,046</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/126646?s=40&amp;v=4</avatar>
-          <name>laanwj</name>
-          <url>https://github.com/laanwj</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/863730?s=40&amp;v=4</avatar>
-          <name>fanquake</name>
-          <url>https://github.com/fanquake</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3782274?s=40&amp;v=4</avatar>
-          <name>achow101</name>
-          <url>https://github.com/achow101</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/548488?s=40&amp;v=4</avatar>
-          <name>sipa</name>
-          <url>https://github.com/sipa</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32963518?s=40&amp;v=4</avatar>
-          <name>hebasto</name>
-          <url>https://github.com/hebasto</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>jrouwe/JoltPhysics</title>
       <link>https://github.com/jrouwe/JoltPhysics</link>
       <description>A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.</description>
       <guid>https://github.com/jrouwe/JoltPhysics</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>14,081</stars>
-      <forks>1,295</forks>
+      <stars>14,098</stars>
+      <forks>1,296</forks>
       <addStars>1,477</addStars>
       <contributors>
         <contributor>
@@ -120,8 +82,8 @@
       <guid>https://github.com/Niko1221/Strata</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>73,038</stars>
-      <forks>8,226</forks>
+      <stars>73,159</stars>
+      <forks>8,239</forks>
       <addStars>23,463</addStars>
       <contributors>
         <contributor>
@@ -158,8 +120,8 @@
       <guid>https://github.com/incoai/splash</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>5,645</stars>
-      <forks>630</forks>
+      <stars>5,667</stars>
+      <forks>631</forks>
       <addStars>2,520</addStars>
       <contributors>
         <contributor>
@@ -190,13 +152,51 @@
       </contributors>
     </item>
     <item>
+      <title>bitcoin/bitcoin</title>
+      <link>https://github.com/bitcoin/bitcoin</link>
+      <description>Bitcoin Core integration/staging tree</description>
+      <guid>https://github.com/bitcoin/bitcoin</guid>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>92,613</stars>
+      <forks>39,621</forks>
+      <addStars>2,046</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/126646?s=40&amp;v=4</avatar>
+          <name>laanwj</name>
+          <url>https://github.com/laanwj</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/863730?s=40&amp;v=4</avatar>
+          <name>fanquake</name>
+          <url>https://github.com/fanquake</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3782274?s=40&amp;v=4</avatar>
+          <name>achow101</name>
+          <url>https://github.com/achow101</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/548488?s=40&amp;v=4</avatar>
+          <name>sipa</name>
+          <url>https://github.com/sipa</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/32963518?s=40&amp;v=4</avatar>
+          <name>hebasto</name>
+          <url>https://github.com/hebasto</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>google/or-tools</title>
       <link>https://github.com/google/or-tools</link>
       <description>Google's Operations Research tools:</description>
       <guid>https://github.com/google/or-tools</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>17,097</stars>
+      <stars>17,105</stars>
       <forks>2,826</forks>
       <addStars>2,640</addStars>
       <contributors>
@@ -234,8 +234,8 @@
       <guid>https://github.com/ClickHouse/ClickHouse</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>51,880</stars>
-      <forks>9,576</forks>
+      <stars>51,886</stars>
+      <forks>9,578</forks>
       <addStars>807</addStars>
       <contributors>
         <contributor>
@@ -272,7 +272,7 @@
       <guid>https://github.com/official-stockfish/Stockfish</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>18,152</stars>
+      <stars>18,155</stars>
       <forks>3,339</forks>
       <addStars>606</addStars>
       <contributors>
@@ -310,8 +310,8 @@
       <guid>https://github.com/ggml-org/whisper.cpp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>56,677</stars>
-      <forks>6,493</forks>
+      <stars>56,688</stars>
+      <forks>6,495</forks>
       <addStars>1,133</addStars>
       <contributors>
         <contributor>
@@ -348,8 +348,8 @@
       <guid>https://github.com/0xShug0/audio.cpp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>5,294</stars>
-      <forks>729</forks>
+      <stars>5,300</stars>
+      <forks>730</forks>
       <addStars>746</addStars>
       <contributors>
         <contributor>
@@ -380,14 +380,80 @@
       </contributors>
     </item>
     <item>
+      <title>deepseek-ai/3FS</title>
+      <link>https://github.com/deepseek-ai/3FS</link>
+      <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
+      <guid>https://github.com/deepseek-ai/3FS</guid>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>13,127</stars>
+      <forks>1,388</forks>
+      <addStars>2,626</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7477599?s=40&amp;v=4</avatar>
+          <name>SF-Zhou</name>
+          <url>https://github.com/SF-Zhou</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5056899?s=40&amp;v=4</avatar>
+          <name>mrin9</name>
+          <url>https://github.com/mrin9</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17928158?s=40&amp;v=4</avatar>
+          <name>ApacheWang</name>
+          <url>https://github.com/ApacheWang</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25190284?s=40&amp;v=4</avatar>
+          <name>nautaa</name>
+          <url>https://github.com/nautaa</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/91060732?s=40&amp;v=4</avatar>
+          <name>yigitkucuk</name>
+          <url>https://github.com/yigitkucuk</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>SunshineStream/Sunshine</title>
+      <link>https://github.com/SunshineStream/Sunshine</link>
+      <description>Self-hosted game stream host for Moonlight.</description>
+      <guid>https://github.com/SunshineStream/Sunshine</guid>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>45,807</stars>
+      <forks>2,670</forks>
+      <addStars>1,750</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/42013603?s=40&amp;v=4</avatar>
+          <name>ReenigneArcher</name>
+          <url>https://github.com/ReenigneArcher</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2695644?s=40&amp;v=4</avatar>
+          <name>cgutman</name>
+          <url>https://github.com/cgutman</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/108553330?s=40&amp;v=4</avatar>
+          <name>LizardByte-bot</name>
+          <url>https://github.com/LizardByte-bot</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>ggml-org/llama.cpp</title>
       <link>https://github.com/ggml-org/llama.cpp</link>
       <description>LLM inference in C/C++</description>
       <guid>https://github.com/ggml-org/llama.cpp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>141,612</stars>
-      <forks>28,301</forks>
+      <stars>141,631</stars>
+      <forks>28,316</forks>
       <addStars>5,285</addStars>
       <contributors>
         <contributor>
@@ -418,30 +484,116 @@
       </contributors>
     </item>
     <item>
-      <title>SunshineStream/Sunshine</title>
-      <link>https://github.com/SunshineStream/Sunshine</link>
-      <description>Self-hosted game stream host for Moonlight.</description>
-      <guid>https://github.com/SunshineStream/Sunshine</guid>
+      <title>PX4/PX4-Autopilot</title>
+      <link>https://github.com/PX4/PX4-Autopilot</link>
+      <description>PX4 Autopilot Software</description>
+      <guid>https://github.com/PX4/PX4-Autopilot</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>45,796</stars>
-      <forks>2,668</forks>
-      <addStars>1,750</addStars>
+      <stars>13,388</stars>
+      <forks>16,473</forks>
+      <addStars>285</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/42013603?s=40&amp;v=4</avatar>
-          <name>ReenigneArcher</name>
-          <url>https://github.com/ReenigneArcher</url>
+          <avatar>https://avatars.githubusercontent.com/u/1208119?s=40&amp;v=4</avatar>
+          <name>LorenzMeier</name>
+          <url>https://github.com/LorenzMeier</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2695644?s=40&amp;v=4</avatar>
-          <name>cgutman</name>
-          <url>https://github.com/cgutman</url>
+          <avatar>https://avatars.githubusercontent.com/u/84712?s=40&amp;v=4</avatar>
+          <name>dagar</name>
+          <url>https://github.com/dagar</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/108553330?s=40&amp;v=4</avatar>
-          <name>LizardByte-bot</name>
-          <url>https://github.com/LizardByte-bot</url>
+          <avatar>https://avatars.githubusercontent.com/u/281593?s=40&amp;v=4</avatar>
+          <name>bkueng</name>
+          <url>https://github.com/bkueng</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1419688?s=40&amp;v=4</avatar>
+          <name>julianoes</name>
+          <url>https://github.com/julianoes</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4668506?s=40&amp;v=4</avatar>
+          <name>MaEtUgR</name>
+          <url>https://github.com/MaEtUgR</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>recastnavigation/recastnavigation</title>
+      <link>https://github.com/recastnavigation/recastnavigation</link>
+      <description>Industry-standard navigation-mesh toolset for games</description>
+      <guid>https://github.com/recastnavigation/recastnavigation</guid>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>9,139</stars>
+      <forks>2,029</forks>
+      <addStars>803</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1139220?s=40&amp;v=4</avatar>
+          <name>grahamboree</name>
+          <url>https://github.com/grahamboree</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5249992?s=40&amp;v=4</avatar>
+          <name>memononen</name>
+          <url>https://github.com/memononen</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7887810?s=40&amp;v=4</avatar>
+          <name>jakobbotsch</name>
+          <url>https://github.com/jakobbotsch</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/154886?s=40&amp;v=4</avatar>
+          <name>hymerman</name>
+          <url>https://github.com/hymerman</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6347179?s=40&amp;v=4</avatar>
+          <name>axelrodR</name>
+          <url>https://github.com/axelrodR</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>leejet/stable-diffusion.cpp</title>
+      <link>https://github.com/leejet/stable-diffusion.cpp</link>
+      <description>Fast diffusion model inference in pure C/C++, on any GPU, even with 4 GB VRAM or less. SD, FLUX, Wan, Qwen-Image, Z-Image, MiniMax-H3 and more.</description>
+      <guid>https://github.com/leejet/stable-diffusion.cpp</guid>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>8,608</stars>
+      <forks>1,127</forks>
+      <addStars>460</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/31925346?s=40&amp;v=4</avatar>
+          <name>leejet</name>
+          <url>https://github.com/leejet</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/734885?s=40&amp;v=4</avatar>
+          <name>wbruna</name>
+          <url>https://github.com/wbruna</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/28208228?s=40&amp;v=4</avatar>
+          <name>stduhpf</name>
+          <url>https://github.com/stduhpf</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/51741446?s=40&amp;v=4</avatar>
+          <name>fszontagh</name>
+          <url>https://github.com/fszontagh</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/461445?s=40&amp;v=4</avatar>
+          <name>akleine</name>
+          <url>https://github.com/akleine</url>
         </contributor>
       </contributors>
     </item>
@@ -452,8 +604,8 @@
       <guid>https://github.com/zeux/meshoptimizer</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>9,844</stars>
-      <forks>855</forks>
+      <stars>9,856</stars>
+      <forks>856</forks>
       <addStars>839</addStars>
       <contributors>
         <contributor>
@@ -490,8 +642,8 @@
       <guid>https://github.com/godotengine/godot</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>123,441</stars>
-      <forks>28,272</forks>
+      <stars>123,459</stars>
+      <forks>28,276</forks>
       <addStars>2,573</addStars>
       <contributors>
         <contributor>
@@ -522,51 +674,13 @@
       </contributors>
     </item>
     <item>
-      <title>telegramdesktop/tdesktop</title>
-      <link>https://github.com/telegramdesktop/tdesktop</link>
-      <description>Telegram Desktop messaging app</description>
-      <guid>https://github.com/telegramdesktop/tdesktop</guid>
-      <language>C++</language>
-      <languageColor>#f34b7d</languageColor>
-      <stars>34,114</stars>
-      <forks>8,065</forks>
-      <addStars>467</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17900494?s=40&amp;v=4</avatar>
-          <name>john-preston</name>
-          <url>https://github.com/john-preston</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4051126?s=40&amp;v=4</avatar>
-          <name>23rd</name>
-          <url>https://github.com/23rd</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17829319?s=40&amp;v=4</avatar>
-          <name>ilya-fedin</name>
-          <url>https://github.com/ilya-fedin</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4</avatar>
-          <name>actions-user</name>
-          <url>https://github.com/actions-user</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>k2-fsa/sherpa-onnx</title>
       <link>https://github.com/k2-fsa/sherpa-onnx</link>
       <description>Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages</description>
       <guid>https://github.com/k2-fsa/sherpa-onnx</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>17,097</stars>
+      <stars>17,101</stars>
       <forks>2,128</forks>
       <addStars>755</addStars>
       <contributors>
@@ -598,25 +712,30 @@
       </contributors>
     </item>
     <item>
-      <title>hrydgard/ppsspp</title>
-      <link>https://github.com/hrydgard/ppsspp</link>
-      <description>A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.</description>
-      <guid>https://github.com/hrydgard/ppsspp</guid>
+      <title>telegramdesktop/tdesktop</title>
+      <link>https://github.com/telegramdesktop/tdesktop</link>
+      <description>Telegram Desktop messaging app</description>
+      <guid>https://github.com/telegramdesktop/tdesktop</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>15,458</stars>
-      <forks>2,927</forks>
-      <addStars>460</addStars>
+      <stars>34,119</stars>
+      <forks>8,069</forks>
+      <addStars>467</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/130929?s=40&amp;v=4</avatar>
-          <name>hrydgard</name>
-          <url>https://github.com/hrydgard</url>
+          <avatar>https://avatars.githubusercontent.com/u/17900494?s=40&amp;v=4</avatar>
+          <name>john-preston</name>
+          <url>https://github.com/john-preston</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/191233?s=40&amp;v=4</avatar>
-          <name>unknownbrackets</name>
-          <url>https://github.com/unknownbrackets</url>
+          <avatar>https://avatars.githubusercontent.com/u/4051126?s=40&amp;v=4</avatar>
+          <name>23rd</name>
+          <url>https://github.com/23rd</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17829319?s=40&amp;v=4</avatar>
+          <name>ilya-fedin</name>
+          <url>https://github.com/ilya-fedin</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -624,90 +743,9 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/61218?s=40&amp;v=4</avatar>
-          <name>xsacha</name>
-          <url>https://github.com/xsacha</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4482745?s=40&amp;v=4</avatar>
-          <name>thedax</name>
-          <url>https://github.com/thedax</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>qbittorrent/qBittorrent</title>
-      <link>https://github.com/qbittorrent/qBittorrent</link>
-      <description>qBittorrent BitTorrent client</description>
-      <guid>https://github.com/qbittorrent/qBittorrent</guid>
-      <language>C++</language>
-      <languageColor>#f34b7d</languageColor>
-      <stars>43,400</stars>
-      <forks>5,162</forks>
-      <addStars>1,347</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9395168?s=40&amp;v=4</avatar>
-          <name>Chocobo1</name>
-          <url>https://github.com/Chocobo1</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/273315?s=40&amp;v=4</avatar>
-          <name>sledgehammer999</name>
-          <url>https://github.com/sledgehammer999</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5063477?s=40&amp;v=4</avatar>
-          <name>glassez</name>
-          <url>https://github.com/glassez</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8296030?s=40&amp;v=4</avatar>
-          <name>Piccirello</name>
-          <url>https://github.com/Piccirello</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/394621?s=40&amp;v=4</avatar>
-          <name>zeule</name>
-          <url>https://github.com/zeule</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>TokisanGames/Terrain3D</title>
-      <link>https://github.com/TokisanGames/Terrain3D</link>
-      <description>A high performance, editable terrain system for Godot 4.</description>
-      <guid>https://github.com/TokisanGames/Terrain3D</guid>
-      <language>C++</language>
-      <languageColor>#f34b7d</languageColor>
-      <stars>5,897</stars>
-      <forks>581</forks>
-      <addStars>922</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/632766?s=40&amp;v=4</avatar>
-          <name>TokisanGames</name>
-          <url>https://github.com/TokisanGames</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/69606701?s=40&amp;v=4</avatar>
-          <name>Xtarsia</name>
-          <url>https://github.com/Xtarsia</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/71520018?s=40&amp;v=4</avatar>
-          <name>aidandavey</name>
-          <url>https://github.com/aidandavey</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/165720?s=40&amp;v=4</avatar>
-          <name>tcoxon</name>
-          <url>https://github.com/tcoxon</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/48716911?s=40&amp;v=4</avatar>
-          <name>outobugi</name>
-          <url>https://github.com/outobugi</url>
+          <avatar>https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4</avatar>
+          <name>actions-user</name>
+          <url>https://github.com/actions-user</url>
         </contributor>
       </contributors>
     </item>

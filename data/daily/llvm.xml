@@ -3,7 +3,7 @@
     <title>GitHub Llvm Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Llvm Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>llvm/llvm-project</title>
       <link>https://github.com/llvm/llvm-project</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/llvm/llvm-project</guid>
       <language>LLVM</language>
       <languageColor>#185619</languageColor>
-      <stars>42,062</stars>
-      <forks>20,568</forks>
+      <stars>42,064</stars>
+      <forks>20,576</forks>
       <addStars>19</addStars>
       <contributors>
         <contributor>
@@ -39,6 +39,82 @@
           <avatar>https://avatars.githubusercontent.com/u/416322?s=40&amp;v=4</avatar>
           <name>MaskRay</name>
           <url>https://github.com/MaskRay</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>PacktPublishing/LLVM-Code-Generation-by-example</title>
+      <link>https://github.com/PacktPublishing/LLVM-Code-Generation-by-example</link>
+      <description>This is the second repo for the book "LLVM Code Generation". This will be linked to the main repo for this title.</description>
+      <guid>https://github.com/PacktPublishing/LLVM-Code-Generation-by-example</guid>
+      <language>LLVM</language>
+      <languageColor>#185619</languageColor>
+      <stars>53</stars>
+      <forks>30</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16542?s=40&amp;v=4</avatar>
+          <name>d0k</name>
+          <url>https://github.com/d0k</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5361294?s=40&amp;v=4</avatar>
+          <name>alexey-bataev</name>
+          <url>https://github.com/alexey-bataev</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/69727?s=40&amp;v=4</avatar>
+          <name>mstorsjo</name>
+          <url>https://github.com/mstorsjo</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35342157?s=40&amp;v=4</avatar>
+          <name>jhuber6</name>
+          <url>https://github.com/jhuber6</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1512299?s=40&amp;v=4</avatar>
+          <name>ftynse</name>
+          <url>https://github.com/ftynse</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>intel/llvm</title>
+      <link>https://github.com/intel/llvm</link>
+      <description>Intel staging area for llvm.org contribution. Home for Intel LLVM-based projects.</description>
+      <guid>https://github.com/intel/llvm</guid>
+      <language>LLVM</language>
+      <languageColor>#185619</languageColor>
+      <stars>1,568</stars>
+      <forks>897</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2175834?s=40&amp;v=4</avatar>
+          <name>RKSimon</name>
+          <url>https://github.com/RKSimon</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16542?s=40&amp;v=4</avatar>
+          <name>d0k</name>
+          <url>https://github.com/d0k</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/22566570?s=40&amp;v=4</avatar>
+          <name>topperc</name>
+          <url>https://github.com/topperc</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/416322?s=40&amp;v=4</avatar>
+          <name>MaskRay</name>
+          <url>https://github.com/MaskRay</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/138339?s=40&amp;v=4</avatar>
+          <name>arsenm</name>
+          <url>https://github.com/arsenm</url>
         </contributor>
       </contributors>
     </item>

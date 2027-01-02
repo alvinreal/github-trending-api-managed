@@ -3,7 +3,7 @@
     <title>GitHub Qml Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Qml Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:43:02 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 13:18:18 GMT</pubDate>
     <item>
       <title>Sn3akyy1/lucid</title>
       <link>https://github.com/Sn3akyy1/lucid</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/Sn3akyy1/lucid</guid>
       <language>QML</language>
       <languageColor>#44a51c</languageColor>
-      <stars>599</stars>
+      <stars>603</stars>
       <forks>40</forks>
       <addStars>193</addStars>
       <contributors>
@@ -49,7 +49,7 @@
       <guid>https://github.com/caelestia-dots/shell</guid>
       <language>QML</language>
       <languageColor>#44a51c</languageColor>
-      <stars>13,974</stars>
+      <stars>13,979</stars>
       <forks>1,093</forks>
       <addStars>442</addStars>
       <contributors>
@@ -152,13 +152,51 @@
       </contributors>
     </item>
     <item>
+      <title>end-4/dots-hyprland</title>
+      <link>https://github.com/end-4/dots-hyprland</link>
+      <description>Usability-first dotfiles</description>
+      <guid>https://github.com/end-4/dots-hyprland</guid>
+      <language>QML</language>
+      <languageColor>#44a51c</languageColor>
+      <stars>16,988</stars>
+      <forks>1,465</forks>
+      <addStars>284</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/97237370?s=40&amp;v=4</avatar>
+          <name>end-4</name>
+          <url>https://github.com/end-4</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/129247596?s=40&amp;v=4</avatar>
+          <name>clsty</name>
+          <url>https://github.com/clsty</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/84292598?s=40&amp;v=4</avatar>
+          <name>jwihardi</name>
+          <url>https://github.com/jwihardi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/173799252?s=40&amp;v=4</avatar>
+          <name>vaguesyntax</name>
+          <url>https://github.com/vaguesyntax</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/45454768?s=40&amp;v=4</avatar>
+          <name>H0mire</name>
+          <url>https://github.com/H0mire</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>barry-ran/QuickDesk</title>
       <link>https://github.com/barry-ran/QuickDesk</link>
       <description>QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.</description>
       <guid>https://github.com/barry-ran/QuickDesk</guid>
       <language>QML</language>
       <languageColor>#44a51c</languageColor>
-      <stars>696</stars>
+      <stars>697</stars>
       <forks>113</forks>
       <addStars>84</addStars>
       <contributors>
@@ -191,7 +229,7 @@
       <guid>https://github.com/Darkkal44/qylock</guid>
       <language>QML</language>
       <languageColor>#44a51c</languageColor>
-      <stars>3,414</stars>
+      <stars>3,415</stars>
       <forks>146</forks>
       <addStars>220</addStars>
       <contributors>
@@ -223,51 +261,13 @@
       </contributors>
     </item>
     <item>
-      <title>end-4/dots-hyprland</title>
-      <link>https://github.com/end-4/dots-hyprland</link>
-      <description>Usability-first dotfiles</description>
-      <guid>https://github.com/end-4/dots-hyprland</guid>
-      <language>QML</language>
-      <languageColor>#44a51c</languageColor>
-      <stars>16,988</stars>
-      <forks>1,464</forks>
-      <addStars>284</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/97237370?s=40&amp;v=4</avatar>
-          <name>end-4</name>
-          <url>https://github.com/end-4</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/129247596?s=40&amp;v=4</avatar>
-          <name>clsty</name>
-          <url>https://github.com/clsty</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/84292598?s=40&amp;v=4</avatar>
-          <name>jwihardi</name>
-          <url>https://github.com/jwihardi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/173799252?s=40&amp;v=4</avatar>
-          <name>vaguesyntax</name>
-          <url>https://github.com/vaguesyntax</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/45454768?s=40&amp;v=4</avatar>
-          <name>H0mire</name>
-          <url>https://github.com/H0mire</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>Swordfish90/cool-retro-term</title>
       <link>https://github.com/Swordfish90/cool-retro-term</link>
       <description>A good looking terminal emulator which mimics the old cathode display...</description>
       <guid>https://github.com/Swordfish90/cool-retro-term</guid>
       <language>QML</language>
       <languageColor>#44a51c</languageColor>
-      <stars>26,657</stars>
+      <stars>26,658</stars>
       <forks>1,058</forks>
       <addStars>79</addStars>
       <contributors>
@@ -299,40 +299,40 @@
       </contributors>
     </item>
     <item>
-      <title>0-ss/MacShell</title>
-      <link>https://github.com/0-ss/MacShell</link>
-      <description>MacOS Tahoe-like shell for Hyprland</description>
-      <guid>https://github.com/0-ss/MacShell</guid>
+      <title>ilyamiro/serpantinum</title>
+      <link>https://github.com/ilyamiro/serpantinum</link>
+      <description>A shell for wayland compositors</description>
+      <guid>https://github.com/ilyamiro/serpantinum</guid>
       <language>QML</language>
       <languageColor>#44a51c</languageColor>
-      <stars>642</stars>
-      <forks>68</forks>
-      <addStars>191</addStars>
+      <stars>8,182</stars>
+      <forks>414</forks>
+      <addStars>343</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/186504400?s=40&amp;v=4</avatar>
-          <name>0-ss</name>
-          <url>https://github.com/0-ss</url>
+          <avatar>https://avatars.githubusercontent.com/u/142908366?s=40&amp;v=4</avatar>
+          <name>ilyamiro</name>
+          <url>https://github.com/ilyamiro</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/192828851?s=40&amp;v=4</avatar>
-          <name>vsoultann</name>
-          <url>https://github.com/vsoultann</url>
+          <avatar>https://avatars.githubusercontent.com/u/48689803?s=40&amp;v=4</avatar>
+          <name>TheRinder2</name>
+          <url>https://github.com/TheRinder2</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/206447286?s=40&amp;v=4</avatar>
-          <name>Doffi4</name>
-          <url>https://github.com/Doffi4</url>
+          <avatar>https://avatars.githubusercontent.com/u/224089015?s=40&amp;v=4</avatar>
+          <name>gouthamkrishnap</name>
+          <url>https://github.com/gouthamkrishnap</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/229525379?s=40&amp;v=4</avatar>
-          <name>juanpimg</name>
-          <url>https://github.com/juanpimg</url>
+          <avatar>https://avatars.githubusercontent.com/u/151051379?s=40&amp;v=4</avatar>
+          <name>Pigeon78</name>
+          <url>https://github.com/Pigeon78</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/266348710?s=40&amp;v=4</avatar>
-          <name>Adriyache32</name>
-          <url>https://github.com/Adriyache32</url>
+          <avatar>https://avatars.githubusercontent.com/u/179175113?s=40&amp;v=4</avatar>
+          <name>kranks-uga</name>
+          <url>https://github.com/kranks-uga</url>
         </contributor>
       </contributors>
     </item>
